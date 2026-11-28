@@ -1,7 +1,7 @@
 {
  "day": "2026-11-28",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-11-28 23:46 UTC",
+ "fetched": "2026-11-28 23:57 UTC",
  "teams": {
   "MTL": {
    "game_id": 2026020415,
@@ -248,12 +248,15 @@
    "opp": "DET",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8481020,
+    "name": "Justus Annunen"
+   },
    "dressed_goalies": [
     {
      "id": 8481020,
      "name": "Justus Annunen",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8477424,
@@ -275,6 +278,13 @@
      "playerId": 8483513,
      "regular": true,
      "value": -0.0369
+    },
+    {
+     "name": "Daemon Hunt",
+     "pos": "D",
+     "playerId": 8482094,
+     "regular": true,
+     "value": -0.121
     }
    ],
    "dressed": [
@@ -289,7 +299,6 @@
     "Nicolas Hague",
     "Nick Perbix",
     "Vitali Pinchuk",
-    "Daemon Hunt",
     "Roman Josi",
     "Brady Skjei",
     "Ross Colton",
@@ -306,12 +315,15 @@
    "opp": "NSH",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8476434,
+    "name": "John Gibson"
+   },
    "dressed_goalies": [
     {
      "id": 8476434,
      "name": "John Gibson",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8480193,
@@ -652,11 +664,46 @@
    "game_id": 2026020422,
    "opp": "STL",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
+   "lineup_posted": true,
+   "starter": {
+    "id": 8483532,
+    "name": "Clay Stevenson"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8483532,
+     "name": "Clay Stevenson",
+     "starter": true
+    },
+    {
+     "id": 8480313,
+     "name": "Logan Thompson",
+     "starter": false
+    }
+   ],
    "scratches": [],
-   "dressed": []
+   "dressed": [
+    "Matt Roy",
+    "Jakob Chychrun",
+    "Alex Ovechkin",
+    "Ryan Leonard",
+    "Dylan Strome",
+    "Aliaksei Protas",
+    "Boone Jenner",
+    "Timothy Liljegren",
+    "Jack St. Ivany",
+    "Justin Sourdif",
+    "Martin Fehervary",
+    "Tom Wilson",
+    "Cole Hutson",
+    "Ilya Protas",
+    "Ivan Miroshnichenko",
+    "Anthony Beauvillier",
+    "Pierre-Luc Dubois",
+    "Alex Tuch",
+    "Clay Stevenson",
+    "Logan Thompson"
+   ]
   },
   "STL": {
    "game_id": 2026020422,

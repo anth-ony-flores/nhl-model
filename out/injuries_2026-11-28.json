@@ -1,7 +1,7 @@
 {
  "day": "2026-11-28",
  "source": "ESPN injuries feed",
- "fetched": "2026-11-28 16:46",
+ "fetched": "2026-11-28 16:57",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -347,17 +347,17 @@
    ]
   },
   "DET": {
-   "missing_value": 0,
+   "missing_value": -0.0142,
    "players": [
     {
      "name": "William Wallinder",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8482171,
      "position": "D",
      "value": -0.0142,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
+     "applied": true,
+     "note": "Wallinder (upper body) is expected to miss Saturday's game against Nashville, per Ansar Khan of MLive.com.",
      "date": "2026-11-28"
     },
     {
@@ -1023,17 +1023,6 @@
   "TOR": {
    "missing_value": -0.0276,
    "players": [
-    {
-     "name": "Jack Roslovic",
-     "status": "Day-To-Day",
-     "playerId": 8478458,
-     "position": "C",
-     "value": 0.0041,
-     "regular": true,
-     "applied": false,
-     "note": "Roslovic (upper body) will be a game-time decision against Pittsburgh on Saturday, per Mark Masters of TSN.",
-     "date": "2026-11-28"
-    },
     {
      "name": "Chris Tanev",
      "status": "Injured Reserve",
