@@ -1,7 +1,7 @@
 {
  "date": "2026-11-28",
  "data_through": "2026-11-27",
- "generated": "2026-11-28 14:13 MST",
+ "generated": "2026-11-28 15:04 MST",
  "league_xg60": 2.993,
  "b2b_effect": {
   "own_xg": -0.17,
@@ -161,7 +161,8 @@
     "away_-1.5": 0.323,
     "home_+1.5": 0.677
    },
-   "lock": null
+   "lock": null,
+   "frozen": true
   },
   {
    "id": 2026020416,
@@ -235,26 +236,37 @@
    ],
    "inj_away": [
     {
-     "name": "Erik Cernak",
-     "status": "Day-To-Day",
-     "playerId": 8478416,
-     "position": "D",
-     "value": -0.0039,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-11-28"
-    },
-    {
      "name": "Victor Hedman",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8475167,
      "position": "D",
      "value": -0.0807,
      "regular": true,
-     "applied": false,
-     "note": "Hedman (undisclosed) didn't finish Friday's game versus the Senators, Benjamin Pierce of the Lightning's official site reports.",
-     "date": "2026-11-27"
+     "applied": true,
+     "note": "Hedman (undisclosed) will miss Saturday's game against Florida, per Gabby Shirley of the Lightning's official site.",
+     "date": "2026-11-28"
+    },
+    {
+     "name": "Erik Cernak",
+     "status": "Out",
+     "playerId": 8478416,
+     "position": "D",
+     "value": -0.0039,
+     "regular": true,
+     "applied": true,
+     "note": "Cernak (illness) won't play against Florida on Saturday, Gabby Shirley of the Lightning's official site reports.",
+     "date": "2026-11-28"
+    },
+    {
+     "name": "Brandon Hagel",
+     "status": "Out",
+     "playerId": 8479542,
+     "position": "L",
+     "value": 0.2189,
+     "regular": true,
+     "applied": true,
+     "note": "Hagel (undisclosed) won't play Saturday versus Florida, per Gabby Shirley of the Lightning's official site.",
+     "date": "2026-11-28"
     },
     {
      "name": "Pontus Holmberg",
@@ -280,52 +292,52 @@
     }
    ],
    "inj_adj_home": -0.022,
-   "inj_adj_away": -0.101,
-   "xg_home": 2.803,
-   "xg_away": 3.17,
-   "proj_home": 2.88,
-   "proj_away": 3.38,
-   "p_home": 0.4147,
-   "p_away": 0.5853,
-   "p_ot": 0.2379,
-   "fair_ml_home": 141,
-   "fair_ml_away": -141,
+   "inj_adj_away": 0.033,
+   "xg_home": 2.87,
+   "xg_away": 3.103,
+   "proj_home": 2.94,
+   "proj_away": 3.31,
+   "p_home": 0.4365,
+   "p_away": 0.5635,
+   "p_ot": 0.2402,
+   "fair_ml_home": 129,
+   "fair_ml_away": -129,
    "exp_total": 6.26,
    "totals": {
     "4.5": {
-     "over": 0.7652,
-     "under": 0.2348
+     "over": 0.7653,
+     "under": 0.2347
     },
     "5.0": {
-     "over": 0.5853,
-     "under": 0.2348
+     "over": 0.5852,
+     "under": 0.2347
     },
     "5.5": {
-     "over": 0.5853,
-     "under": 0.4147
+     "over": 0.5852,
+     "under": 0.4148
     },
     "6.0": {
-     "over": 0.4427,
-     "under": 0.4147
+     "over": 0.4429,
+     "under": 0.4148
     },
     "6.5": {
-     "over": 0.4427,
-     "under": 0.5573
+     "over": 0.4429,
+     "under": 0.5571
     },
     "7.0": {
-     "over": 0.2772,
-     "under": 0.5573
+     "over": 0.2771,
+     "under": 0.5571
     },
     "7.5": {
-     "over": 0.2772,
-     "under": 0.7228
+     "over": 0.2771,
+     "under": 0.7229
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2374,
-    "away_+1.5": 0.7626,
-    "away_-1.5": 0.3742,
-    "home_+1.5": 0.6258
+    "home_-1.5": 0.2533,
+    "away_+1.5": 0.7467,
+    "away_-1.5": 0.355,
+    "home_+1.5": 0.645
    },
    "lock": {
     "home": "FLA",
@@ -1061,6 +1073,17 @@
    },
    "inj_home": [
     {
+     "name": "Rickard Rakell",
+     "status": "Out",
+     "playerId": 8476483,
+     "position": "R",
+     "value": -0.0271,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-11-28"
+    },
+    {
      "name": "Egor Chinakhov",
      "status": "Injured Reserve",
      "playerId": 8482475,
@@ -1195,42 +1218,42 @@
      "date": "2026-09-29"
     }
    ],
-   "inj_adj_home": -0.014,
+   "inj_adj_home": -0.041,
    "inj_adj_away": -0.028,
-   "xg_home": 3.159,
-   "xg_away": 2.934,
-   "proj_home": 3.55,
-   "proj_away": 3.38,
-   "p_home": 0.528,
-   "p_away": 0.472,
-   "p_ot": 0.2289,
-   "fair_ml_home": -112,
-   "fair_ml_away": 112,
+   "xg_home": 3.172,
+   "xg_away": 2.92,
+   "proj_home": 3.57,
+   "proj_away": 3.36,
+   "p_home": 0.5326,
+   "p_away": 0.4674,
+   "p_ot": 0.2287,
+   "fair_ml_home": -114,
+   "fair_ml_away": 114,
    "exp_total": 6.93,
    "totals": {
     "4.5": {
-     "over": 0.836,
-     "under": 0.164
+     "over": 0.8359,
+     "under": 0.1641
     },
     "5.0": {
-     "over": 0.6854,
-     "under": 0.164
+     "over": 0.6853,
+     "under": 0.1641
     },
     "5.5": {
-     "over": 0.6854,
-     "under": 0.3146
+     "over": 0.6853,
+     "under": 0.3147
     },
     "6.0": {
-     "over": 0.551,
-     "under": 0.3146
+     "over": 0.5509,
+     "under": 0.3147
     },
     "6.5": {
-     "over": 0.551,
-     "under": 0.449
+     "over": 0.5509,
+     "under": 0.4491
     },
     "7.0": {
      "over": 0.3786,
-     "under": 0.449
+     "under": 0.4491
     },
     "7.5": {
      "over": 0.3786,
@@ -1238,10 +1261,10 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3353,
-    "away_+1.5": 0.6647,
-    "away_-1.5": 0.2894,
-    "home_+1.5": 0.7106
+    "home_-1.5": 0.3392,
+    "away_+1.5": 0.6608,
+    "away_-1.5": 0.2857,
+    "home_+1.5": 0.7143
    },
    "lock": {
     "home": "PIT",

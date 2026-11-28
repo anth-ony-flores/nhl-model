@@ -1,7 +1,7 @@
 {
  "day": "2026-11-28",
  "source": "ESPN injuries feed",
- "fetched": "2026-11-28 14:13",
+ "fetched": "2026-11-28 15:04",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -787,8 +787,19 @@
    ]
   },
   "PIT": {
-   "missing_value": -0.0143,
+   "missing_value": -0.0414,
    "players": [
+    {
+     "name": "Rickard Rakell",
+     "status": "Out",
+     "playerId": 8476483,
+     "position": "R",
+     "value": -0.0271,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-11-28"
+    },
     {
      "name": "Egor Chinakhov",
      "status": "Injured Reserve",
@@ -961,29 +972,40 @@
    ]
   },
   "TBL": {
-   "missing_value": -0.1009,
+   "missing_value": 0.0334,
    "players": [
     {
-     "name": "Erik Cernak",
-     "status": "Day-To-Day",
-     "playerId": 8478416,
-     "position": "D",
-     "value": -0.0039,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-11-28"
-    },
-    {
      "name": "Victor Hedman",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8475167,
      "position": "D",
      "value": -0.0807,
      "regular": true,
-     "applied": false,
-     "note": "Hedman (undisclosed) didn't finish Friday's game versus the Senators, Benjamin Pierce of the Lightning's official site reports.",
-     "date": "2026-11-27"
+     "applied": true,
+     "note": "Hedman (undisclosed) will miss Saturday's game against Florida, per Gabby Shirley of the Lightning's official site.",
+     "date": "2026-11-28"
+    },
+    {
+     "name": "Erik Cernak",
+     "status": "Out",
+     "playerId": 8478416,
+     "position": "D",
+     "value": -0.0039,
+     "regular": true,
+     "applied": true,
+     "note": "Cernak (illness) won't play against Florida on Saturday, Gabby Shirley of the Lightning's official site reports.",
+     "date": "2026-11-28"
+    },
+    {
+     "name": "Brandon Hagel",
+     "status": "Out",
+     "playerId": 8479542,
+     "position": "L",
+     "value": 0.2189,
+     "regular": true,
+     "applied": true,
+     "note": "Hagel (undisclosed) won't play Saturday versus Florida, per Gabby Shirley of the Lightning's official site.",
+     "date": "2026-11-28"
     },
     {
      "name": "Pontus Holmberg",
