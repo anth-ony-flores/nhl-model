@@ -1,7 +1,7 @@
 {
  "day": "2026-11-28",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-11-28 22:45 UTC",
+ "fetched": "2026-11-28 22:55 UTC",
  "teams": {
   "MTL": {
    "game_id": 2026020415,
@@ -120,21 +120,128 @@
    "game_id": 2026020416,
    "opp": "FLA",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8476883,
+    "name": "Andrei Vasilevskiy"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8483710,
+     "name": "Dennis Hildeby",
+     "starter": false
+    },
+    {
+     "id": 8476883,
+     "name": "Andrei Vasilevskiy",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Brandon Hagel",
+     "pos": "L",
+     "playerId": 8479542,
+     "regular": true,
+     "value": 0.2189
+    },
+    {
+     "name": "Victor Hedman",
+     "pos": "D",
+     "playerId": 8475167,
+     "regular": true,
+     "value": -0.0807
+    },
+    {
+     "name": "Erik Cernak",
+     "pos": "D",
+     "playerId": 8478416,
+     "regular": true,
+     "value": -0.0039
+    }
+   ],
+   "dressed": [
+    "Brayden Point",
+    "Sam O'Reilly",
+    "Max Crozier",
+    "Jeff Viel",
+    "Ryan Mcdonagh",
+    "Zemgus Girgensons",
+    "Yanni Gourde",
+    "Scott Sabourin",
+    "Charle-Edouard D'Astous",
+    "Jake Guentzel",
+    "Anthony Cirelli",
+    "John Carlson",
+    "Lucas Mercuri",
+    "Emil Lilleberg",
+    "Nikita Kucherov",
+    "J.J. Moser",
+    "Gage Goncalves",
+    "Ilya Mikheyev",
+    "Dennis Hildeby",
+    "Andrei Vasilevskiy"
+   ]
   },
   "FLA": {
    "game_id": 2026020416,
    "opp": "TBL",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8481033,
+    "name": "Akira Schmid"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8474593,
+     "name": "Jacob Markstrom",
+     "starter": false
+    },
+    {
+     "id": 8481033,
+     "name": "Akira Schmid",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Radko Gudas",
+     "pos": "D",
+     "playerId": 8475462,
+     "regular": true,
+     "value": 0.0317
+    },
+    {
+     "name": "Garnet Hathaway",
+     "pos": "R",
+     "playerId": 8477903,
+     "regular": true,
+     "value": -0.0219
+    }
+   ],
+   "dressed": [
+    "Seth Jones",
+    "Aaron Ekblad",
+    "Dmitry Kulikov",
+    "Brady Tkachuk",
+    "Sam Bennett",
+    "Sam Reinhart",
+    "Bokondji Imama",
+    "Anton Lundell",
+    "Aleksander Barkov",
+    "Matthew Tkachuk",
+    "Lars Eller",
+    "Carter Verhaeghe",
+    "Uvis Balinskis",
+    "Eetu Luostarinen",
+    "Gustav Forsling",
+    "Brad Marchand",
+    "Niko Mikkola",
+    "Sandis Vilmanis",
+    "Jacob Markstrom",
+    "Akira Schmid"
+   ]
   },
   "NSH": {
    "game_id": 2026020417,
