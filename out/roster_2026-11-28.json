@@ -1,0 +1,360 @@
+{
+ "day": "2026-11-28",
+ "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
+ "fetched": "2026-11-28 21:13 UTC",
+ "teams": {
+  "MTL": {
+   "game_id": 2026020415,
+   "opp": "VGK",
+   "home": false,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482487,
+    "name": "Jakub Dobes"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8484170,
+     "name": "Jacob Fowler",
+     "starter": false
+    },
+    {
+     "id": 8482487,
+     "name": "Jakub Dobes",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Kaiden Guhle",
+     "pos": "D",
+     "playerId": 8482087,
+     "regular": true,
+     "value": -0.1054
+    },
+    {
+     "name": "Brett Berard",
+     "pos": "L",
+     "playerId": 8482132,
+     "regular": false,
+     "value": -0.0126
+    }
+   ],
+   "dressed": [
+    "Cole Caufield",
+    "Nick Suzuki",
+    "Alex Newhook",
+    "Juraj Slafkovsk\u00e3\u009d",
+    "Phillip Danault",
+    "Adam Engstrom",
+    "Alexandre Carrier",
+    "Lane Hutson",
+    "Noah Dobson",
+    "Owen Beck",
+    "Florian Xhekaj",
+    "David Reinbacher",
+    "Jake Evans",
+    "Arber Xhekaj",
+    "Zachary Bolduc",
+    "Alexandre Texier",
+    "Dylan Larkin",
+    "Oliver Kapanen",
+    "Jacob Fowler",
+    "Jakub Dobes"
+   ]
+  },
+  "VGK": {
+   "game_id": 2026020415,
+   "opp": "MTL",
+   "home": true,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8478499,
+    "name": "Adin Hill"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8478499,
+     "name": "Adin Hill",
+     "starter": true
+    },
+    {
+     "id": 8479394,
+     "name": "Carter Hart",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Mark Stone",
+     "pos": "R",
+     "playerId": 8475913,
+     "regular": true,
+     "value": 0.0086
+    }
+   ],
+   "dressed": [
+    "Brayden Mcnabb",
+    "Rasmus Andersson",
+    "Jeremy Lauzon",
+    "Jack Eichel",
+    "Marc Gatcomb",
+    "Brett Howden",
+    "Trevor Connelly",
+    "Nic Dowd",
+    "Shea Theodore",
+    "Parker Wotherspoon",
+    "Raphael Lavoie",
+    "Braeden Bowman",
+    "Tomas Hertl",
+    "Ivan Barbashev",
+    "Dylan Coghlan",
+    "William Karlsson",
+    "Mitch Marner",
+    "Victor Olofsson",
+    "Adin Hill",
+    "Carter Hart"
+   ]
+  },
+  "TBL": {
+   "game_id": 2026020416,
+   "opp": "FLA",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "FLA": {
+   "game_id": 2026020416,
+   "opp": "TBL",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "NSH": {
+   "game_id": 2026020417,
+   "opp": "DET",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "DET": {
+   "game_id": 2026020417,
+   "opp": "NSH",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "WPG": {
+   "game_id": 2026020418,
+   "opp": "NJD",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "NJD": {
+   "game_id": 2026020418,
+   "opp": "WPG",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "CGY": {
+   "game_id": 2026020419,
+   "opp": "NYR",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "NYR": {
+   "game_id": 2026020419,
+   "opp": "CGY",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "TOR": {
+   "game_id": 2026020420,
+   "opp": "PIT",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "PIT": {
+   "game_id": 2026020420,
+   "opp": "TOR",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "OTT": {
+   "game_id": 2026020421,
+   "opp": "CAR",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "CAR": {
+   "game_id": 2026020421,
+   "opp": "OTT",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "WSH": {
+   "game_id": 2026020422,
+   "opp": "STL",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "STL": {
+   "game_id": 2026020422,
+   "opp": "WSH",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "NYI": {
+   "game_id": 2026020423,
+   "opp": "PHI",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "PHI": {
+   "game_id": 2026020423,
+   "opp": "NYI",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "UTA": {
+   "game_id": 2026020424,
+   "opp": "DAL",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "DAL": {
+   "game_id": 2026020424,
+   "opp": "UTA",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "SJS": {
+   "game_id": 2026020425,
+   "opp": "COL",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "COL": {
+   "game_id": 2026020425,
+   "opp": "SJS",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "ANA": {
+   "game_id": 2026020426,
+   "opp": "LAK",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "LAK": {
+   "game_id": 2026020426,
+   "opp": "ANA",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "EDM": {
+   "game_id": 2026020427,
+   "opp": "SEA",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "SEA": {
+   "game_id": 2026020427,
+   "opp": "EDM",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  }
+ }
+}
