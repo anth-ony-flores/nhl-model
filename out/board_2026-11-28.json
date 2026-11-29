@@ -1,7 +1,7 @@
 {
  "date": "2026-11-28",
  "data_through": "2026-11-27",
- "generated": "2026-11-28 16:57 MST",
+ "generated": "2026-11-28 17:07 MST",
  "league_xg60": 2.993,
  "b2b_effect": {
   "own_xg": -0.17,
@@ -550,7 +550,8 @@
     },
     "home_goalie": "Daniil Tarasov",
     "away_goalie": "Justus Annunen"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020418,
@@ -782,7 +783,8 @@
     },
     "home_goalie": "Connor Hellebuyck",
     "away_goalie": "Nico Daws"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020419,
@@ -1014,7 +1016,8 @@
     },
     "home_goalie": "Joonas Korpisalo",
     "away_goalie": "Dustin Wolf"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020420,
@@ -1290,7 +1293,8 @@
     },
     "home_goalie": "Arturs Silovs",
     "away_goalie": "Sergei Bobrovsky"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020421,
@@ -1478,7 +1482,8 @@
     },
     "home_goalie": "Pyotr Kochetkov",
     "away_goalie": "Samuel Ersson"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020422,
@@ -1688,7 +1693,8 @@
     },
     "home_goalie": "Jordan Binnington",
     "away_goalie": "Charlie Lindgren"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020423,
@@ -1703,48 +1709,37 @@
    "home_goalie": {
     "id": 8479361,
     "name": "Joseph Woll",
-    "basis": "back-to-back: rotated from yesterday's starter",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": -0.0213,
-    "options": [
-     {
-      "id": 8478435,
-      "name": "Dan Vladar",
-      "gsax_per_xg": 0.0159
-     },
-     {
-      "id": 8479361,
-      "name": "Joseph Woll",
-      "gsax_per_xg": -0.0213
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
     "id": 8478009,
     "name": "Ilya Sorokin",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0989,
-    "options": [
-     {
-      "id": 8478009,
-      "name": "Ilya Sorokin",
-      "gsax_per_xg": 0.0989
-     },
-     {
-      "id": 8473575,
-      "name": "Semyon Varlamov",
-      "gsax_per_xg": 0.0566
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
+     "name": "Matvei Michkov",
+     "status": "Out",
+     "playerId": 8484387,
+     "position": "R",
+     "value": 0.0157,
+     "regular": true,
+     "applied": true,
+     "note": "Michkov will miss Saturday's game against the Islanders because of an illness.",
+     "date": "2026-11-28"
+    },
+    {
      "name": "Owen Tippett",
-     "status": "Day-To-Day",
+     "status": "Day-To-Day (scratched per NHL game roster)",
      "playerId": 8480015,
      "position": "R",
      "value": 0.0212,
      "regular": true,
-     "applied": false,
+     "applied": true,
      "note": "Tippett (lower body) will be a game-time decision against the Islanders on Saturday, per Jackie Spiegel of The Philadelphia Inquirer.",
      "date": "2026-11-28"
     },
@@ -1793,55 +1788,66 @@
      "applied": false,
      "note": "ir",
      "date": "2026-10-19"
+    },
+    {
+     "name": "Mitchell Chaffee",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8482070,
+     "position": "R",
+     "value": -0.0674,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-11-28"
     }
    ],
-   "inj_adj_home": 0,
-   "inj_adj_away": 0.005,
-   "xg_home": 2.987,
-   "xg_away": 2.764,
-   "proj_home": 2.98,
-   "proj_away": 2.97,
-   "p_home": 0.5016,
-   "p_away": 0.4984,
-   "p_ot": 0.2501,
-   "fair_ml_home": -101,
-   "fair_ml_away": 101,
+   "inj_adj_home": 0.037,
+   "inj_adj_away": -0.063,
+   "xg_home": 2.935,
+   "xg_away": 2.817,
+   "proj_home": 2.93,
+   "proj_away": 3.02,
+   "p_home": 0.4841,
+   "p_away": 0.5159,
+   "p_ot": 0.2498,
+   "fair_ml_home": 107,
+   "fair_ml_away": -107,
    "exp_total": 5.95,
    "totals": {
     "4.5": {
-     "over": 0.7267,
-     "under": 0.2733
+     "over": 0.7271,
+     "under": 0.2729
     },
     "5.0": {
-     "over": 0.5346,
-     "under": 0.2733
+     "over": 0.5352,
+     "under": 0.2729
     },
     "5.5": {
-     "over": 0.5346,
-     "under": 0.4654
+     "over": 0.5352,
+     "under": 0.4648
     },
     "6.0": {
-     "over": 0.3926,
-     "under": 0.4654
+     "over": 0.3931,
+     "under": 0.4648
     },
     "6.5": {
-     "over": 0.3926,
-     "under": 0.6074
+     "over": 0.3931,
+     "under": 0.6069
     },
     "7.0": {
-     "over": 0.2336,
-     "under": 0.6074
+     "over": 0.2341,
+     "under": 0.6069
     },
     "7.5": {
-     "over": 0.2336,
-     "under": 0.7664
+     "over": 0.2341,
+     "under": 0.7659
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2983,
-    "away_+1.5": 0.7017,
-    "away_-1.5": 0.2959,
-    "home_+1.5": 0.7041
+    "home_-1.5": 0.2847,
+    "away_+1.5": 0.7153,
+    "away_-1.5": 0.3098,
+    "home_+1.5": 0.6902
    },
    "lock": {
     "home": "PHI",
