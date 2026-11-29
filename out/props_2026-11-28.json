@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "generated": "2026-11-29T00:58:51Z",
+ "generated": "2026-11-29T01:09:07Z",
  "data_through": "2026-11-27",
  "picks_enabled": false,
  "params": {
@@ -11,13 +11,13 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 158,
-  "checked": 150,
-  "first_is_over": 150,
+  "pairs": 132,
+  "checked": 126,
+  "first_is_over": 126,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 339,
+ "lines": 277,
  "unmatched": [
   {
    "espn_id": "5545",
@@ -36,14 +36,6 @@
    "why": "athlete not on either team's ESPN roster"
   },
   {
-   "espn_id": "3150468",
-   "name": "Liam O'Brien",
-   "team": "UTA",
-   "market": "goal",
-   "game": "UTA@DAL",
-   "why": "scratched per NHL official game roster"
-  },
-  {
    "espn_id": "5188591",
    "name": null,
    "team": null,
@@ -52,7 +44,7 @@
    "why": "athlete not on either team's ESPN roster"
   }
  ],
- "unmatched_rate": 0.0118,
+ "unmatched_rate": 0.0108,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -2139,7 +2131,7 @@
    "home_name": "Panthers",
    "start_utc": "2026-11-28T23:00:00Z",
    "state": "in",
-   "detail": "End of 2nd",
+   "detail": "15:31 - 3rd",
    "frozen": true,
    "goal_factor": {
     "TBL": 0.986,
@@ -4410,7 +4402,7 @@
    "home_name": "Red Wings",
    "start_utc": "2026-11-29T00:00:00Z",
    "state": "in",
-   "detail": "20:00 - 2nd",
+   "detail": "14:51 - 2nd",
    "frozen": true,
    "goal_factor": {
     "NSH": 1.037,
@@ -6683,7 +6675,7 @@
    "home_name": "Devils",
    "start_utc": "2026-11-29T00:00:00Z",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "18:27 - 2nd",
    "frozen": true,
    "goal_factor": {
     "WPG": 0.928,
@@ -8867,7 +8859,7 @@
    "home_name": "Rangers",
    "start_utc": "2026-11-29T00:00:00Z",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "20:00 - 2nd",
    "frozen": true,
    "goal_factor": {
     "CGY": 0.979,
@@ -11330,7 +11322,7 @@
    "home_name": "Penguins",
    "start_utc": "2026-11-29T00:00:00Z",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "20:00 - 2nd",
    "frozen": true,
    "goal_factor": {
     "TOR": 1.054,
@@ -16126,7 +16118,7 @@
    "home_name": "Blues",
    "start_utc": "2026-11-29T00:00:00Z",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "16:47 - 2nd",
    "frozen": true,
    "goal_factor": {
     "WSH": 1.014,
@@ -18372,7 +18364,7 @@
    "home_name": "Flyers",
    "start_utc": "2026-11-29T00:30:00Z",
    "state": "in",
-   "detail": "9:50 - 1st",
+   "detail": "4:21 - 1st",
    "frozen": true,
    "goal_factor": {
     "NYI": 0.977,
@@ -20533,9 +20525,9 @@
    "away_name": "Mammoth",
    "home_name": "Stars",
    "start_utc": "2026-11-29T01:00:00Z",
-   "state": "pre",
-   "detail": "11/28 - 8:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "20:00 - 1st",
+   "frozen": true,
    "goal_factor": {
     "UTA": 0.949,
     "DAL": 0.926
@@ -25717,9 +25709,9 @@
       "opp": "ANA",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "-160",
+      "over": "-170",
       "over_open": "-160",
-      "under": "+120",
+      "under": "+125",
       "under_open": "+120",
       "updated": "2026-11-28T12:56Z",
       "player_id": 8482155,
@@ -25734,11 +25726,11 @@
        "2.5": 0.0354,
        "3.5": 0.0061
       },
-      "mkt_over": 0.5752,
-      "edge_over": -0.0665,
-      "edge_under": 0.0665,
+      "mkt_over": 0.5862,
+      "edge_over": -0.0776,
+      "edge_under": 0.0776,
       "lean": "Under",
-      "edge": 0.0665,
+      "edge": 0.0776,
       "strong": true
      },
      {
@@ -26893,7 +26885,7 @@
       "over_open": "-110",
       "under": "-125",
       "under_open": "-125",
-      "updated": "2026-11-28T18:10Z",
+      "updated": "2026-11-29T03:58Z",
       "player_id": 8480843,
       "pos": "G",
       "starter": true,
