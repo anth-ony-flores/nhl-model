@@ -1,7 +1,7 @@
 {
  "date": "2026-11-28",
  "data_through": "2026-11-27",
- "generated": "2026-11-28 17:48 MST",
+ "generated": "2026-11-28 17:58 MST",
  "league_xg60": 2.993,
  "b2b_effect": {
   "own_xg": -0.17,
@@ -1909,38 +1909,16 @@
    "home_goalie": {
     "id": 8479979,
     "name": "Jake Oettinger",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0619,
-    "options": [
-     {
-      "id": 8479979,
-      "name": "Jake Oettinger",
-      "gsax_per_xg": 0.0619
-     },
-     {
-      "id": 8479193,
-      "name": "Casey DeSmith",
-      "gsax_per_xg": 0.0256
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
     "id": 8482657,
     "name": "Sebastian Cossa",
-    "basis": "back-to-back: rotated from yesterday's starter",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": -0.0495,
-    "options": [
-     {
-      "id": 8478872,
-      "name": "Karel Vejmelka",
-      "gsax_per_xg": -0.0356
-     },
-     {
-      "id": 8482657,
-      "name": "Sebastian Cossa",
-      "gsax_per_xg": -0.0495
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -2067,6 +2045,17 @@
      "date": "2026-09-28"
     },
     {
+     "name": "Liam O'Brien",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8477070,
+     "position": "C",
+     "value": -0.0426,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-11-28"
+    },
+    {
      "name": "Nick DeSimone",
      "status": "Scratched (NHL game roster)",
      "playerId": 8480084,
@@ -2079,52 +2068,52 @@
     }
    ],
    "inj_adj_home": 0.009,
-   "inj_adj_away": 0.04,
-   "xg_home": 2.668,
-   "xg_away": 2.977,
-   "proj_home": 3.1,
-   "proj_away": 2.98,
-   "p_home": 0.5208,
-   "p_away": 0.4792,
-   "p_ot": 0.2468,
-   "fair_ml_home": -109,
-   "fair_ml_away": 109,
-   "exp_total": 6.08,
+   "inj_adj_away": -0.002,
+   "xg_home": 2.647,
+   "xg_away": 2.999,
+   "proj_home": 3.08,
+   "proj_away": 3.0,
+   "p_home": 0.5134,
+   "p_away": 0.4866,
+   "p_ot": 0.247,
+   "fair_ml_home": -106,
+   "fair_ml_away": 106,
+   "exp_total": 6.07,
    "totals": {
     "4.5": {
-     "over": 0.7433,
-     "under": 0.2567
+     "over": 0.7429,
+     "under": 0.2571
     },
     "5.0": {
-     "over": 0.5558,
-     "under": 0.2567
+     "over": 0.5553,
+     "under": 0.2571
     },
     "5.5": {
-     "over": 0.5558,
-     "under": 0.4442
+     "over": 0.5553,
+     "under": 0.4447
     },
     "6.0": {
-     "over": 0.4135,
-     "under": 0.4442
+     "over": 0.413,
+     "under": 0.4447
     },
     "6.5": {
-     "over": 0.4135,
-     "under": 0.5865
+     "over": 0.413,
+     "under": 0.587
     },
     "7.0": {
-     "over": 0.2513,
-     "under": 0.5865
+     "over": 0.2509,
+     "under": 0.587
     },
     "7.5": {
-     "over": 0.2513,
-     "under": 0.7487
+     "over": 0.2509,
+     "under": 0.7491
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3159,
-    "away_+1.5": 0.6841,
-    "away_-1.5": 0.2829,
-    "home_+1.5": 0.7171
+    "home_-1.5": 0.3099,
+    "away_+1.5": 0.6901,
+    "away_-1.5": 0.2886,
+    "home_+1.5": 0.7114
    },
    "lock": {
     "home": "DAL",

@@ -1,7 +1,7 @@
 {
  "day": "2026-11-28",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-11-29 00:48 UTC",
+ "fetched": "2026-11-29 00:58 UTC",
  "teams": {
   "MTL": {
    "game_id": 2026020415,
@@ -1158,12 +1158,15 @@
    "opp": "DAL",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8482657,
+    "name": "Sebastian Cossa"
+   },
    "dressed_goalies": [
     {
      "id": 8482657,
      "name": "Sebastian Cossa",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8478872,
@@ -1172,6 +1175,13 @@
     }
    ],
    "scratches": [
+    {
+     "name": "Liam O'Brien",
+     "pos": "C",
+     "playerId": 8477070,
+     "regular": true,
+     "value": -0.0426
+    },
     {
      "name": "Nick DeSimone",
      "pos": "D",
@@ -1189,7 +1199,6 @@
     "Jack Mcbain",
     "Dmitri Simashev",
     "Barrett Hayton",
-    "Liam O'Brien",
     "Daniil But",
     "Mackenzie Weegar",
     "Kailer Yamamoto",
@@ -1209,7 +1218,10 @@
    "opp": "UTA",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8479979,
+    "name": "Jake Oettinger"
+   },
    "dressed_goalies": [
     {
      "id": 8479193,
@@ -1219,7 +1231,7 @@
     {
      "id": 8479979,
      "name": "Jake Oettinger",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
