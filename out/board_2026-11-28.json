@@ -1,7 +1,7 @@
 {
  "date": "2026-11-28",
  "data_through": "2026-11-27",
- "generated": "2026-11-28 18:29 MST",
+ "generated": "2026-11-28 18:39 MST",
  "league_xg60": 2.993,
  "b2b_effect": {
   "own_xg": -0.17,
@@ -2298,19 +2298,30 @@
      "applied": false,
      "note": "Head coach Ryan Warsofsky said Sunday that Chernyshov (upper body) is not close to returning to game action, per Curtis Pashelka of The San Jose Mercury News.",
      "date": "2026-11-15"
+    },
+    {
+     "name": "Eric Pohlkamp",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8484421,
+     "position": "D",
+     "value": -0.0384,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-11-28"
     }
    ],
    "inj_adj_home": 0.102,
-   "inj_adj_away": -0.03,
-   "xg_home": 3.527,
-   "xg_away": 2.595,
-   "proj_home": 3.9,
-   "proj_away": 2.6,
-   "p_home": 0.7079,
-   "p_away": 0.2921,
-   "p_ot": 0.2076,
-   "fair_ml_home": -242,
-   "fair_ml_away": 242,
+   "inj_adj_away": -0.069,
+   "xg_home": 3.508,
+   "xg_away": 2.614,
+   "proj_home": 3.88,
+   "proj_away": 2.62,
+   "p_home": 0.7023,
+   "p_away": 0.2977,
+   "p_ot": 0.2092,
+   "fair_ml_home": -236,
+   "fair_ml_away": 236,
    "exp_total": 6.5,
    "totals": {
     "4.5": {
@@ -2318,35 +2329,35 @@
      "under": 0.2081
     },
     "5.0": {
-     "over": 0.6246,
+     "over": 0.6245,
      "under": 0.2081
     },
     "5.5": {
-     "over": 0.6246,
-     "under": 0.3754
+     "over": 0.6245,
+     "under": 0.3755
     },
     "6.0": {
-     "over": 0.4803,
-     "under": 0.3754
+     "over": 0.4804,
+     "under": 0.3755
     },
     "6.5": {
-     "over": 0.4803,
-     "under": 0.5197
+     "over": 0.4804,
+     "under": 0.5196
     },
     "7.0": {
-     "over": 0.3139,
-     "under": 0.5197
+     "over": 0.3138,
+     "under": 0.5196
     },
     "7.5": {
-     "over": 0.3139,
-     "under": 0.6861
+     "over": 0.3138,
+     "under": 0.6862
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4991,
-    "away_+1.5": 0.5009,
-    "away_-1.5": 0.1571,
-    "home_+1.5": 0.8429
+    "home_-1.5": 0.4931,
+    "away_+1.5": 0.5069,
+    "away_-1.5": 0.1606,
+    "home_+1.5": 0.8394
    },
    "lock": {
     "home": "COL",
@@ -2407,43 +2418,16 @@
    "home_goalie": {
     "id": 8476341,
     "name": "Anton Forsberg",
-    "basis": "back-to-back: rotated from yesterday's starter",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0315,
-    "options": [
-     {
-      "id": 8475311,
-      "name": "Darcy Kuemper",
-      "gsax_per_xg": -0.0291
-     },
-     {
-      "id": 8476341,
-      "name": "Anton Forsberg",
-      "gsax_per_xg": 0.0315
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
     "id": 8480843,
     "name": "Lukas Dostal",
-    "basis": "back-to-back: rotated from yesterday's starter",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": -0.056,
-    "options": [
-     {
-      "id": 8476316,
-      "name": "Laurent Brossoit",
-      "gsax_per_xg": -0.0047
-     },
-     {
-      "id": 8480843,
-      "name": "Lukas Dostal",
-      "gsax_per_xg": -0.056
-     },
-     {
-      "id": 8478024,
-      "name": "Ville Husso",
-      "gsax_per_xg": -0.0452
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -2456,6 +2440,17 @@
      "applied": true,
      "note": "Gustafsson (upper body) was placed on injured reserve Monday, per the NHL media site.",
      "date": "2026-11-23"
+    },
+    {
+     "name": "Scott Laughton",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8476872,
+     "position": "C",
+     "value": -0.0676,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-11-28"
     }
    ],
    "inj_away": [
@@ -2480,55 +2475,66 @@
      "applied": true,
      "note": "ir",
      "date": "2026-11-27"
+    },
+    {
+     "name": "Frank Vatrano",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8478366,
+     "position": "R",
+     "value": -0.0197,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-11-28"
     }
    ],
-   "inj_adj_home": 0.076,
-   "inj_adj_away": 0.061,
-   "xg_home": 3.032,
-   "xg_away": 2.855,
-   "proj_home": 3.44,
-   "proj_away": 2.98,
-   "p_home": 0.5769,
-   "p_away": 0.4231,
-   "p_ot": 0.2353,
-   "fair_ml_home": -136,
-   "fair_ml_away": 136,
+   "inj_adj_home": 0.009,
+   "inj_adj_away": 0.041,
+   "xg_home": 3.056,
+   "xg_away": 2.831,
+   "proj_home": 3.47,
+   "proj_away": 2.96,
+   "p_home": 0.5848,
+   "p_away": 0.4152,
+   "p_ot": 0.2344,
+   "fair_ml_home": -141,
+   "fair_ml_away": 141,
    "exp_total": 6.43,
    "totals": {
     "4.5": {
-     "over": 0.7849,
-     "under": 0.2151
+     "over": 0.785,
+     "under": 0.215
     },
     "5.0": {
-     "over": 0.612,
-     "under": 0.2151
+     "over": 0.6122,
+     "under": 0.215
     },
     "5.5": {
-     "over": 0.612,
-     "under": 0.388
+     "over": 0.6122,
+     "under": 0.3878
     },
     "6.0": {
-     "over": 0.4705,
-     "under": 0.388
+     "over": 0.4706,
+     "under": 0.3878
     },
     "6.5": {
-     "over": 0.4705,
-     "under": 0.5295
+     "over": 0.4706,
+     "under": 0.5294
     },
     "7.0": {
-     "over": 0.3021,
-     "under": 0.5295
+     "over": 0.3023,
+     "under": 0.5294
     },
     "7.5": {
-     "over": 0.3021,
-     "under": 0.6979
+     "over": 0.3023,
+     "under": 0.6977
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3697,
-    "away_+1.5": 0.6303,
-    "away_-1.5": 0.2457,
-    "home_+1.5": 0.7543
+    "home_-1.5": 0.3768,
+    "away_+1.5": 0.6232,
+    "away_-1.5": 0.2399,
+    "home_+1.5": 0.7601
    },
    "lock": {
     "home": "LAK",
