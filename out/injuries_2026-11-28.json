@@ -1,7 +1,7 @@
 {
  "day": "2026-11-28",
  "source": "ESPN injuries feed",
- "fetched": "2026-11-28 17:17",
+ "fetched": "2026-11-28 17:27",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -749,8 +749,19 @@
    ]
   },
   "PHI": {
-   "missing_value": 0.0157,
+   "missing_value": 0.0369,
    "players": [
+    {
+     "name": "Owen Tippett",
+     "status": "Out",
+     "playerId": 8480015,
+     "position": "R",
+     "value": 0.0212,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-11-29"
+    },
     {
      "name": "Matvei Michkov",
      "status": "Out",
@@ -760,17 +771,6 @@
      "regular": true,
      "applied": true,
      "note": "Michkov will miss Saturday's game against the Islanders because of an illness.",
-     "date": "2026-11-28"
-    },
-    {
-     "name": "Owen Tippett",
-     "status": "Day-To-Day",
-     "playerId": 8480015,
-     "position": "R",
-     "value": 0.0212,
-     "regular": true,
-     "applied": false,
-     "note": "Tippett (lower body) will be a game-time decision against the Islanders on Saturday, per Jackie Spiegel of The Philadelphia Inquirer.",
      "date": "2026-11-28"
     },
     {
@@ -1266,8 +1266,19 @@
    ]
   },
   "WPG": {
-   "missing_value": 0,
+   "missing_value": 0.1034,
    "players": [
+    {
+     "name": "Josh Morrissey",
+     "status": "Out",
+     "playerId": 8477504,
+     "position": "D",
+     "value": 0.1034,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-11-29"
+    },
     {
      "name": "Dylan DeMelo",
      "status": "Injured Reserve",
