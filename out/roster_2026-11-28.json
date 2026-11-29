@@ -1,7 +1,7 @@
 {
  "day": "2026-11-28",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-11-29 02:43 UTC",
+ "fetched": "2026-11-29 02:54 UTC",
  "teams": {
   "MTL": {
    "game_id": 2026020415,
@@ -1552,21 +1552,135 @@
    "game_id": 2026020427,
    "opp": "SEA",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482221,
+    "name": "Devon Levi"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482221,
+     "name": "Devon Levi",
+     "starter": true
+    },
+    {
+     "id": 8477465,
+     "name": "Tristan Jarry",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Zach Hyman",
+     "pos": "L",
+     "playerId": 8475786,
+     "regular": true,
+     "value": 0.1269
+    },
+    {
+     "name": "Colton Dach",
+     "pos": "C",
+     "playerId": 8482703,
+     "regular": true,
+     "value": -0.0287
+    },
+    {
+     "name": "Jake Walman",
+     "pos": "D",
+     "playerId": 8478013,
+     "regular": false,
+     "value": -0.0993
+    }
+   ],
+   "dressed": [
+    "Evan Bouchard",
+    "Connor Murphy",
+    "Ryan Shea",
+    "Trent Frederic",
+    "Mattias Ekholm",
+    "Jason Dickinson",
+    "Mathieu Joseph",
+    "Alex Formenton",
+    "Leon Draisaitl",
+    "Kasperi Kapanen",
+    "Owen Michaels",
+    "Max Jones",
+    "Ty Emberson",
+    "Isaac Howard",
+    "Shakir Mukhamadullin",
+    "Vasily Podkolzin",
+    "Ryan Nugent-Hopkins",
+    "Connor Mcdavid",
+    "Devon Levi",
+    "Tristan Jarry"
+   ]
   },
   "SEA": {
    "game_id": 2026020427,
    "opp": "EDM",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8478916,
+    "name": "Joey Daccord"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8478916,
+     "name": "Joey Daccord",
+     "starter": true
+    },
+    {
+     "id": 8483668,
+     "name": "Nikke Kokko",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Cale Fleury",
+     "pos": "D",
+     "playerId": 8479985,
+     "regular": false,
+     "value": 0.0611
+    },
+    {
+     "name": "Curtis Douglas",
+     "pos": "C",
+     "playerId": 8480876,
+     "regular": false,
+     "value": 0.0241
+    },
+    {
+     "name": "Ville Ottavainen",
+     "pos": "D",
+     "playerId": 8482866,
+     "regular": false,
+     "value": -0.042
+    }
+   ],
+   "dressed": [
+    "Adam Larsson",
+    "Jordan Eberle",
+    "Chandler Stephenson",
+    "Matty Beniers",
+    "Mackie Samoskevich",
+    "Ryan Winterton",
+    "Berkly Catton",
+    "Josh Mahura",
+    "Vince Dunn",
+    "Ryker Evans",
+    "Ryan Lindgren",
+    "Ben Meyers",
+    "Brandon Montour",
+    "Jacob Melanson",
+    "Matthew Wood",
+    "Bobby Mcmann",
+    "Kaapo Kakko",
+    "Freddy Gaudreau",
+    "Joey Daccord",
+    "Nikke Kokko"
+   ]
   }
  }
 }
