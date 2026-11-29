@@ -1,0 +1,154 @@
+{
+ "day": "2026-11-29",
+ "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
+ "fetched": "2026-11-29 21:26 UTC",
+ "teams": {
+  "MIN": {
+   "game_id": 2026020428,
+   "opp": "CHI",
+   "home": false,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8479406,
+    "name": "Filip Gustavsson"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482661,
+     "name": "Jesper Wallstedt",
+     "starter": false
+    },
+    {
+     "id": 8479406,
+     "name": "Filip Gustavsson",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Viking Gustafsson-Nyberg",
+     "pos": "D",
+     "playerId": 8486166,
+     "regular": false,
+     "value": -0.0588
+    },
+    {
+     "name": "Danila Yurov",
+     "pos": "R",
+     "playerId": 8483525,
+     "regular": true,
+     "value": -0.065
+    }
+   ],
+   "dressed": [
+    "Brock Faber",
+    "Bobby Brink",
+    "Matt Boldy",
+    "Yakov Trenin",
+    "Joel Eriksson Ek",
+    "Marcus Foligno",
+    "Blake Coleman",
+    "Zach Bogosian",
+    "Jonas Brodin",
+    "Matt Kiersted",
+    "Ryan Hartman",
+    "Jared Spurgeon",
+    "Michael Mccarron",
+    "Maxim Shabanov",
+    "Nick Foligno",
+    "Nico Sturm",
+    "David Spacek",
+    "Kirill Kaprizov",
+    "Jesper Wallstedt",
+    "Filip Gustavsson"
+   ]
+  },
+  "CHI": {
+   "game_id": 2026020428,
+   "opp": "MIN",
+   "home": true,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8481519,
+    "name": "Spencer Knight"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8481519,
+     "name": "Spencer Knight",
+     "starter": true
+    },
+    {
+     "id": 8482123,
+     "name": "Drew Commesso",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Jordan Greenway",
+     "pos": "L",
+     "playerId": 8478413,
+     "regular": false,
+     "value": -0.0235
+    },
+    {
+     "name": "Kevin Korchinski",
+     "pos": "D",
+     "playerId": 8483466,
+     "regular": false,
+     "value": 0.0129
+    },
+    {
+     "name": "Tyler Bertuzzi",
+     "pos": "L",
+     "playerId": 8477479,
+     "regular": true,
+     "value": 0.0173
+    }
+   ],
+   "dressed": [
+    "Sam Rinzel",
+    "Ryan Donato",
+    "Oliver Moore",
+    "Anton Frondell",
+    "Ryan Greene",
+    "Cole Smith",
+    "Lucas Glendening",
+    "Andrew Mangiapane",
+    "Ian Cole",
+    "Dillon Boucher",
+    "Ethan Del Mastro",
+    "Wyatt Kaiser",
+    "Artyom Levshunov",
+    "Alex Vlasic",
+    "Roman Kantserov",
+    "Landon Slaggert",
+    "Teuvo Teravainen",
+    "Frank Nazar",
+    "Spencer Knight",
+    "Drew Commesso"
+   ]
+  },
+  "VAN": {
+   "game_id": 2026020429,
+   "opp": "BOS",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "BOS": {
+   "game_id": 2026020429,
+   "opp": "VAN",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  }
+ }
+}
