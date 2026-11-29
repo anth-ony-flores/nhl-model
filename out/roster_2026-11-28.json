@@ -1,7 +1,7 @@
 {
  "day": "2026-11-28",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-11-29 00:27 UTC",
+ "fetched": "2026-11-29 00:38 UTC",
  "teams": {
   "MTL": {
    "game_id": 2026020415,
@@ -1157,21 +1157,122 @@
    "game_id": 2026020424,
    "opp": "DAL",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8482657,
+     "name": "Sebastian Cossa",
+     "starter": false
+    },
+    {
+     "id": 8478872,
+     "name": "Karel Vejmelka",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nick DeSimone",
+     "pos": "D",
+     "playerId": 8480084,
+     "regular": true,
+     "value": 0.0135
+    },
+    {
+     "name": "Mikhail Sergachev",
+     "pos": "D",
+     "playerId": 8479410,
+     "regular": true,
+     "value": -0.0646
+    }
+   ],
+   "dressed": [
+    "Clayton Keller",
+    "Dylan Guenther",
+    "Zac Jones",
+    "Vincent Trocheck",
+    "Andrew Peeke",
+    "Jack Mcbain",
+    "Dmitri Simashev",
+    "Barrett Hayton",
+    "Liam O'Brien",
+    "Daniil But",
+    "Mackenzie Weegar",
+    "Kailer Yamamoto",
+    "Yegor Borikov",
+    "Lawson Crouse",
+    "Anders Lee",
+    "Kevin Stenlund",
+    "Logan Cooley",
+    "Gregor Biber",
+    "Sebastian Cossa",
+    "Karel Vejmelka"
+   ]
   },
   "DAL": {
    "game_id": 2026020424,
    "opp": "UTA",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8479193,
+     "name": "Casey DeSmith",
+     "starter": false
+    },
+    {
+     "id": 8479979,
+     "name": "Jake Oettinger",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "David Perron",
+     "pos": "L",
+     "playerId": 8474102,
+     "regular": true,
+     "value": 0.0119
+    },
+    {
+     "name": "Joel Kiviranta",
+     "pos": "L",
+     "playerId": 8481641,
+     "regular": true,
+     "value": -0.0074
+    },
+    {
+     "name": "Trey Taylor",
+     "pos": "D",
+     "playerId": 8485468,
+     "regular": true,
+     "value": 0.0049
+    }
+   ],
+   "dressed": [
+    "Miro Heiskanen",
+    "Nils Lundkvist",
+    "Oskar B\u00e3\u0084Ck",
+    "Radek Faksa",
+    "Jamie Benn",
+    "Colin Blackwell",
+    "Sam Steel",
+    "Jason Robertson",
+    "Esa Lindell",
+    "Roope Hintz",
+    "Arttu Hyry",
+    "Kyle Burroughs",
+    "Justin Hryckowian",
+    "Wyatt Johnston",
+    "Thomas Harley",
+    "Tyler Myers",
+    "Tyler Seguin",
+    "Mikko Rantanen",
+    "Casey Desmith",
+    "Jake Oettinger"
+   ]
   },
   "SJS": {
    "game_id": 2026020425,

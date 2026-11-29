@@ -1,7 +1,7 @@
 {
  "date": "2026-11-28",
  "data_through": "2026-11-27",
- "generated": "2026-11-28 17:28 MST",
+ "generated": "2026-11-28 17:38 MST",
  "league_xg60": 2.993,
  "b2b_effect": {
   "own_xg": -0.17,
@@ -1893,7 +1893,8 @@
     },
     "home_goalie": "Joseph Woll",
     "away_goalie": "Ilya Sorokin"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020424,
@@ -1974,6 +1975,39 @@
      "applied": false,
      "note": "Duchene will be out for approximately three months after undergoing surgery to repair a core injury, the team announced Monday.",
      "date": "2026-10-12"
+    },
+    {
+     "name": "David Perron",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8474102,
+     "position": "L",
+     "value": 0.0119,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-11-28"
+    },
+    {
+     "name": "Joel Kiviranta",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8481641,
+     "position": "L",
+     "value": -0.0074,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-11-28"
+    },
+    {
+     "name": "Trey Taylor",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8485468,
+     "position": "D",
+     "value": 0.0049,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-11-28"
     }
    ],
    "inj_away": [
@@ -2031,55 +2065,77 @@
      "applied": false,
      "note": "ir",
      "date": "2026-09-28"
+    },
+    {
+     "name": "Nick DeSimone",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8480084,
+     "position": "D",
+     "value": 0.0135,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-11-28"
+    },
+    {
+     "name": "Mikhail Sergachev",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8479410,
+     "position": "D",
+     "value": -0.0646,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-11-28"
     }
    ],
-   "inj_adj_home": 0,
-   "inj_adj_away": 0.027,
-   "xg_home": 2.666,
-   "xg_away": 2.979,
-   "proj_home": 3.1,
-   "proj_away": 2.98,
-   "p_home": 0.5201,
-   "p_away": 0.4799,
-   "p_ot": 0.2468,
-   "fair_ml_home": -108,
-   "fair_ml_away": 108,
-   "exp_total": 6.08,
+   "inj_adj_home": 0.009,
+   "inj_adj_away": -0.024,
+   "xg_home": 2.636,
+   "xg_away": 3.01,
+   "proj_home": 3.06,
+   "proj_away": 3.01,
+   "p_home": 0.5096,
+   "p_away": 0.4904,
+   "p_ot": 0.2471,
+   "fair_ml_home": -104,
+   "fair_ml_away": 104,
+   "exp_total": 6.07,
    "totals": {
     "4.5": {
-     "over": 0.7432,
-     "under": 0.2568
+     "over": 0.7427,
+     "under": 0.2573
     },
     "5.0": {
-     "over": 0.5557,
-     "under": 0.2568
+     "over": 0.555,
+     "under": 0.2573
     },
     "5.5": {
-     "over": 0.5557,
-     "under": 0.4443
+     "over": 0.555,
+     "under": 0.445
     },
     "6.0": {
-     "over": 0.4135,
-     "under": 0.4443
+     "over": 0.4128,
+     "under": 0.445
     },
     "6.5": {
-     "over": 0.4135,
-     "under": 0.5865
+     "over": 0.4128,
+     "under": 0.5872
     },
     "7.0": {
-     "over": 0.2513,
-     "under": 0.5865
+     "over": 0.2507,
+     "under": 0.5872
     },
     "7.5": {
-     "over": 0.2513,
-     "under": 0.7487
+     "over": 0.2507,
+     "under": 0.7493
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3153,
-    "away_+1.5": 0.6847,
-    "away_-1.5": 0.2835,
-    "home_+1.5": 0.7165
+    "home_-1.5": 0.3068,
+    "away_+1.5": 0.6932,
+    "away_-1.5": 0.2915,
+    "home_+1.5": 0.7085
    },
    "lock": {
     "home": "DAL",
