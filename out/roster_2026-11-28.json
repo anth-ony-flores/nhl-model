@@ -1,7 +1,7 @@
 {
  "day": "2026-11-28",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-11-29 01:52 UTC",
+ "fetched": "2026-11-29 02:02 UTC",
  "teams": {
   "MTL": {
    "game_id": 2026020415,
@@ -1352,12 +1352,15 @@
    "opp": "SJS",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8475809,
+    "name": "Scott Wedgewood"
+   },
    "dressed_goalies": [
     {
      "id": 8475809,
      "name": "Scott Wedgewood",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8481529,
