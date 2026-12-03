@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
  "data_through": "2026-12-02",
- "generated": "2026-12-03 16:21 MST",
+ "generated": "2026-12-03 16:32 MST",
  "league_xg60": 2.991,
  "b2b_effect": {
   "own_xg": -0.171,
@@ -875,12 +875,12 @@
     },
     {
      "name": "Andrei Svechnikov",
-     "status": "Day-To-Day",
+     "status": "Day-To-Day (scratched per NHL game roster)",
      "playerId": 8480830,
      "position": "R",
      "value": -0.0126,
      "regular": true,
-     "applied": false,
+     "applied": true,
      "note": "day-to-day",
      "date": "2026-12-03"
     }
@@ -896,44 +896,55 @@
      "applied": true,
      "note": "out",
      "date": "2026-12-02"
+    },
+    {
+     "name": "Ryan Lomberg",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8479066,
+     "position": "L",
+     "value": -0.037,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-03"
     }
    ],
-   "inj_adj_home": 0.019,
-   "inj_adj_away": 0.021,
-   "xg_home": 3.644,
-   "xg_away": 2.447,
-   "proj_home": 3.89,
-   "proj_away": 2.42,
-   "p_home": 0.7354,
-   "p_away": 0.2646,
-   "p_ot": 0.2024,
-   "fair_ml_home": -278,
-   "fair_ml_away": 278,
+   "inj_adj_home": 0.006,
+   "inj_adj_away": -0.016,
+   "xg_home": 3.632,
+   "xg_away": 2.459,
+   "proj_home": 3.88,
+   "proj_away": 2.43,
+   "p_home": 0.7321,
+   "p_away": 0.2679,
+   "p_ot": 0.2035,
+   "fair_ml_home": -273,
+   "fair_ml_away": 273,
    "exp_total": 6.31,
    "totals": {
     "4.5": {
-     "over": 0.77,
-     "under": 0.23
+     "over": 0.7701,
+     "under": 0.2299
     },
     "5.0": {
      "over": 0.5958,
-     "under": 0.23
+     "under": 0.2299
     },
     "5.5": {
      "over": 0.5958,
      "under": 0.4042
     },
     "6.0": {
-     "over": 0.4488,
+     "over": 0.4489,
      "under": 0.4042
     },
     "6.5": {
-     "over": 0.4488,
-     "under": 0.5512
+     "over": 0.4489,
+     "under": 0.5511
     },
     "7.0": {
      "over": 0.2862,
-     "under": 0.5512
+     "under": 0.5511
     },
     "7.5": {
      "over": 0.2862,
@@ -941,10 +952,10 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.5256,
-    "away_+1.5": 0.4744,
-    "away_-1.5": 0.1384,
-    "home_+1.5": 0.8616
+    "home_-1.5": 0.5218,
+    "away_+1.5": 0.4782,
+    "away_-1.5": 0.1404,
+    "home_+1.5": 0.8596
    },
    "lock": {
     "home": "CAR",
