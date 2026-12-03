@@ -1,7 +1,7 @@
 {
  "day": "2026-12-03",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-03 23:32 UTC",
+ "fetched": "2026-12-03 23:42 UTC",
  "teams": {
   "FLA": {
    "game_id": 2026020448,
@@ -27,21 +27,122 @@
    "game_id": 2026020449,
    "opp": "OTT",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8474596,
+     "name": "Jake Allen",
+     "starter": false
+    },
+    {
+     "id": 8476945,
+     "name": "Connor Hellebuyck",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Brenden Dillon",
+     "pos": "D",
+     "playerId": 8475455,
+     "regular": true,
+     "value": -0.004
+    },
+    {
+     "name": "Vladislav Kolyachonok",
+     "pos": "D",
+     "playerId": 8481609,
+     "regular": false,
+     "value": 0.087
+    },
+    {
+     "name": "Jesper Bratt",
+     "pos": "L",
+     "playerId": 8479407,
+     "regular": true,
+     "value": 0.1234
+    }
+   ],
+   "dressed": [
+    "Dougie Hamilton",
+    "Stefan Noesen",
+    "Cody Glass",
+    "Nico Hischier",
+    "Connor Brown",
+    "Evan Rodrigues",
+    "Brett Pesce",
+    "Timo Meier",
+    "Lenni Hameenaho",
+    "Luke Hughes",
+    "Declan Chisholm",
+    "Anton Silaev",
+    "Jesper Boqvist",
+    "Jonas Siegenthaler",
+    "Luke Evangelista",
+    "Arseny Gritsyuk",
+    "Jack Hughes",
+    "Amadeus Lombardi",
+    "Jake Allen",
+    "Connor Hellebuyck"
+   ]
   },
   "OTT": {
    "game_id": 2026020449,
    "opp": "NJD",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8481035,
+     "name": "Samuel Ersson",
+     "starter": false
+    },
+    {
+     "id": 8476999,
+     "name": "Linus Ullmark",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Hayden Hodgson",
+     "pos": "R",
+     "playerId": 8478173,
+     "regular": false,
+     "value": -0.0348
+    },
+    {
+     "name": "Philip Tomasino",
+     "pos": "R",
+     "playerId": 8481577,
+     "regular": true,
+     "value": -0.0173
+    }
+   ],
+   "dressed": [
+    "Artem Zub",
+    "Jordan Spence",
+    "Shane Pinto",
+    "Tim St\u00e3\u009cTzle",
+    "Drake Batherson",
+    "Fabian Zetterlund",
+    "Nick Cousins",
+    "Michael Amadio",
+    "Dylan Cozens",
+    "Claude Giroux",
+    "Nikolas Matinpalo",
+    "Stephen Halliday",
+    "Warren Foegele",
+    "Tyler Kleven",
+    "Ridly Greig",
+    "Thomas Chabot",
+    "Jake Sanderson",
+    "Andre Burakovsky",
+    "Samuel Ersson",
+    "Linus Ullmark"
+   ]
   },
   "COL": {
    "game_id": 2026020450,
@@ -77,11 +178,48 @@
    "game_id": 2026020451,
    "opp": "SJS",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482193,
+    "name": "Dylan Garand"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482193,
+     "name": "Dylan Garand",
+     "starter": true
+    },
+    {
+     "id": 8476914,
+     "name": "Joonas Korpisalo",
+     "starter": false
+    }
+   ],
    "scratches": [],
-   "dressed": []
+   "dressed": [
+    "Braden Schneider",
+    "Sean Durzi",
+    "J.T. Miller",
+    "Alexis Lafreni\u00e3\u0088Re",
+    "Taylor Raddysh",
+    "Glenn Gawdin",
+    "Eeli Tolvanen",
+    "Adam Fox",
+    "Tye Kartye",
+    "Anton Blidh",
+    "Marcus Pettersson",
+    "Matthew Robertson",
+    "Noah Laba",
+    "Vladislav Gavrikov",
+    "Jaroslav Chmelar",
+    "Will Cuylle",
+    "Scott Morrow",
+    "Max Sasson",
+    "Matt Rempe",
+    "Mika Zibanejad",
+    "Dylan Garand",
+    "Joonas Korpisalo"
+   ]
   },
   "CBJ": {
    "game_id": 2026020453,
