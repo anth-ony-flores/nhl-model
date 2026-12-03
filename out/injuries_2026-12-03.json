@@ -1,7 +1,7 @@
 {
  "day": "2026-12-03",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-03 09:01",
+ "fetched": "2026-12-03 15:00",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -91,8 +91,8 @@
      "value": 0.1402,
      "regular": true,
      "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-02"
+     "note": "Benson (upper body) is considered a game-time decision for Thursday's matchup against Calgary, Mike Harrington of The Buffalo News reports.",
+     "date": "2026-12-03"
     },
     {
      "name": "Noah Ostlund",
@@ -157,35 +157,46 @@
    ]
   },
   "CAR": {
-   "missing_value": 0,
+   "missing_value": 0.0189,
    "players": [
     {
-     "name": "Nikolaj Ehlers",
+     "name": "Taylor Hall",
      "status": "Day-To-Day",
+     "playerId": 8475791,
+     "position": "L",
+     "value": 0.0474,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "Nikolaj Ehlers",
+     "status": "Out",
      "playerId": 8477940,
      "position": "L",
      "value": 0.0189,
      "regular": true,
+     "applied": true,
+     "note": "Ehlers (lower body) has been ruled out for Thursday's game against the Blue Jackets, Cory Lavalette of the North State Journal reports.",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "Andrei Svechnikov",
+     "status": "Day-To-Day",
+     "playerId": 8480830,
+     "position": "R",
+     "value": -0.0126,
+     "regular": true,
      "applied": false,
      "note": "day-to-day",
-     "date": "2026-12-01"
+     "date": "2026-12-03"
     }
    ]
   },
   "CHI": {
    "missing_value": 0.0241,
    "players": [
-    {
-     "name": "Tyler Bertuzzi",
-     "status": "Day-To-Day",
-     "playerId": 8477479,
-     "position": "L",
-     "value": 0.0174,
-     "regular": true,
-     "applied": false,
-     "note": "Bertuzzi (illness) is questionable for Thursday's game against Nashville, per Scott Powers of The Athletic.",
-     "date": "2026-12-02"
-    },
     {
      "name": "Patrick Kane",
      "status": "Injured Reserve",
@@ -222,8 +233,19 @@
    ]
   },
   "COL": {
-   "missing_value": 0.0195,
+   "missing_value": -0.0385,
    "players": [
+    {
+     "name": "Fedor Svechkov",
+     "status": "Out",
+     "playerId": 8482768,
+     "position": "C",
+     "value": -0.058,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-03"
+    },
     {
      "name": "Zachary L'Heureux",
      "status": "Injured Reserve",
@@ -314,29 +336,29 @@
    ]
   },
   "DET": {
-   "missing_value": 0,
+   "missing_value": -0.0337,
    "players": [
     {
-     "name": "Mason Appleton",
-     "status": "Day-To-Day",
-     "playerId": 8478891,
-     "position": "C",
-     "value": -0.0337,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-02"
-    },
-    {
      "name": "William Wallinder",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8482171,
      "position": "D",
      "value": -0.0149,
      "regular": false,
      "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-02"
+     "note": "Wallinder (upper body) will not be in the lineup versus Colorado on Thursday, Ansar Khan of MLive.com reports.",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "Mason Appleton",
+     "status": "Out",
+     "playerId": 8478891,
+     "position": "C",
+     "value": -0.0337,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-03"
     },
     {
      "name": "Simon Edvinsson",
@@ -436,26 +458,15 @@
    "missing_value": -0.0652,
    "players": [
     {
-     "name": "Quinn Hughes",
-     "status": "Injured Reserve",
-     "playerId": 8480800,
-     "position": "D",
-     "value": 0.2173,
-     "regular": false,
-     "applied": false,
-     "note": "Hughes (upper body) will not play in Tuesday's road clash against the Ducks, per Joe Smith of The Athletic.",
-     "date": "2026-12-01"
-    },
-    {
      "name": "Danila Yurov",
-     "status": "Out",
+     "status": "Injured Reserve",
      "playerId": 8483525,
      "position": "R",
      "value": -0.0652,
      "regular": true,
      "applied": true,
-     "note": "out",
-     "date": "2026-11-30"
+     "note": "ir",
+     "date": "2026-12-03"
     },
     {
      "name": "Olli Maatta",
@@ -508,8 +519,8 @@
      "value": 0.1234,
      "regular": true,
      "applied": true,
-     "note": "out",
-     "date": "2026-12-02"
+     "note": "Bratt (face) will not play in Thursday's road clash against the Senators and is expected to miss the remainder of the team's road trip.",
+     "date": "2026-12-03"
     },
     {
      "name": "Brenden Dillon",
@@ -665,8 +676,8 @@
      "value": 0.0044,
      "regular": false,
      "applied": false,
-     "note": "Sherwood (upper body) was placed on injured reserve Monday.",
-     "date": "2026-11-23"
+     "note": "Sherwood (upper body) is sporting a regular jersey ahead of Thursday's matchup with the Rangers, Max Miller of NHL.com reports.",
+     "date": "2026-12-03"
     },
     {
      "name": "Igor Chernyshov",
@@ -933,18 +944,18 @@
    ]
   },
   "VAN": {
-   "missing_value": -0.0343,
+   "missing_value": -0.1082,
    "players": [
     {
      "name": "Zeev Buium",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8484798,
      "position": "D",
      "value": -0.0739,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-02"
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-03"
     },
     {
      "name": "Filip Chytil",
@@ -954,8 +965,8 @@
      "value": -0.0343,
      "regular": true,
      "applied": true,
-     "note": "ir",
-     "date": "2026-11-30"
+     "note": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday.",
+     "date": "2026-12-03"
     },
     {
      "name": "Elias Pettersson",
@@ -965,8 +976,8 @@
      "value": 0.0193,
      "regular": false,
      "applied": false,
-     "note": "Pettersson (upper body) was placed on injured reserve Saturday.",
-     "date": "2026-11-28"
+     "note": "Pettersson (upper body) will miss the Canucks' next two games and is without a clear recovery timeline, Jeff Paterson of CanucksArmy.com reports Thursday.",
+     "date": "2026-12-03"
     },
     {
      "name": "Guillaume Brisebois",
@@ -989,33 +1000,6 @@
      "applied": false,
      "note": "ir-nr",
      "date": "2026-09-29"
-    }
-   ]
-  },
-  "VGK": {
-   "missing_value": 0,
-   "players": [
-    {
-     "name": "Mark Stone",
-     "status": "Day-To-Day",
-     "playerId": 8475913,
-     "position": "R",
-     "value": 0.0075,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-02"
-    },
-    {
-     "name": "Trevor Connelly",
-     "status": "Day-To-Day",
-     "playerId": 8484803,
-     "position": "L",
-     "value": 0.0928,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-02"
     }
    ]
   },
