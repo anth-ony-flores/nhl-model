@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated": "2026-12-04T22:45:18Z",
+ "generated": "2026-12-04T22:55:26Z",
  "data_through": "2026-12-03",
  "picks_enabled": false,
  "params": {
@@ -11,13 +11,13 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 163,
-  "checked": 159,
-  "first_is_over": 159,
+  "pairs": 164,
+  "checked": 160,
+  "first_is_over": 160,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 307,
+ "lines": 308,
  "unmatched": [
   {
    "espn_id": "4697717",
@@ -28,7 +28,7 @@
    "why": "athlete not on either team's ESPN roster"
   }
  ],
- "unmatched_rate": 0.0033,
+ "unmatched_rate": 0.0032,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -8630,9 +8630,9 @@
       "opp": "SEA",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+120",
+      "over": "+130",
       "over_open": "+120",
-      "under": "-165",
+      "under": "-175",
       "under_open": "-165",
       "updated": "2026-12-04T18:20Z",
       "player_id": 8473986,
@@ -8647,12 +8647,43 @@
        "2.5": 0.0145,
        "3.5": 0.0018
       },
-      "mkt_over": 0.422,
-      "edge_over": -0.0279,
-      "edge_under": 0.0279,
+      "mkt_over": 0.4059,
+      "edge_over": -0.0118,
+      "edge_under": 0.0118,
       "lean": "Under",
-      "edge": 0.0279,
+      "edge": 0.0118,
       "strong": false
+     },
+     {
+      "espn_id": "5080154",
+      "player": "Pavel Mintyukov",
+      "team": "ANA",
+      "opp": "SEA",
+      "line": 0.5,
+      "open_line": 0.5,
+      "over": "+210",
+      "over_open": "+210",
+      "under": "-290",
+      "under_open": "-290",
+      "updated": "2026-12-05T01:37Z",
+      "player_id": 8483490,
+      "pos": "D",
+      "proj_toi": 18.49,
+      "games_weight": 43.8,
+      "mean": 0.408,
+      "p_over": 0.335,
+      "curve": {
+       "0.5": 0.335,
+       "1.5": 0.0637,
+       "2.5": 0.0084,
+       "3.5": 0.0008
+      },
+      "mkt_over": 0.3026,
+      "edge_over": 0.0324,
+      "edge_under": -0.0324,
+      "lean": "Over",
+      "edge": 0.0324,
+      "strong": true
      },
      {
       "espn_id": "4996085",
