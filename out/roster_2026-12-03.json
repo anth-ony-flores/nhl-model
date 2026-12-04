@@ -1,7 +1,7 @@
 {
  "day": "2026-12-03",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-04 00:23 UTC",
+ "fetched": "2026-12-04 00:33 UTC",
  "teams": {
   "FLA": {
    "game_id": 2026020448,
@@ -803,21 +803,116 @@
    "game_id": 2026020455,
    "opp": "CGY",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8480045,
+     "name": "Ukko-Pekka Luukkonen",
+     "starter": false
+    },
+    {
+     "id": 8479312,
+     "name": "Alex Lyon",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Zach Metsa",
+     "pos": "D",
+     "playerId": 8484305,
+     "regular": false,
+     "value": -0.0061
+    },
+    {
+     "name": "Colten Ellis",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Zach Benson",
+    "Olen Zellweger",
+    "Josh Norris",
+    "Sam Carrick",
+    "Justin Danforth",
+    "Jason Zucker",
+    "Peyton Krebs",
+    "Jiri Kulich",
+    "Conor Timmins",
+    "Jack Quinn",
+    "Mattias Samuelsson",
+    "Owen Power",
+    "Rasmus Dahlin",
+    "Beck Malenstyn",
+    "Louis Crevier",
+    "Ryan Mcleod",
+    "Tage Thompson",
+    "Josh Doan",
+    "Konsta Helenius",
+    "Ukko-Pekka Luukkonen",
+    "Alex Lyon"
+   ]
   },
   "CGY": {
    "game_id": 2026020455,
    "opp": "BUF",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8482445,
+     "name": "Devin Cooley",
+     "starter": false
+    },
+    {
+     "id": 8481692,
+     "name": "Dustin Wolf",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Ben Jones",
+     "pos": "C",
+     "playerId": 8480259,
+     "regular": false,
+     "value": -0.0457
+    },
+    {
+     "name": "Brennan Othmann",
+     "pos": "L",
+     "playerId": 8482747,
+     "regular": false,
+     "value": -0.0431
+    }
+   ],
+   "dressed": [
+    "Mikael Backlund",
+    "Morgan Frost",
+    "Yegor Sharangovich",
+    "Zayne Parekh",
+    "Ryan Strome",
+    "Matt Coronato",
+    "Zach Whitecloud",
+    "Yan Kuznetsov",
+    "Jonathan Castagna",
+    "Adam Klapka",
+    "Joel Hanley",
+    "Jacob Middleton",
+    "Simon Nemec",
+    "Maksim Tsyplakov",
+    "Martin Pospisil",
+    "Joel Farabee",
+    "Matvei Gridin",
+    "Brayden Pachal",
+    "Devin Cooley",
+    "Dustin Wolf"
+   ]
   },
   "WSH": {
    "game_id": 2026020456,
