@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
  "data_through": "2026-12-02",
- "generated": "2026-12-03 17:43 MST",
+ "generated": "2026-12-03 17:53 MST",
  "league_xg60": 2.991,
  "b2b_effect": {
   "own_xg": -0.171,
@@ -1155,40 +1155,30 @@
    "home_goalie": {
     "id": 8477424,
     "name": "Juuse Saros",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0213,
-    "options": [
-     {
-      "id": 8477424,
-      "name": "Juuse Saros",
-      "gsax_per_xg": 0.0213
-     },
-     {
-      "id": 8481020,
-      "name": "Justus Annunen",
-      "gsax_per_xg": 0.0315
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
     "id": 8481519,
     "name": "Spencer Knight",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0271,
-    "options": [
-     {
-      "id": 8481519,
-      "name": "Spencer Knight",
-      "gsax_per_xg": 0.0271
-     },
-     {
-      "id": 8482123,
-      "name": "Drew Commesso",
-      "gsax_per_xg": 0.0309
-     }
-    ]
+    "options": []
    },
-   "inj_home": [],
+   "inj_home": [
+    {
+     "name": "Vitali Pinchuk",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8486189,
+     "position": "C",
+     "value": -0.0296,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-03"
+    }
+   ],
    "inj_away": [
     {
      "name": "Patrick Kane",
@@ -1235,53 +1225,53 @@
      "date": "2026-12-03"
     }
    ],
-   "inj_adj_home": 0,
+   "inj_adj_home": -0.03,
    "inj_adj_away": 0.028,
-   "xg_home": 3.235,
-   "xg_away": 2.636,
-   "proj_home": 3.44,
-   "proj_away": 2.77,
-   "p_home": 0.614,
-   "p_away": 0.386,
-   "p_ot": 0.235,
-   "fair_ml_home": -159,
-   "fair_ml_away": 159,
+   "xg_home": 3.249,
+   "xg_away": 2.621,
+   "proj_home": 3.45,
+   "proj_away": 2.75,
+   "p_home": 0.6188,
+   "p_away": 0.3812,
+   "p_ot": 0.2343,
+   "fair_ml_home": -162,
+   "fair_ml_away": 162,
    "exp_total": 6.2,
    "totals": {
     "4.5": {
-     "over": 0.7587,
-     "under": 0.2413
+     "over": 0.7586,
+     "under": 0.2414
     },
     "5.0": {
-     "over": 0.5772,
-     "under": 0.2413
+     "over": 0.5771,
+     "under": 0.2414
     },
     "5.5": {
-     "over": 0.5772,
-     "under": 0.4228
+     "over": 0.5771,
+     "under": 0.4229
     },
     "6.0": {
-     "over": 0.4338,
-     "under": 0.4228
+     "over": 0.4336,
+     "under": 0.4229
     },
     "6.5": {
-     "over": 0.4338,
-     "under": 0.5662
+     "over": 0.4336,
+     "under": 0.5664
     },
     "7.0": {
-     "over": 0.2698,
-     "under": 0.5662
+     "over": 0.2697,
+     "under": 0.5664
     },
     "7.5": {
-     "over": 0.2698,
-     "under": 0.7302
+     "over": 0.2697,
+     "under": 0.7303
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3994,
-    "away_+1.5": 0.6006,
-    "away_-1.5": 0.2164,
-    "home_+1.5": 0.7836
+    "home_-1.5": 0.4038,
+    "away_+1.5": 0.5962,
+    "away_-1.5": 0.2131,
+    "home_+1.5": 0.7869
    },
    "lock": {
     "home": "NSH",
@@ -1342,55 +1332,28 @@
    "home_goalie": {
     "id": 8481692,
     "name": "Dustin Wolf",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": -0.0087,
-    "options": [
-     {
-      "id": 8481692,
-      "name": "Dustin Wolf",
-      "gsax_per_xg": -0.0087
-     },
-     {
-      "id": 8482445,
-      "name": "Devin Cooley",
-      "gsax_per_xg": 0.0872
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
     "id": 8480045,
     "name": "Ukko-Pekka Luukkonen",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": -0.0004,
-    "options": [
-     {
-      "id": 8480045,
-      "name": "Ukko-Pekka Luukkonen",
-      "gsax_per_xg": -0.0004
-     },
-     {
-      "id": 8479312,
-      "name": "Alex Lyon",
-      "gsax_per_xg": 0.0197
-     },
-     {
-      "id": 8481551,
-      "name": "Colten Ellis",
-      "gsax_per_xg": 0.0173
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
      "name": "Brennan Othmann",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8482747,
      "position": "L",
      "value": -0.0431,
      "regular": false,
      "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-02"
+     "note": "out",
+     "date": "2026-12-04"
     },
     {
      "name": "Jonathan Huberdeau",
@@ -1416,17 +1379,6 @@
     }
    ],
    "inj_away": [
-    {
-     "name": "Zach Benson",
-     "status": "Day-To-Day",
-     "playerId": 8484145,
-     "position": "L",
-     "value": 0.1402,
-     "regular": true,
-     "applied": false,
-     "note": "Benson (upper body) is considered a game-time decision for Thursday's matchup against Calgary, Mike Harrington of The Buffalo News reports.",
-     "date": "2026-12-03"
-    },
     {
      "name": "Noah Ostlund",
      "status": "Injured Reserve",
@@ -1575,25 +1527,9 @@
    "away_goalie": {
     "id": 8480313,
     "name": "Logan Thompson",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0474,
-    "options": [
-     {
-      "id": 8480313,
-      "name": "Logan Thompson",
-      "gsax_per_xg": 0.0474
-     },
-     {
-      "id": 8479292,
-      "name": "Charlie Lindgren",
-      "gsax_per_xg": -0.0871
-     },
-     {
-      "id": 8483532,
-      "name": "Clay Stevenson",
-      "gsax_per_xg": 0.0035
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {

@@ -1,7 +1,7 @@
 {
  "day": "2026-12-03",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-04 00:43 UTC",
+ "fetched": "2026-12-04 00:53 UTC",
  "teams": {
   "FLA": {
    "game_id": 2026020448,
@@ -784,12 +784,15 @@
    "opp": "NSH",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8481519,
+    "name": "Spencer Knight"
+   },
    "dressed_goalies": [
     {
      "id": 8481519,
      "name": "Spencer Knight",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8482123,
@@ -848,7 +851,10 @@
    "opp": "CHI",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8477424,
+    "name": "Juuse Saros"
+   },
    "dressed_goalies": [
     {
      "id": 8481020,
@@ -858,7 +864,7 @@
     {
      "id": 8477424,
      "name": "Juuse Saros",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -868,6 +874,20 @@
      "playerId": 8480950,
      "regular": false,
      "value": -0.0711
+    },
+    {
+     "name": "Vitali Pinchuk",
+     "pos": "C",
+     "playerId": 8486189,
+     "regular": true,
+     "value": -0.0296
+    },
+    {
+     "name": "Daemon Hunt",
+     "pos": "D",
+     "playerId": 8482094,
+     "regular": false,
+     "value": -0.1212
     }
    ],
    "dressed": [
@@ -882,8 +902,6 @@
     "Nicolas Hague",
     "Nick Perbix",
     "Reid Schaefer",
-    "Vitali Pinchuk",
-    "Daemon Hunt",
     "Roman Josi",
     "Brady Skjei",
     "Ross Colton",
@@ -900,12 +918,15 @@
    "opp": "CGY",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8480045,
+    "name": "Ukko-Pekka Luukkonen"
+   },
    "dressed_goalies": [
     {
      "id": 8480045,
      "name": "Ukko-Pekka Luukkonen",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8479312,
@@ -914,6 +935,13 @@
     }
    ],
    "scratches": [
+    {
+     "name": "Justin Danforth",
+     "pos": "R",
+     "playerId": 8479941,
+     "regular": false,
+     "value": -0.0042
+    },
     {
      "name": "Zach Metsa",
      "pos": "D",
@@ -934,7 +962,6 @@
     "Olen Zellweger",
     "Josh Norris",
     "Sam Carrick",
-    "Justin Danforth",
     "Jason Zucker",
     "Peyton Krebs",
     "Jiri Kulich",
@@ -958,7 +985,10 @@
    "opp": "BUF",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8481692,
+    "name": "Dustin Wolf"
+   },
    "dressed_goalies": [
     {
      "id": 8482445,
@@ -968,7 +998,7 @@
     {
      "id": 8481692,
      "name": "Dustin Wolf",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -1014,21 +1044,132 @@
    "game_id": 2026020456,
    "opp": "EDM",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8480313,
+    "name": "Logan Thompson"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480313,
+     "name": "Logan Thompson",
+     "starter": true
+    },
+    {
+     "id": 8479292,
+     "name": "Charlie Lindgren",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Ryan Chesley",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Ethen Frank",
+     "pos": "R",
+     "playerId": 8483573,
+     "regular": false,
+     "value": 0.0239
+    },
+    {
+     "name": "Clay Stevenson",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Matt Roy",
+    "Alex Ovechkin",
+    "Ryan Leonard",
+    "Dylan Strome",
+    "Aliaksei Protas",
+    "Boone Jenner",
+    "Timothy Liljegren",
+    "Jack St. Ivany",
+    "Justin Sourdif",
+    "Martin Fehervary",
+    "Tom Wilson",
+    "Cole Hutson",
+    "Ilya Protas",
+    "Ivan Miroshnichenko",
+    "Anthony Beauvillier",
+    "Vincent Desharnais",
+    "Pierre-Luc Dubois",
+    "Alex Tuch",
+    "Logan Thompson",
+    "Charlie Lindgren"
+   ]
   },
   "EDM": {
    "game_id": 2026020456,
    "opp": "WSH",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8482221,
+     "name": "Devon Levi",
+     "starter": false
+    },
+    {
+     "id": 8477465,
+     "name": "Tristan Jarry",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Zach Hyman",
+     "pos": "L",
+     "playerId": 8475786,
+     "regular": true,
+     "value": 0.1267
+    },
+    {
+     "name": "Max Jones",
+     "pos": "L",
+     "playerId": 8479368,
+     "regular": false,
+     "value": -0.0283
+    },
+    {
+     "name": "Jake Walman",
+     "pos": "D",
+     "playerId": 8478013,
+     "regular": false,
+     "value": -0.1086
+    }
+   ],
+   "dressed": [
+    "Evan Bouchard",
+    "Connor Murphy",
+    "Ryan Shea",
+    "Trent Frederic",
+    "Mattias Ekholm",
+    "Jason Dickinson",
+    "Mathieu Joseph",
+    "Alex Formenton",
+    "Leon Draisaitl",
+    "Colton Dach",
+    "Kasperi Kapanen",
+    "Owen Michaels",
+    "Ty Emberson",
+    "Isaac Howard",
+    "Shakir Mukhamadullin",
+    "Vasily Podkolzin",
+    "Ryan Nugent-Hopkins",
+    "Connor Mcdavid",
+    "Devon Levi",
+    "Tristan Jarry"
+   ]
   },
   "DAL": {
    "game_id": 2026020457,
