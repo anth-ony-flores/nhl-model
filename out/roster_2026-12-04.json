@@ -1,19 +1,22 @@
 {
  "day": "2026-12-04",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-04 23:46 UTC",
+ "fetched": "2026-12-04 23:56 UTC",
  "teams": {
   "SJS": {
    "game_id": 2026020460,
    "opp": "NYI",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8482137,
+    "name": "Yaroslav Askarov"
+   },
    "dressed_goalies": [
     {
      "id": 8482137,
      "name": "Yaroslav Askarov",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8477968,
@@ -22,6 +25,20 @@
     }
    ],
    "scratches": [
+    {
+     "name": "Nolan Allan",
+     "pos": "D",
+     "playerId": 8482700,
+     "regular": true,
+     "value": -0.0754
+    },
+    {
+     "name": "Zack Ostapchuk",
+     "pos": "C",
+     "playerId": 8482859,
+     "regular": true,
+     "value": -0.0456
+    },
     {
      "name": "Adam Gaudette",
      "pos": "R",
@@ -32,7 +49,6 @@
    ],
    "dressed": [
     "Will Smith",
-    "Nolan Allan",
     "Sam Dickinson",
     "Michael Kesselring",
     "Dmitry Orlov",
@@ -46,7 +62,6 @@
     "Kiefer Sherwood",
     "Cam Lund",
     "Collin Graf",
-    "Zack Ostapchuk",
     "Jacob Trouba",
     "Macklin Celebrini",
     "Tyler Toffoli",
@@ -60,7 +75,10 @@
    "opp": "SJS",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8473575,
+    "name": "Semyon Varlamov"
+   },
    "dressed_goalies": [
     {
      "id": 8478009,
@@ -70,7 +88,7 @@
     {
      "id": 8473575,
      "name": "Semyon Varlamov",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [

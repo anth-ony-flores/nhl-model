@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "data_through": "2026-12-03",
- "generated": "2026-12-04 16:46 MST",
+ "generated": "2026-12-04 16:56 MST",
  "league_xg60": 2.996,
  "b2b_effect": {
   "own_xg": -0.178,
@@ -21,38 +21,16 @@
    "home_goalie": {
     "id": 8473575,
     "name": "Semyon Varlamov",
-    "basis": "back-to-back: rotated from yesterday's starter",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0555,
-    "options": [
-     {
-      "id": 8478009,
-      "name": "Ilya Sorokin",
-      "gsax_per_xg": 0.1033
-     },
-     {
-      "id": 8473575,
-      "name": "Semyon Varlamov",
-      "gsax_per_xg": 0.0555
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
     "id": 8482137,
     "name": "Yaroslav Askarov",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": -0.0457,
-    "options": [
-     {
-      "id": 8482137,
-      "name": "Yaroslav Askarov",
-      "gsax_per_xg": -0.0457
-     },
-     {
-      "id": 8477968,
-      "name": "Alex Nedeljkovic",
-      "gsax_per_xg": -0.0338
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -124,6 +102,28 @@
      "date": "2026-11-15"
     },
     {
+     "name": "Nolan Allan",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8482700,
+     "position": "D",
+     "value": -0.0754,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-04"
+    },
+    {
+     "name": "Zack Ostapchuk",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8482859,
+     "position": "C",
+     "value": -0.0456,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-04"
+    },
+    {
      "name": "Adam Gaudette",
      "status": "Scratched (NHL game roster)",
      "playerId": 8478874,
@@ -136,52 +136,52 @@
     }
    ],
    "inj_adj_home": -0.022,
-   "inj_adj_away": -0.018,
-   "xg_home": 3.126,
-   "xg_away": 3.04,
-   "proj_home": 3.56,
-   "proj_away": 3.0,
-   "p_home": 0.593,
-   "p_away": 0.407,
-   "p_ot": 0.2306,
-   "fair_ml_home": -146,
-   "fair_ml_away": 146,
-   "exp_total": 6.56,
+   "inj_adj_away": -0.139,
+   "xg_home": 3.066,
+   "xg_away": 3.1,
+   "proj_home": 3.5,
+   "proj_away": 3.06,
+   "p_home": 0.5736,
+   "p_away": 0.4264,
+   "p_ot": 0.233,
+   "fair_ml_home": -135,
+   "fair_ml_away": 135,
+   "exp_total": 6.55,
    "totals": {
     "4.5": {
-     "over": 0.7996,
-     "under": 0.2004
+     "over": 0.799,
+     "under": 0.201
     },
     "5.0": {
-     "over": 0.6327,
-     "under": 0.2004
+     "over": 0.6317,
+     "under": 0.201
     },
     "5.5": {
-     "over": 0.6327,
-     "under": 0.3673
+     "over": 0.6317,
+     "under": 0.3683
     },
     "6.0": {
-     "over": 0.4923,
-     "under": 0.3673
+     "over": 0.4915,
+     "under": 0.3683
     },
     "6.5": {
-     "over": 0.4923,
-     "under": 0.5077
+     "over": 0.4915,
+     "under": 0.5085
     },
     "7.0": {
-     "over": 0.3225,
-     "under": 0.5077
+     "over": 0.3214,
+     "under": 0.5085
     },
     "7.5": {
-     "over": 0.3225,
-     "under": 0.6775
+     "over": 0.3214,
+     "under": 0.6786
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3865,
-    "away_+1.5": 0.6135,
-    "away_-1.5": 0.2356,
-    "home_+1.5": 0.7644
+    "home_-1.5": 0.369,
+    "away_+1.5": 0.631,
+    "away_-1.5": 0.2497,
+    "home_+1.5": 0.7503
    },
    "lock": {
     "home": "NYI",
