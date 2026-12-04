@@ -1,7 +1,7 @@
 {
  "day": "2026-12-03",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-03 23:52 UTC",
+ "fetched": "2026-12-04 00:02 UTC",
  "teams": {
   "FLA": {
    "game_id": 2026020448,
@@ -202,7 +202,10 @@
    "opp": "NJD",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8476999,
+    "name": "Linus Ullmark"
+   },
    "dressed_goalies": [
     {
      "id": 8481035,
@@ -212,7 +215,7 @@
     {
      "id": 8476999,
      "name": "Linus Ullmark",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -580,7 +583,10 @@
    "opp": "CBJ",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8481611,
+    "name": "Pyotr Kochetkov"
+   },
    "dressed_goalies": [
     {
      "id": 8483548,
@@ -590,7 +596,7 @@
     {
      "id": 8481611,
      "name": "Pyotr Kochetkov",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
