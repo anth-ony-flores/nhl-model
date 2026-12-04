@@ -1,7 +1,7 @@
 {
  "day": "2026-12-03",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-04 00:12 UTC",
+ "fetched": "2026-12-04 00:23 UTC",
  "teams": {
   "FLA": {
    "game_id": 2026020448,
@@ -650,12 +650,15 @@
    "opp": "PHI",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8478009,
+    "name": "Ilya Sorokin"
+   },
    "dressed_goalies": [
     {
      "id": 8478009,
      "name": "Ilya Sorokin",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8473575,
@@ -714,12 +717,15 @@
    "opp": "NYI",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8479361,
+    "name": "Joseph Woll"
+   },
    "dressed_goalies": [
     {
      "id": 8479361,
      "name": "Joseph Woll",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8478435,
