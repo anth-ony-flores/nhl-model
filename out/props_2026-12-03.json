@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated": "2026-12-04T01:04:08Z",
+ "generated": "2026-12-04T01:14:22Z",
  "data_through": "2026-12-02",
  "picks_enabled": false,
  "params": {
@@ -11,32 +11,15 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 240,
-  "checked": 233,
-  "first_is_over": 233,
+  "pairs": 123,
+  "checked": 120,
+  "first_is_over": 120,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 456,
- "unmatched": [
-  {
-   "espn_id": "4697717",
-   "name": null,
-   "team": null,
-   "market": "goal",
-   "game": "CHI@NSH",
-   "why": "athlete not on either team's ESPN roster"
-  },
-  {
-   "espn_id": "4392769",
-   "name": "Brayden Pachal",
-   "team": "CGY",
-   "market": "goal",
-   "game": "BUF@CGY",
-   "why": "no MoneyPuck skater match (no recent games?)"
-  }
- ],
- "unmatched_rate": 0.0044,
+ "lines": 231,
+ "unmatched": [],
+ "unmatched_rate": 0.0,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -73,7 +56,7 @@
    "home_name": "Maple Leafs",
    "start_utc": "2026-12-04T00:00:00Z",
    "state": "in",
-   "detail": "19:30 - 2nd",
+   "detail": "13:22 - 2nd",
    "frozen": true,
    "goal_factor": {
     "FLA": 1.048,
@@ -2447,7 +2430,7 @@
    "home_name": "Senators",
    "start_utc": "2026-12-04T00:00:00Z",
    "state": "in",
-   "detail": "19:18 - 2nd",
+   "detail": "13:33 - 2nd",
    "frozen": true,
    "goal_factor": {
     "NJD": 0.891,
@@ -4914,7 +4897,7 @@
    "home_name": "Red Wings",
    "start_utc": "2026-12-04T00:00:00Z",
    "state": "in",
-   "detail": "16:36 - 2nd",
+   "detail": "11:48 - 2nd",
    "frozen": true,
    "goal_factor": {
     "COL": 1.022,
@@ -7354,7 +7337,7 @@
    "home_name": "Rangers",
    "start_utc": "2026-12-04T00:00:00Z",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "17:46 - 2nd",
    "frozen": true,
    "goal_factor": {
     "SJS": 1.015,
@@ -9755,7 +9738,7 @@
    "home_name": "Hurricanes",
    "start_utc": "2026-12-04T00:00:00Z",
    "state": "in",
-   "detail": "20:00 - 2nd",
+   "detail": "14:21 - 2nd",
    "frozen": true,
    "goal_factor": {
     "CBJ": 0.869,
@@ -12222,7 +12205,7 @@
    "home_name": "Flyers",
    "start_utc": "2026-12-04T00:30:00Z",
    "state": "in",
-   "detail": "5:45 - 1st",
+   "detail": "0:50 - 1st",
    "frozen": true,
    "goal_factor": {
     "NYI": 0.972,
@@ -14657,9 +14640,9 @@
    "away_name": "Blackhawks",
    "home_name": "Predators",
    "start_utc": "2026-12-04T01:00:00Z",
-   "state": "pre",
-   "detail": "12/3 - 8:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "16:38 - 1st",
+   "frozen": true,
    "goal_factor": {
     "CHI": 1.004,
     "NSH": 1.106
@@ -16866,9 +16849,9 @@
    "away_name": "Sabres",
    "home_name": "Flames",
    "start_utc": "2026-12-04T01:00:00Z",
-   "state": "pre",
-   "detail": "12/3 - 8:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "16:14 - 1st",
+   "frozen": true,
    "goal_factor": {
     "BUF": 1.097,
     "CGY": 1.01
@@ -19510,9 +19493,9 @@
    "away_name": "Capitals",
    "home_name": "Oilers",
    "start_utc": "2026-12-04T01:00:00Z",
-   "state": "pre",
-   "detail": "12/3 - 8:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "16:14 - 1st",
+   "frozen": true,
    "goal_factor": {
     "WSH": 0.984,
     "EDM": 1.016
@@ -28241,7 +28224,7 @@
       "opp": "LAK",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+550",
+      "over": "+500",
       "over_open": "+500",
       "under": null,
       "under_open": null,
@@ -28255,12 +28238,12 @@
       "curve": {
        "0.5": 0.1615
       },
-      "mkt_over": 0.1538,
+      "mkt_over": 0.1667,
       "vig_included": true,
-      "edge_over": 0.0076,
+      "edge_over": -0.0052,
       "edge_under": null,
-      "lean": "Yes",
-      "edge": 0.0076,
+      "lean": null,
+      "edge": null,
       "strong": false
      },
      {
@@ -28270,7 +28253,7 @@
       "opp": "LAK",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+400",
+      "over": "+425",
       "over_open": "+380",
       "under": null,
       "under_open": null,
@@ -28284,9 +28267,9 @@
       "curve": {
        "0.5": 0.1578
       },
-      "mkt_over": 0.2,
+      "mkt_over": 0.1905,
       "vig_included": true,
-      "edge_over": -0.0422,
+      "edge_over": -0.0327,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -28386,7 +28369,7 @@
       "opp": "LAK",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+700",
+      "over": "+650",
       "over_open": "+550",
       "under": null,
       "under_open": null,
@@ -28400,9 +28383,9 @@
       "curve": {
        "0.5": 0.101
       },
-      "mkt_over": 0.125,
+      "mkt_over": 0.1333,
       "vig_included": true,
-      "edge_over": -0.024,
+      "edge_over": -0.0323,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -28502,7 +28485,7 @@
       "opp": "LAK",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+1700",
+      "over": "+1800",
       "over_open": "+1600",
       "under": null,
       "under_open": null,
@@ -28516,9 +28499,9 @@
       "curve": {
        "0.5": 0.0456
       },
-      "mkt_over": 0.0556,
+      "mkt_over": 0.0526,
       "vig_included": true,
-      "edge_over": -0.0099,
+      "edge_over": -0.007,
       "edge_under": null,
       "lean": null,
       "edge": null,
