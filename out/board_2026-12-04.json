@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "data_through": "2026-12-03",
- "generated": "2026-12-04 17:47 MST",
+ "generated": "2026-12-04 17:57 MST",
  "league_xg60": 2.996,
  "b2b_effect": {
   "own_xg": -0.178,
@@ -243,38 +243,16 @@
    "home_goalie": {
     "id": 8480981,
     "name": "Joel Hofer",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0908,
-    "options": [
-     {
-      "id": 8480981,
-      "name": "Joel Hofer",
-      "gsax_per_xg": 0.0908
-     },
-     {
-      "id": 8476412,
-      "name": "Jordan Binnington",
-      "gsax_per_xg": -0.0902
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
     "id": 8482123,
     "name": "Drew Commesso",
-    "basis": "back-to-back: rotated from yesterday's starter",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0395,
-    "options": [
-     {
-      "id": 8481519,
-      "name": "Spencer Knight",
-      "gsax_per_xg": 0.0139
-     },
-     {
-      "id": 8482123,
-      "name": "Drew Commesso",
-      "gsax_per_xg": 0.0395
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -320,6 +298,17 @@
      "applied": false,
      "note": "Tucker had arthroscopic knee surgery and will be re-assessed in six weeks, the team announced Wednesday.",
      "date": "2026-09-30"
+    },
+    {
+     "name": "Dalibor Dvorsky",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8484164,
+     "position": "R",
+     "value": -0.0428,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-04"
     }
    ],
    "inj_away": [
@@ -355,55 +344,77 @@
      "applied": false,
      "note": "Byram (upper body) didn't accompany his teammates on Chicago's three-game road trip, per Mark Lazerus of The Athletic on Saturday.",
      "date": "2026-11-21"
+    },
+    {
+     "name": "Ryan Greene",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8483450,
+     "position": "C",
+     "value": -0.0256,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-04"
+    },
+    {
+     "name": "Ethan Del Mastro",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8482807,
+     "position": "D",
+     "value": 0.0713,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-04"
     }
    ],
-   "inj_adj_home": 0.027,
-   "inj_adj_away": 0.024,
-   "xg_home": 3.257,
-   "xg_away": 2.417,
-   "proj_home": 3.53,
-   "proj_away": 2.37,
-   "p_home": 0.6978,
-   "p_away": 0.3022,
-   "p_ot": 0.2229,
-   "fair_ml_home": -231,
-   "fair_ml_away": 231,
+   "inj_adj_home": -0.016,
+   "inj_adj_away": 0.07,
+   "xg_home": 3.302,
+   "xg_away": 2.372,
+   "proj_home": 3.58,
+   "proj_away": 2.32,
+   "p_home": 0.7109,
+   "p_away": 0.2891,
+   "p_ot": 0.2189,
+   "fair_ml_home": -246,
+   "fair_ml_away": 246,
    "exp_total": 5.9,
    "totals": {
     "4.5": {
-     "over": 0.7185,
-     "under": 0.2815
+     "over": 0.7182,
+     "under": 0.2818
     },
     "5.0": {
-     "over": 0.5279,
-     "under": 0.2815
+     "over": 0.5281,
+     "under": 0.2818
     },
     "5.5": {
-     "over": 0.5279,
-     "under": 0.4721
+     "over": 0.5281,
+     "under": 0.4719
     },
     "6.0": {
-     "over": 0.382,
-     "under": 0.4721
+     "over": 0.3817,
+     "under": 0.4719
     },
     "6.5": {
-     "over": 0.382,
-     "under": 0.618
+     "over": 0.3817,
+     "under": 0.6183
     },
     "7.0": {
-     "over": 0.2277,
-     "under": 0.618
+     "over": 0.2279,
+     "under": 0.6183
     },
     "7.5": {
-     "over": 0.2277,
-     "under": 0.7723
+     "over": 0.2279,
+     "under": 0.7721
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4756,
-    "away_+1.5": 0.5244,
-    "away_-1.5": 0.158,
-    "home_+1.5": 0.842
+    "home_-1.5": 0.4896,
+    "away_+1.5": 0.5104,
+    "away_-1.5": 0.1498,
+    "home_+1.5": 0.8502
    },
    "lock": {
     "home": "STL",
