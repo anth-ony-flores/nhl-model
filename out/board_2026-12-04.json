@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "data_through": "2026-12-03",
- "generated": "2026-12-04 16:56 MST",
+ "generated": "2026-12-04 17:06 MST",
  "league_xg60": 2.996,
  "b2b_effect": {
   "own_xg": -0.178,
@@ -227,7 +227,8 @@
     },
     "home_goalie": "Semyon Varlamov",
     "away_goalie": "Yaroslav Askarov"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020461,
@@ -276,6 +277,17 @@
     ]
    },
    "inj_home": [
+    {
+     "name": "Pavel Buchnevich",
+     "status": "Out",
+     "playerId": 8477402,
+     "position": "L",
+     "value": 0.0269,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-04"
+    },
     {
      "name": "Torey Krug",
      "status": "Injured Reserve",
@@ -345,53 +357,53 @@
      "date": "2026-11-21"
     }
    ],
-   "inj_adj_home": 0,
+   "inj_adj_home": 0.027,
    "inj_adj_away": 0.024,
-   "xg_home": 3.271,
-   "xg_away": 2.403,
-   "proj_home": 3.55,
-   "proj_away": 2.35,
-   "p_home": 0.7018,
-   "p_away": 0.2982,
-   "p_ot": 0.2217,
-   "fair_ml_home": -235,
-   "fair_ml_away": 235,
+   "xg_home": 3.257,
+   "xg_away": 2.417,
+   "proj_home": 3.53,
+   "proj_away": 2.37,
+   "p_home": 0.6978,
+   "p_away": 0.3022,
+   "p_ot": 0.2229,
+   "fair_ml_home": -231,
+   "fair_ml_away": 231,
    "exp_total": 5.9,
    "totals": {
     "4.5": {
-     "over": 0.7184,
-     "under": 0.2816
+     "over": 0.7185,
+     "under": 0.2815
     },
     "5.0": {
-     "over": 0.528,
-     "under": 0.2816
+     "over": 0.5279,
+     "under": 0.2815
     },
     "5.5": {
-     "over": 0.528,
-     "under": 0.472
+     "over": 0.5279,
+     "under": 0.4721
     },
     "6.0": {
-     "over": 0.3819,
-     "under": 0.472
+     "over": 0.382,
+     "under": 0.4721
     },
     "6.5": {
-     "over": 0.3819,
-     "under": 0.6181
+     "over": 0.382,
+     "under": 0.618
     },
     "7.0": {
-     "over": 0.2278,
-     "under": 0.6181
+     "over": 0.2277,
+     "under": 0.618
     },
     "7.5": {
-     "over": 0.2278,
-     "under": 0.7722
+     "over": 0.2277,
+     "under": 0.7723
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4798,
-    "away_+1.5": 0.5202,
-    "away_-1.5": 0.1555,
-    "home_+1.5": 0.8445
+    "home_-1.5": 0.4756,
+    "away_+1.5": 0.5244,
+    "away_-1.5": 0.158,
+    "home_+1.5": 0.842
    },
    "lock": {
     "home": "STL",
