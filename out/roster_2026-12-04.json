@@ -1,7 +1,7 @@
 {
  "day": "2026-12-04",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-05 02:51 UTC",
+ "fetched": "2026-12-05 03:02 UTC",
  "teams": {
   "SJS": {
    "game_id": 2026020460,
@@ -477,12 +477,15 @@
    "opp": "SEA",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8480843,
+    "name": "Lukas Dostal"
+   },
    "dressed_goalies": [
     {
      "id": 8480843,
      "name": "Lukas Dostal",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8478024,
@@ -497,6 +500,13 @@
      "playerId": 8482118,
      "regular": true,
      "value": -0.0497
+    },
+    {
+     "name": "Tyson Hinds",
+     "pos": "D",
+     "playerId": 8482731,
+     "regular": false,
+     "value": 0.1646
     },
     {
      "name": "Roger McQueen",
@@ -519,7 +529,6 @@
     "Tim Washe",
     "Beckett Sennecke",
     "Stian Solberg",
-    "Tyson Hinds",
     "Cutter Gauthier",
     "Mikael Granlund",
     "Tristan Luneau",
