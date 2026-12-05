@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
  "data_through": "2026-12-04",
- "generated": "2026-12-05 16:46 MST",
+ "generated": "2026-12-05 16:56 MST",
  "league_xg60": 2.996,
  "b2b_effect": {
   "own_xg": -0.186,
@@ -785,20 +785,9 @@
    "away_goalie": {
     "id": 8476883,
     "name": "Andrei Vasilevskiy",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0799,
-    "options": [
-     {
-      "id": 8476883,
-      "name": "Andrei Vasilevskiy",
-      "gsax_per_xg": 0.0799
-     },
-     {
-      "id": 8483710,
-      "name": "Dennis Hildeby",
-      "gsax_per_xg": -0.0249
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -1019,22 +1008,11 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8482193,
-    "name": "Dylan Garand",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0174,
-    "options": [
-     {
-      "id": 8482193,
-      "name": "Dylan Garand",
-      "gsax_per_xg": 0.0174
-     },
-     {
-      "id": 8476914,
-      "name": "Joonas Korpisalo",
-      "gsax_per_xg": 0.018
-     }
-    ]
+    "id": 8476914,
+    "name": "Joonas Korpisalo",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.018,
+    "options": []
    },
    "away_goalie": {
     "id": 8475809,
@@ -1114,14 +1092,14 @@
    "inj_away": [
     {
      "name": "Fedor Svechkov",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8482768,
      "position": "C",
      "value": -0.058,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-04"
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-05"
     },
     {
      "name": "Zachary L'Heureux",
@@ -1155,55 +1133,66 @@
      "applied": false,
      "note": "ir",
      "date": "2026-11-09"
+    },
+    {
+     "name": "Mike Reilly",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8476422,
+     "position": "D",
+     "value": 0.016,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-05"
     }
    ],
    "inj_adj_home": 0.261,
-   "inj_adj_away": 0,
-   "xg_home": 2.618,
-   "xg_away": 3.542,
-   "proj_home": 2.72,
-   "proj_away": 3.72,
-   "p_home": 0.3359,
-   "p_away": 0.6641,
-   "p_ot": 0.2202,
-   "fair_ml_home": 198,
-   "fair_ml_away": -198,
+   "inj_adj_away": -0.042,
+   "xg_home": 2.597,
+   "xg_away": 3.563,
+   "proj_home": 2.7,
+   "proj_away": 3.74,
+   "p_home": 0.3299,
+   "p_away": 0.6701,
+   "p_ot": 0.2189,
+   "fair_ml_home": 203,
+   "fair_ml_away": -203,
    "exp_total": 6.44,
    "totals": {
     "4.5": {
-     "over": 0.7865,
-     "under": 0.2135
+     "over": 0.786,
+     "under": 0.214
     },
     "5.0": {
-     "over": 0.6158,
-     "under": 0.2135
+     "over": 0.6153,
+     "under": 0.214
     },
     "5.5": {
-     "over": 0.6158,
-     "under": 0.3842
+     "over": 0.6153,
+     "under": 0.3847
     },
     "6.0": {
-     "over": 0.4725,
-     "under": 0.3842
+     "over": 0.4718,
+     "under": 0.3847
     },
     "6.5": {
-     "over": 0.4725,
-     "under": 0.5275
+     "over": 0.4718,
+     "under": 0.5282
     },
     "7.0": {
-     "over": 0.3055,
-     "under": 0.5275
+     "over": 0.305,
+     "under": 0.5282
     },
     "7.5": {
-     "over": 0.3055,
-     "under": 0.6945
+     "over": 0.305,
+     "under": 0.695
     }
    },
    "puck_line": {
-    "home_-1.5": 0.185,
-    "away_+1.5": 0.815,
-    "away_-1.5": 0.4525,
-    "home_+1.5": 0.5475
+    "home_-1.5": 0.181,
+    "away_+1.5": 0.819,
+    "away_-1.5": 0.4585,
+    "home_+1.5": 0.5415
    },
    "lock": {
     "home": "NYR",
@@ -1324,13 +1313,13 @@
    "inj_away": [
     {
      "name": "Gavin McKenna",
-     "status": "Day-To-Day (scratched per NHL game roster)",
+     "status": "Out",
      "playerId": 8486067,
      "position": "L",
      "value": -0.0413,
      "regular": true,
      "applied": true,
-     "note": "day-to-day",
+     "note": "out",
      "date": "2026-12-05"
     },
     {

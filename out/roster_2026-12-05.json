@@ -1,7 +1,7 @@
 {
  "day": "2026-12-05",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-05 23:46 UTC",
+ "fetched": "2026-12-05 23:56 UTC",
  "teams": {
   "DET": {
    "game_id": 2026020464,
@@ -664,7 +664,10 @@
    "opp": "OTT",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8476883,
+    "name": "Andrei Vasilevskiy"
+   },
    "dressed_goalies": [
     {
      "id": 8483710,
@@ -674,7 +677,7 @@
     {
      "id": 8476883,
      "name": "Andrei Vasilevskiy",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -801,9 +804,30 @@
      "starter": true
     }
    ],
-   "scratches": [],
+   "scratches": [
+    {
+     "name": "Mike Reilly",
+     "pos": "D",
+     "playerId": 8476422,
+     "regular": true,
+     "value": 0.016
+    },
+    {
+     "name": "Fedor Svechkov",
+     "pos": "C",
+     "playerId": 8482768,
+     "regular": true,
+     "value": -0.058
+    },
+    {
+     "name": "Mackenzie Blackwood",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
    "dressed": [
-    "Mike Reilly",
     "Devon Toews",
     "Cale Makar",
     "Nicolas Roy",
@@ -830,11 +854,68 @@
    "game_id": 2026020470,
    "opp": "COL",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8476914,
+    "name": "Joonas Korpisalo"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482193,
+     "name": "Dylan Garand",
+     "starter": false
+    },
+    {
+     "id": 8476914,
+     "name": "Joonas Korpisalo",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Adam Fox",
+     "pos": "D",
+     "playerId": 8479323,
+     "regular": true,
+     "value": 0.2598
+    },
+    {
+     "name": "Anton Blidh",
+     "pos": "L",
+     "playerId": 8477320,
+     "regular": false,
+     "value": -0.0169
+    },
+    {
+     "name": "Marc Del Gaizo",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Braden Schneider",
+    "Sean Durzi",
+    "J.T. Miller",
+    "Alexis Lafreni\u00e3\u0088Re",
+    "Taylor Raddysh",
+    "Glenn Gawdin",
+    "Eeli Tolvanen",
+    "Tye Kartye",
+    "Marcus Pettersson",
+    "Matthew Robertson",
+    "Noah Laba",
+    "Vladislav Gavrikov",
+    "Jaroslav Chmelar",
+    "Will Cuylle",
+    "Scott Morrow",
+    "Max Sasson",
+    "Matt Rempe",
+    "Mika Zibanejad",
+    "Dylan Garand",
+    "Joonas Korpisalo"
+   ]
   },
   "TOR": {
    "game_id": 2026020471,
