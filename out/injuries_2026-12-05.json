@@ -1,7 +1,7 @@
 {
  "day": "2026-12-05",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-05 16:35",
+ "fetched": "2026-12-05 16:45",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -613,8 +613,19 @@
    ]
   },
   "NYR": {
-   "missing_value": 0.0012,
+   "missing_value": 0.261,
    "players": [
+    {
+     "name": "Adam Fox",
+     "status": "Out",
+     "playerId": 8479323,
+     "position": "D",
+     "value": 0.2598,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-05"
+    },
     {
      "name": "Pavel Dorofeyev",
      "status": "Injured Reserve",
@@ -625,17 +636,6 @@
      "applied": false,
      "note": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post.",
      "date": "2026-12-05"
-    },
-    {
-     "name": "Adam Fox",
-     "status": "Day-To-Day",
-     "playerId": 8479323,
-     "position": "D",
-     "value": 0.2598,
-     "regular": true,
-     "applied": false,
-     "note": "Fox didn't participate in Friday's practice session due to an upper-body injury, Vince Z. Mercogliano of The Athletic reports.",
-     "date": "2026-12-04"
     },
     {
      "name": "Gabe Perreault",
@@ -1207,8 +1207,19 @@
    ]
   },
   "VGK": {
-   "missing_value": 0.0075,
+   "missing_value": -0.1023,
    "players": [
+    {
+     "name": "Nic Dowd",
+     "status": "Out",
+     "playerId": 8475343,
+     "position": "C",
+     "value": -0.1098,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-05"
+    },
     {
      "name": "Mark Stone",
      "status": "Out",

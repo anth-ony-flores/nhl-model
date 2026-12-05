@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
  "data_through": "2026-12-04",
- "generated": "2026-12-05 16:35 MST",
+ "generated": "2026-12-05 16:46 MST",
  "league_xg60": 2.996,
  "b2b_effect": {
   "own_xg": -0.186,
@@ -811,6 +811,17 @@
      "applied": false,
      "note": "Eklund (ankle) is unlikely to return before the NHL's Christmas break, with head coach Travis Green telling reporters Wednesday, \"Hopefully, some time after Christmas. If we're lucky, maybe before. Bu",
      "date": "2026-12-02"
+    },
+    {
+     "name": "Philip Tomasino",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8481577,
+     "position": "R",
+     "value": -0.0173,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-05"
     }
    ],
    "inj_away": [
@@ -903,42 +914,42 @@
      "date": "2026-11-24"
     }
    ],
-   "inj_adj_home": 0,
+   "inj_adj_home": -0.017,
    "inj_adj_away": 0.341,
-   "xg_home": 3.034,
-   "xg_away": 2.723,
-   "proj_home": 3.09,
-   "proj_away": 2.75,
-   "p_home": 0.56,
-   "p_away": 0.44,
-   "p_ot": 0.2501,
-   "fair_ml_home": -127,
-   "fair_ml_away": 127,
+   "xg_home": 3.043,
+   "xg_away": 2.715,
+   "proj_home": 3.1,
+   "proj_away": 2.74,
+   "p_home": 0.5628,
+   "p_away": 0.4372,
+   "p_ot": 0.2498,
+   "fair_ml_home": -129,
+   "fair_ml_away": 129,
    "exp_total": 5.85,
    "totals": {
     "4.5": {
-     "over": 0.7122,
-     "under": 0.2878
+     "over": 0.7121,
+     "under": 0.2879
     },
     "5.0": {
      "over": 0.5167,
-     "under": 0.2878
+     "under": 0.2879
     },
     "5.5": {
      "over": 0.5167,
      "under": 0.4833
     },
     "6.0": {
-     "over": 0.3749,
+     "over": 0.3748,
      "under": 0.4833
     },
     "6.5": {
-     "over": 0.3749,
-     "under": 0.6251
+     "over": 0.3748,
+     "under": 0.6252
     },
     "7.0": {
      "over": 0.2193,
-     "under": 0.6251
+     "under": 0.6252
     },
     "7.5": {
      "over": 0.2193,
@@ -946,10 +957,10 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3443,
-    "away_+1.5": 0.6557,
-    "away_-1.5": 0.2499,
-    "home_+1.5": 0.7501
+    "home_-1.5": 0.3467,
+    "away_+1.5": 0.6533,
+    "away_-1.5": 0.2479,
+    "home_+1.5": 0.7521
    },
    "lock": {
     "home": "OTT",
@@ -1034,6 +1045,17 @@
    },
    "inj_home": [
     {
+     "name": "Adam Fox",
+     "status": "Out",
+     "playerId": 8479323,
+     "position": "D",
+     "value": 0.2598,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-05"
+    },
+    {
      "name": "Pavel Dorofeyev",
      "status": "Injured Reserve",
      "playerId": 8481604,
@@ -1043,17 +1065,6 @@
      "applied": false,
      "note": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post.",
      "date": "2026-12-05"
-    },
-    {
-     "name": "Adam Fox",
-     "status": "Day-To-Day",
-     "playerId": 8479323,
-     "position": "D",
-     "value": 0.2598,
-     "regular": true,
-     "applied": false,
-     "note": "Fox didn't participate in Friday's practice session due to an upper-body injury, Vince Z. Mercogliano of The Athletic reports.",
-     "date": "2026-12-04"
     },
     {
      "name": "Gabe Perreault",
@@ -1146,53 +1157,53 @@
      "date": "2026-11-09"
     }
    ],
-   "inj_adj_home": 0.001,
+   "inj_adj_home": 0.261,
    "inj_adj_away": 0,
-   "xg_home": 2.748,
-   "xg_away": 3.412,
-   "proj_home": 2.85,
-   "proj_away": 3.6,
-   "p_home": 0.3758,
-   "p_away": 0.6242,
-   "p_ot": 0.2281,
-   "fair_ml_home": 166,
-   "fair_ml_away": -166,
-   "exp_total": 6.45,
+   "xg_home": 2.618,
+   "xg_away": 3.542,
+   "proj_home": 2.72,
+   "proj_away": 3.72,
+   "p_home": 0.3359,
+   "p_away": 0.6641,
+   "p_ot": 0.2202,
+   "fair_ml_home": 198,
+   "fair_ml_away": -198,
+   "exp_total": 6.44,
    "totals": {
     "4.5": {
-     "over": 0.7876,
-     "under": 0.2124
+     "over": 0.7865,
+     "under": 0.2135
     },
     "5.0": {
-     "over": 0.6164,
-     "under": 0.2124
+     "over": 0.6158,
+     "under": 0.2135
     },
     "5.5": {
-     "over": 0.6164,
-     "under": 0.3836
+     "over": 0.6158,
+     "under": 0.3842
     },
     "6.0": {
-     "over": 0.4743,
-     "under": 0.3836
+     "over": 0.4725,
+     "under": 0.3842
     },
     "6.5": {
-     "over": 0.4743,
-     "under": 0.5257
+     "over": 0.4725,
+     "under": 0.5275
     },
     "7.0": {
-     "over": 0.3062,
-     "under": 0.5257
+     "over": 0.3055,
+     "under": 0.5275
     },
     "7.5": {
-     "over": 0.3062,
-     "under": 0.6938
+     "over": 0.3055,
+     "under": 0.6945
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2122,
-    "away_+1.5": 0.7878,
-    "away_-1.5": 0.4136,
-    "home_+1.5": 0.5864
+    "home_-1.5": 0.185,
+    "away_+1.5": 0.815,
+    "away_-1.5": 0.4525,
+    "home_+1.5": 0.5475
    },
    "lock": {
     "home": "NYR",
@@ -1313,12 +1324,12 @@
    "inj_away": [
     {
      "name": "Gavin McKenna",
-     "status": "Day-To-Day",
+     "status": "Day-To-Day (scratched per NHL game roster)",
      "playerId": 8486067,
      "position": "L",
      "value": -0.0413,
      "regular": true,
-     "applied": false,
+     "applied": true,
      "note": "day-to-day",
      "date": "2026-12-05"
     },
@@ -1390,52 +1401,52 @@
     }
    ],
    "inj_adj_home": 0.006,
-   "inj_adj_away": -0.027,
-   "xg_home": 3.75,
-   "xg_away": 2.368,
-   "proj_home": 3.94,
-   "proj_away": 2.42,
-   "p_home": 0.7407,
-   "p_away": 0.2593,
-   "p_ot": 0.1994,
-   "fair_ml_home": -286,
-   "fair_ml_away": 286,
+   "inj_adj_away": -0.068,
+   "xg_home": 3.73,
+   "xg_away": 2.389,
+   "proj_home": 3.92,
+   "proj_away": 2.44,
+   "p_home": 0.7351,
+   "p_away": 0.2649,
+   "p_ot": 0.2014,
+   "fair_ml_home": -277,
+   "fair_ml_away": 277,
    "exp_total": 6.36,
    "totals": {
     "4.5": {
-     "over": 0.7765,
-     "under": 0.2235
+     "over": 0.7767,
+     "under": 0.2233
     },
     "5.0": {
-     "over": 0.6047,
-     "under": 0.2235
+     "over": 0.6048,
+     "under": 0.2233
     },
     "5.5": {
-     "over": 0.6047,
-     "under": 0.3953
+     "over": 0.6048,
+     "under": 0.3952
     },
     "6.0": {
-     "over": 0.4578,
-     "under": 0.3953
+     "over": 0.4582,
+     "under": 0.3952
     },
     "6.5": {
-     "over": 0.4578,
-     "under": 0.5422
+     "over": 0.4582,
+     "under": 0.5418
     },
     "7.0": {
-     "over": 0.2945,
-     "under": 0.5422
+     "over": 0.2947,
+     "under": 0.5418
     },
     "7.5": {
-     "over": 0.2945,
-     "under": 0.7055
+     "over": 0.2947,
+     "under": 0.7053
     }
    },
    "puck_line": {
-    "home_-1.5": 0.5328,
-    "away_+1.5": 0.4672,
-    "away_-1.5": 0.1355,
-    "home_+1.5": 0.8645
+    "home_-1.5": 0.5264,
+    "away_+1.5": 0.4736,
+    "away_-1.5": 0.139,
+    "home_+1.5": 0.861
    },
    "lock": {
     "home": "CAR",
@@ -1494,42 +1505,31 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8478499,
-    "name": "Adin Hill",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0157,
-    "options": [
-     {
-      "id": 8478499,
-      "name": "Adin Hill",
-      "gsax_per_xg": -0.0157
-     },
-     {
-      "id": 8479394,
-      "name": "Carter Hart",
-      "gsax_per_xg": -0.0005
-     }
-    ]
+    "id": 8479394,
+    "name": "Carter Hart",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": -0.0005,
+    "options": []
    },
    "away_goalie": {
-    "id": 8479973,
-    "name": "Stuart Skinner",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0047,
-    "options": [
-     {
-      "id": 8479973,
-      "name": "Stuart Skinner",
-      "gsax_per_xg": 0.0047
-     },
-     {
-      "id": 8482076,
-      "name": "Nico Daws",
-      "gsax_per_xg": 0.0011
-     }
-    ]
+    "id": 8482076,
+    "name": "Nico Daws",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0011,
+    "options": []
    },
    "inj_home": [
+    {
+     "name": "Nic Dowd",
+     "status": "Out",
+     "playerId": 8475343,
+     "position": "C",
+     "value": -0.1098,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-05"
+    },
     {
      "name": "Mark Stone",
      "status": "Out",
@@ -1575,55 +1575,66 @@
      "applied": false,
      "note": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
      "date": "2026-10-23"
+    },
+    {
+     "name": "Tyrel Bauer",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8482459,
+     "position": "D",
+     "value": -0.0691,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-05"
     }
    ],
-   "inj_adj_home": 0.007,
-   "inj_adj_away": 0,
-   "xg_home": 3.137,
-   "xg_away": 2.781,
-   "proj_home": 3.47,
-   "proj_away": 2.96,
-   "p_home": 0.5848,
-   "p_away": 0.4152,
-   "p_ot": 0.2343,
-   "fair_ml_home": -141,
-   "fair_ml_away": 141,
-   "exp_total": 6.43,
+   "inj_adj_home": -0.102,
+   "inj_adj_away": -0.069,
+   "xg_home": 3.157,
+   "xg_away": 2.76,
+   "proj_home": 3.5,
+   "proj_away": 2.9,
+   "p_home": 0.6003,
+   "p_away": 0.3997,
+   "p_ot": 0.2329,
+   "fair_ml_home": -150,
+   "fair_ml_away": 150,
+   "exp_total": 6.4,
    "totals": {
     "4.5": {
-     "over": 0.7855,
-     "under": 0.2145
+     "over": 0.782,
+     "under": 0.218
     },
     "5.0": {
-     "over": 0.6129,
-     "under": 0.2145
+     "over": 0.6083,
+     "under": 0.218
     },
     "5.5": {
-     "over": 0.6129,
-     "under": 0.3871
+     "over": 0.6083,
+     "under": 0.3917
     },
     "6.0": {
-     "over": 0.4714,
-     "under": 0.3871
+     "over": 0.4663,
+     "under": 0.3917
     },
     "6.5": {
-     "over": 0.4714,
-     "under": 0.5286
+     "over": 0.4663,
+     "under": 0.5337
     },
     "7.0": {
-     "over": 0.303,
-     "under": 0.5286
+     "over": 0.2985,
+     "under": 0.5337
     },
     "7.5": {
-     "over": 0.303,
-     "under": 0.697
+     "over": 0.2985,
+     "under": 0.7015
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3769,
-    "away_+1.5": 0.6231,
-    "away_-1.5": 0.24,
-    "home_+1.5": 0.76
+    "home_-1.5": 0.3904,
+    "away_+1.5": 0.6096,
+    "away_-1.5": 0.2284,
+    "home_+1.5": 0.7716
    },
    "lock": {
     "home": "VGK",

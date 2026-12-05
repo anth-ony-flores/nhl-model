@@ -1,7 +1,7 @@
 {
  "day": "2026-12-05",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-05 23:35 UTC",
+ "fetched": "2026-12-05 23:46 UTC",
  "teams": {
   "DET": {
    "game_id": 2026020464,
@@ -663,21 +663,122 @@
    "game_id": 2026020469,
    "opp": "OTT",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8483710,
+     "name": "Dennis Hildeby",
+     "starter": false
+    },
+    {
+     "id": 8476883,
+     "name": "Andrei Vasilevskiy",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Sam O'Reilly",
+     "pos": "R",
+     "playerId": 8484770,
+     "regular": true,
+     "value": -0.0317
+    },
+    {
+     "name": "Anthony Cirelli",
+     "pos": "C",
+     "playerId": 8478519,
+     "regular": true,
+     "value": 0.1184
+    },
+    {
+     "name": "Nikita Kucherov",
+     "pos": "R",
+     "playerId": 8476453,
+     "regular": true,
+     "value": 0.1324
+    }
+   ],
+   "dressed": [
+    "Dominic James",
+    "Brayden Point",
+    "Jakob Pelletier",
+    "Max Crozier",
+    "Jeff Viel",
+    "Ryan Mcdonagh",
+    "Zemgus Girgensons",
+    "Yanni Gourde",
+    "Scott Sabourin",
+    "Charle-Edouard D'Astous",
+    "Dylan Duke",
+    "Jake Guentzel",
+    "John Carlson",
+    "Lucas Mercuri",
+    "Emil Lilleberg",
+    "J.J. Moser",
+    "Gage Goncalves",
+    "Ilya Mikheyev",
+    "Dennis Hildeby",
+    "Andrei Vasilevskiy"
+   ]
   },
   "OTT": {
    "game_id": 2026020469,
    "opp": "TBL",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8481035,
+     "name": "Samuel Ersson",
+     "starter": false
+    },
+    {
+     "id": 8476999,
+     "name": "Linus Ullmark",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Philip Tomasino",
+     "pos": "R",
+     "playerId": 8481577,
+     "regular": true,
+     "value": -0.0173
+    },
+    {
+     "name": "Andre Burakovsky",
+     "pos": "L",
+     "playerId": 8477444,
+     "regular": false,
+     "value": -0.0146
+    }
+   ],
+   "dressed": [
+    "Artem Zub",
+    "Jordan Spence",
+    "Shane Pinto",
+    "Tim St\u00e3\u009cTzle",
+    "Drake Batherson",
+    "Fabian Zetterlund",
+    "Nick Cousins",
+    "Michael Amadio",
+    "Dylan Cozens",
+    "Claude Giroux",
+    "Nikolas Matinpalo",
+    "Stephen Halliday",
+    "Warren Foegele",
+    "Hayden Hodgson",
+    "Tyler Kleven",
+    "Ridly Greig",
+    "Thomas Chabot",
+    "Jake Sanderson",
+    "Samuel Ersson",
+    "Linus Ullmark"
+   ]
   },
   "COL": {
    "game_id": 2026020470,
@@ -739,41 +840,256 @@
    "game_id": 2026020471,
    "opp": "CAR",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8476932,
+     "name": "Anthony Stolarz",
+     "starter": false
+    },
+    {
+     "id": 8475683,
+     "name": "Sergei Bobrovsky",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nick Blankenburg",
+     "pos": "D",
+     "playerId": 8483565,
+     "regular": false,
+     "value": 0.0225
+    },
+    {
+     "name": "Aatu Raty",
+     "pos": "C",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Gavin McKenna",
+     "pos": "L",
+     "playerId": 8486067,
+     "regular": true,
+     "value": -0.0413
+    }
+   ],
+   "dressed": [
+    "Colton Sissons",
+    "Zack Macewen",
+    "Nick Paul",
+    "Jake Mccabe",
+    "Brandon Duhaime",
+    "Troy Stecher",
+    "Auston Matthews",
+    "Dakota Mermis",
+    "Darren Raddysh",
+    "Morgan Rielly",
+    "Easton Cowan",
+    "Teddy Blueger",
+    "Dakota Joshua",
+    "Kirill Marchenko",
+    "William Nylander",
+    "John Tavares",
+    "Oliver Ekman-Larsson",
+    "Jack Roslovic",
+    "Anthony Stolarz",
+    "Sergei Bobrovsky"
+   ]
   },
   "CAR": {
    "game_id": 2026020471,
    "opp": "TOR",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8483548,
+     "name": "Brandon Bussi",
+     "starter": false
+    },
+    {
+     "id": 8481611,
+     "name": "Pyotr Kochetkov",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Juuso Valimaki",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Nikolaj Ehlers",
+     "pos": "L",
+     "playerId": 8477940,
+     "regular": true,
+     "value": 0.0189
+    },
+    {
+     "name": "Andrei Svechnikov",
+     "pos": "R",
+     "playerId": 8480830,
+     "regular": true,
+     "value": -0.0126
+    }
+   ],
+   "dressed": [
+    "Shayne Gostisbehere",
+    "Jalen Chatfield",
+    "Jordan Staal",
+    "K'Andre Miller",
+    "Sebastian Aho",
+    "Alexander Nikishin",
+    "Logan Stankoven",
+    "Seth Jarvis",
+    "Sean Walker",
+    "William Carrier",
+    "Nicolas Deslauriers",
+    "Jordan Martinook",
+    "Eric Robinson",
+    "Jackson Blake",
+    "Taylor Hall",
+    "Jaccob Slavin",
+    "Mark Jankowski",
+    "Jesperi Kotkaniemi",
+    "Brandon Bussi",
+    "Pyotr Kochetkov"
+   ]
   },
   "WPG": {
    "game_id": 2026020472,
    "opp": "VGK",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482076,
+    "name": "Nico Daws"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482076,
+     "name": "Nico Daws",
+     "starter": true
+    },
+    {
+     "id": 8479973,
+     "name": "Stuart Skinner",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Haydn Fleury",
+     "pos": "D",
+     "playerId": 8477938,
+     "regular": false,
+     "value": -0.1343
+    },
+    {
+     "name": "Ilya Lyubushkin",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Tyrel Bauer",
+     "pos": "D",
+     "playerId": 8482459,
+     "regular": true,
+     "value": -0.0691
+    }
+   ],
+   "dressed": [
+    "Neal Pionk",
+    "Henry Thrun",
+    "Alex Iafallo",
+    "Gabriel Vilardi",
+    "Adam Lowry",
+    "Dawson Mercer",
+    "Isak Ros\u00e3\u0089N",
+    "Brayden Yager",
+    "Morgan Barron",
+    "Mario Ferraro",
+    "Josh Morrissey",
+    "Cole Koepke",
+    "Dylan Samberg",
+    "Mark Scheifele",
+    "Elias Salomonsson",
+    "Viggo Bj\u00e3\u0096Rck",
+    "Kyle Connor",
+    "Cole Perfetti",
+    "Nico Daws",
+    "Stuart Skinner"
+   ]
   },
   "VGK": {
    "game_id": 2026020472,
    "opp": "WPG",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8479394,
+    "name": "Carter Hart"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8478499,
+     "name": "Adin Hill",
+     "starter": false
+    },
+    {
+     "id": 8479394,
+     "name": "Carter Hart",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nic Dowd",
+     "pos": "C",
+     "playerId": 8475343,
+     "regular": true,
+     "value": -0.1098
+    },
+    {
+     "name": "Mark Stone",
+     "pos": "R",
+     "playerId": 8475913,
+     "regular": true,
+     "value": 0.0075
+    }
+   ],
+   "dressed": [
+    "Brayden Mcnabb",
+    "Rasmus Andersson",
+    "Jeremy Lauzon",
+    "Jack Eichel",
+    "Alexander Holtz",
+    "Marc Gatcomb",
+    "Brett Howden",
+    "Trevor Connelly",
+    "Shea Theodore",
+    "Parker Wotherspoon",
+    "Raphael Lavoie",
+    "Braeden Bowman",
+    "Tomas Hertl",
+    "Ivan Barbashev",
+    "Dylan Coghlan",
+    "William Karlsson",
+    "Mitch Marner",
+    "Victor Olofsson",
+    "Adin Hill",
+    "Carter Hart"
+   ]
   },
   "PHI": {
    "game_id": 2026020473,
