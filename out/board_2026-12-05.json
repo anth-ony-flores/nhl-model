@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
  "data_through": "2026-12-04",
- "generated": "2026-12-05 16:25 MST",
+ "generated": "2026-12-05 16:35 MST",
  "league_xg60": 2.996,
  "b2b_effect": {
   "own_xg": -0.186,
@@ -1026,22 +1026,11 @@
     ]
    },
    "away_goalie": {
-    "id": 8478406,
-    "name": "Mackenzie Blackwood",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0373,
-    "options": [
-     {
-      "id": 8478406,
-      "name": "Mackenzie Blackwood",
-      "gsax_per_xg": 0.0373
-     },
-     {
-      "id": 8475809,
-      "name": "Scott Wedgewood",
-      "gsax_per_xg": 0.059
-     }
-    ]
+    "id": 8475809,
+    "name": "Scott Wedgewood",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.059,
+    "options": []
    },
    "inj_home": [
     {
@@ -1161,49 +1150,49 @@
    "inj_adj_away": 0,
    "xg_home": 2.748,
    "xg_away": 3.412,
-   "proj_home": 2.91,
+   "proj_home": 2.85,
    "proj_away": 3.6,
-   "p_home": 0.3862,
-   "p_away": 0.6138,
-   "p_ot": 0.2286,
-   "fair_ml_home": 159,
-   "fair_ml_away": -159,
-   "exp_total": 6.51,
+   "p_home": 0.3758,
+   "p_away": 0.6242,
+   "p_ot": 0.2281,
+   "fair_ml_home": 166,
+   "fair_ml_away": -166,
+   "exp_total": 6.45,
    "totals": {
     "4.5": {
-     "over": 0.7945,
-     "under": 0.2055
+     "over": 0.7876,
+     "under": 0.2124
     },
     "5.0": {
-     "over": 0.6259,
-     "under": 0.2055
+     "over": 0.6164,
+     "under": 0.2124
     },
     "5.5": {
-     "over": 0.6259,
-     "under": 0.3741
+     "over": 0.6164,
+     "under": 0.3836
     },
     "6.0": {
-     "over": 0.4846,
-     "under": 0.3741
+     "over": 0.4743,
+     "under": 0.3836
     },
     "6.5": {
-     "over": 0.4846,
-     "under": 0.5154
+     "over": 0.4743,
+     "under": 0.5257
     },
     "7.0": {
-     "over": 0.3156,
-     "under": 0.5154
+     "over": 0.3062,
+     "under": 0.5257
     },
     "7.5": {
-     "over": 0.3156,
-     "under": 0.6844
+     "over": 0.3062,
+     "under": 0.6938
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2202,
-    "away_+1.5": 0.7798,
-    "away_-1.5": 0.405,
-    "home_+1.5": 0.595
+    "home_-1.5": 0.2122,
+    "away_+1.5": 0.7878,
+    "away_-1.5": 0.4136,
+    "home_+1.5": 0.5864
    },
    "lock": {
     "home": "NYR",

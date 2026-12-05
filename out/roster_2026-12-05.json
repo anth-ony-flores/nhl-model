@@ -1,7 +1,7 @@
 {
  "day": "2026-12-05",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-05 23:25 UTC",
+ "fetched": "2026-12-05 23:35 UTC",
  "teams": {
   "DET": {
    "game_id": 2026020464,
@@ -683,11 +683,47 @@
    "game_id": 2026020470,
    "opp": "NYR",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
+   "lineup_posted": true,
+   "starter": {
+    "id": 8475809,
+    "name": "Scott Wedgewood"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8484996,
+     "name": "Ilya Nabokov",
+     "starter": false
+    },
+    {
+     "id": 8475809,
+     "name": "Scott Wedgewood",
+     "starter": true
+    }
+   ],
    "scratches": [],
-   "dressed": []
+   "dressed": [
+    "Mike Reilly",
+    "Devon Toews",
+    "Cale Makar",
+    "Nicolas Roy",
+    "Brock Nelson",
+    "T.J. Hughes",
+    "Taylor Makar",
+    "Parker Kelly",
+    "Logan O'Connor",
+    "Brett Kulak",
+    "Adam Beckman",
+    "Noah Juulsen",
+    "Artturi Lehkonen",
+    "Sam Malinski",
+    "Jaden Schwartz",
+    "Brent Burns",
+    "Martin Necas",
+    "Nazem Kadri",
+    "Gabriel Landeskog",
+    "Ilya Nabokov",
+    "Scott Wedgewood"
+   ]
   },
   "NYR": {
    "game_id": 2026020470,
