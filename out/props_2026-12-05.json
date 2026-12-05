@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-05T22:44:49Z",
+ "generated": "2026-12-05T22:55:02Z",
  "data_through": "2026-12-04",
  "picks_enabled": false,
  "params": {
@@ -37,14 +37,6 @@
   },
   {
    "espn_id": "3114778",
-   "name": null,
-   "team": null,
-   "market": "goal",
-   "game": "DET@BOS",
-   "why": "athlete not on either team's ESPN roster"
-  },
-  {
-   "espn_id": "5149175",
    "name": null,
    "team": null,
    "market": "goal",
@@ -116,7 +108,7 @@
    "why": "no MoneyPuck skater match (no recent games?)"
   }
  ],
- "unmatched_rate": 0.0135,
+ "unmatched_rate": 0.0124,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -1597,6 +1589,35 @@
       "mkt_over": 0.125,
       "vig_included": true,
       "edge_over": -0.0363,
+      "edge_under": null,
+      "lean": null,
+      "edge": null,
+      "strong": false
+     },
+     {
+      "espn_id": "5149175",
+      "player": "Nate Danielson",
+      "team": "DET",
+      "opp": "BOS",
+      "line": 0.5,
+      "open_line": 0.5,
+      "over": "+800",
+      "over_open": "+900",
+      "under": null,
+      "under_open": null,
+      "updated": "2026-12-05T20:44Z",
+      "player_id": 8484160,
+      "pos": "F",
+      "proj_toi": 11.01,
+      "games_weight": 24.2,
+      "mean": 0.081,
+      "p_over": 0.0775,
+      "curve": {
+       "0.5": 0.0775
+      },
+      "mkt_over": 0.1111,
+      "vig_included": true,
+      "edge_over": -0.0336,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -7074,8 +7095,8 @@
    "away_name": "Devils",
    "home_name": "Penguins",
    "start_utc": "2026-12-05T20:00:00Z",
-   "state": "in",
-   "detail": "2:06 - 3rd",
+   "state": "post",
+   "detail": "Final",
    "frozen": false,
    "goal_factor": {
     "NJD": 1.021,
@@ -9420,7 +9441,7 @@
    "home_name": "Flames",
    "start_utc": "2026-12-05T20:30:00Z",
    "state": "in",
-   "detail": "12:55 - 3rd",
+   "detail": "8:40 - 3rd",
    "frozen": false,
    "goal_factor": {
     "WSH": 1.084,
