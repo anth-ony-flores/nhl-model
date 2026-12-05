@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated": "2026-12-05T01:07:20Z",
+ "generated": "2026-12-05T01:17:28Z",
  "data_through": "2026-12-03",
  "picks_enabled": false,
  "params": {
@@ -11,24 +11,15 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 114,
-  "checked": 109,
-  "first_is_over": 109,
+  "pairs": 79,
+  "checked": 76,
+  "first_is_over": 76,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 222,
- "unmatched": [
-  {
-   "espn_id": "4697717",
-   "name": null,
-   "team": null,
-   "market": "goal",
-   "game": "CHI@STL",
-   "why": "athlete not on either team's ESPN roster"
-  }
- ],
- "unmatched_rate": 0.0045,
+ "lines": 151,
+ "unmatched": [],
+ "unmatched_rate": 0.0,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -65,7 +56,7 @@
    "home_name": "Islanders",
    "start_utc": "2026-12-05T00:00:00Z",
    "state": "in",
-   "detail": "20:00 - 2nd",
+   "detail": "12:32 - 2nd",
    "frozen": true,
    "goal_factor": {
     "SJS": 1.099,
@@ -2778,9 +2769,9 @@
    "away_name": "Blackhawks",
    "home_name": "Blues",
    "start_utc": "2026-12-05T01:00:00Z",
-   "state": "pre",
-   "detail": "12/4 - 8:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "15:12 - 1st",
+   "frozen": true,
    "goal_factor": {
     "CHI": 0.921,
     "STL": 1.169
