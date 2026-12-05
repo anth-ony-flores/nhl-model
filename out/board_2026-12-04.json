@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "data_through": "2026-12-03",
- "generated": "2026-12-04 19:28 MST",
+ "generated": "2026-12-04 19:38 MST",
  "league_xg60": 2.996,
  "b2b_effect": {
   "own_xg": -0.178,
@@ -766,12 +766,12 @@
    "inj_home": [
     {
      "name": "Roger McQueen",
-     "status": "Day-To-Day",
+     "status": "Day-To-Day (scratched per NHL game roster)",
      "playerId": 8485400,
      "position": "C",
      "value": 0.0503,
      "regular": true,
-     "applied": false,
+     "applied": true,
      "note": "day-to-day",
      "date": "2026-12-02"
     },
@@ -785,6 +785,17 @@
      "applied": false,
      "note": "Greer (upper body) was spotted in a non-contact jersey during Tuesday's morning skate, per Derek Lee of The Hockey News.",
      "date": "2026-12-01"
+    },
+    {
+     "name": "Sam Colangelo",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8482118,
+     "position": "R",
+     "value": -0.0497,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-04"
     }
    ],
    "inj_away": [
@@ -822,14 +833,14 @@
      "date": "2026-10-25"
     }
    ],
-   "inj_adj_home": 0,
+   "inj_adj_home": 0.001,
    "inj_adj_away": -0.037,
    "xg_home": 3.396,
    "xg_away": 2.774,
    "proj_home": 3.81,
    "proj_away": 3.18,
-   "p_home": 0.5997,
-   "p_away": 0.4003,
+   "p_home": 0.5996,
+   "p_away": 0.4004,
    "p_ot": 0.2216,
    "fair_ml_home": -150,
    "fair_ml_away": 150,
@@ -865,8 +876,8 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3999,
-    "away_+1.5": 0.6001,
+    "home_-1.5": 0.3998,
+    "away_+1.5": 0.6002,
     "away_-1.5": 0.2356,
     "home_+1.5": 0.7644
    },

@@ -1,7 +1,7 @@
 {
  "day": "2026-12-04",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-05 02:28 UTC",
+ "fetched": "2026-12-05 02:38 UTC",
  "teams": {
   "SJS": {
    "game_id": 2026020460,
@@ -409,21 +409,117 @@
    "game_id": 2026020463,
    "opp": "ANA",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8478916,
+     "name": "Joey Daccord",
+     "starter": false
+    },
+    {
+     "id": 8483668,
+     "name": "Nikke Kokko",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Cale Fleury",
+     "pos": "D",
+     "playerId": 8479985,
+     "regular": false,
+     "value": 0.0562
+    },
+    {
+     "name": "Curtis Douglas",
+     "pos": "C",
+     "playerId": 8480876,
+     "regular": false,
+     "value": 0.0254
+    }
+   ],
+   "dressed": [
+    "Adam Larsson",
+    "Jordan Eberle",
+    "Chandler Stephenson",
+    "Matty Beniers",
+    "Mackie Samoskevich",
+    "Ryan Winterton",
+    "Josh Mahura",
+    "Vince Dunn",
+    "Jani Nyman",
+    "Ryker Evans",
+    "Ville Ottavainen",
+    "Ryan Lindgren",
+    "Jagger Firkus",
+    "Ben Meyers",
+    "Brandon Montour",
+    "Jacob Melanson",
+    "Matthew Wood",
+    "Kaapo Kakko",
+    "Freddy Gaudreau",
+    "Joey Daccord",
+    "Nikke Kokko"
+   ]
   },
   "ANA": {
    "game_id": 2026020463,
    "opp": "SEA",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8480843,
+     "name": "Lukas Dostal",
+     "starter": false
+    },
+    {
+     "id": 8478024,
+     "name": "Ville Husso",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Sam Colangelo",
+     "pos": "R",
+     "playerId": 8482118,
+     "regular": true,
+     "value": -0.0497
+    },
+    {
+     "name": "Roger McQueen",
+     "pos": "C",
+     "playerId": 8485400,
+     "regular": true,
+     "value": 0.0503
+    }
+   ],
+   "dressed": [
+    "Jackson Lacombe",
+    "Ian Moore",
+    "Nikita Nesterenko",
+    "Drew Helleson",
+    "Alex Killorn",
+    "Troy Terry",
+    "Ryan Poehling",
+    "Judd Caulfield",
+    "Jeff Malott",
+    "Tim Washe",
+    "Beckett Sennecke",
+    "Stian Solberg",
+    "Tyson Hinds",
+    "Cutter Gauthier",
+    "Mikael Granlund",
+    "Tristan Luneau",
+    "Frank Vatrano",
+    "Leo Carlsson",
+    "Pavel Mintyukov",
+    "Lukas Dostal",
+    "Ville Husso"
+   ]
   }
  }
 }
