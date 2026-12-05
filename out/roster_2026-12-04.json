@@ -1,7 +1,7 @@
 {
  "day": "2026-12-04",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-05 01:47 UTC",
+ "fetched": "2026-12-05 01:58 UTC",
  "teams": {
   "SJS": {
    "game_id": 2026020460,
@@ -275,21 +275,135 @@
    "game_id": 2026020462,
    "opp": "VAN",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8481551,
+    "name": "Colten Ellis"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8479312,
+     "name": "Alex Lyon",
+     "starter": false
+    },
+    {
+     "id": 8481551,
+     "name": "Colten Ellis",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Justin Danforth",
+     "pos": "R",
+     "playerId": 8479941,
+     "regular": false,
+     "value": -0.0042
+    },
+    {
+     "name": "Mattias Samuelsson",
+     "pos": "D",
+     "playerId": 8480807,
+     "regular": true,
+     "value": -0.001
+    },
+    {
+     "name": "Ukko-Pekka Luukkonen",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Zach Benson",
+    "Olen Zellweger",
+    "Josh Norris",
+    "Sam Carrick",
+    "Jason Zucker",
+    "Peyton Krebs",
+    "Jiri Kulich",
+    "Conor Timmins",
+    "Jack Quinn",
+    "Owen Power",
+    "Rasmus Dahlin",
+    "Beck Malenstyn",
+    "Louis Crevier",
+    "Ryan Mcleod",
+    "Tage Thompson",
+    "Zach Metsa",
+    "Josh Doan",
+    "Konsta Helenius",
+    "Alex Lyon",
+    "Colten Ellis"
+   ]
   },
   "VAN": {
    "game_id": 2026020462,
    "opp": "BUF",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482447,
+    "name": "Leevi Meril\u00e4inen"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482447,
+     "name": "Leevi Meril\u00e4inen",
+     "starter": true
+    },
+    {
+     "id": 8480947,
+     "name": "Kevin Lankinen",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Zeev Buium",
+     "pos": "D",
+     "playerId": 8484798,
+     "regular": true,
+     "value": -0.0739
+    },
+    {
+     "name": "Arshdeep Bains",
+     "pos": "L",
+     "playerId": 8483395,
+     "regular": false,
+     "value": 0.0253
+    },
+    {
+     "name": "Cameron Crotty",
+     "pos": "D",
+     "playerId": 8480075,
+     "regular": true,
+     "value": 0.0699
+    }
+   ],
+   "dressed": [
+    "Luke Schenn",
+    "Jamie Oleksiak",
+    "Tom Willander",
+    "Brock Boeser",
+    "Filip Hronek",
+    "Drew O'Connor",
+    "Chase Wouters",
+    "Marco Rossi",
+    "Elias Pettersson",
+    "Cole Reinhardt",
+    "Ty Mueller",
+    "Paul Cotter",
+    "Kirill Kudryavtsev",
+    "Jacob Quillan",
+    "Jake Debrusk",
+    "Jonathan Lekkerimaki",
+    "Liam Ohgren",
+    "Linus Karlsson",
+    "Leevi Merilainen",
+    "Kevin Lankinen"
+   ]
   },
   "SEA": {
    "game_id": 2026020463,
