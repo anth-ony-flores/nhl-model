@@ -1,7 +1,7 @@
 {
  "day": "2026-12-04",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-05 02:41 UTC",
+ "fetched": "2026-12-05 02:51 UTC",
  "teams": {
   "SJS": {
    "game_id": 2026020460,
@@ -410,12 +410,15 @@
    "opp": "ANA",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8478916,
+    "name": "Joey Daccord"
+   },
    "dressed_goalies": [
     {
      "id": 8478916,
      "name": "Joey Daccord",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8483668,
@@ -430,6 +433,13 @@
      "playerId": 8479985,
      "regular": false,
      "value": 0.0562
+    },
+    {
+     "name": "Jani Nyman",
+     "pos": "R",
+     "playerId": 8483497,
+     "regular": false,
+     "value": 0.0053
     },
     {
      "name": "Curtis Douglas",
@@ -448,7 +458,6 @@
     "Ryan Winterton",
     "Josh Mahura",
     "Vince Dunn",
-    "Jani Nyman",
     "Ryker Evans",
     "Ville Ottavainen",
     "Ryan Lindgren",

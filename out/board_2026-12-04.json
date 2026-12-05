@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "data_through": "2026-12-03",
- "generated": "2026-12-04 19:41 MST",
+ "generated": "2026-12-04 19:52 MST",
  "league_xg60": 2.996,
  "b2b_effect": {
   "own_xg": -0.178,
@@ -743,37 +743,21 @@
    "away_goalie": {
     "id": 8478916,
     "name": "Joey Daccord",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": -0.0059,
-    "options": [
-     {
-      "id": 8478916,
-      "name": "Joey Daccord",
-      "gsax_per_xg": -0.0059
-     },
-     {
-      "id": 8475831,
-      "name": "Philipp Grubauer",
-      "gsax_per_xg": -0.0016
-     },
-     {
-      "id": 8483668,
-      "name": "Nikke Kokko",
-      "gsax_per_xg": -0.0175
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
      "name": "Roger McQueen",
-     "status": "Day-To-Day (scratched per NHL game roster)",
+     "status": "Out",
      "playerId": 8485400,
      "position": "C",
      "value": 0.0503,
      "regular": true,
      "applied": true,
-     "note": "day-to-day",
-     "date": "2026-12-02"
+     "note": "out",
+     "date": "2026-12-05"
     },
     {
      "name": "A.J. Greer",
