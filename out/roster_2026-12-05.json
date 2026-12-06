@@ -1,7 +1,7 @@
 {
  "day": "2026-12-05",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-06 00:37 UTC",
+ "fetched": "2026-12-06 00:47 UTC",
  "teams": {
   "DET": {
    "game_id": 2026020464,
@@ -1185,21 +1185,122 @@
    "game_id": 2026020473,
    "opp": "MIN",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8482783,
+     "name": "Aleksei Kolosov",
+     "starter": false
+    },
+    {
+     "id": 8479361,
+     "name": "Joseph Woll",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "David Jiricek",
+     "pos": "D",
+     "playerId": 8483460,
+     "regular": false,
+     "value": -0.0333
+    },
+    {
+     "name": "Simon Benoit",
+     "pos": "D",
+     "playerId": 8481122,
+     "regular": false,
+     "value": -0.0819
+    },
+    {
+     "name": "Noel Acciari",
+     "pos": "C",
+     "playerId": 8478569,
+     "regular": true,
+     "value": -0.0128
+    }
+   ],
+   "dressed": [
+    "Travis Sanheim",
+    "Cam York",
+    "Jamie Drysdale",
+    "Travis Konecny",
+    "Sean Couturier",
+    "Christian Dvorak",
+    "Nick Seeler",
+    "Noah Cates",
+    "Matvei Michkov",
+    "Trevor Zegras",
+    "Cole Knuble",
+    "Rasmus Ristolainen",
+    "Michael Bunting",
+    "Oliver Bonk",
+    "Tyson Foerster",
+    "Owen Tippett",
+    "Denver Barkey",
+    "Porter Martone",
+    "Aleksei Kolosov",
+    "Joseph Woll"
+   ]
   },
   "MIN": {
    "game_id": 2026020473,
    "opp": "PHI",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8482661,
+     "name": "Jesper Wallstedt",
+     "starter": false
+    },
+    {
+     "id": 8479406,
+     "name": "Filip Gustavsson",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Yakov Trenin",
+     "pos": "C",
+     "playerId": 8478508,
+     "regular": true,
+     "value": -0.0354
+    },
+    {
+     "name": "David Spacek",
+     "pos": "D",
+     "playerId": 8483766,
+     "regular": true,
+     "value": 0.008
+    }
+   ],
+   "dressed": [
+    "Brock Faber",
+    "Bobby Brink",
+    "Matt Boldy",
+    "Joel Eriksson Ek",
+    "Marcus Foligno",
+    "Tyler Pitlick",
+    "Blake Coleman",
+    "Zach Bogosian",
+    "Jonas Brodin",
+    "Matt Kiersted",
+    "Ryan Hartman",
+    "Quinn Hughes",
+    "Jared Spurgeon",
+    "Michael Mccarron",
+    "Maxim Shabanov",
+    "Nick Foligno",
+    "Nico Sturm",
+    "Kirill Kaprizov",
+    "Jesper Wallstedt",
+    "Filip Gustavsson"
+   ]
   },
   "UTA": {
    "game_id": 2026020474,

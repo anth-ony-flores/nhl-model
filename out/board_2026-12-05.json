@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
  "data_through": "2026-12-04",
- "generated": "2026-12-05 17:37 MST",
+ "generated": "2026-12-05 17:47 MST",
  "league_xg60": 2.996,
  "b2b_effect": {
   "own_xg": -0.186,
@@ -1730,7 +1730,7 @@
      "value": -0.0354,
      "regular": true,
      "applied": true,
-     "note": "out",
+     "note": "Trenin (lower body) won't play against Philadelphia on Saturday.",
      "date": "2026-12-06"
     },
     {
@@ -1754,6 +1754,17 @@
      "applied": true,
      "note": "ir",
      "date": "2026-12-03"
+    },
+    {
+     "name": "David Spacek",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8483766,
+     "position": "D",
+     "value": 0.008,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-05"
     }
    ],
    "inj_away": [
@@ -1780,17 +1791,17 @@
      "date": "2026-10-10"
     }
    ],
-   "inj_adj_home": -0.101,
+   "inj_adj_home": -0.093,
    "inj_adj_away": -0.013,
-   "xg_home": 3.162,
-   "xg_away": 2.496,
-   "proj_home": 3.62,
+   "xg_home": 3.158,
+   "xg_away": 2.5,
+   "proj_home": 3.61,
    "proj_away": 2.4,
-   "p_home": 0.7038,
-   "p_away": 0.2962,
-   "p_ot": 0.2186,
-   "fair_ml_home": -238,
-   "fair_ml_away": 238,
+   "p_home": 0.7026,
+   "p_away": 0.2974,
+   "p_ot": 0.219,
+   "fair_ml_home": -236,
+   "fair_ml_away": 236,
    "exp_total": 6.01,
    "totals": {
     "4.5": {
@@ -1798,35 +1809,35 @@
      "under": 0.2666
     },
     "5.0": {
-     "over": 0.5469,
+     "over": 0.5468,
      "under": 0.2666
     },
     "5.5": {
-     "over": 0.5469,
-     "under": 0.4531
+     "over": 0.5468,
+     "under": 0.4532
     },
     "6.0": {
-     "over": 0.4005,
-     "under": 0.4531
+     "over": 0.4004,
+     "under": 0.4532
     },
     "6.5": {
-     "over": 0.4005,
-     "under": 0.5995
+     "over": 0.4004,
+     "under": 0.5996
     },
     "7.0": {
-     "over": 0.2433,
-     "under": 0.5995
+     "over": 0.2432,
+     "under": 0.5996
     },
     "7.5": {
-     "over": 0.2433,
-     "under": 0.7567
+     "over": 0.2432,
+     "under": 0.7568
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4845,
-    "away_+1.5": 0.5155,
-    "away_-1.5": 0.1553,
-    "home_+1.5": 0.8447
+    "home_-1.5": 0.4832,
+    "away_+1.5": 0.5168,
+    "away_-1.5": 0.1561,
+    "home_+1.5": 0.8439
    },
    "lock": {
     "home": "MIN",
