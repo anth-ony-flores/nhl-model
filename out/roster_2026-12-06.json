@@ -1,7 +1,7 @@
 {
  "day": "2026-12-06",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-06 23:29 UTC",
+ "fetched": "2026-12-06 23:40 UTC",
  "teams": {
   "SJS": {
    "game_id": 2026020476,
@@ -275,41 +275,254 @@
    "game_id": 2026020478,
    "opp": "MTL",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8481035,
+     "name": "Samuel Ersson",
+     "starter": false
+    },
+    {
+     "id": null,
+     "name": "Jackson Parsons",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Warren Foegele",
+     "pos": "L",
+     "playerId": 8477998,
+     "regular": false,
+     "value": -0.0173
+    },
+    {
+     "name": "Linus Ullmark",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Artem Zub",
+    "Jordan Spence",
+    "Shane Pinto",
+    "Tim St\u00e3\u009cTzle",
+    "Drake Batherson",
+    "Fabian Zetterlund",
+    "Nick Cousins",
+    "Michael Amadio",
+    "Dylan Cozens",
+    "Claude Giroux",
+    "Nikolas Matinpalo",
+    "Stephen Halliday",
+    "Hayden Hodgson",
+    "Tyler Kleven",
+    "Philip Tomasino",
+    "Ridly Greig",
+    "Thomas Chabot",
+    "Jake Sanderson",
+    "Andre Burakovsky",
+    "Samuel Ersson",
+    "Jackson Parsons"
+   ]
   },
   "MTL": {
    "game_id": 2026020478,
    "opp": "OTT",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8484170,
+     "name": "Jacob Fowler",
+     "starter": false
+    },
+    {
+     "id": 8482487,
+     "name": "Jakub Dobes",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Kaiden Guhle",
+     "pos": "D",
+     "playerId": 8482087,
+     "regular": true,
+     "value": -0.1052
+    },
+    {
+     "name": "Zachary Bolduc",
+     "pos": "R",
+     "playerId": 8482737,
+     "regular": true,
+     "value": 0.0842
+    },
+    {
+     "name": "Ivan Demidov",
+     "pos": "R",
+     "playerId": 8484984,
+     "regular": false,
+     "value": -0.0005
+    }
+   ],
+   "dressed": [
+    "Cole Caufield",
+    "Nick Suzuki",
+    "Alex Newhook",
+    "Josh Anderson",
+    "Juraj Slafkovsk\u00e3\u009d",
+    "Phillip Danault",
+    "Adam Engstrom",
+    "Alexandre Carrier",
+    "Lane Hutson",
+    "Noah Dobson",
+    "Owen Beck",
+    "Florian Xhekaj",
+    "David Reinbacher",
+    "Jake Evans",
+    "Arber Xhekaj",
+    "Alexandre Texier",
+    "Dylan Larkin",
+    "Oliver Kapanen",
+    "Jacob Fowler",
+    "Jakub Dobes"
+   ]
   },
   "EDM": {
    "game_id": 2026020479,
    "opp": "CHI",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8482221,
+     "name": "Devon Levi",
+     "starter": false
+    },
+    {
+     "id": 8477465,
+     "name": "Tristan Jarry",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Max Jones",
+     "pos": "L",
+     "playerId": 8479368,
+     "regular": false,
+     "value": -0.0283
+    },
+    {
+     "name": "Isaac Howard",
+     "pos": "L",
+     "playerId": 8483455,
+     "regular": false,
+     "value": -0.0644
+    },
+    {
+     "name": "Jake Walman",
+     "pos": "D",
+     "playerId": 8478013,
+     "regular": false,
+     "value": -0.1086
+    }
+   ],
+   "dressed": [
+    "Evan Bouchard",
+    "Connor Murphy",
+    "Ryan Shea",
+    "Trent Frederic",
+    "Mattias Ekholm",
+    "Jason Dickinson",
+    "Mathieu Joseph",
+    "Alex Formenton",
+    "Leon Draisaitl",
+    "Colton Dach",
+    "Kasperi Kapanen",
+    "Owen Michaels",
+    "Ty Emberson",
+    "Viljami Marjala",
+    "Shakir Mukhamadullin",
+    "Vasily Podkolzin",
+    "Ryan Nugent-Hopkins",
+    "Connor Mcdavid",
+    "Devon Levi",
+    "Tristan Jarry"
+   ]
   },
   "CHI": {
    "game_id": 2026020479,
    "opp": "EDM",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8481519,
+    "name": "Spencer Knight"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8481519,
+     "name": "Spencer Knight",
+     "starter": true
+    },
+    {
+     "id": 8482123,
+     "name": "Drew Commesso",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Kevin Korchinski",
+     "pos": "D",
+     "playerId": 8483466,
+     "regular": false,
+     "value": 0.0113
+    },
+    {
+     "name": "Ryan Greene",
+     "pos": "C",
+     "playerId": 8483450,
+     "regular": true,
+     "value": -0.0256
+    },
+    {
+     "name": "Dillon Boucher",
+     "pos": "L",
+     "playerId": 8485554,
+     "regular": true,
+     "value": 0.0002
+    }
+   ],
+   "dressed": [
+    "Sam Rinzel",
+    "Ryan Donato",
+    "Oliver Moore",
+    "Jordan Greenway",
+    "Anton Frondell",
+    "Cole Smith",
+    "Lucas Glendening",
+    "Andrew Mangiapane",
+    "Ian Cole",
+    "Ethan Del Mastro",
+    "Wyatt Kaiser",
+    "Artyom Levshunov",
+    "Tyler Bertuzzi",
+    "Alex Vlasic",
+    "Roman Kantserov",
+    "Landon Slaggert",
+    "Teuvo Teravainen",
+    "Frank Nazar",
+    "Spencer Knight",
+    "Drew Commesso"
+   ]
   },
   "WPG": {
    "game_id": 2026020480,

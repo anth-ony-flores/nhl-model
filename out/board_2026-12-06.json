@@ -1,7 +1,7 @@
 {
  "date": "2026-12-06",
  "data_through": "2026-12-05",
- "generated": "2026-12-06 16:29 MST",
+ "generated": "2026-12-06 16:40 MST",
  "league_xg60": 2.996,
  "b2b_effect": {
   "own_xg": -0.194,
@@ -476,6 +476,17 @@
      "applied": false,
      "note": "Matheson (lower body) was placed on long-term injured reserve Tuesday, Renaud Lavoie of TVA Sports reports.",
      "date": "2026-11-24"
+    },
+    {
+     "name": "Zachary Bolduc",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8482737,
+     "position": "R",
+     "value": 0.0842,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-06"
     }
    ],
    "inj_away": [
@@ -502,53 +513,53 @@
      "date": "2026-12-02"
     }
    ],
-   "inj_adj_home": -0.105,
+   "inj_adj_home": -0.021,
    "inj_adj_away": 0,
-   "xg_home": 2.811,
-   "xg_away": 3.13,
-   "proj_home": 3.35,
-   "proj_away": 3.11,
-   "p_home": 0.539,
-   "p_away": 0.461,
-   "p_ot": 0.2376,
-   "fair_ml_home": -117,
-   "fair_ml_away": 117,
-   "exp_total": 6.46,
+   "xg_home": 2.769,
+   "xg_away": 3.172,
+   "proj_home": 3.3,
+   "proj_away": 3.15,
+   "p_home": 0.5247,
+   "p_away": 0.4753,
+   "p_ot": 0.2383,
+   "fair_ml_home": -110,
+   "fair_ml_away": 110,
+   "exp_total": 6.45,
    "totals": {
     "4.5": {
-     "over": 0.7891,
-     "under": 0.2109
+     "over": 0.7883,
+     "under": 0.2117
     },
     "5.0": {
-     "over": 0.6174,
-     "under": 0.2109
+     "over": 0.6163,
+     "under": 0.2117
     },
     "5.5": {
-     "over": 0.6174,
-     "under": 0.3826
+     "over": 0.6163,
+     "under": 0.3837
     },
     "6.0": {
-     "over": 0.4767,
-     "under": 0.3826
+     "over": 0.4756,
+     "under": 0.3837
     },
     "6.5": {
-     "over": 0.4767,
-     "under": 0.5233
+     "over": 0.4756,
+     "under": 0.5244
     },
     "7.0": {
-     "over": 0.3074,
-     "under": 0.5233
+     "over": 0.3063,
+     "under": 0.5244
     },
     "7.5": {
-     "over": 0.3074,
-     "under": 0.6926
+     "over": 0.3063,
+     "under": 0.6937
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3374,
-    "away_+1.5": 0.6626,
-    "away_-1.5": 0.2746,
-    "home_+1.5": 0.7254
+    "home_-1.5": 0.3254,
+    "away_+1.5": 0.6746,
+    "away_-1.5": 0.2855,
+    "home_+1.5": 0.7145
    },
    "lock": {
     "home": "MTL",
@@ -609,20 +620,9 @@
    "home_goalie": {
     "id": 8481519,
     "name": "Spencer Knight",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0138,
-    "options": [
-     {
-      "id": 8481519,
-      "name": "Spencer Knight",
-      "gsax_per_xg": 0.0138
-     },
-     {
-      "id": 8482123,
-      "name": "Drew Commesso",
-      "gsax_per_xg": 0.0607
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
     "id": 8482221,
@@ -697,6 +697,17 @@
      "applied": false,
      "note": "Byram (upper body) didn't accompany his teammates on Chicago's three-game road trip, per Mark Lazerus of The Athletic on Saturday.",
      "date": "2026-11-21"
+    },
+    {
+     "name": "Dillon Boucher",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8485554,
+     "position": "L",
+     "value": 0.0002,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-06"
     }
    ],
    "inj_away": [
@@ -745,15 +756,15 @@
      "date": "2026-10-01"
     }
    ],
-   "inj_adj_home": -0.002,
+   "inj_adj_home": -0.001,
    "inj_adj_away": 0.041,
    "xg_home": 2.517,
-   "xg_away": 3.158,
+   "xg_away": 3.159,
    "proj_home": 2.76,
    "proj_away": 3.43,
    "p_home": 0.3864,
    "p_away": 0.6136,
-   "p_ot": 0.2355,
+   "p_ot": 0.2354,
    "fair_ml_home": 159,
    "fair_ml_away": -159,
    "exp_total": 6.19,
