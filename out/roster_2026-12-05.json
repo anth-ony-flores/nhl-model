@@ -1,7 +1,7 @@
 {
  "day": "2026-12-05",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-06 02:25 UTC",
+ "fetched": "2026-12-06 02:35 UTC",
  "teams": {
   "DET": {
    "game_id": 2026020464,
@@ -1312,21 +1312,121 @@
    "game_id": 2026020474,
    "opp": "LAK",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8478872,
+    "name": "Karel Vejmelka"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482657,
+     "name": "Sebastian Cossa",
+     "starter": false
+    },
+    {
+     "id": 8478872,
+     "name": "Karel Vejmelka",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Kailer Yamamoto",
+     "pos": "R",
+     "playerId": 8479977,
+     "regular": true,
+     "value": 0.0732
+    },
+    {
+     "name": "Tomas Lavoie",
+     "pos": "D",
+     "playerId": 8484880,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Clayton Keller",
+    "Dylan Guenther",
+    "Zac Jones",
+    "Vincent Trocheck",
+    "Andrew Peeke",
+    "Jack Mcbain",
+    "Dmitri Simashev",
+    "Barrett Hayton",
+    "Liam O'Brien",
+    "Daniil But",
+    "Mackenzie Weegar",
+    "Nick Desimone",
+    "Yegor Borikov",
+    "Lawson Crouse",
+    "Anders Lee",
+    "Kevin Stenlund",
+    "Artem Duda",
+    "Logan Cooley",
+    "Sebastian Cossa",
+    "Karel Vejmelka"
+   ]
   },
   "LAK": {
    "game_id": 2026020474,
    "opp": "UTA",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8476341,
+    "name": "Anton Forsberg"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8476341,
+     "name": "Anton Forsberg",
+     "starter": true
+    },
+    {
+     "id": 8475311,
+     "name": "Darcy Kuemper",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Samuel Helenius",
+     "pos": "C",
+     "playerId": 8482726,
+     "regular": false,
+     "value": -0.0279
+    },
+    {
+     "name": "Corey Perry",
+     "pos": "R",
+     "playerId": 8470621,
+     "regular": true,
+     "value": -0.0242
+    }
+   ],
+   "dressed": [
+    "Brian Dumoulin",
+    "Cody Ceci",
+    "Joel Edmundson",
+    "Drew Doughty",
+    "Adrian Kempe",
+    "Artemi Panarin",
+    "Trevor Moore",
+    "Alex Laferriere",
+    "Alex Turcotte",
+    "Scott Laughton",
+    "Kevin Fiala",
+    "Mats Zuccarello",
+    "Joel Armia",
+    "Mikey Anderson",
+    "Andre Lee",
+    "Quinton Byfield",
+    "Erik Haula",
+    "Brandt Clarke",
+    "Anton Forsberg",
+    "Darcy Kuemper"
+   ]
   },
   "DAL": {
    "game_id": 2026020475,

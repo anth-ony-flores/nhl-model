@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
  "data_through": "2026-12-04",
- "generated": "2026-12-05 19:25 MST",
+ "generated": "2026-12-05 19:35 MST",
  "league_xg60": 2.996,
  "b2b_effect": {
   "own_xg": -0.186,
@@ -1875,40 +1875,18 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8475311,
-    "name": "Darcy Kuemper",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0381,
-    "options": [
-     {
-      "id": 8475311,
-      "name": "Darcy Kuemper",
-      "gsax_per_xg": -0.0381
-     },
-     {
-      "id": 8476341,
-      "name": "Anton Forsberg",
-      "gsax_per_xg": 0.0195
-     }
-    ]
+    "id": 8476341,
+    "name": "Anton Forsberg",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0195,
+    "options": []
    },
    "away_goalie": {
     "id": 8478872,
     "name": "Karel Vejmelka",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": -0.0238,
-    "options": [
-     {
-      "id": 8478872,
-      "name": "Karel Vejmelka",
-      "gsax_per_xg": -0.0238
-     },
-     {
-      "id": 8482657,
-      "name": "Sebastian Cossa",
-      "gsax_per_xg": -0.1009
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -1921,6 +1899,17 @@
      "applied": false,
      "note": "Gustafsson (upper body) was placed on injured reserve Monday, per the NHL media site.",
      "date": "2026-11-23"
+    },
+    {
+     "name": "Corey Perry",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8470621,
+     "position": "R",
+     "value": -0.0242,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-05"
     }
    ],
    "inj_away": [
@@ -2002,53 +1991,53 @@
      "date": "2026-09-28"
     }
    ],
-   "inj_adj_home": 0,
+   "inj_adj_home": -0.024,
    "inj_adj_away": 0.019,
-   "xg_home": 2.734,
-   "xg_away": 2.996,
-   "proj_home": 3.06,
-   "proj_away": 3.28,
-   "p_home": 0.4626,
-   "p_away": 0.5374,
-   "p_ot": 0.2404,
-   "fair_ml_home": 116,
-   "fair_ml_away": -116,
-   "exp_total": 6.33,
+   "xg_home": 2.746,
+   "xg_away": 2.984,
+   "proj_home": 3.07,
+   "proj_away": 3.1,
+   "p_home": 0.4951,
+   "p_away": 0.5049,
+   "p_ot": 0.2451,
+   "fair_ml_home": 102,
+   "fair_ml_away": -102,
+   "exp_total": 6.16,
    "totals": {
     "4.5": {
-     "over": 0.7743,
-     "under": 0.2257
+     "over": 0.7543,
+     "under": 0.2457
     },
     "5.0": {
-     "over": 0.5971,
-     "under": 0.2257
+     "over": 0.5702,
+     "under": 0.2457
     },
     "5.5": {
-     "over": 0.5971,
-     "under": 0.4029
+     "over": 0.5702,
+     "under": 0.4298
     },
     "6.0": {
-     "over": 0.4554,
-     "under": 0.4029
+     "over": 0.4281,
+     "under": 0.4298
     },
     "6.5": {
-     "over": 0.4554,
-     "under": 0.5446
+     "over": 0.4281,
+     "under": 0.5719
     },
     "7.0": {
-     "over": 0.2881,
-     "under": 0.5446
+     "over": 0.2638,
+     "under": 0.5719
     },
     "7.5": {
-     "over": 0.2881,
-     "under": 0.7119
+     "over": 0.2638,
+     "under": 0.7362
     }
    },
    "puck_line": {
-    "home_-1.5": 0.274,
-    "away_+1.5": 0.726,
-    "away_-1.5": 0.3339,
-    "home_+1.5": 0.6661
+    "home_-1.5": 0.2967,
+    "away_+1.5": 0.7033,
+    "away_-1.5": 0.3045,
+    "home_+1.5": 0.6955
    },
    "lock": {
     "home": "LAK",
