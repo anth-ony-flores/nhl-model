@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-06T00:06:31Z",
+ "generated": "2026-12-06T00:16:44Z",
  "data_through": "2026-12-04",
  "picks_enabled": false,
  "params": {
@@ -11,13 +11,13 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 419,
-  "checked": 391,
-  "first_is_over": 391,
+  "pairs": 308,
+  "checked": 285,
+  "first_is_over": 285,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 819,
+ "lines": 601,
  "unmatched": [
   {
    "espn_id": "5188457",
@@ -66,25 +66,9 @@
    "market": "goal",
    "game": "WSH@CGY",
    "why": "scratched per NHL official game roster"
-  },
-  {
-   "espn_id": "4565247",
-   "name": "Jakob Pelletier",
-   "team": "TBL",
-   "market": "goal",
-   "game": "TBL@OTT",
-   "why": "no MoneyPuck skater match (no recent games?)"
-  },
-  {
-   "espn_id": "5188491",
-   "name": "Dylan Duke",
-   "team": "TBL",
-   "market": "goal",
-   "game": "TBL@OTT",
-   "why": "no MoneyPuck skater match (no recent games?)"
   }
  ],
- "unmatched_rate": 0.0098,
+ "unmatched_rate": 0.01,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -12252,9 +12236,9 @@
    "away_name": "Lightning",
    "home_name": "Senators",
    "start_utc": "2026-12-06T00:00:00Z",
-   "state": "pre",
-   "detail": "12/5 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "19:04 - 1st",
+   "frozen": true,
    "goal_factor": {
     "TBL": 0.855,
     "OTT": 0.982
@@ -14425,7 +14409,7 @@
    "home_name": "Rangers",
    "start_utc": "2026-12-06T00:00:00Z",
    "state": "in",
-   "detail": "20:00 - 1st",
+   "detail": "13:51 - 1st",
    "frozen": true,
    "goal_factor": {
     "COL": 1.052,
@@ -16670,9 +16654,9 @@
    "away_name": "Maple Leafs",
    "home_name": "Hurricanes",
    "start_utc": "2026-12-06T00:00:00Z",
-   "state": "pre",
-   "detail": "12/5 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "18:50 - 1st",
+   "frozen": true,
    "goal_factor": {
     "TOR": 0.876,
     "CAR": 1.015
@@ -19263,9 +19247,9 @@
    "away_name": "Jets",
    "home_name": "Golden Knights",
    "start_utc": "2026-12-06T00:00:00Z",
-   "state": "pre",
-   "detail": "12/5 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "19:23 - 1st",
+   "frozen": true,
    "goal_factor": {
     "WPG": 0.916,
     "VGK": 1.004
