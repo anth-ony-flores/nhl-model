@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
  "data_through": "2026-12-04",
- "generated": "2026-12-05 17:26 MST",
+ "generated": "2026-12-05 17:37 MST",
  "league_xg60": 2.996,
  "b2b_effect": {
   "own_xg": -0.186,
@@ -1723,6 +1723,17 @@
    },
    "inj_home": [
     {
+     "name": "Yakov Trenin",
+     "status": "Out",
+     "playerId": 8478508,
+     "position": "C",
+     "value": -0.0354,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-06"
+    },
+    {
      "name": "Olli Maatta",
      "status": "Injured Reserve",
      "playerId": 8476874,
@@ -1769,53 +1780,53 @@
      "date": "2026-10-10"
     }
    ],
-   "inj_adj_home": -0.065,
+   "inj_adj_home": -0.101,
    "inj_adj_away": -0.013,
-   "xg_home": 3.144,
-   "xg_away": 2.514,
-   "proj_home": 3.6,
-   "proj_away": 2.41,
-   "p_home": 0.6984,
-   "p_away": 0.3016,
-   "p_ot": 0.2202,
-   "fair_ml_home": -232,
-   "fair_ml_away": 232,
+   "xg_home": 3.162,
+   "xg_away": 2.496,
+   "proj_home": 3.62,
+   "proj_away": 2.4,
+   "p_home": 0.7038,
+   "p_away": 0.2962,
+   "p_ot": 0.2186,
+   "fair_ml_home": -238,
+   "fair_ml_away": 238,
    "exp_total": 6.01,
    "totals": {
     "4.5": {
-     "over": 0.7333,
-     "under": 0.2667
+     "over": 0.7334,
+     "under": 0.2666
     },
     "5.0": {
-     "over": 0.5466,
-     "under": 0.2667
+     "over": 0.5469,
+     "under": 0.2666
     },
     "5.5": {
-     "over": 0.5466,
-     "under": 0.4534
+     "over": 0.5469,
+     "under": 0.4531
     },
     "6.0": {
-     "over": 0.4004,
-     "under": 0.4534
+     "over": 0.4005,
+     "under": 0.4531
     },
     "6.5": {
-     "over": 0.4004,
-     "under": 0.5996
+     "over": 0.4005,
+     "under": 0.5995
     },
     "7.0": {
-     "over": 0.2431,
-     "under": 0.5996
+     "over": 0.2433,
+     "under": 0.5995
     },
     "7.5": {
-     "over": 0.2431,
-     "under": 0.7569
+     "over": 0.2433,
+     "under": 0.7567
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4788,
-    "away_+1.5": 0.5212,
-    "away_-1.5": 0.1586,
-    "home_+1.5": 0.8414
+    "home_-1.5": 0.4845,
+    "away_+1.5": 0.5155,
+    "away_-1.5": 0.1553,
+    "home_+1.5": 0.8447
    },
    "lock": {
     "home": "MIN",
