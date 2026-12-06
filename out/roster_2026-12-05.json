@@ -1,7 +1,7 @@
 {
  "day": "2026-12-05",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-06 00:47 UTC",
+ "fetched": "2026-12-06 00:57 UTC",
  "teams": {
   "DET": {
    "game_id": 2026020464,
@@ -1186,7 +1186,10 @@
    "opp": "MIN",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8479361,
+    "name": "Joseph Woll"
+   },
    "dressed_goalies": [
     {
      "id": 8482783,
@@ -1196,7 +1199,7 @@
     {
      "id": 8479361,
      "name": "Joseph Woll",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -1250,7 +1253,10 @@
    "opp": "PHI",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8479406,
+    "name": "Filip Gustavsson"
+   },
    "dressed_goalies": [
     {
      "id": 8482661,
@@ -1260,7 +1266,7 @@
     {
      "id": 8479406,
      "name": "Filip Gustavsson",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [

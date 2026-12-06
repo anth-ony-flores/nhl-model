@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-06T00:47:25Z",
+ "generated": "2026-12-06T00:57:38Z",
  "data_through": "2026-12-04",
  "picks_enabled": false,
  "params": {
@@ -12237,7 +12237,7 @@
    "home_name": "Senators",
    "start_utc": "2026-12-06T00:00:00Z",
    "state": "in",
-   "detail": "4:39 - 1st",
+   "detail": "End of 1st",
    "frozen": true,
    "goal_factor": {
     "TBL": 0.855,
@@ -16655,7 +16655,7 @@
    "home_name": "Hurricanes",
    "start_utc": "2026-12-06T00:00:00Z",
    "state": "in",
-   "detail": "3:57 - 1st",
+   "detail": "End of 1st",
    "frozen": true,
    "goal_factor": {
     "TOR": 0.876,
@@ -19248,7 +19248,7 @@
    "home_name": "Golden Knights",
    "start_utc": "2026-12-06T00:00:00Z",
    "state": "in",
-   "detail": "2:10 - 1st",
+   "detail": "End of 1st",
    "frozen": true,
    "goal_factor": {
     "WPG": 0.916,
@@ -21395,7 +21395,7 @@
     "PHI": 0.881,
     "MIN": 0.97
    },
-   "home_goalie": "Jesper Wallstedt",
+   "home_goalie": "Filip Gustavsson",
    "away_goalie": "Joseph Woll",
    "markets": {
     "sog": [
@@ -23807,7 +23807,7 @@
       "player_id": 8479361,
       "pos": "G",
       "starter": true,
-      "starter_basis": "most starts in last 10",
+      "starter_basis": "confirmed: NHL official game roster (starting lineup)",
       "proj_sa": 26.1,
       "proj_sv": 0.8898,
       "mean": 23.25,
@@ -23863,8 +23863,8 @@
       "updated": "2026-12-05T21:29Z",
       "player_id": 8479406,
       "pos": "G",
-      "starter": false,
-      "starter_basis": null,
+      "starter": true,
+      "starter_basis": "confirmed: NHL official game roster (starting lineup)",
       "proj_sa": 23.8,
       "proj_sv": 0.8907,
       "mean": 21.22,
