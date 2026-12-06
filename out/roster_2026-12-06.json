@@ -1,7 +1,7 @@
 {
  "day": "2026-12-06",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-06 23:40 UTC",
+ "fetched": "2026-12-06 23:50 UTC",
  "teams": {
   "SJS": {
    "game_id": 2026020476,
@@ -298,6 +298,13 @@
      "value": -0.0173
     },
     {
+     "name": "Philip Tomasino",
+     "pos": "R",
+     "playerId": 8481577,
+     "regular": true,
+     "value": -0.0173
+    },
+    {
      "name": "Linus Ullmark",
      "pos": "G",
      "playerId": null,
@@ -320,7 +327,6 @@
     "Stephen Halliday",
     "Hayden Hodgson",
     "Tyler Kleven",
-    "Philip Tomasino",
     "Ridly Greig",
     "Thomas Chabot",
     "Jake Sanderson",
@@ -398,12 +404,15 @@
    "opp": "CHI",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8482221,
+    "name": "Devon Levi"
+   },
    "dressed_goalies": [
     {
      "id": 8482221,
      "name": "Devon Levi",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8477465,

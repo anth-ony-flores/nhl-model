@@ -1,7 +1,7 @@
 {
  "date": "2026-12-06",
  "data_through": "2026-12-05",
- "generated": "2026-12-06 16:40 MST",
+ "generated": "2026-12-06 16:50 MST",
  "league_xg60": 2.996,
  "b2b_effect": {
   "own_xg": -0.194,
@@ -456,6 +456,17 @@
    },
    "inj_home": [
     {
+     "name": "Ivan Demidov",
+     "status": "Out",
+     "playerId": 8484984,
+     "position": "R",
+     "value": -0.0005,
+     "regular": false,
+     "applied": false,
+     "note": "out",
+     "date": "2026-12-06"
+    },
+    {
      "name": "Kaiden Guhle",
      "status": "Out",
      "playerId": 8482087,
@@ -511,55 +522,66 @@
      "applied": false,
      "note": "Eklund (ankle) is unlikely to return before the NHL's Christmas break, with head coach Travis Green telling reporters Wednesday, \"Hopefully, some time after Christmas. If we're lucky, maybe before. Bu",
      "date": "2026-12-02"
+    },
+    {
+     "name": "Philip Tomasino",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8481577,
+     "position": "R",
+     "value": -0.0173,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-06"
     }
    ],
    "inj_adj_home": -0.021,
-   "inj_adj_away": 0,
-   "xg_home": 2.769,
-   "xg_away": 3.172,
-   "proj_home": 3.3,
-   "proj_away": 3.15,
-   "p_home": 0.5247,
-   "p_away": 0.4753,
-   "p_ot": 0.2383,
-   "fair_ml_home": -110,
-   "fair_ml_away": 110,
+   "inj_adj_away": -0.017,
+   "xg_home": 2.76,
+   "xg_away": 3.181,
+   "proj_home": 3.29,
+   "proj_away": 3.16,
+   "p_home": 0.5218,
+   "p_away": 0.4782,
+   "p_ot": 0.2385,
+   "fair_ml_home": -109,
+   "fair_ml_away": 109,
    "exp_total": 6.45,
    "totals": {
     "4.5": {
-     "over": 0.7883,
-     "under": 0.2117
+     "over": 0.7882,
+     "under": 0.2118
     },
     "5.0": {
-     "over": 0.6163,
-     "under": 0.2117
+     "over": 0.6161,
+     "under": 0.2118
     },
     "5.5": {
-     "over": 0.6163,
-     "under": 0.3837
+     "over": 0.6161,
+     "under": 0.3839
     },
     "6.0": {
-     "over": 0.4756,
-     "under": 0.3837
+     "over": 0.4754,
+     "under": 0.3839
     },
     "6.5": {
-     "over": 0.4756,
-     "under": 0.5244
+     "over": 0.4754,
+     "under": 0.5246
     },
     "7.0": {
-     "over": 0.3063,
-     "under": 0.5244
+     "over": 0.3061,
+     "under": 0.5246
     },
     "7.5": {
-     "over": 0.3063,
-     "under": 0.6937
+     "over": 0.3061,
+     "under": 0.6939
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3254,
-    "away_+1.5": 0.6746,
-    "away_-1.5": 0.2855,
-    "home_+1.5": 0.7145
+    "home_-1.5": 0.3229,
+    "away_+1.5": 0.6771,
+    "away_-1.5": 0.2878,
+    "home_+1.5": 0.7122
    },
    "lock": {
     "home": "MTL",
@@ -627,20 +649,9 @@
    "away_goalie": {
     "id": 8482221,
     "name": "Devon Levi",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0142,
-    "options": [
-     {
-      "id": 8482221,
-      "name": "Devon Levi",
-      "gsax_per_xg": 0.0142
-     },
-     {
-      "id": 8477465,
-      "name": "Tristan Jarry",
-      "gsax_per_xg": -0.0143
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
