@@ -1,7 +1,7 @@
 {
  "day": "2026-12-06",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-06 21:27 UTC",
+ "fetched": "2026-12-06 22:18 UTC",
  "teams": {
   "SJS": {
    "game_id": 2026020476,
@@ -141,21 +141,135 @@
    "game_id": 2026020477,
    "opp": "STL",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8481020,
+    "name": "Justus Annunen"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8481020,
+     "name": "Justus Annunen",
+     "starter": true
+    },
+    {
+     "id": 8477424,
+     "name": "Juuse Saros",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nino Niederreiter",
+     "pos": "R",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Vitali Pinchuk",
+     "pos": "C",
+     "playerId": 8486189,
+     "regular": false,
+     "value": -0.0296
+    },
+    {
+     "name": "Daemon Hunt",
+     "pos": "D",
+     "playerId": 8482094,
+     "regular": false,
+     "value": -0.1212
+    }
+   ],
+   "dressed": [
+    "Adam Wilsby",
+    "Jayden Struble",
+    "Filip Forsberg",
+    "Alexander Kerfoot",
+    "Shane Wright",
+    "Jack Drury",
+    "Nils Hoglander",
+    "Mavrik Bourque",
+    "Nicolas Hague",
+    "Nick Perbix",
+    "Reid Schaefer",
+    "Roman Josi",
+    "Brady Skjei",
+    "Ross Colton",
+    "Jonathan Marchessault",
+    "Adam Edstrom",
+    "Ryan O'Reilly",
+    "Steven Stamkos",
+    "Justus Annunen",
+    "Juuse Saros"
+   ]
   },
   "STL": {
    "game_id": 2026020477,
    "opp": "NSH",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8476412,
+    "name": "Jordan Binnington"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480981,
+     "name": "Joel Hofer",
+     "starter": false
+    },
+    {
+     "id": 8476412,
+     "name": "Jordan Binnington",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Dalibor Dvorsky",
+     "pos": "R",
+     "playerId": 8484164,
+     "regular": true,
+     "value": -0.0428
+    },
+    {
+     "name": "Adam Jiricek",
+     "pos": "D",
+     "playerId": 8484790,
+     "regular": false,
+     "value": 0.0187
+    },
+    {
+     "name": "Pavel Buchnevich",
+     "pos": "L",
+     "playerId": 8477402,
+     "regular": true,
+     "value": 0.0269
+    }
+   ],
+   "dressed": [
+    "Philip Broberg",
+    "Alexey Toropchenko",
+    "Cam Fowler",
+    "Robert Thomas",
+    "Jimmy Snuggerud",
+    "Pius Suter",
+    "Logan Mailloux",
+    "Brandon Carlo",
+    "Otto Stenberg",
+    "Jonatan Berggren",
+    "Aleksanteri Kaskimaki",
+    "Ross Johnston",
+    "Colton Parayko",
+    "Jake Neighbours",
+    "Justin Barron",
+    "Connor Mcmichael",
+    "Dylan Holloway",
+    "Mason Mctavish",
+    "Joel Hofer",
+    "Jordan Binnington"
+   ]
   },
   "OTT": {
    "game_id": 2026020478,

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated": "2026-12-06T21:27:27Z",
+ "generated": "2026-12-06T22:18:44Z",
  "data_through": "2026-12-05",
  "picks_enabled": false,
  "params": {
@@ -11,13 +11,13 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 229,
-  "checked": 221,
-  "first_is_over": 221,
+  "pairs": 190,
+  "checked": 183,
+  "first_is_over": 183,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 448,
+ "lines": 373,
  "unmatched": [
   {
    "espn_id": "4272192",
@@ -84,7 +84,7 @@
    "why": "no MoneyPuck skater match (no recent games?)"
   }
  ],
- "unmatched_rate": 0.0179,
+ "unmatched_rate": 0.0214,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -121,7 +121,7 @@
    "home_name": "Penguins",
    "start_utc": "2026-12-06T20:00:00Z",
    "state": "in",
-   "detail": "5:53 - 2nd",
+   "detail": "7:31 - 3rd",
    "frozen": false,
    "goal_factor": {
     "SJS": 1.117,
@@ -2521,9 +2521,9 @@
    "away_name": "Predators",
    "home_name": "Blues",
    "start_utc": "2026-12-06T22:00:00Z",
-   "state": "pre",
-   "detail": "12/6 - 5:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "14:01 - 1st",
+   "frozen": true,
    "goal_factor": {
     "NSH": 0.961,
     "STL": 1.039
@@ -12066,9 +12066,9 @@
       "opp": "BUF",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "-165",
+      "over": "-170",
       "over_open": "-150",
-      "under": "+120",
+      "under": "+125",
       "under_open": "+110",
       "updated": "2026-12-06T11:24Z",
       "player_id": 8477986,
@@ -12087,11 +12087,11 @@
        "6.5": 0.0122,
        "7.5": 0.0039
       },
-      "mkt_over": 0.578,
-      "edge_over": 0.0788,
-      "edge_under": -0.0788,
+      "mkt_over": 0.5862,
+      "edge_over": 0.0707,
+      "edge_under": -0.0707,
       "lean": "Over",
-      "edge": 0.0788,
+      "edge": 0.0707,
       "strong": true
      },
      {
@@ -12476,9 +12476,9 @@
       "opp": "SEA",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "-155",
+      "over": "-170",
       "over_open": "-150",
-      "under": "+115",
+      "under": "+125",
       "under_open": "+110",
       "updated": "2026-12-06T12:58Z",
       "player_id": 8482097,
@@ -12493,11 +12493,11 @@
        "2.5": 0.0494,
        "3.5": 0.0096
       },
-      "mkt_over": 0.5665,
-      "edge_over": -0.0098,
-      "edge_under": 0.0098,
+      "mkt_over": 0.5862,
+      "edge_over": -0.0295,
+      "edge_under": 0.0295,
       "lean": "Under",
-      "edge": 0.0098,
+      "edge": 0.0295,
       "strong": false
      },
      {
