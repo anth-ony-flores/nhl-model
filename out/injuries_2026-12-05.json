@@ -1,7 +1,7 @@
 {
  "day": "2026-12-05",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-05 19:35",
+ "fetched": "2026-12-05 19:45",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -1169,8 +1169,19 @@
    ]
   },
   "VAN": {
-   "missing_value": -0.1082,
+   "missing_value": -0.084,
    "players": [
+    {
+     "name": "Jake DeBrusk",
+     "status": "Out",
+     "playerId": 8478498,
+     "position": "L",
+     "value": 0.0242,
+     "regular": true,
+     "applied": true,
+     "note": "DeBrusk (lower body) won't play in Saturday's game against Dallas.",
+     "date": "2026-12-06"
+    },
     {
      "name": "Zeev Buium",
      "status": "Out",

@@ -1,7 +1,7 @@
 {
  "day": "2026-12-05",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-06 02:35 UTC",
+ "fetched": "2026-12-06 02:45 UTC",
  "teams": {
   "DET": {
    "game_id": 2026020464,
@@ -1432,21 +1432,125 @@
    "game_id": 2026020475,
    "opp": "VAN",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8479193,
+     "name": "Casey DeSmith",
+     "starter": false
+    },
+    {
+     "id": 8479979,
+     "name": "Jake Oettinger",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "David Perron",
+     "pos": "L",
+     "playerId": 8474102,
+     "regular": true,
+     "value": 0.0124
+    },
+    {
+     "name": "Trey Taylor",
+     "pos": "D",
+     "playerId": 8485468,
+     "regular": true,
+     "value": 0.0049
+    }
+   ],
+   "dressed": [
+    "Miro Heiskanen",
+    "Nils Lundkvist",
+    "Oskar B\u00e3\u0084Ck",
+    "Jamie Benn",
+    "Colin Blackwell",
+    "Sam Steel",
+    "Jason Robertson",
+    "Joel Kiviranta",
+    "Esa Lindell",
+    "Roope Hintz",
+    "Arttu Hyry",
+    "Kyle Burroughs",
+    "Justin Hryckowian",
+    "Wyatt Johnston",
+    "Thomas Harley",
+    "Tyler Myers",
+    "Tyler Seguin",
+    "Mikko Rantanen",
+    "Casey Desmith",
+    "Jake Oettinger"
+   ]
   },
   "VAN": {
    "game_id": 2026020475,
    "opp": "DAL",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8480947,
+    "name": "Kevin Lankinen"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482447,
+     "name": "Leevi Meril\u00e4inen",
+     "starter": false
+    },
+    {
+     "id": 8480947,
+     "name": "Kevin Lankinen",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Zeev Buium",
+     "pos": "D",
+     "playerId": 8484798,
+     "regular": true,
+     "value": -0.0739
+    },
+    {
+     "name": "Cameron Crotty",
+     "pos": "D",
+     "playerId": 8480075,
+     "regular": false,
+     "value": 0.0699
+    },
+    {
+     "name": "Jake DeBrusk",
+     "pos": "L",
+     "playerId": 8478498,
+     "regular": true,
+     "value": 0.0242
+    }
+   ],
+   "dressed": [
+    "Luke Schenn",
+    "Jamie Oleksiak",
+    "Tom Willander",
+    "Brock Boeser",
+    "Arshdeep Bains",
+    "Filip Hronek",
+    "Drew O'Connor",
+    "Chase Wouters",
+    "Marco Rossi",
+    "Elias Pettersson",
+    "Cole Reinhardt",
+    "Ty Mueller",
+    "Paul Cotter",
+    "Kirill Kudryavtsev",
+    "Jacob Quillan",
+    "Jonathan Lekkerimaki",
+    "Liam Ohgren",
+    "Linus Karlsson",
+    "Leevi Merilainen",
+    "Kevin Lankinen"
+   ]
   }
  }
 }

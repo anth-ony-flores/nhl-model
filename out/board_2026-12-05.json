@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
  "data_through": "2026-12-04",
- "generated": "2026-12-05 19:35 MST",
+ "generated": "2026-12-05 19:45 MST",
  "league_xg60": 2.996,
  "b2b_effect": {
   "own_xg": -0.186,
@@ -2096,27 +2096,11 @@
    "home_b2b": true,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8484268,
-    "name": "Nikita Tolopilo",
-    "basis": "back-to-back: rotated from yesterday's starter",
-    "gsax_per_xg": -0.035,
-    "options": [
-     {
-      "id": 8482447,
-      "name": "Leevi Merilainen",
-      "gsax_per_xg": -0.0855
-     },
-     {
-      "id": 8484268,
-      "name": "Nikita Tolopilo",
-      "gsax_per_xg": -0.035
-     },
-     {
-      "id": 8480947,
-      "name": "Kevin Lankinen",
-      "gsax_per_xg": -0.1185
-     }
-    ]
+    "id": 8480947,
+    "name": "Kevin Lankinen",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": -0.1185,
+    "options": []
    },
    "away_goalie": {
     "id": 8479979,
@@ -2137,6 +2121,17 @@
     ]
    },
    "inj_home": [
+    {
+     "name": "Jake DeBrusk",
+     "status": "Out",
+     "playerId": 8478498,
+     "position": "L",
+     "value": 0.0242,
+     "regular": true,
+     "applied": true,
+     "note": "DeBrusk (lower body) won't play in Saturday's game against Dallas.",
+     "date": "2026-12-06"
+    },
     {
      "name": "Zeev Buium",
      "status": "Out",
@@ -2248,55 +2243,77 @@
      "applied": false,
      "note": "Duchene will be out for approximately three months after undergoing surgery to repair a core injury, the team announced Monday.",
      "date": "2026-10-12"
+    },
+    {
+     "name": "David Perron",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8474102,
+     "position": "L",
+     "value": 0.0124,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-05"
+    },
+    {
+     "name": "Trey Taylor",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8485468,
+     "position": "D",
+     "value": 0.0049,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-05"
     }
    ],
-   "inj_adj_home": -0.108,
-   "inj_adj_away": -0.03,
-   "xg_home": 2.239,
-   "xg_away": 3.58,
-   "proj_home": 2.35,
-   "proj_away": 3.84,
-   "p_home": 0.26,
-   "p_away": 0.74,
-   "p_ot": 0.2031,
-   "fair_ml_home": 285,
-   "fair_ml_away": -285,
-   "exp_total": 6.19,
+   "inj_adj_home": -0.084,
+   "inj_adj_away": -0.012,
+   "xg_home": 2.235,
+   "xg_away": 3.584,
+   "proj_home": 2.33,
+   "proj_away": 4.13,
+   "p_home": 0.2247,
+   "p_away": 0.7753,
+   "p_ot": 0.1845,
+   "fair_ml_home": 345,
+   "fair_ml_away": -345,
+   "exp_total": 6.46,
    "totals": {
     "4.5": {
-     "over": 0.7553,
-     "under": 0.2447
+     "over": 0.7871,
+     "under": 0.2129
     },
     "5.0": {
-     "over": 0.5765,
-     "under": 0.2447
+     "over": 0.6207,
+     "under": 0.2129
     },
     "5.5": {
-     "over": 0.5765,
-     "under": 0.4235
+     "over": 0.6207,
+     "under": 0.3793
     },
     "6.0": {
-     "over": 0.4286,
-     "under": 0.4235
+     "over": 0.473,
+     "under": 0.3793
     },
     "6.5": {
-     "over": 0.4286,
-     "under": 0.5714
+     "over": 0.473,
+     "under": 0.527
     },
     "7.0": {
-     "over": 0.2686,
-     "under": 0.5714
+     "over": 0.3097,
+     "under": 0.527
     },
     "7.5": {
-     "over": 0.2686,
-     "under": 0.7314
+     "over": 0.3097,
+     "under": 0.6903
     }
    },
    "puck_line": {
-    "home_-1.5": 0.1346,
-    "away_+1.5": 0.8654,
-    "away_-1.5": 0.5281,
-    "home_+1.5": 0.4719
+    "home_-1.5": 0.1155,
+    "away_+1.5": 0.8845,
+    "away_-1.5": 0.5753,
+    "home_+1.5": 0.4247
    },
    "lock": {
     "home": "VAN",
