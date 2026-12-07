@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated": "2026-12-07T00:00:26Z",
+ "generated": "2026-12-07T00:10:36Z",
  "data_through": "2026-12-05",
  "picks_enabled": false,
  "params": {
@@ -11,13 +11,13 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 189,
-  "checked": 182,
-  "first_is_over": 182,
+  "pairs": 121,
+  "checked": 117,
+  "first_is_over": 117,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 372,
+ "lines": 232,
  "unmatched": [
   {
    "espn_id": "4272192",
@@ -66,25 +66,9 @@
    "market": "goal",
    "game": "SJS@PIT",
    "why": "scratched per NHL official game roster"
-  },
-  {
-   "espn_id": "4697717",
-   "name": null,
-   "team": null,
-   "market": "goal",
-   "game": "EDM@CHI",
-   "why": "athlete not on either team's ESPN roster"
-  },
-  {
-   "espn_id": "5188415",
-   "name": "Viljami Marjala",
-   "team": "EDM",
-   "market": "goal",
-   "game": "EDM@CHI",
-   "why": "no MoneyPuck skater match (no recent games?)"
   }
  ],
- "unmatched_rate": 0.0215,
+ "unmatched_rate": 0.0259,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -2522,7 +2506,7 @@
    "home_name": "Blues",
    "start_utc": "2026-12-06T22:00:00Z",
    "state": "in",
-   "detail": "End of 2nd",
+   "detail": "18:38 - 3rd",
    "frozen": true,
    "goal_factor": {
     "NSH": 0.961,
@@ -4922,9 +4906,9 @@
    "away_name": "Senators",
    "home_name": "Canadiens",
    "start_utc": "2026-12-07T00:00:00Z",
-   "state": "pre",
-   "detail": "12/6 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "20:00 - 1st",
+   "frozen": true,
    "goal_factor": {
     "OTT": 1.031,
     "MTL": 0.907
@@ -7226,9 +7210,9 @@
    "away_name": "Oilers",
    "home_name": "Blackhawks",
    "start_utc": "2026-12-07T00:00:00Z",
-   "state": "pre",
-   "detail": "12/6 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "19:06 - 1st",
+   "frozen": true,
    "goal_factor": {
     "EDM": 1.079,
     "CHI": 0.967
