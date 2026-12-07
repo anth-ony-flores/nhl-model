@@ -1,7 +1,7 @@
 {
  "day": "2026-12-06",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-06 23:50 UTC",
+ "fetched": "2026-12-07 00:00 UTC",
  "teams": {
   "SJS": {
    "game_id": 2026020476,
@@ -276,12 +276,15 @@
    "opp": "MTL",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8481035,
+    "name": "Samuel Ersson"
+   },
    "dressed_goalies": [
     {
      "id": 8481035,
      "name": "Samuel Ersson",
-     "starter": false
+     "starter": true
     },
     {
      "id": null,
@@ -340,7 +343,10 @@
    "opp": "OTT",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8482487,
+    "name": "Jakub Dobes"
+   },
    "dressed_goalies": [
     {
      "id": 8484170,
@@ -350,7 +356,7 @@
     {
      "id": 8482487,
      "name": "Jakub Dobes",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
