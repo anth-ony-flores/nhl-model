@@ -1,7 +1,7 @@
 {
  "day": "2026-12-06",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-07 00:41 UTC",
+ "fetched": "2026-12-07 00:51 UTC",
  "teams": {
   "SJS": {
    "game_id": 2026020476,
@@ -543,41 +543,253 @@
    "game_id": 2026020480,
    "opp": "ANA",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8479973,
+    "name": "Stuart Skinner"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482076,
+     "name": "Nico Daws",
+     "starter": false
+    },
+    {
+     "id": 8479973,
+     "name": "Stuart Skinner",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Haydn Fleury",
+     "pos": "D",
+     "playerId": 8477938,
+     "regular": false,
+     "value": -0.1343
+    },
+    {
+     "name": "Tyrel Bauer",
+     "pos": "D",
+     "playerId": 8482459,
+     "regular": true,
+     "value": -0.0691
+    }
+   ],
+   "dressed": [
+    "Neal Pionk",
+    "Henry Thrun",
+    "Alex Iafallo",
+    "Gabriel Vilardi",
+    "Adam Lowry",
+    "Dawson Mercer",
+    "Isak Ros\u00e3\u0089N",
+    "Brayden Yager",
+    "Morgan Barron",
+    "Mario Ferraro",
+    "Josh Morrissey",
+    "Cole Koepke",
+    "Dylan Samberg",
+    "Mark Scheifele",
+    "Elias Salomonsson",
+    "Viggo Bj\u00e3\u0096Rck",
+    "Kyle Connor",
+    "Cole Perfetti",
+    "Nico Daws",
+    "Stuart Skinner"
+   ]
   },
   "ANA": {
    "game_id": 2026020480,
    "opp": "WPG",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8480843,
+     "name": "Lukas Dostal",
+     "starter": false
+    },
+    {
+     "id": 8478024,
+     "name": "Ville Husso",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Sam Colangelo",
+     "pos": "R",
+     "playerId": 8482118,
+     "regular": false,
+     "value": -0.0497
+    },
+    {
+     "name": "Frank Vatrano",
+     "pos": "R",
+     "playerId": 8478366,
+     "regular": true,
+     "value": -0.017
+    }
+   ],
+   "dressed": [
+    "Jackson Lacombe",
+    "Ian Moore",
+    "Nikita Nesterenko",
+    "Drew Helleson",
+    "Alex Killorn",
+    "A.J. Greer",
+    "Troy Terry",
+    "Ryan Poehling",
+    "Judd Caulfield",
+    "Jeff Malott",
+    "Tim Washe",
+    "Beckett Sennecke",
+    "Stian Solberg",
+    "Tyson Hinds",
+    "Cutter Gauthier",
+    "Mikael Granlund",
+    "Tristan Luneau",
+    "Leo Carlsson",
+    "Pavel Mintyukov",
+    "Lukas Dostal",
+    "Ville Husso"
+   ]
   },
   "BUF": {
    "game_id": 2026020481,
    "opp": "SEA",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8480045,
+    "name": "Ukko-Pekka Luukkonen"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480045,
+     "name": "Ukko-Pekka Luukkonen",
+     "starter": true
+    },
+    {
+     "id": 8479312,
+     "name": "Alex Lyon",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Justin Danforth",
+     "pos": "R",
+     "playerId": 8479941,
+     "regular": false,
+     "value": -0.0042
+    },
+    {
+     "name": "Caleb Jones",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Colten Ellis",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Zach Benson",
+    "Olen Zellweger",
+    "Josh Norris",
+    "Sam Carrick",
+    "Jason Zucker",
+    "Peyton Krebs",
+    "Jiri Kulich",
+    "Conor Timmins",
+    "Jack Quinn",
+    "Owen Power",
+    "Rasmus Dahlin",
+    "Beck Malenstyn",
+    "Louis Crevier",
+    "Ryan Mcleod",
+    "Tage Thompson",
+    "Zach Metsa",
+    "Josh Doan",
+    "Konsta Helenius",
+    "Ukko-Pekka Luukkonen",
+    "Alex Lyon"
+   ]
   },
   "SEA": {
    "game_id": 2026020481,
    "opp": "BUF",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8483668,
+    "name": "Nikke Kokko"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8478916,
+     "name": "Joey Daccord",
+     "starter": false
+    },
+    {
+     "id": 8483668,
+     "name": "Nikke Kokko",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Cale Fleury",
+     "pos": "D",
+     "playerId": 8479985,
+     "regular": false,
+     "value": 0.0562
+    },
+    {
+     "name": "Curtis Douglas",
+     "pos": "C",
+     "playerId": 8480876,
+     "regular": false,
+     "value": 0.0254
+    },
+    {
+     "name": "Ville Ottavainen",
+     "pos": "D",
+     "playerId": 8482866,
+     "regular": false,
+     "value": -0.0412
+    }
+   ],
+   "dressed": [
+    "Adam Larsson",
+    "Jordan Eberle",
+    "Chandler Stephenson",
+    "Matty Beniers",
+    "Mackie Samoskevich",
+    "Ryan Winterton",
+    "Josh Mahura",
+    "Vince Dunn",
+    "Jani Nyman",
+    "Ryker Evans",
+    "Ryan Lindgren",
+    "Jagger Firkus",
+    "Ben Meyers",
+    "Brandon Montour",
+    "Jacob Melanson",
+    "Matthew Wood",
+    "Kaapo Kakko",
+    "Freddy Gaudreau",
+    "Joey Daccord",
+    "Nikke Kokko"
+   ]
   }
  }
 }

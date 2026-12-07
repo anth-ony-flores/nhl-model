@@ -1,7 +1,7 @@
 {
  "date": "2026-12-06",
  "data_through": "2026-12-05",
- "generated": "2026-12-06 17:41 MST",
+ "generated": "2026-12-06 17:51 MST",
  "league_xg60": 2.996,
  "b2b_effect": {
   "own_xg": -0.194,
@@ -899,34 +899,47 @@
    "away_goalie": {
     "id": 8479973,
     "name": "Stuart Skinner",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0047,
-    "options": [
-     {
-      "id": 8479973,
-      "name": "Stuart Skinner",
-      "gsax_per_xg": 0.0047
-     },
-     {
-      "id": 8482076,
-      "name": "Nico Daws",
-      "gsax_per_xg": 0.0105
-     }
-    ]
+    "options": []
    },
-   "inj_home": [],
-   "inj_away": [],
-   "inj_adj_home": 0.0,
-   "inj_adj_away": 0.0,
-   "xg_home": 3.199,
-   "xg_away": 3.041,
-   "proj_home": 3.6,
-   "proj_away": 3.38,
-   "p_home": 0.5347,
-   "p_away": 0.4653,
-   "p_ot": 0.2277,
-   "fair_ml_home": -115,
-   "fair_ml_away": 115,
+   "inj_home": [
+    {
+     "name": "Frank Vatrano",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8478366,
+     "position": "R",
+     "value": -0.017,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-06"
+    }
+   ],
+   "inj_away": [
+    {
+     "name": "Tyrel Bauer",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8482459,
+     "position": "D",
+     "value": -0.0691,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-06"
+    }
+   ],
+   "inj_adj_home": -0.017,
+   "inj_adj_away": -0.069,
+   "xg_home": 3.173,
+   "xg_away": 3.067,
+   "proj_home": 3.57,
+   "proj_away": 3.41,
+   "p_home": 0.526,
+   "p_away": 0.474,
+   "p_ot": 0.2281,
+   "fair_ml_home": -111,
+   "fair_ml_away": 111,
    "exp_total": 6.98,
    "totals": {
     "4.5": {
@@ -942,16 +955,16 @@
      "under": 0.3084
     },
     "6.0": {
-     "over": 0.558,
+     "over": 0.5581,
      "under": 0.3084
     },
     "6.5": {
-     "over": 0.558,
-     "under": 0.442
+     "over": 0.5581,
+     "under": 0.4419
     },
     "7.0": {
      "over": 0.3858,
-     "under": 0.442
+     "under": 0.4419
     },
     "7.5": {
      "over": 0.3858,
@@ -959,10 +972,10 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3416,
-    "away_+1.5": 0.6584,
-    "away_-1.5": 0.2847,
-    "home_+1.5": 0.7153
+    "home_-1.5": 0.3342,
+    "away_+1.5": 0.6658,
+    "away_-1.5": 0.2916,
+    "home_+1.5": 0.7084
    },
    "lock": {
     "home": "ANA",
@@ -1021,50 +1034,18 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8478916,
-    "name": "Joey Daccord",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0274,
-    "options": [
-     {
-      "id": 8478916,
-      "name": "Joey Daccord",
-      "gsax_per_xg": -0.0274
-     },
-     {
-      "id": 8475831,
-      "name": "Philipp Grubauer",
-      "gsax_per_xg": -0.0015
-     },
-     {
-      "id": 8483668,
-      "name": "Nikke Kokko",
-      "gsax_per_xg": -0.0173
-     }
-    ]
+    "id": 8483668,
+    "name": "Nikke Kokko",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": -0.0173,
+    "options": []
    },
    "away_goalie": {
     "id": 8480045,
     "name": "Ukko-Pekka Luukkonen",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0278,
-    "options": [
-     {
-      "id": 8480045,
-      "name": "Ukko-Pekka Luukkonen",
-      "gsax_per_xg": 0.0278
-     },
-     {
-      "id": 8479312,
-      "name": "Alex Lyon",
-      "gsax_per_xg": 0.0196
-     },
-     {
-      "id": 8481551,
-      "name": "Colten Ellis",
-      "gsax_per_xg": 0.0099
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -1130,48 +1111,48 @@
    "xg_home": 2.84,
    "xg_away": 3.246,
    "proj_home": 3.14,
-   "proj_away": 3.58,
-   "p_home": 0.4279,
-   "p_away": 0.5721,
-   "p_ot": 0.2298,
-   "fair_ml_home": 134,
-   "fair_ml_away": -134,
-   "exp_total": 6.72,
+   "proj_away": 3.55,
+   "p_home": 0.433,
+   "p_away": 0.567,
+   "p_ot": 0.231,
+   "fair_ml_home": 131,
+   "fair_ml_away": -131,
+   "exp_total": 6.69,
    "totals": {
     "4.5": {
-     "over": 0.8161,
-     "under": 0.1839
+     "over": 0.8129,
+     "under": 0.1871
     },
     "5.0": {
-     "over": 0.6561,
-     "under": 0.1839
+     "over": 0.6514,
+     "under": 0.1871
     },
     "5.5": {
-     "over": 0.6561,
-     "under": 0.3439
+     "over": 0.6514,
+     "under": 0.3486
     },
     "6.0": {
-     "over": 0.518,
-     "under": 0.3439
+     "over": 0.5129,
+     "under": 0.3486
     },
     "6.5": {
-     "over": 0.518,
-     "under": 0.482
+     "over": 0.5129,
+     "under": 0.4871
     },
     "7.0": {
-     "over": 0.3466,
-     "under": 0.482
+     "over": 0.3417,
+     "under": 0.4871
     },
     "7.5": {
-     "over": 0.3466,
-     "under": 0.6534
+     "over": 0.3417,
+     "under": 0.6583
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2529,
-    "away_+1.5": 0.7471,
-    "away_-1.5": 0.3704,
-    "home_+1.5": 0.6296
+    "home_-1.5": 0.2563,
+    "away_+1.5": 0.7437,
+    "away_-1.5": 0.3653,
+    "home_+1.5": 0.6347
    },
    "lock": {
     "home": "SEA",
