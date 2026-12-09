@@ -1,0 +1,864 @@
+{
+ "day": "2026-12-08",
+ "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
+ "fetched": "2026-12-09 00:16 UTC",
+ "teams": {
+  "VGK": {
+   "game_id": 2026020486,
+   "opp": "MTL",
+   "home": false,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8478499,
+    "name": "Adin Hill"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8478499,
+     "name": "Adin Hill",
+     "starter": true
+    },
+    {
+     "id": 8479394,
+     "name": "Carter Hart",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Braeden Bowman",
+     "pos": "R",
+     "playerId": 8483890,
+     "regular": true,
+     "value": -0.0143
+    },
+    {
+     "name": "Dylan Coghlan",
+     "pos": "D",
+     "playerId": 8479639,
+     "regular": true,
+     "value": 0.0353
+    }
+   ],
+   "dressed": [
+    "Brayden Mcnabb",
+    "Rasmus Andersson",
+    "Jeremy Lauzon",
+    "Jack Eichel",
+    "Noah Hanifin",
+    "Marc Gatcomb",
+    "Brett Howden",
+    "Trevor Connelly",
+    "Nic Dowd",
+    "Shea Theodore",
+    "Parker Wotherspoon",
+    "Raphael Lavoie",
+    "Tomas Hertl",
+    "Ivan Barbashev",
+    "Mark Stone",
+    "William Karlsson",
+    "Mitch Marner",
+    "Victor Olofsson",
+    "Adin Hill",
+    "Carter Hart"
+   ]
+  },
+  "MTL": {
+   "game_id": 2026020486,
+   "opp": "VGK",
+   "home": true,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8484170,
+    "name": "Jacob Fowler"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8484170,
+     "name": "Jacob Fowler",
+     "starter": true
+    },
+    {
+     "id": 8482487,
+     "name": "Jakub Dobes",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Adam Engstrom",
+     "pos": "D",
+     "playerId": 8483686,
+     "regular": true,
+     "value": -0.0176
+    },
+    {
+     "name": "Zachary Bolduc",
+     "pos": "R",
+     "playerId": 8482737,
+     "regular": true,
+     "value": 0.0842
+    },
+    {
+     "name": "Ivan Demidov",
+     "pos": "R",
+     "playerId": 8484984,
+     "regular": false,
+     "value": -0.0005
+    }
+   ],
+   "dressed": [
+    "Cole Caufield",
+    "Nick Suzuki",
+    "Alex Newhook",
+    "Josh Anderson",
+    "Juraj Slafkovsk\u00e3\u009d",
+    "Kaiden Guhle",
+    "Phillip Danault",
+    "Alexandre Carrier",
+    "Lane Hutson",
+    "Noah Dobson",
+    "Owen Beck",
+    "Florian Xhekaj",
+    "David Reinbacher",
+    "Jake Evans",
+    "Arber Xhekaj",
+    "Alexandre Texier",
+    "Dylan Larkin",
+    "Oliver Kapanen",
+    "Jacob Fowler",
+    "Jakub Dobes"
+   ]
+  },
+  "ANA": {
+   "game_id": 2026020487,
+   "opp": "OTT",
+   "home": false,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8480843,
+    "name": "Lukas Dostal"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480843,
+     "name": "Lukas Dostal",
+     "starter": true
+    },
+    {
+     "id": 8478024,
+     "name": "Ville Husso",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Sam Colangelo",
+     "pos": "R",
+     "playerId": 8482118,
+     "regular": false,
+     "value": -0.0497
+    },
+    {
+     "name": "Tim Washe",
+     "pos": "C",
+     "playerId": 8485512,
+     "regular": true,
+     "value": -0.0658
+    },
+    {
+     "name": "Tyson Hinds",
+     "pos": "D",
+     "playerId": 8482731,
+     "regular": false,
+     "value": 0.1646
+    }
+   ],
+   "dressed": [
+    "Jackson Lacombe",
+    "Ian Moore",
+    "Nikita Nesterenko",
+    "Drew Helleson",
+    "Alex Killorn",
+    "A.J. Greer",
+    "Troy Terry",
+    "Ryan Poehling",
+    "Judd Caulfield",
+    "Jeff Malott",
+    "Beckett Sennecke",
+    "Stian Solberg",
+    "Cutter Gauthier",
+    "Mikael Granlund",
+    "Tristan Luneau",
+    "Frank Vatrano",
+    "Leo Carlsson",
+    "Pavel Mintyukov",
+    "Lukas Dostal",
+    "Ville Husso"
+   ]
+  },
+  "OTT": {
+   "game_id": 2026020487,
+   "opp": "ANA",
+   "home": true,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8476999,
+    "name": "Linus Ullmark"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8481035,
+     "name": "Samuel Ersson",
+     "starter": false
+    },
+    {
+     "id": 8476999,
+     "name": "Linus Ullmark",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Artem Zub",
+     "pos": "D",
+     "playerId": 8482245,
+     "regular": true,
+     "value": -0.0322
+    },
+    {
+     "name": "Philip Tomasino",
+     "pos": "R",
+     "playerId": 8481577,
+     "regular": true,
+     "value": -0.0173
+    }
+   ],
+   "dressed": [
+    "Jordan Spence",
+    "Shane Pinto",
+    "Tim St\u00e3\u009cTzle",
+    "Drake Batherson",
+    "Fabian Zetterlund",
+    "Nick Cousins",
+    "Michael Amadio",
+    "Dylan Cozens",
+    "Carter Yakemchuk",
+    "Claude Giroux",
+    "Nikolas Matinpalo",
+    "Stephen Halliday",
+    "Hayden Hodgson",
+    "Tyler Kleven",
+    "Ridly Greig",
+    "Thomas Chabot",
+    "Jake Sanderson",
+    "Andre Burakovsky",
+    "Samuel Ersson",
+    "Linus Ullmark"
+   ]
+  },
+  "BOS": {
+   "game_id": 2026020488,
+   "opp": "FLA",
+   "home": false,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8480280,
+    "name": "Jeremy Swayman"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480280,
+     "name": "Jeremy Swayman",
+     "starter": true
+    },
+    {
+     "id": 8480022,
+     "name": "Michael DiPietro",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Frederic Brunet",
+     "pos": "D",
+     "playerId": 8483017,
+     "regular": false,
+     "value": -0.1199
+    },
+    {
+     "name": "Jonathan Aspirot",
+     "pos": "D",
+     "playerId": 8481219,
+     "regular": false,
+     "value": 0.0479
+    },
+    {
+     "name": "Ivan Ivan",
+     "pos": "C",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Mason Lohrei",
+    "Jj Peterka",
+    "Casey Mittelstadt",
+    "William Borgen",
+    "Pavel Zacha",
+    "Hampus Lindholm",
+    "Morgan Geekie",
+    "James Hagens",
+    "Mark Kastelic",
+    "Matthew Poitras",
+    "Sean Kuraly",
+    "Charlie Mcavoy",
+    "Connor Clifton",
+    "Tanner Jeannot",
+    "David Pastrnak",
+    "Nikita Zadorov",
+    "Marat Khusnutdinov",
+    "Fraser Minten",
+    "Jeremy Swayman",
+    "Michael Dipietro"
+   ]
+  },
+  "FLA": {
+   "game_id": 2026020488,
+   "opp": "BOS",
+   "home": true,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8474593,
+    "name": "Jacob Markstrom"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8474593,
+     "name": "Jacob Markstrom",
+     "starter": true
+    },
+    {
+     "id": 8481033,
+     "name": "Akira Schmid",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Radko Gudas",
+     "pos": "D",
+     "playerId": 8475462,
+     "regular": true,
+     "value": 0.0181
+    },
+    {
+     "name": "Garnet Hathaway",
+     "pos": "R",
+     "playerId": 8477903,
+     "regular": true,
+     "value": -0.0219
+    }
+   ],
+   "dressed": [
+    "Seth Jones",
+    "Aaron Ekblad",
+    "Dmitry Kulikov",
+    "Brady Tkachuk",
+    "Sam Bennett",
+    "Sam Reinhart",
+    "Bokondji Imama",
+    "Anton Lundell",
+    "Aleksander Barkov",
+    "Matthew Tkachuk",
+    "Lars Eller",
+    "Carter Verhaeghe",
+    "Uvis Balinskis",
+    "Eetu Luostarinen",
+    "Gustav Forsling",
+    "Brad Marchand",
+    "Niko Mikkola",
+    "Sandis Vilmanis",
+    "Jacob Markstrom",
+    "Akira Schmid"
+   ]
+  },
+  "NYR": {
+   "game_id": 2026020490,
+   "opp": "CAR",
+   "home": false,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482193,
+    "name": "Dylan Garand"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482193,
+     "name": "Dylan Garand",
+     "starter": true
+    },
+    {
+     "id": 8476914,
+     "name": "Joonas Korpisalo",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Justin Dowling",
+     "pos": "C",
+     "playerId": 8475413,
+     "regular": false,
+     "value": -0.0542
+    },
+    {
+     "name": "Scott Morrow",
+     "pos": "D",
+     "playerId": 8482666,
+     "regular": true,
+     "value": 0.0533
+    },
+    {
+     "name": "Carey Terrance",
+     "pos": "C",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Braden Schneider",
+    "Sean Durzi",
+    "J.T. Miller",
+    "Alexis Lafreni\u00e3\u0088Re",
+    "Taylor Raddysh",
+    "Glenn Gawdin",
+    "Adam Fox",
+    "Tye Kartye",
+    "Anton Blidh",
+    "Marcus Pettersson",
+    "Matthew Robertson",
+    "Noah Laba",
+    "Vladislav Gavrikov",
+    "Jaroslav Chmelar",
+    "Will Cuylle",
+    "Max Sasson",
+    "Matt Rempe",
+    "Vladimir Tarasenko",
+    "Dylan Garand",
+    "Joonas Korpisalo"
+   ]
+  },
+  "CAR": {
+   "game_id": 2026020490,
+   "opp": "NYR",
+   "home": true,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8481611,
+    "name": "Pyotr Kochetkov"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8483548,
+     "name": "Brandon Bussi",
+     "starter": false
+    },
+    {
+     "id": 8481611,
+     "name": "Pyotr Kochetkov",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Juuso Valimaki",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Nikolaj Ehlers",
+     "pos": "L",
+     "playerId": 8477940,
+     "regular": false,
+     "value": 0.0189
+    },
+    {
+     "name": "Jesperi Kotkaniemi",
+     "pos": "C",
+     "playerId": 8480829,
+     "regular": true,
+     "value": -0.0716
+    }
+   ],
+   "dressed": [
+    "Shayne Gostisbehere",
+    "Jalen Chatfield",
+    "Jordan Staal",
+    "K'Andre Miller",
+    "Sebastian Aho",
+    "Alexander Nikishin",
+    "Logan Stankoven",
+    "Seth Jarvis",
+    "Sean Walker",
+    "William Carrier",
+    "Andrei Svechnikov",
+    "Nicolas Deslauriers",
+    "Jordan Martinook",
+    "Eric Robinson",
+    "Jackson Blake",
+    "Taylor Hall",
+    "Jaccob Slavin",
+    "Mark Jankowski",
+    "Brandon Bussi",
+    "Pyotr Kochetkov"
+   ]
+  },
+  "PHI": {
+   "game_id": 2026020492,
+   "opp": "WPG",
+   "home": false,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8479361,
+    "name": "Joseph Woll"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482783,
+     "name": "Aleksei Kolosov",
+     "starter": false
+    },
+    {
+     "id": 8479361,
+     "name": "Joseph Woll",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "David Jiricek",
+     "pos": "D",
+     "playerId": 8483460,
+     "regular": false,
+     "value": -0.0333
+    },
+    {
+     "name": "Simon Benoit",
+     "pos": "D",
+     "playerId": 8481122,
+     "regular": false,
+     "value": -0.0819
+    },
+    {
+     "name": "Porter Martone",
+     "pos": "R",
+     "playerId": 8485406,
+     "regular": true,
+     "value": 0.0486
+    }
+   ],
+   "dressed": [
+    "Travis Sanheim",
+    "Cam York",
+    "Jamie Drysdale",
+    "Travis Konecny",
+    "Sean Couturier",
+    "Christian Dvorak",
+    "Nick Seeler",
+    "Noah Cates",
+    "Matvei Michkov",
+    "Trevor Zegras",
+    "Noel Acciari",
+    "Cole Knuble",
+    "Rasmus Ristolainen",
+    "Michael Bunting",
+    "Oliver Bonk",
+    "Tyson Foerster",
+    "Owen Tippett",
+    "Denver Barkey",
+    "Aleksei Kolosov",
+    "Joseph Woll"
+   ]
+  },
+  "WPG": {
+   "game_id": 2026020492,
+   "opp": "PHI",
+   "home": true,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482076,
+    "name": "Nico Daws"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482076,
+     "name": "Nico Daws",
+     "starter": true
+    },
+    {
+     "id": 8479973,
+     "name": "Stuart Skinner",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Alex Iafallo",
+     "pos": "L",
+     "playerId": 8480113,
+     "regular": true,
+     "value": 0.0431
+    },
+    {
+     "name": "Haydn Fleury",
+     "pos": "D",
+     "playerId": 8477938,
+     "regular": false,
+     "value": -0.1343
+    },
+    {
+     "name": "Brayden Yager",
+     "pos": "C",
+     "playerId": 8484242,
+     "regular": true,
+     "value": -0.0487
+    }
+   ],
+   "dressed": [
+    "Neal Pionk",
+    "Vladislav Namestnikov",
+    "Henry Thrun",
+    "Gabriel Vilardi",
+    "Adam Lowry",
+    "Dawson Mercer",
+    "Isak Ros\u00e3\u0089N",
+    "Morgan Barron",
+    "Mario Ferraro",
+    "Josh Morrissey",
+    "Cole Koepke",
+    "Dylan Samberg",
+    "Mark Scheifele",
+    "Elias Salomonsson",
+    "Viggo Bj\u00e3\u0096Rck",
+    "Tyrel Bauer",
+    "Kyle Connor",
+    "Cole Perfetti",
+    "Nico Daws",
+    "Stuart Skinner"
+   ]
+  },
+  "CHI": {
+   "game_id": 2026020489,
+   "opp": "PIT",
+   "home": false,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8481519,
+    "name": "Spencer Knight"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8481519,
+     "name": "Spencer Knight",
+     "starter": true
+    },
+    {
+     "id": 8482123,
+     "name": "Drew Commesso",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Connor Mackey",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Ryan Greene",
+     "pos": "C",
+     "playerId": 8483450,
+     "regular": true,
+     "value": -0.0256
+    },
+    {
+     "name": "Dillon Boucher",
+     "pos": "L",
+     "playerId": 8485554,
+     "regular": true,
+     "value": 0.0002
+    }
+   ],
+   "dressed": [
+    "Sam Rinzel",
+    "Ryan Donato",
+    "Oliver Moore",
+    "Jordan Greenway",
+    "Anton Frondell",
+    "Cole Smith",
+    "Lucas Glendening",
+    "Andrew Mangiapane",
+    "Ian Cole",
+    "Ethan Del Mastro",
+    "Wyatt Kaiser",
+    "Artyom Levshunov",
+    "Tyler Bertuzzi",
+    "Alex Vlasic",
+    "Roman Kantserov",
+    "Landon Slaggert",
+    "Teuvo Teravainen",
+    "Frank Nazar",
+    "Spencer Knight",
+    "Drew Commesso"
+   ]
+  },
+  "PIT": {
+   "game_id": 2026020489,
+   "opp": "CHI",
+   "home": true,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8483703,
+    "name": "Sergei Murashov"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8483703,
+     "name": "Sergei Murashov",
+     "starter": true
+    },
+    {
+     "id": 8481668,
+     "name": "Arturs Silovs",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Spencer Stastney",
+     "pos": "D",
+     "playerId": 8481056,
+     "regular": true,
+     "value": -0.0637
+    },
+    {
+     "name": "Avery Hayes",
+     "pos": "R",
+     "playerId": 8482993,
+     "regular": true,
+     "value": -0.0055
+    }
+   ],
+   "dressed": [
+    "Rutger Mcgroarty",
+    "Kaedan Korczak",
+    "Justin Brazeau",
+    "Bryan Rust",
+    "Tommy Novak",
+    "Connor Dewar",
+    "Hendrix Lapierre",
+    "Ville Koivunen",
+    "Blake Lizotte",
+    "Samuel Girard",
+    "Trevor Van Riemsdyk",
+    "Kris Letang",
+    "Erik Karlsson",
+    "Rickard Rakell",
+    "Evgeni Malkin",
+    "Declan Carlile",
+    "Ben Kindel",
+    "Atley Calvert",
+    "Sidney Crosby",
+    "Sergei Murashov",
+    "Arturs Silovs"
+   ]
+  },
+  "COL": {
+   "game_id": 2026020491,
+   "opp": "STL",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "STL": {
+   "game_id": 2026020491,
+   "opp": "COL",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "NSH": {
+   "game_id": 2026020493,
+   "opp": "CGY",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "CGY": {
+   "game_id": 2026020493,
+   "opp": "NSH",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "EDM": {
+   "game_id": 2026020494,
+   "opp": "MIN",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "MIN": {
+   "game_id": 2026020494,
+   "opp": "EDM",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "SEA": {
+   "game_id": 2026020495,
+   "opp": "SJS",
+   "home": false,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  },
+  "SJS": {
+   "game_id": 2026020495,
+   "opp": "SEA",
+   "home": true,
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
+  }
+ }
+}
