@@ -1,7 +1,7 @@
 {
  "day": "2026-12-08",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-09 02:45 UTC",
+ "fetched": "2026-12-09 02:56 UTC",
  "teams": {
   "VGK": {
    "game_id": 2026020486,
@@ -1178,21 +1178,135 @@
    "game_id": 2026020495,
    "opp": "SJS",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8483668,
+    "name": "Nikke Kokko"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8478916,
+     "name": "Joey Daccord",
+     "starter": false
+    },
+    {
+     "id": 8483668,
+     "name": "Nikke Kokko",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Cale Fleury",
+     "pos": "D",
+     "playerId": 8479985,
+     "regular": false,
+     "value": 0.0562
+    },
+    {
+     "name": "Curtis Douglas",
+     "pos": "C",
+     "playerId": 8480876,
+     "regular": false,
+     "value": 0.0254
+    },
+    {
+     "name": "Ville Ottavainen",
+     "pos": "D",
+     "playerId": 8482866,
+     "regular": false,
+     "value": -0.0412
+    }
+   ],
+   "dressed": [
+    "Adam Larsson",
+    "Jordan Eberle",
+    "Chandler Stephenson",
+    "Matty Beniers",
+    "Mackie Samoskevich",
+    "Ryan Winterton",
+    "Josh Mahura",
+    "Vince Dunn",
+    "Ryker Evans",
+    "Ryan Lindgren",
+    "Jagger Firkus",
+    "Ben Meyers",
+    "Brandon Montour",
+    "Jacob Melanson",
+    "Matthew Wood",
+    "Bobby Mcmann",
+    "Kaapo Kakko",
+    "Freddy Gaudreau",
+    "Joey Daccord",
+    "Nikke Kokko"
+   ]
   },
   "SJS": {
    "game_id": 2026020495,
    "opp": "SEA",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482137,
+    "name": "Yaroslav Askarov"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482137,
+     "name": "Yaroslav Askarov",
+     "starter": true
+    },
+    {
+     "id": 8477968,
+     "name": "Alex Nedeljkovic",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nolan Allan",
+     "pos": "D",
+     "playerId": 8482700,
+     "regular": true,
+     "value": -0.0754
+    },
+    {
+     "name": "Ty Dellandrea",
+     "pos": "C",
+     "playerId": 8480848,
+     "regular": true,
+     "value": -0.0863
+    },
+    {
+     "name": "Mason Marchment",
+     "pos": "L",
+     "playerId": 8478975,
+     "regular": true,
+     "value": 0.006
+    }
+   ],
+   "dressed": [
+    "Will Smith",
+    "Sam Dickinson",
+    "Michael Kesselring",
+    "Dmitry Orlov",
+    "Alexander Wennberg",
+    "Barclay Goodrow",
+    "Darnell Nurse",
+    "Ivar Stenberg",
+    "Luca Cagnoni",
+    "Kiefer Sherwood",
+    "Cam Lund",
+    "Collin Graf",
+    "Zack Ostapchuk",
+    "Jacob Trouba",
+    "Macklin Celebrini",
+    "Tyler Toffoli",
+    "Michael Misa",
+    "Adam Gaudette",
+    "Yaroslav Askarov",
+    "Alex Nedeljkovic"
+   ]
   }
  }
 }
