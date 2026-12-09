@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
  "data_through": "2026-12-07",
- "generated": "2026-12-08 17:16 MST",
+ "generated": "2026-12-08 18:13 MST",
  "league_xg60": 2.998,
  "b2b_effect": {
   "own_xg": -0.184,
@@ -161,7 +161,8 @@
     "away_-1.5": 0.3004,
     "home_+1.5": 0.6996
    },
-   "lock": null
+   "lock": null,
+   "frozen": true
   },
   {
    "id": 2026020487,
@@ -294,7 +295,8 @@
     "away_-1.5": 0.1809,
     "home_+1.5": 0.8191
    },
-   "lock": null
+   "lock": null,
+   "frozen": true
   },
   {
    "id": 2026020488,
@@ -416,7 +418,8 @@
     "away_-1.5": 0.3049,
     "home_+1.5": 0.6951
    },
-   "lock": null
+   "lock": null,
+   "frozen": true
   },
   {
    "id": 2026020490,
@@ -604,7 +607,8 @@
     "away_-1.5": 0.1219,
     "home_+1.5": 0.8781
    },
-   "lock": null
+   "lock": null,
+   "frozen": true
   },
   {
    "id": 2026020492,
@@ -748,7 +752,8 @@
     "away_-1.5": 0.2519,
     "home_+1.5": 0.7481
    },
-   "lock": null
+   "lock": null,
+   "frozen": true
   },
   {
    "id": 2026020489,
@@ -1013,7 +1018,8 @@
     },
     "home_goalie": "Sergei Murashov",
     "away_goalie": "Spencer Knight"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020491,
@@ -1239,7 +1245,8 @@
     },
     "home_goalie": "Joel Hofer",
     "away_goalie": "Mackenzie Blackwood"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020493,
@@ -1415,7 +1422,8 @@
     },
     "home_goalie": "Dustin Wolf",
     "away_goalie": "Juuse Saros"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020494,
@@ -1636,7 +1644,8 @@
     },
     "home_goalie": "Jesper Wallstedt",
     "away_goalie": "Devon Levi"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020495,
@@ -1724,17 +1733,6 @@
      "applied": true,
      "note": "Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months.",
      "date": "2026-12-02"
-    },
-    {
-     "name": "Jared McCann",
-     "status": "Injured Reserve",
-     "playerId": 8477955,
-     "position": "L",
-     "value": 0.0686,
-     "regular": false,
-     "applied": false,
-     "note": "McCann (lower body) will be out for approximately 10 weeks, the team announced Sunday.",
-     "date": "2026-10-25"
     }
    ],
    "inj_adj_home": 0.006,

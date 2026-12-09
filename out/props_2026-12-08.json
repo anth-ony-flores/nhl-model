@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated": "2026-12-09T00:16:49Z",
+ "generated": "2026-12-09T01:13:53Z",
  "data_through": "2026-12-07",
  "picks_enabled": false,
  "params": {
@@ -11,17 +11,33 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 386,
-  "checked": 372,
-  "first_is_over": 372,
+  "pairs": 243,
+  "checked": 218,
+  "first_is_over": 218,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 750,
+ "lines": 469,
  "unmatched": [
   {
    "espn_id": "4063606",
    "name": "Dylan Coghlan",
+   "team": "VGK",
+   "market": "goal",
+   "game": "VGK@MTL",
+   "why": "scratched per NHL official game roster"
+  },
+  {
+   "espn_id": "5188450",
+   "name": "Adam Engstrom",
+   "team": "MTL",
+   "market": "goal",
+   "game": "VGK@MTL",
+   "why": "scratched per NHL official game roster"
+  },
+  {
+   "espn_id": "5272307",
+   "name": "Braeden Bowman",
    "team": "VGK",
    "market": "goal",
    "game": "VGK@MTL",
@@ -44,6 +60,14 @@
    "why": "scratched per NHL official game roster"
   },
   {
+   "espn_id": "5502",
+   "name": "Radko Gudas",
+   "team": "FLA",
+   "market": "goal",
+   "game": "BOS@FLA",
+   "why": "scratched per NHL official game roster"
+  },
+  {
    "espn_id": "3067879",
    "name": "Justin Dowling",
    "team": "NYR",
@@ -60,6 +84,22 @@
    "why": "scratched per NHL official game roster"
   },
   {
+   "espn_id": "5291941",
+   "name": "Porter Martone",
+   "team": "PHI",
+   "market": "pts",
+   "game": "PHI@WPG",
+   "why": "scratched per NHL official game roster"
+  },
+  {
+   "espn_id": "5291941",
+   "name": "Porter Martone",
+   "team": "PHI",
+   "market": "sog",
+   "game": "PHI@WPG",
+   "why": "scratched per NHL official game roster"
+  },
+  {
    "espn_id": "2562622",
    "name": null,
    "team": null,
@@ -68,12 +108,28 @@
    "why": "athlete not on either team's ESPN roster"
   },
   {
-   "espn_id": "4697717",
-   "name": null,
-   "team": null,
+   "espn_id": "3652598",
+   "name": "Alex Iafallo",
+   "team": "WPG",
    "market": "goal",
-   "game": "CHI@PIT",
-   "why": "athlete not on either team's ESPN roster"
+   "game": "PHI@WPG",
+   "why": "scratched per NHL official game roster"
+  },
+  {
+   "espn_id": "5149188",
+   "name": "Brayden Yager",
+   "team": "WPG",
+   "market": "goal",
+   "game": "PHI@WPG",
+   "why": "scratched per NHL official game roster"
+  },
+  {
+   "espn_id": "5291941",
+   "name": "Porter Martone",
+   "team": "PHI",
+   "market": "goal",
+   "game": "PHI@WPG",
+   "why": "scratched per NHL official game roster"
   },
   {
    "espn_id": "5048894",
@@ -84,7 +140,7 @@
    "why": "athlete not on either team's ESPN roster"
   }
  ],
- "unmatched_rate": 0.0107,
+ "unmatched_rate": 0.032,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -121,7 +177,7 @@
    "home_name": "Canadiens",
    "start_utc": "2026-12-09T00:00:00Z",
    "state": "in",
-   "detail": "14:31 - 1st",
+   "detail": "14:47 - 2nd",
    "frozen": false,
    "goal_factor": {
     "VGK": 1.026,
@@ -418,9 +474,9 @@
       "opp": "MTL",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "+110",
+      "over": "+105",
       "over_open": "-120",
-      "under": "-150",
+      "under": "-145",
       "under_open": "-110",
       "updated": "2026-12-08T11:37Z",
       "player_id": 8477447,
@@ -439,12 +495,12 @@
        "6.5": 0.0021,
        "7.5": 0.0005
       },
-      "mkt_over": 0.4425,
-      "edge_over": 0.0358,
-      "edge_under": -0.0358,
+      "mkt_over": 0.4518,
+      "edge_over": 0.0265,
+      "edge_under": -0.0265,
       "lean": "Over",
-      "edge": 0.0358,
-      "strong": true
+      "edge": 0.0265,
+      "strong": false
      },
      {
       "espn_id": "3114755",
@@ -1071,6 +1127,37 @@
       "edge_under": -0.0916,
       "lean": "Over",
       "edge": 0.0916,
+      "strong": true
+     },
+     {
+      "espn_id": "4024989",
+      "player": "Brett Howden",
+      "team": "VGK",
+      "opp": "MTL",
+      "line": 0.5,
+      "open_line": 0.5,
+      "over": "+195",
+      "over_open": "+195",
+      "under": "-270",
+      "under_open": "-270",
+      "updated": "2026-12-09T00:22Z",
+      "player_id": 8479353,
+      "pos": "F",
+      "proj_toi": 14.79,
+      "games_weight": 44.8,
+      "mean": 0.441,
+      "p_over": 0.3564,
+      "curve": {
+       "0.5": 0.3564,
+       "1.5": 0.0728,
+       "2.5": 0.0103,
+       "3.5": 0.0011
+      },
+      "mkt_over": 0.3172,
+      "edge_over": 0.0392,
+      "edge_under": -0.0392,
+      "lean": "Over",
+      "edge": 0.0392,
       "strong": true
      },
      {
@@ -2559,7 +2646,7 @@
    "home_name": "Senators",
    "start_utc": "2026-12-09T00:00:00Z",
    "state": "in",
-   "detail": "13:46 - 1st",
+   "detail": "14:57 - 2nd",
    "frozen": false,
    "goal_factor": {
     "ANA": 0.892,
@@ -2891,9 +2978,9 @@
       "opp": "ANA",
       "line": 2.5,
       "open_line": 2.5,
-      "over": "+130",
+      "over": "+135",
       "over_open": "+135",
-      "under": "-180",
+      "under": "-185",
       "under_open": "-180",
       "updated": "2026-12-08T18:37Z",
       "player_id": 8480208,
@@ -2912,11 +2999,11 @@
        "6.5": 0.0054,
        "7.5": 0.0015
       },
-      "mkt_over": 0.4035,
-      "edge_over": -0.0943,
-      "edge_under": 0.0943,
+      "mkt_over": 0.396,
+      "edge_over": -0.0868,
+      "edge_under": 0.0868,
       "lean": "Under",
-      "edge": 0.0943,
+      "edge": 0.0868,
       "strong": true
      },
      {
@@ -2961,9 +3048,9 @@
       "opp": "ANA",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "-160",
+      "over": "-155",
       "over_open": "-180",
-      "under": "+120",
+      "under": "+115",
       "under_open": "+130",
       "updated": "2026-12-08T18:37Z",
       "player_id": 8482105,
@@ -2982,11 +3069,11 @@
        "6.5": 0.0043,
        "7.5": 0.0011
       },
-      "mkt_over": 0.5752,
-      "edge_over": -0.0291,
-      "edge_under": 0.0291,
+      "mkt_over": 0.5665,
+      "edge_over": -0.0205,
+      "edge_under": 0.0205,
       "lean": "Under",
-      "edge": 0.0291,
+      "edge": 0.0205,
       "strong": false
      },
      {
@@ -2996,7 +3083,7 @@
       "opp": "ANA",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "-155",
+      "over": "-160",
       "over_open": "-170",
       "under": "+115",
       "under_open": "+125",
@@ -3017,11 +3104,11 @@
        "6.5": 0.0026,
        "7.5": 0.0006
       },
-      "mkt_over": 0.5665,
-      "edge_over": -0.0701,
-      "edge_under": 0.0701,
+      "mkt_over": 0.5695,
+      "edge_over": -0.0732,
+      "edge_under": 0.0732,
       "lean": "Under",
-      "edge": 0.0701,
+      "edge": 0.0732,
       "strong": true
      },
      {
@@ -4952,7 +5039,7 @@
    "home_name": "Panthers",
    "start_utc": "2026-12-09T00:00:00Z",
    "state": "in",
-   "detail": "14:51 - 1st",
+   "detail": "18:02 - 2nd",
    "frozen": false,
    "goal_factor": {
     "BOS": 1.01,
@@ -5422,19 +5509,19 @@
       "player": "Carter Verhaeghe",
       "team": "FLA",
       "opp": "BOS",
-      "line": 2.5,
+      "line": 1.5,
       "open_line": 2.5,
-      "over": "+145",
+      "over": "-195",
       "over_open": "+140",
-      "under": "-195",
+      "under": "+145",
       "under_open": "-185",
-      "updated": "2026-12-09T01:59Z",
+      "updated": "2026-12-09T03:09Z",
       "player_id": 8477409,
       "pos": "F",
       "proj_toi": 17.84,
       "games_weight": 45.5,
       "mean": 2.364,
-      "p_over": 0.4172,
+      "p_over": 0.6721,
       "curve": {
        "0.5": 0.8973,
        "1.5": 0.6721,
@@ -5445,11 +5532,11 @@
        "6.5": 0.0141,
        "7.5": 0.0046
       },
-      "mkt_over": 0.3818,
-      "edge_over": 0.0355,
-      "edge_under": -0.0355,
+      "mkt_over": 0.6182,
+      "edge_over": 0.0539,
+      "edge_under": -0.0539,
       "lean": "Over",
-      "edge": 0.0355,
+      "edge": 0.0539,
       "strong": true
      },
      {
@@ -7489,7 +7576,7 @@
    "home_name": "Hurricanes",
    "start_utc": "2026-12-09T00:00:00Z",
    "state": "in",
-   "detail": "13:32 - 1st",
+   "detail": "16:03 - 2nd",
    "frozen": false,
    "goal_factor": {
     "NYR": 0.808,
@@ -7856,7 +7943,7 @@
       "opp": "NYR",
       "line": 2.5,
       "open_line": 2.5,
-      "over": "+110",
+      "over": "+115",
       "over_open": "-105",
       "under": "-150",
       "under_open": "-125",
@@ -7877,11 +7964,11 @@
        "6.5": 0.0182,
        "7.5": 0.0062
       },
-      "mkt_over": 0.4425,
-      "edge_over": 0.0077,
-      "edge_under": -0.0077,
+      "mkt_over": 0.4367,
+      "edge_over": 0.0135,
+      "edge_under": -0.0135,
       "lean": "Over",
-      "edge": 0.0077,
+      "edge": 0.0135,
       "strong": false
      },
      {
@@ -8530,9 +8617,9 @@
       "opp": "NYR",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "+150",
+      "over": "+155",
       "over_open": "+170",
-      "under": "-205",
+      "under": "-210",
       "under_open": "-235",
       "updated": "2026-12-08T13:15Z",
       "player_id": 8478427,
@@ -8547,11 +8634,11 @@
        "2.5": 0.1154,
        "3.5": 0.0318
       },
-      "mkt_over": 0.3731,
-      "edge_over": -0.0442,
-      "edge_under": 0.0442,
+      "mkt_over": 0.3666,
+      "edge_over": -0.0378,
+      "edge_under": 0.0378,
       "lean": "Under",
-      "edge": 0.0442,
+      "edge": 0.0378,
       "strong": true
      },
      {
@@ -8561,9 +8648,9 @@
       "opp": "NYR",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "-185",
+      "over": "-180",
       "over_open": "-150",
-      "under": "+140",
+      "under": "+135",
       "under_open": "+110",
       "updated": "2026-12-08T13:15Z",
       "player_id": 8482093,
@@ -8578,11 +8665,11 @@
        "2.5": 0.0727,
        "3.5": 0.0165
       },
-      "mkt_over": 0.6091,
-      "edge_over": 0.0071,
-      "edge_under": -0.0071,
+      "mkt_over": 0.6017,
+      "edge_over": 0.0145,
+      "edge_under": -0.0145,
       "lean": "Over",
-      "edge": 0.0071,
+      "edge": 0.0145,
       "strong": false
      },
      {
@@ -8654,9 +8741,9 @@
       "opp": "NYR",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "-155",
+      "over": "-150",
       "over_open": "-135",
-      "under": "+115",
+      "under": "+110",
       "under_open": "+100",
       "updated": "2026-12-08T13:15Z",
       "player_id": 8476906,
@@ -8671,11 +8758,11 @@
        "2.5": 0.0485,
        "3.5": 0.0094
       },
-      "mkt_over": 0.5665,
-      "edge_over": -0.0125,
-      "edge_under": 0.0125,
+      "mkt_over": 0.5575,
+      "edge_over": -0.0035,
+      "edge_under": 0.0035,
       "lean": "Under",
-      "edge": 0.0125,
+      "edge": 0.0035,
       "strong": false
      },
      {
@@ -8809,9 +8896,9 @@
       "opp": "NYR",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+165",
+      "over": "+170",
       "over_open": "+150",
-      "under": "-220",
+      "under": "-230",
       "under_open": "-205",
       "updated": "2026-12-08T13:17Z",
       "player_id": 8477478,
@@ -8826,11 +8913,11 @@
        "2.5": 0.0118,
        "3.5": 0.0013
       },
-      "mkt_over": 0.3544,
-      "edge_over": 0.0172,
-      "edge_under": -0.0172,
+      "mkt_over": 0.347,
+      "edge_over": 0.0245,
+      "edge_under": -0.0245,
       "lean": "Over",
-      "edge": 0.0172,
+      "edge": 0.0245,
       "strong": false
      },
      {
@@ -10224,7 +10311,7 @@
    "home_name": "Jets",
    "start_utc": "2026-12-09T00:00:00Z",
    "state": "in",
-   "detail": "19:12 - 1st",
+   "detail": "16:31 - 2nd",
    "frozen": false,
    "goal_factor": {
     "PHI": 0.994,
@@ -12230,9 +12317,9 @@
    "away_name": "Blackhawks",
    "home_name": "Penguins",
    "start_utc": "2026-12-09T00:30:00Z",
-   "state": "pre",
-   "detail": "12/8 - 7:30 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "0:19 - 1st",
+   "frozen": true,
    "goal_factor": {
     "CHI": 1.045,
     "PIT": 1.118
@@ -14245,9 +14332,9 @@
    "away_name": "Avalanche",
    "home_name": "Blues",
    "start_utc": "2026-12-09T01:00:00Z",
-   "state": "pre",
-   "detail": "12/8 - 8:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "15:51 - 1st",
+   "frozen": true,
    "goal_factor": {
     "COL": 0.964,
     "STL": 0.949
@@ -16631,9 +16718,9 @@
    "away_name": "Predators",
    "home_name": "Flames",
    "start_utc": "2026-12-09T01:00:00Z",
-   "state": "pre",
-   "detail": "12/8 - 8:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "16:13 - 1st",
+   "frozen": true,
    "goal_factor": {
     "NSH": 1.118,
     "CGY": 0.972
@@ -19401,9 +19488,9 @@
    "away_name": "Oilers",
    "home_name": "Wild",
    "start_utc": "2026-12-09T01:00:00Z",
-   "state": "pre",
-   "detail": "12/8 - 8:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "17:50 - 1st",
+   "frozen": true,
    "goal_factor": {
     "EDM": 0.858,
     "MIN": 0.976
