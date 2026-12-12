@@ -1,7 +1,7 @@
 {
  "day": "2026-12-12",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-12 09:10",
+ "fetched": "2026-12-12 09:20",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -524,6 +524,17 @@
    "missing_value": -0.0923,
    "players": [
     {
+     "name": "Kaiden Guhle",
+     "status": "Injured Reserve",
+     "playerId": 8482087,
+     "position": "D",
+     "value": -0.0923,
+     "regular": true,
+     "applied": true,
+     "note": "ir",
+     "date": "2026-12-12"
+    },
+    {
      "name": "Ivan Demidov",
      "status": "Out",
      "playerId": 8484984,
@@ -531,17 +542,6 @@
      "value": -0.0005,
      "regular": false,
      "applied": false,
-     "note": "out",
-     "date": "2026-12-11"
-    },
-    {
-     "name": "Kaiden Guhle",
-     "status": "Out",
-     "playerId": 8482087,
-     "position": "D",
-     "value": -0.0923,
-     "regular": true,
-     "applied": true,
      "note": "out",
      "date": "2026-12-11"
     },
