@@ -1,11 +1,11 @@
 {
  "date": "2026-12-12",
- "data_through": "2026-12-10",
- "generated": "2026-12-12 09:20 MST",
+ "data_through": "2026-12-11",
+ "generated": "2026-12-12 22:21 MST",
  "league_xg60": 2.995,
  "b2b_effect": {
-  "own_xg": -0.195,
-  "opp_xg": 0.185
+  "own_xg": -0.184,
+  "opp_xg": 0.178
  },
  "games": [
   {
@@ -260,7 +260,8 @@
     },
     "home_goalie": "Jeremy Swayman",
     "away_goalie": "Connor Hellebuyck"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020515,
@@ -458,7 +459,8 @@
     },
     "home_goalie": "Cam Talbot",
     "away_goalie": "Jacob Fowler"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020516,
@@ -723,7 +725,8 @@
     },
     "home_goalie": "Andrei Vasilevskiy",
     "away_goalie": "Arturs Silovs"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020517,
@@ -955,7 +958,8 @@
     },
     "home_goalie": "Jesper Wallstedt",
     "away_goalie": "Stuart Skinner"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020518,
@@ -1175,7 +1179,8 @@
     },
     "home_goalie": "Ukko-Pekka Luukkonen",
     "away_goalie": "Lukas Dostal"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020519,
@@ -1396,7 +1401,8 @@
     },
     "home_goalie": "Anthony Stolarz",
     "away_goalie": "Carter Hart"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020520,
@@ -1606,7 +1612,8 @@
     },
     "home_goalie": "Linus Ullmark",
     "away_goalie": "Devon Levi"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020521,
@@ -1805,7 +1812,8 @@
     },
     "home_goalie": "John Gibson",
     "away_goalie": "Jacob Markstrom"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020522,
@@ -2037,7 +2045,8 @@
     },
     "home_goalie": "Spencer Knight",
     "away_goalie": "Karel Vejmelka"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020523,
@@ -2269,7 +2278,8 @@
     },
     "home_goalie": "Jake Oettinger",
     "away_goalie": "Joel Hofer"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020524,
@@ -2478,7 +2488,8 @@
     },
     "home_goalie": "Mackenzie Blackwood",
     "away_goalie": "Logan Thompson"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020525,
@@ -2715,7 +2726,8 @@
     },
     "home_goalie": "Anton Forsberg",
     "away_goalie": "Leevi Merilainen"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020526,
@@ -2896,233 +2908,234 @@
     },
     "home_goalie": "Joey Daccord",
     "away_goalie": "Juuse Saros"
-   }
+   },
+   "frozen": true
   }
  ],
  "ratings": [
   {
    "team": "CAR",
-   "off": 3.694,
-   "def": 2.572,
-   "net": 1.122,
-   "finishing": -0.0146
+   "off": 3.673,
+   "def": 2.592,
+   "net": 1.081,
+   "finishing": -0.0159
   },
   {
    "team": "COL",
-   "off": 3.421,
+   "off": 3.42,
    "def": 2.672,
-   "net": 0.749,
+   "net": 0.748,
    "finishing": 0.0102
   },
   {
    "team": "NJD",
    "off": 3.298,
-   "def": 2.713,
+   "def": 2.712,
    "net": 0.586,
-   "finishing": 0.0101
+   "finishing": 0.01
   },
   {
    "team": "MIN",
    "off": 3.23,
    "def": 2.717,
-   "net": 0.513,
+   "net": 0.514,
    "finishing": 0.0075
   },
   {
    "team": "OTT",
-   "off": 3.133,
-   "def": 2.65,
-   "net": 0.483,
+   "off": 3.131,
+   "def": 2.652,
+   "net": 0.48,
    "finishing": -0.0006
   },
   {
    "team": "TBL",
-   "off": 3.135,
+   "off": 3.134,
    "def": 2.732,
-   "net": 0.403,
+   "net": 0.402,
    "finishing": -0.0146
   },
   {
    "team": "VGK",
-   "off": 3.157,
-   "def": 2.795,
-   "net": 0.363,
+   "off": 3.156,
+   "def": 2.796,
+   "net": 0.36,
    "finishing": 0.0021
   },
   {
    "team": "UTA",
-   "off": 3.153,
+   "off": 3.152,
    "def": 2.91,
-   "net": 0.243,
+   "net": 0.242,
    "finishing": -0.012
   },
   {
    "team": "WSH",
-   "off": 3.257,
-   "def": 3.055,
-   "net": 0.202,
-   "finishing": 0.0142
-  },
-  {
-   "team": "EDM",
-   "off": 2.955,
-   "def": 2.835,
-   "net": 0.119,
-   "finishing": 0.0399
+   "off": 3.255,
+   "def": 3.056,
+   "net": 0.199,
+   "finishing": 0.0141
   },
   {
    "team": "DAL",
-   "off": 2.894,
-   "def": 2.777,
-   "net": 0.117,
+   "off": 2.896,
+   "def": 2.776,
+   "net": 0.12,
    "finishing": -0.0017
   },
   {
+   "team": "EDM",
+   "off": 2.954,
+   "def": 2.836,
+   "net": 0.118,
+   "finishing": 0.0398
+  },
+  {
    "team": "NSH",
-   "off": 3.036,
-   "def": 2.952,
-   "net": 0.085,
+   "off": 3.037,
+   "def": 2.951,
+   "net": 0.086,
    "finishing": -0.0072
   },
   {
    "team": "MTL",
-   "off": 3.133,
-   "def": 3.054,
-   "net": 0.08,
-   "finishing": -0.0352
-  },
-  {
-   "team": "LAK",
-   "off": 2.866,
-   "def": 2.8,
-   "net": 0.066,
-   "finishing": -0.0188
+   "off": 3.132,
+   "def": 3.055,
+   "net": 0.077,
+   "finishing": -0.0351
   },
   {
    "team": "PHI",
-   "off": 2.899,
-   "def": 2.858,
-   "net": 0.041,
-   "finishing": -0.0324
+   "off": 2.906,
+   "def": 2.867,
+   "net": 0.04,
+   "finishing": -0.0318
   },
   {
    "team": "FLA",
    "off": 3.028,
    "def": 2.997,
    "net": 0.031,
-   "finishing": -0.0096
+   "finishing": -0.0095
+  },
+  {
+   "team": "LAK",
+   "off": 2.84,
+   "def": 2.82,
+   "net": 0.019,
+   "finishing": -0.0188
   },
   {
    "team": "PIT",
    "off": 3.042,
-   "def": 3.075,
-   "net": -0.033,
+   "def": 3.074,
+   "net": -0.032,
    "finishing": -0.0116
   },
   {
    "team": "BUF",
-   "off": 3.056,
+   "off": 3.054,
    "def": 3.113,
-   "net": -0.057,
+   "net": -0.059,
    "finishing": 0.0103
   },
   {
    "team": "WPG",
-   "off": 3.022,
-   "def": 3.083,
-   "net": -0.061,
+   "off": 3.021,
+   "def": 3.082,
+   "net": -0.06,
    "finishing": -0.0148
   },
   {
    "team": "NYR",
    "off": 3.009,
-   "def": 3.117,
-   "net": -0.108,
-   "finishing": -0.0237
+   "def": 3.12,
+   "net": -0.111,
+   "finishing": -0.0193
   },
   {
    "team": "CBJ",
    "off": 2.876,
    "def": 3.048,
    "net": -0.172,
-   "finishing": -0.0216
+   "finishing": -0.0215
   },
   {
    "team": "STL",
-   "off": 2.89,
-   "def": 3.065,
-   "net": -0.175,
-   "finishing": 0.0238
+   "off": 2.891,
+   "def": 3.063,
+   "net": -0.172,
+   "finishing": 0.0237
   },
   {
    "team": "BOS",
    "off": 2.984,
    "def": 3.169,
-   "net": -0.184,
-   "finishing": 0.0259
+   "net": -0.186,
+   "finishing": 0.0258
   },
   {
    "team": "ANA",
-   "off": 2.965,
-   "def": 3.163,
-   "net": -0.197,
+   "off": 2.966,
+   "def": 3.161,
+   "net": -0.195,
    "finishing": 0.0223
   },
   {
    "team": "DET",
-   "off": 2.785,
-   "def": 3.042,
-   "net": -0.258,
-   "finishing": -0.0435
+   "off": 2.789,
+   "def": 3.041,
+   "net": -0.253,
+   "finishing": -0.0424
+  },
+  {
+   "team": "NYI",
+   "off": 2.876,
+   "def": 3.193,
+   "net": -0.318,
+   "finishing": -0.0272
   },
   {
    "team": "TOR",
    "off": 2.735,
    "def": 3.059,
-   "net": -0.325,
+   "net": -0.324,
    "finishing": 0.0109
   },
   {
-   "team": "NYI",
-   "off": 2.854,
-   "def": 3.215,
-   "net": -0.361,
-   "finishing": -0.0252
-  },
-  {
    "team": "SJS",
-   "off": 2.858,
-   "def": 3.235,
-   "net": -0.377,
-   "finishing": -0.0224
+   "off": 2.877,
+   "def": 3.209,
+   "net": -0.332,
+   "finishing": -0.0192
   },
   {
    "team": "SEA",
    "off": 2.636,
-   "def": 3.232,
-   "net": -0.596,
-   "finishing": 0.0293
+   "def": 3.231,
+   "net": -0.595,
+   "finishing": 0.0292
   },
   {
    "team": "CGY",
-   "off": 2.701,
-   "def": 3.345,
-   "net": -0.644,
-   "finishing": -0.0258
+   "off": 2.711,
+   "def": 3.351,
+   "net": -0.64,
+   "finishing": -0.0317
   },
   {
    "team": "CHI",
    "off": 2.627,
    "def": 3.297,
    "net": -0.67,
-   "finishing": -0.0179
+   "finishing": -0.0178
   },
   {
    "team": "VAN",
-   "off": 2.52,
-   "def": 3.504,
-   "net": -0.984,
-   "finishing": -0.0128
+   "off": 2.519,
+   "def": 3.503,
+   "net": -0.983,
+   "finishing": -0.0127
   }
  ],
  "scorecard": [
@@ -3483,7 +3496,7 @@
    "n": 3936
   }
  ],
- "goals_per_xg": 1.0254,
+ "goals_per_xg": 1.0243,
  "params": {
   "team": {
    "hl": 70,
