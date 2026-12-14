@@ -1,0 +1,536 @@
+{
+ "day": "2026-12-13",
+ "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
+ "fetched": "2026-12-14 04:32 UTC",
+ "teams": {
+  "BOS": {
+   "game_id": 2026020527,
+   "opp": "CAR",
+   "home": false,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8480022,
+    "name": "Michael DiPietro"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480280,
+     "name": "Jeremy Swayman",
+     "starter": false
+    },
+    {
+     "id": 8480022,
+     "name": "Michael DiPietro",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Alex Steeves",
+     "pos": "C",
+     "playerId": 8482634,
+     "regular": false,
+     "value": 0.0273
+    },
+    {
+     "name": "Hampus Lindholm",
+     "pos": "D",
+     "playerId": 8476854,
+     "regular": true,
+     "value": 0.1649
+    },
+    {
+     "name": "Jordan Harris",
+     "pos": "D",
+     "playerId": 8480887,
+     "regular": false,
+     "value": 0.0149
+    }
+   ],
+   "dressed": [
+    "Mason Lohrei",
+    "Jj Peterka",
+    "Casey Mittelstadt",
+    "William Borgen",
+    "Pavel Zacha",
+    "Morgan Geekie",
+    "Frederic Brunet",
+    "James Hagens",
+    "Jonathan Aspirot",
+    "Mark Kastelic",
+    "Ivan Ivan",
+    "Matthew Poitras",
+    "Sean Kuraly",
+    "Charlie Mcavoy",
+    "Connor Clifton",
+    "Tanner Jeannot",
+    "Marat Khusnutdinov",
+    "Fraser Minten",
+    "Jeremy Swayman",
+    "Michael Dipietro"
+   ]
+  },
+  "CAR": {
+   "game_id": 2026020527,
+   "opp": "BOS",
+   "home": true,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8481611,
+    "name": "Pyotr Kochetkov"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8483548,
+     "name": "Brandon Bussi",
+     "starter": false
+    },
+    {
+     "id": 8481611,
+     "name": "Pyotr Kochetkov",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Juuso Valimaki",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Eric Robinson",
+     "pos": "L",
+     "playerId": 8480762,
+     "regular": true,
+     "value": -0.0676
+    },
+    {
+     "name": "Jesperi Kotkaniemi",
+     "pos": "C",
+     "playerId": 8480829,
+     "regular": true,
+     "value": -0.0714
+    }
+   ],
+   "dressed": [
+    "Shayne Gostisbehere",
+    "Jalen Chatfield",
+    "Jordan Staal",
+    "K'Andre Miller",
+    "Sebastian Aho",
+    "Alexander Nikishin",
+    "Logan Stankoven",
+    "Seth Jarvis",
+    "Sean Walker",
+    "Nikolaj Ehlers",
+    "William Carrier",
+    "Andrei Svechnikov",
+    "Nicolas Deslauriers",
+    "Jordan Martinook",
+    "Jackson Blake",
+    "Taylor Hall",
+    "Jaccob Slavin",
+    "Mark Jankowski",
+    "Brandon Bussi",
+    "Pyotr Kochetkov"
+   ]
+  },
+  "CBJ": {
+   "game_id": 2026020528,
+   "opp": "NYR",
+   "home": false,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482982,
+    "name": "Jet Greaves"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8475660,
+     "name": "Cam Talbot",
+     "starter": false
+    },
+    {
+     "id": 8482982,
+     "name": "Jet Greaves",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Jake Christiansen",
+     "pos": "D",
+     "playerId": 8481161,
+     "regular": true,
+     "value": -0.0351
+    },
+    {
+     "name": "Dmitri Voronkov",
+     "pos": "L",
+     "playerId": 8481716,
+     "regular": true,
+     "value": 0.0446
+    },
+    {
+     "name": "Ryan Lomberg",
+     "pos": "L",
+     "playerId": 8479066,
+     "regular": false,
+     "value": -0.037
+    }
+   ],
+   "dressed": [
+    "Charlie Coyle",
+    "Cole Sillinger",
+    "Denton Mateychuk",
+    "Zach Werenski",
+    "Ivan Provorov",
+    "Dante Fabbro",
+    "Adam Fantilli",
+    "Isac Lundestr\u00e3\u0096M",
+    "Sean Monahan",
+    "Valeri Nichushkin",
+    "Erik Gudbranson",
+    "Damon Severson",
+    "Mikael Pyyhtia",
+    "Conor Garland",
+    "Matthew Knies",
+    "Kent Johnson",
+    "Jack Williams",
+    "Luca Del Bel Belluz",
+    "Cam Talbot",
+    "Jet Greaves"
+   ]
+  },
+  "NYR": {
+   "game_id": 2026020528,
+   "opp": "CBJ",
+   "home": true,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482193,
+    "name": "Dylan Garand"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482193,
+     "name": "Dylan Garand",
+     "starter": true
+    },
+    {
+     "id": 8476914,
+     "name": "Joonas Korpisalo",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Glenn Gawdin",
+     "pos": "C",
+     "playerId": 8478446,
+     "regular": true,
+     "value": 0.0056
+    },
+    {
+     "name": "Anton Blidh",
+     "pos": "L",
+     "playerId": 8477320,
+     "regular": false,
+     "value": -0.0002
+    },
+    {
+     "name": "Marc Del Gaizo",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Sean Durzi",
+    "J.T. Miller",
+    "Alexis Lafreni\u00e3\u0088Re",
+    "Taylor Raddysh",
+    "Adam Fox",
+    "Tye Kartye",
+    "Marcus Pettersson",
+    "Matthew Robertson",
+    "Noah Laba",
+    "Vladislav Gavrikov",
+    "Jaroslav Chmelar",
+    "Will Cuylle",
+    "Scott Morrow",
+    "Max Sasson",
+    "Ryan Mcleod",
+    "Matt Rempe",
+    "Vladimir Tarasenko",
+    "Mika Zibanejad",
+    "Dylan Garand",
+    "Joonas Korpisalo"
+   ]
+  },
+  "ANA": {
+   "game_id": 2026020529,
+   "opp": "TOR",
+   "home": false,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8478024,
+    "name": "Ville Husso"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480843,
+     "name": "Lukas Dostal",
+     "starter": false
+    },
+    {
+     "id": 8478024,
+     "name": "Ville Husso",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Troy Terry",
+     "pos": "R",
+     "playerId": 8478873,
+     "regular": true,
+     "value": 0.0301
+    },
+    {
+     "name": "Tyson Hinds",
+     "pos": "D",
+     "playerId": 8482731,
+     "regular": false,
+     "value": 0.1646
+    },
+    {
+     "name": "Frank Vatrano",
+     "pos": "R",
+     "playerId": 8478366,
+     "regular": true,
+     "value": -0.0173
+    }
+   ],
+   "dressed": [
+    "Jackson Lacombe",
+    "Ian Moore",
+    "Sam Colangelo",
+    "Nikita Nesterenko",
+    "Drew Helleson",
+    "Alex Killorn",
+    "A.J. Greer",
+    "Anton Wahlberg",
+    "Ryan Poehling",
+    "Judd Caulfield",
+    "Jeff Malott",
+    "Beckett Sennecke",
+    "Stian Solberg",
+    "Cutter Gauthier",
+    "Mikael Granlund",
+    "Tristan Luneau",
+    "Leo Carlsson",
+    "Pavel Mintyukov",
+    "Lukas Dostal",
+    "Ville Husso"
+   ]
+  },
+  "TOR": {
+   "game_id": 2026020529,
+   "opp": "ANA",
+   "home": true,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8475683,
+    "name": "Sergei Bobrovsky"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482515,
+     "name": "Artur Akhtyamov",
+     "starter": false
+    },
+    {
+     "id": 8475683,
+     "name": "Sergei Bobrovsky",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nick Blankenburg",
+     "pos": "D",
+     "playerId": 8483565,
+     "regular": false,
+     "value": 0.0264
+    },
+    {
+     "name": "Zack MacEwen",
+     "pos": "R",
+     "playerId": 8479772,
+     "regular": true,
+     "value": -0.0122
+    },
+    {
+     "name": "Anthony Stolarz",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Colton Sissons",
+    "Nick Paul",
+    "Jake Mccabe",
+    "Brandon Duhaime",
+    "Troy Stecher",
+    "Auston Matthews",
+    "Dakota Mermis",
+    "Ben Danford",
+    "Darren Raddysh",
+    "Morgan Rielly",
+    "Easton Cowan",
+    "Teddy Blueger",
+    "Dakota Joshua",
+    "Kirill Marchenko",
+    "William Nylander",
+    "John Tavares",
+    "Gavin Mckenna",
+    "Jack Roslovic",
+    "Artur Akhtyamov",
+    "Sergei Bobrovsky"
+   ]
+  },
+  "TBL": {
+   "game_id": 2026020530,
+   "opp": "STL",
+   "home": false,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8483710,
+    "name": "Dennis Hildeby"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8483710,
+     "name": "Dennis Hildeby",
+     "starter": true
+    },
+    {
+     "id": 8476883,
+     "name": "Andrei Vasilevskiy",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Anthony Cirelli",
+     "pos": "C",
+     "playerId": 8478519,
+     "regular": true,
+     "value": 0.1184
+    },
+    {
+     "name": "Nikita Kucherov",
+     "pos": "R",
+     "playerId": 8476453,
+     "regular": true,
+     "value": 0.1324
+    }
+   ],
+   "dressed": [
+    "Jansen Harkins",
+    "Lucas Mercuri",
+    "Brayden Point",
+    "Jakob Pelletier",
+    "Max Crozier",
+    "Jeff Viel",
+    "Ryan Mcdonagh",
+    "Zemgus Girgensons",
+    "Yanni Gourde",
+    "Scott Sabourin",
+    "Charle-Edouard D'Astous",
+    "Jake Guentzel",
+    "John Carlson",
+    "Victor Hedman",
+    "Erik Cernak",
+    "J.J. Moser",
+    "Gage Goncalves",
+    "Ilya Mikheyev",
+    "Dennis Hildeby",
+    "Andrei Vasilevskiy"
+   ]
+  },
+  "STL": {
+   "game_id": 2026020530,
+   "opp": "TBL",
+   "home": true,
+   "lineup_posted": true,
+   "starter": {
+    "id": 8476412,
+    "name": "Jordan Binnington"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480981,
+     "name": "Joel Hofer",
+     "starter": false
+    },
+    {
+     "id": 8476412,
+     "name": "Jordan Binnington",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nathan Walker",
+     "pos": "L",
+     "playerId": 8477573,
+     "regular": false,
+     "value": -0.0423
+    },
+    {
+     "name": "Otto Stenberg",
+     "pos": "C",
+     "playerId": 8484230,
+     "regular": true,
+     "value": -0.0063
+    },
+    {
+     "name": "Calle Rosen",
+     "pos": "D",
+     "playerId": 8480157,
+     "regular": false,
+     "value": 0.0172
+    }
+   ],
+   "dressed": [
+    "Philip Broberg",
+    "Alexey Toropchenko",
+    "Cam Fowler",
+    "Robert Thomas",
+    "Jimmy Snuggerud",
+    "Pius Suter",
+    "Logan Mailloux",
+    "Brandon Carlo",
+    "Jonatan Berggren",
+    "Aleksanteri Kaskimaki",
+    "Ross Johnston",
+    "Colton Parayko",
+    "Jake Neighbours",
+    "Justin Barron",
+    "Connor Mcmichael",
+    "Dylan Holloway",
+    "Mason Mctavish",
+    "Pavel Buchnevich",
+    "Joel Hofer",
+    "Jordan Binnington"
+   ]
+  }
+ }
+}
