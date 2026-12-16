@@ -1,7 +1,7 @@
 {
  "date": "2026-12-15",
- "generated": "2026-12-15T10:57:43Z",
- "data_through": "2026-12-13",
+ "generated": "2026-12-16T06:45:41Z",
+ "data_through": "2026-12-14",
  "picks_enabled": false,
  "params": {
   "r_sog": 30,
@@ -11,40 +11,15 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 317,
-  "checked": 310,
-  "first_is_over": 310,
+  "pairs": 0,
+  "checked": 0,
+  "first_is_over": 0,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 713,
- "unmatched": [
-  {
-   "espn_id": "2562606",
-   "name": "Jonathan Huberdeau",
-   "team": "CGY",
-   "market": "pts",
-   "game": "CGY@BUF",
-   "why": "no MoneyPuck skater match (no recent games?)"
-  },
-  {
-   "espn_id": "2562606",
-   "name": "Jonathan Huberdeau",
-   "team": "CGY",
-   "market": "sog",
-   "game": "CGY@BUF",
-   "why": "no MoneyPuck skater match (no recent games?)"
-  },
-  {
-   "espn_id": "2562606",
-   "name": "Jonathan Huberdeau",
-   "team": "CGY",
-   "market": "goal",
-   "game": "CGY@BUF",
-   "why": "no MoneyPuck skater match (no recent games?)"
-  }
- ],
- "unmatched_rate": 0.0042,
+ "lines": 0,
+ "unmatched": [],
+ "unmatched_rate": null,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -80,9 +55,9 @@
    "away_name": "Panthers",
    "home_name": "Bruins",
    "start_utc": "2026-12-16T00:00:00Z",
-   "state": "pre",
-   "detail": "12/15 - 7:00 PM EST",
-   "frozen": false,
+   "state": "post",
+   "detail": "Final/OT",
+   "frozen": true,
    "goal_factor": {
     "FLA": 0.972,
     "BOS": 1.109
@@ -2017,9 +1992,9 @@
    "away_name": "Flames",
    "home_name": "Sabres",
    "start_utc": "2026-12-16T00:00:00Z",
-   "state": "pre",
-   "detail": "12/15 - 7:00 PM EST",
-   "frozen": false,
+   "state": "post",
+   "detail": "Final/OT",
+   "frozen": true,
    "goal_factor": {
     "CGY": 1.095,
     "BUF": 1.055
@@ -3886,9 +3861,9 @@
    "away_name": "Rangers",
    "home_name": "Devils",
    "start_utc": "2026-12-16T00:00:00Z",
-   "state": "pre",
-   "detail": "12/15 - 7:00 PM EST",
-   "frozen": false,
+   "state": "post",
+   "detail": "Final",
+   "frozen": true,
    "goal_factor": {
     "NYR": 0.951,
     "NJD": 1.004
@@ -6013,9 +5988,9 @@
    "away_name": "Lightning",
    "home_name": "Penguins",
    "start_utc": "2026-12-16T00:00:00Z",
-   "state": "pre",
-   "detail": "12/15 - 7:00 PM EST",
-   "frozen": false,
+   "state": "post",
+   "detail": "Final",
+   "frozen": true,
    "goal_factor": {
     "TBL": 1.042,
     "PIT": 0.899
@@ -7876,9 +7851,9 @@
    "away_name": "Hurricanes",
    "home_name": "Blue Jackets",
    "start_utc": "2026-12-16T00:00:00Z",
-   "state": "pre",
-   "detail": "12/15 - 7:00 PM EST",
-   "frozen": false,
+   "state": "post",
+   "detail": "Final",
+   "frozen": true,
    "goal_factor": {
     "CAR": 0.989,
     "CBJ": 0.87
@@ -9980,9 +9955,9 @@
    "away_name": "Kings",
    "home_name": "Red Wings",
    "start_utc": "2026-12-16T00:30:00Z",
-   "state": "pre",
-   "detail": "12/15 - 7:30 PM EST",
-   "frozen": false,
+   "state": "post",
+   "detail": "Final",
+   "frozen": true,
    "goal_factor": {
     "LAK": 1.0,
     "DET": 0.939
@@ -11905,9 +11880,9 @@
    "away_name": "Jets",
    "home_name": "Blues",
    "start_utc": "2026-12-16T01:00:00Z",
-   "state": "pre",
-   "detail": "12/15 - 8:00 PM EST",
-   "frozen": false,
+   "state": "post",
+   "detail": "Final/SO",
+   "frozen": true,
    "goal_factor": {
     "WPG": 1.037,
     "STL": 1.047
@@ -13958,9 +13933,9 @@
    "away_name": "Kraken",
    "home_name": "Predators",
    "start_utc": "2026-12-16T01:00:00Z",
-   "state": "pre",
-   "detail": "12/15 - 8:00 PM EST",
-   "frozen": false,
+   "state": "post",
+   "detail": "Final",
+   "frozen": true,
    "goal_factor": {
     "SEA": 0.975,
     "NSH": 1.087
@@ -15984,9 +15959,9 @@
    "away_name": "Maple Leafs",
    "home_name": "Wild",
    "start_utc": "2026-12-16T01:00:00Z",
-   "state": "pre",
-   "detail": "12/15 - 8:00 PM EST",
-   "frozen": false,
+   "state": "post",
+   "detail": "Final/OT",
+   "frozen": true,
    "goal_factor": {
     "TOR": 0.917,
     "MIN": 1.011
@@ -17975,9 +17950,9 @@
    "away_name": "Islanders",
    "home_name": "Mammoth",
    "start_utc": "2026-12-16T02:00:00Z",
-   "state": "pre",
-   "detail": "12/15 - 9:00 PM EST",
-   "frozen": false,
+   "state": "post",
+   "detail": "Final/OT",
+   "frozen": true,
    "goal_factor": {
     "NYI": 1.035,
     "UTA": 1.011
@@ -19931,9 +19906,9 @@
    "away_name": "Capitals",
    "home_name": "Stars",
    "start_utc": "2026-12-16T02:30:00Z",
-   "state": "pre",
-   "detail": "12/15 - 9:30 PM EST",
-   "frozen": false,
+   "state": "post",
+   "detail": "Final",
+   "frozen": true,
    "goal_factor": {
     "WSH": 0.932,
     "DAL": 1.014
