@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated": "2026-12-16T23:04:07Z",
+ "generated": "2026-12-16T23:14:20Z",
  "data_through": "2026-12-15",
  "picks_enabled": false,
  "params": {
@@ -11,9 +11,9 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 158,
-  "checked": 156,
-  "first_is_over": 155,
+  "pairs": 159,
+  "checked": 157,
+  "first_is_over": 156,
   "mismatch": 1,
   "mismatches": [
    {
@@ -26,7 +26,7 @@
    }
   ]
  },
- "lines": 301,
+ "lines": 302,
  "unmatched": [
   {
    "espn_id": "5275521",
@@ -341,7 +341,7 @@
    "why": "athlete not on either team's ESPN roster"
   }
  ],
- "unmatched_rate": 0.1296,
+ "unmatched_rate": 0.1291,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -1507,6 +1507,37 @@
       "lean": "Under",
       "edge": 0.0381,
       "strong": true
+     },
+     {
+      "espn_id": "3041999",
+      "player": "Rasmus Ristolainen",
+      "team": "PHI",
+      "opp": "NYR",
+      "line": 0.5,
+      "open_line": 0.5,
+      "over": "+165",
+      "over_open": "+165",
+      "under": "-225",
+      "under_open": "-225",
+      "updated": "2026-12-17T02:04Z",
+      "player_id": 8477499,
+      "pos": "D",
+      "proj_toi": 20.36,
+      "games_weight": 40.1,
+      "mean": 0.351,
+      "p_over": 0.2961,
+      "curve": {
+       "0.5": 0.2961,
+       "1.5": 0.0489,
+       "2.5": 0.0056,
+       "3.5": 0.0005
+      },
+      "mkt_over": 0.3528,
+      "edge_over": -0.0567,
+      "edge_under": 0.0567,
+      "lean": "Under",
+      "edge": 0.0567,
+      "strong": true
      }
     ],
     "goal": [
@@ -2620,9 +2651,9 @@
       "opp": "NYR",
       "line": 21.5,
       "open_line": 21.5,
-      "over": "-105",
+      "over": "-110",
       "over_open": "-105",
-      "under": "-130",
+      "under": "-125",
       "under_open": "-125",
       "updated": "2026-12-16T19:08Z",
       "player_id": 8479361,
@@ -2663,11 +2694,11 @@
        "40.5": 0.001,
        "41.5": 0.0006
       },
-      "mkt_over": 0.4754,
-      "edge_over": 0.017,
-      "edge_under": -0.017,
+      "mkt_over": 0.4853,
+      "edge_over": 0.0071,
+      "edge_under": -0.0071,
       "lean": "Over",
-      "edge": 0.017,
+      "edge": 0.0071,
       "strong": false
      }
     ]
@@ -2767,19 +2798,19 @@
       "player": "Mathew Barzal",
       "team": "NYI",
       "opp": "COL",
-      "line": 2.5,
+      "line": 1.5,
       "open_line": 2.5,
-      "over": "+140",
+      "over": "-195",
       "over_open": "+120",
-      "under": "-185",
+      "under": "+140",
       "under_open": "-165",
-      "updated": "2026-12-16T11:37Z",
+      "updated": "2026-12-17T01:56Z",
       "player_id": 8478445,
       "pos": "F",
       "proj_toi": 19.53,
       "games_weight": 41.2,
       "mean": 2.195,
-      "p_over": 0.3741,
+      "p_over": 0.634,
       "curve": {
        "0.5": 0.8798,
        "1.5": 0.634,
@@ -2790,11 +2821,11 @@
        "6.5": 0.0099,
        "7.5": 0.003
       },
-      "mkt_over": 0.3909,
-      "edge_over": -0.0168,
-      "edge_under": 0.0168,
-      "lean": "Under",
-      "edge": 0.0168,
+      "mkt_over": 0.6134,
+      "edge_over": 0.0206,
+      "edge_under": -0.0206,
+      "lean": "Over",
+      "edge": 0.0206,
       "strong": false
      },
      {
@@ -3049,7 +3080,7 @@
       "opp": "NYI",
       "line": 2.5,
       "open_line": 2.5,
-      "over": "+105",
+      "over": "+100",
       "over_open": "+115",
       "under": "-140",
       "under_open": "-155",
@@ -3070,11 +3101,11 @@
        "6.5": 0.0212,
        "7.5": 0.0075
       },
-      "mkt_over": 0.4554,
-      "edge_over": 0.0157,
-      "edge_under": -0.0157,
+      "mkt_over": 0.4615,
+      "edge_over": 0.0096,
+      "edge_under": -0.0096,
       "lean": "Over",
-      "edge": 0.0157,
+      "edge": 0.0096,
       "strong": false
      },
      {
@@ -3364,9 +3395,9 @@
       "opp": "NYI",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "+110",
+      "over": "+105",
       "over_open": "-105",
-      "under": "-150",
+      "under": "-145",
       "under_open": "-130",
       "updated": "2026-12-16T18:10Z",
       "player_id": 8478462,
@@ -3385,11 +3416,11 @@
        "6.5": 0.0006,
        "7.5": 0.0001
       },
-      "mkt_over": 0.4425,
-      "edge_over": -0.0763,
-      "edge_under": 0.0763,
+      "mkt_over": 0.4518,
+      "edge_over": -0.0856,
+      "edge_under": 0.0856,
       "lean": "Under",
-      "edge": 0.0763,
+      "edge": 0.0856,
       "strong": true
      }
     ],
@@ -3527,7 +3558,7 @@
       "open_line": 0.5,
       "over": "+105",
       "over_open": "+105",
-      "under": "-140",
+      "under": "-145",
       "under_open": "-140",
       "updated": "2026-12-16T11:38Z",
       "player_id": 8481601,
@@ -3542,11 +3573,11 @@
        "2.5": 0.0129,
        "3.5": 0.0015
       },
-      "mkt_over": 0.4554,
-      "edge_over": -0.0741,
-      "edge_under": 0.0741,
+      "mkt_over": 0.4518,
+      "edge_over": -0.0705,
+      "edge_under": 0.0705,
       "lean": "Under",
-      "edge": 0.0741,
+      "edge": 0.0705,
       "strong": true
      },
      {
@@ -6215,9 +6246,9 @@
       "opp": "VAN",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+125",
+      "over": "+115",
       "over_open": "+120",
-      "under": "-170",
+      "under": "-155",
       "under_open": "-165",
       "updated": "2026-12-16T11:53Z",
       "player_id": 8483482,
@@ -6232,11 +6263,11 @@
        "2.5": 0.0256,
        "3.5": 0.0039
       },
-      "mkt_over": 0.4138,
-      "edge_over": 0.0506,
-      "edge_under": -0.0506,
+      "mkt_over": 0.4335,
+      "edge_over": 0.0309,
+      "edge_under": -0.0309,
       "lean": "Over",
-      "edge": 0.0506,
+      "edge": 0.0309,
       "strong": true
      },
      {
@@ -6370,9 +6401,9 @@
       "opp": "VAN",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+150",
+      "over": "+155",
       "over_open": "+145",
-      "under": "-205",
+      "under": "-210",
       "under_open": "-200",
       "updated": "2026-12-16T11:53Z",
       "player_id": 8484238,
@@ -6387,11 +6418,11 @@
        "2.5": 0.0031,
        "3.5": 0.0002
       },
-      "mkt_over": 0.3731,
-      "edge_over": -0.1253,
-      "edge_under": 0.1253,
+      "mkt_over": 0.3666,
+      "edge_over": -0.1188,
+      "edge_under": 0.1188,
       "lean": "Under",
-      "edge": 0.1253,
+      "edge": 0.1188,
       "strong": true
      }
     ],
@@ -7449,9 +7480,9 @@
       "opp": "ANA",
       "line": 25.5,
       "open_line": 25.5,
-      "over": "-120",
+      "over": "-115",
       "over_open": "-125",
-      "under": "-115",
+      "under": "-120",
       "under_open": "-110",
       "updated": "2026-12-16T22:01Z",
       "player_id": 8482447,
@@ -7492,12 +7523,12 @@
        "40.5": 0.0094,
        "41.5": 0.0064
       },
-      "mkt_over": 0.5049,
-      "edge_over": -0.0339,
-      "edge_under": 0.0339,
+      "mkt_over": 0.4951,
+      "edge_over": -0.0241,
+      "edge_under": 0.0241,
       "lean": "Under",
-      "edge": 0.0339,
-      "strong": true
+      "edge": 0.0241,
+      "strong": false
      },
      {
       "espn_id": "3151137",
