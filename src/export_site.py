@@ -98,6 +98,11 @@ HISTORY_BODY = """
     <div class="sub"><span id="hmeta"></span></div>
   </header>
   {PNAV}
+  <div class="dl-row" aria-label="Download data"><span>Download:</span>
+    <a href="data/nhl_model.xlsx" download>Excel workbook (.xlsx)</a>
+    <a href="data/nhl_model_picks.csv" download>Picks (.csv)</a>
+    <a href="data/nhl_model_games.csv" download>Games (.csv)</a>
+    <a href="data/nhl_model_today.csv" download>Today's board (.csv)</a></div>
   <section class="rec" id="hsum" hidden></section>
   <div class="hf" role="group" aria-label="Which line" id="hb">
     <button type="button" data-b="open" aria-pressed="true">Bet at opening line</button>
@@ -117,6 +122,9 @@ HISTORY_BODY = """
 <style>
 .hf{display:flex;flex-wrap:wrap;gap:6px}
 #hb{margin-bottom:8px}
+.dl-row{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin:0 0 14px;font-size:.9rem}
+.dl-row span{color:var(--muted)}
+.dl-row a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 .hf button{font:600 .85rem var(--body);border:1px solid var(--line);background:var(--sheet);color:var(--muted);padding:6px 12px;border-radius:2px;cursor:pointer}
 .hf button[aria-pressed="true"]{background:var(--ink);color:var(--sheet);border-color:var(--ink)}
 .hf button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
@@ -208,4 +216,9 @@ if __name__ == "__main__":
     n = build_index()
     build_history()
     build_props()
+    try:
+        import export_data
+        export_data.main()
+    except Exception as e:   # downloads are a convenience; never block the site refresh
+        print("export_data failed:", e)
     print("wrote", SITE / "data" / "board.json", "and", SITE / "index.html", n)

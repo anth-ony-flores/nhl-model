@@ -76,7 +76,7 @@ jobs:
 
       - name: Nightly tracking
         if: steps.mode.outputs.mode == 'track'
-        run: cd src && python track.py ${{ steps.mode.outputs.yday }}
+        run: cd src && python track_recent.py 7 && python export_data.py
 
       - name: Commit changes
         if: steps.mode.outputs.mode != 'publish'
