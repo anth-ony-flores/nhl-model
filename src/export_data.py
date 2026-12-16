@@ -3,6 +3,7 @@ Writes to site/data/:
   nhl_model_picks.csv   every graded pick (opening-line and closing-line records)
   nhl_model_games.csv   one row per graded game (scores, model, DraftKings open/close prices)
   nhl_model_today.csv   the current board (projections and locked numbers)
+  nhl_model_props.csv   today's player props (lines, projections, model and fair odds)
   nhl_model.xlsx        the same three tables plus a Summary sheet whose record is computed by formulas
 Formatting: Calibri, navy headers with white text, titles centered across selection (no merged cells),
 black formulas, green cross-sheet references."""
@@ -32,6 +33,12 @@ def num(v):
         return None
 
 
+def odds(v):
+    """American odds as a whole number (CSV shows 140, not 140.0)."""
+    x = num(v)
+    return int(round(x)) if x is not None else None
+
+
 def fair(p):
     """Fair (no-vig) American odds for probability p."""
     if p is None or not 0 < p < 1:
@@ -50,7 +57,7 @@ def picks_rows(rec):
     for p in rec.get("picks", []):
         mp = num(p.get("model_p"))
         rows.append([p["date"], p["game"], p.get("final"), BASIS.get(p.get("basis", "close"), p.get("basis")),
-                     MKT.get(p["market"], p["market"]), p["pick"], num(p.get("odds")), mp, (fair(mp), fair_f("H")),
+                     MKT.get(p["market"], p["market"]), p["pick"], odds(p.get("odds")), mp, (fair(mp), fair_f("H")),
                      round(100 * p["edge"], 2) if p.get("edge") is not None else None,
                      "Yes" if p.get("strong") else "No", p.get("result"), num(p.get("units")),
                      round(100 * p["clv"], 2) if p.get("clv") is not None else None, p.get("locked")])
@@ -122,6 +129,32 @@ def today_rows(board):
                     ph15, (fair(ph15), fair_f("AA")), (fair(1 - ph15) if ph15 is not None else None, U("AA")),
                     pa15, (fair(pa15), fair_f("AD")), (fair(1 - pa15) if pa15 is not None else None, U("AD")),
                     lk.get("locked"), lp, (fair(lp), fair_f("AH")), lk.get("exp_total")])
+    return hdr, out
+
+
+PROP_MKT = {"sog": "Shots on goal", "pts": "Points", "goal": "Anytime goal", "saves": "Goalie saves"}
+
+
+def props_rows(pj):
+    """Today's player props with DraftKings lines: model projection, probabilities, fair odds (formulas of the
+    model probability) and the market's vig-free probability. Anytime goal has a single price, so its market
+    probability keeps the vig."""
+    hdr = ["Date", "Game", "Market", "Player", "Team", "Opp", "Line", "Over odds", "Under odds", "Open line",
+           "Over open", "Under open", "Proj", "Model P(over)", "Model P(under)", "Fair over", "Fair under",
+           "Market P(over)", "Edge (pts)", "Lean", "Strong", "Odds updated"]
+    out = []
+    for g in pj.get("games", []):
+        game = f"{g['away']} at {g['home']}"
+        for mk, rows in (g.get("markets") or {}).items():
+            for r in rows:
+                po = num(r.get("p_over"))
+                out.append([pj.get("date"), game, PROP_MKT.get(mk, mk), r.get("player"), r.get("team"), r.get("opp"),
+                            num(r.get("line")), odds(r.get("over")), odds(r.get("under")), num(r.get("open_line")),
+                            odds(r.get("over_open")), odds(r.get("under_open")), num(r.get("mean")), po,
+                            (round(1 - po, 4) if po is not None else None, "=IF(N{r}=\"\",\"\",1-N{r})"),
+                            (fair(po), fair_f("N")), (fair(1 - po) if po is not None else None, fair_f("O")),
+                            num(r.get("mkt_over")), round(100 * r["edge"], 2) if r.get("edge") is not None else None,
+                            r.get("lean"), "Yes" if r.get("strong") else "No", r.get("updated")])
     return hdr, out
 
 
@@ -201,6 +234,9 @@ def main():
     write_csv(DATA / "nhl_model_picks.csv", ph, pr)
     write_csv(DATA / "nhl_model_games.csv", gh, gr)
     write_csv(DATA / "nhl_model_today.csv", th, tr)
+    pj = json.load(open(DATA / "props.json")) if (DATA / "props.json").exists() else {"games": []}
+    prh, prr = props_rows(pj)
+    write_csv(DATA / "nhl_model_props.csv", prh, prr)
     wb = Workbook()
     summary(wb.active, len(pr)); wb.active.title = "Summary"
     sheet(wb.create_sheet("Picks"), "Every graded pick",
@@ -215,10 +251,16 @@ def main():
     sheet(wb.create_sheet("Today"), f"Board for {board.get('date', '')}",
           f"Generated {board.get('generated', '')}. Fair odds = the model's probability as no-vig American odds (formulas of the P columns). "
           "Data: MoneyPuck.com; injuries: ESPN.", th, tr, tp)
+    pf = {"Model P(over)": "0.0%", "Model P(under)": "0.0%", "Market P(over)": "0.0%", "Fair over": "+0;-0", "Fair under": "+0;-0",
+          "Over odds": "+0;-0", "Under odds": "+0;-0", "Over open": "+0;-0", "Under open": "+0;-0", "Edge (pts)": "+0.0;-0.0", "Proj": "0.00"}
+    sheet(wb.create_sheet("Props"), f"Player props for {pj.get('date', '')}",
+          "Players with a DraftKings line (via ESPN). Projections, not picks: prop picks stay off until validated. "
+          "Fair odds = the model's probability as no-vig American odds (formulas of the P columns). Anytime goal: market P keeps the vig.",
+          prh, prr, pf)
     for ws in wb.worksheets:
         ws.sheet_view.showGridLines = False
     wb.save(DATA / "nhl_model.xlsx")
-    print(f"export: {len(pr)} picks, {len(gr)} games, {len(tr)} board rows")
+    print(f"export: {len(pr)} picks, {len(gr)} games, {len(tr)} board rows, {len(prr)} props")
 
 
 if __name__ == "__main__":

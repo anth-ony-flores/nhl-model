@@ -102,7 +102,8 @@ HISTORY_BODY = """
     <a href="data/nhl_model.xlsx" download>Excel workbook (.xlsx)</a>
     <a href="data/nhl_model_picks.csv" download>Picks (.csv)</a>
     <a href="data/nhl_model_games.csv" download>Games (.csv)</a>
-    <a href="data/nhl_model_today.csv" download>Today's board (.csv)</a></div>
+    <a href="data/nhl_model_today.csv" download>Today's board (.csv)</a>
+    <a href="data/nhl_model_props.csv" download>Player props (.csv)</a></div>
   <section class="rec" id="hsum" hidden></section>
   <div class="hf" role="group" aria-label="Which line" id="hb">
     <button type="button" data-b="open" aria-pressed="true">Bet at opening line</button>
@@ -181,6 +182,9 @@ PROPS_BODY = """
     <div class="sub" id="pp-meta"></div>
   </header>
   {PNAV}
+  <div class="dl-row" aria-label="Download data"><span>Download:</span>
+    <a href="data/nhl_model_props.csv" download>Player props (.csv)</a>
+    <a href="data/nhl_model.xlsx" download>Excel workbook (.xlsx, Props sheet)</a></div>
   <section class="pp-gate" id="pp-gate" aria-live="polite"></section>
   <div class="pp-flt">
     <div class="hf" role="group" aria-label="Market" id="pp-mkt">

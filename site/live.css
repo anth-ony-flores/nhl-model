@@ -116,3 +116,8 @@ table.ptb{font-size:.84rem}
 .pp-tipbox{position:fixed;z-index:50;max-width:min(260px,calc(100vw - 24px));padding:8px 10px;border-radius:6px;
   background:var(--ink);color:var(--sheet);font-size:.8rem;line-height:1.35;font-weight:400;text-transform:none;letter-spacing:normal;
   box-shadow:0 4px 14px rgba(0,0,0,.25);pointer-events:none}
+
+/* download links (pick history and props pages) */
+.dl-row{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin:0 0 14px;font-size:.9rem}
+.dl-row span{color:var(--muted)}
+.dl-row a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
