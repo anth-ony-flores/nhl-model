@@ -198,7 +198,7 @@ footer a{color:var(--blue)}
 </div>
 
 
-<script src="live.js?v=44debd71"></script>
+<script src="live.js?v=98d04bcf"></script>
 <script src="record.js?v=45af672d"></script>
 <script>
 function renderBoard(B){
@@ -207,6 +207,9 @@ const $ = id => document.getElementById(id);
 const pct = x => (100*x).toFixed(1)+'%';
 const ml = x => x==null ? '–' : (x>0?'+':'')+x;
 const amer = p => p>=0.5 ? Math.round(-100*p/(1-p)) : Math.round(100*(1-p)/p);
+/* fair total: the half-goal line where the model's over/under is closest to 50/50, with its fair price */
+const fairTotal = g => { const h=Object.keys(g.totals).filter(k=>k.endsWith('.5')).map(k=>[k,g.totals[k].over]).sort((a,b)=>Math.abs(a[1]-.5)-Math.abs(b[1]-.5))[0];
+  return h ? `${h[0]} (o ${ml(amer(h[1]))} / u ${ml(amer(1-h[1]))})` : ''; };
 const dt = new Date(B.date+'T12:00:00');
 $('hdr').textContent = 'NHL Board · ' + dt.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric'});
 $('meta').innerHTML = `<span><b>${B.games.length}</b> games</span><span>Results through <b>${B.data_through}</b></span><span>Built ${B.generated}</span><span>Times in Arizona (MST)</span>`;
@@ -323,8 +326,8 @@ $('games').innerHTML = B.games.map(g=>{
     </div>
     <div class="mkts">
       <div class="mk"><h4>Projected total</h4><div>${g.exp_total.toFixed(2)}</div></div>
-      <div class="mk"><h4>Over / under</h4><div>5.5: ${pct(t55.over)} / ${pct(t55.under)}</div><div>6.5: ${pct(t65.over)} / ${pct(t65.under)}</div></div>
-      <div class="mk"><h4>Puck line −1.5 (fair)</h4><div>${g.away} ${pct(g.puck_line['away_-1.5'])} (${ml(amer(g.puck_line['away_-1.5']))})</div><div>${g.home} ${pct(g.puck_line['home_-1.5'])} (${ml(amer(g.puck_line['home_-1.5']))})</div></div>
+      <div class="mk"><h4>Over / under (fair)</h4>${['5.5','6.5'].map(k=>{const t=g.totals[k];return `<div>${k}: o ${pct(t.over)} (${ml(amer(t.over))}) · u ${pct(t.under)} (${ml(amer(t.under))})</div>`}).join('')}<div class="nm">Fair total ${fairTotal(g)}</div></div>
+      <div class="mk"><h4>Puck line (fair)</h4><div>${g.away} −1.5 ${pct(g.puck_line['away_-1.5'])} (${ml(amer(g.puck_line['away_-1.5']))}) · +1.5 ${ml(amer(g.puck_line['away_+1.5']))}</div><div>${g.home} −1.5 ${pct(g.puck_line['home_-1.5'])} (${ml(amer(g.puck_line['home_-1.5']))}) · +1.5 ${ml(amer(g.puck_line['home_+1.5']))}</div></div>
     </div>
     ${injLine(g)}
     ${SHOW(g)?matchup(g):''}

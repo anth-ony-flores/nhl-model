@@ -168,6 +168,15 @@ def clv_stats(rows, m, strong=False, pre=""):
             "beat_close_pct": round(sum(x > 0 for x in v) / len(v), 4)}
 
 
+def side_p_su(r, pick_col, p_col):
+    """Model win probability of the straight-up pick's side."""
+    try:
+        ph = float(r[p_col])
+    except (KeyError, TypeError, ValueError):
+        return None
+    return round(ph if r.get(pick_col) == r["home"] else 1 - ph, 4)
+
+
 def summarize(rows):
     rows = sorted(rows, key=lambda r: (r["date"], r["game"]))
     last = max((r["date"] for r in rows), default=None)
@@ -223,7 +232,8 @@ def summarize(rows):
                           "final": f"{r['away']} {r['away_score']}, {r['home']} {r['home_score']}" + ("" if r["final_type"] == "REG" else f" ({r['final_type']})"),
                           "market": m, "pick": r[f"o_{m}_pick"], "odds": r.get(f"o_{m}_odds") or None, "edge": e,
                           "strong": e is not None and e >= STRONG, "result": r[f"o_{m}_result"], "units": fl(r.get(f"o_{m}_units")),
-                          "clv": fl(r.get(f"o_{m}_clv")), "locked": r.get("lock_time")})
+                          "clv": fl(r.get(f"o_{m}_clv")), "locked": r.get("lock_time"),
+                          "model_p": fl(r.get(f"o_{m}_model_p")) if m != "su" else side_p_su(r, "o_su_pick", "lock_p_home")})
         for m in MKTS:
             if not r.get(f"{m}_pick"):
                 continue
@@ -234,7 +244,9 @@ def summarize(rows):
                           "strong": bool(r.get(f"{m}_edge")) and float(r[f"{m}_edge"]) >= STRONG,
                           "result": r[f"{m}_result"], "units": float(r[f"{m}_units"]) if r.get(f"{m}_units") not in (None, "") else None,
                           "open_odds": r.get(f"{m}_open_odds") or None,
-                          "clv": float(r[f"{m}_clv"]) if r.get(f"{m}_clv") not in (None, "") else None})
+                          "clv": float(r[f"{m}_clv"]) if r.get(f"{m}_clv") not in (None, "") else None,
+                          "model_p": (float(r[f"{m}_model_p"]) if r.get(f"{m}_model_p") not in (None, "") else None) if m != "su"
+                                     else side_p_su(r, "su_pick", "model_p_home")})
     site = ROOT / "site" / "data"
     site.mkdir(parents=True, exist_ok=True)
     json.dump({"summary": S, "picks": picks}, open(site / "record.json", "w"))

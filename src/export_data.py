@@ -32,22 +32,36 @@ def num(v):
         return None
 
 
+def fair(p):
+    """Fair (no-vig) American odds for probability p."""
+    if p is None or not 0 < p < 1:
+        return None
+    return round(-100 * p / (1 - p)) if p >= 0.5 else round(100 * (1 - p) / p)
+
+
+def fair_f(col):
+    """Excel formula for fair American odds from the probability in column `col` of the same row ({r})."""
+    c = f"{col}{{r}}"
+    return f'=IF({c}="","",IF({c}>=0.5,ROUND(-100*{c}/(1-{c}),0),ROUND(100*(1-{c})/{c},0)))'
+
+
 def picks_rows(rec):
     rows = []
     for p in rec.get("picks", []):
+        mp = num(p.get("model_p"))
         rows.append([p["date"], p["game"], p.get("final"), BASIS.get(p.get("basis", "close"), p.get("basis")),
-                     MKT.get(p["market"], p["market"]), p["pick"], num(p.get("odds")),
+                     MKT.get(p["market"], p["market"]), p["pick"], num(p.get("odds")), mp, (fair(mp), fair_f("H")),
                      round(100 * p["edge"], 2) if p.get("edge") is not None else None,
                      "Yes" if p.get("strong") else "No", p.get("result"), num(p.get("units")),
                      round(100 * p["clv"], 2) if p.get("clv") is not None else None, p.get("locked")])
-    return ["Date", "Game", "Final", "Basis", "Market", "Pick", "Odds", "Edge (pts)", "Strong", "Result",
+    return ["Date", "Game", "Final", "Basis", "Market", "Pick", "Odds", "Model P", "Fair odds", "Edge (pts)", "Strong", "Result",
             "Units", "Line move (pts)", "Locked"], rows
 
 
 GAME_COLS = [("date", "Date"), ("game", "Game"), ("away", "Away"), ("home", "Home"), ("away_score", "Away score"),
              ("home_score", "Home score"), ("final_type", "Final type"), ("away_goalie", "Away goalie"),
              ("home_goalie", "Home goalie"), ("lock_time", "Locked"), ("lock_p_home", "Locked P(home)"),
-             ("lock_total", "Locked exp. total"), ("model_p_home", "Final P(home)"), ("model_total", "Final exp. total"),
+             ("lock_total", "Locked exp. total"), ("_fair_home", "Fair ML home (locked)"), ("_fair_away", "Fair ML away (locked)"), ("model_p_home", "Final P(home)"), ("model_total", "Final exp. total"),
              ("dk_open_ml_away", "DK open ML away"), ("dk_open_ml_home", "DK open ML home"),
              ("dk_ml_away", "DK close ML away"), ("dk_ml_home", "DK close ML home"),
              ("dk_open_pl_home_line", "DK open PL home line"), ("dk_open_pl_home_odds", "DK open PL home odds"),
@@ -64,7 +78,12 @@ def games_rows():
     out = []
     for r in csv.DictReader(open(p)):
         row = []
+        lp = num(r.get("lock_p_home"))
         for k, _ in GAME_COLS:
+            if k == "_fair_home":
+                row.append((fair(lp), fair_f("K"))); continue
+            if k == "_fair_away":
+                row.append((fair(1 - lp) if lp is not None else None, '=IF(K{r}="","",IF(1-K{r}>=0.5,ROUND(-100*(1-K{r})/K{r},0),ROUND(100*K{r}/(1-K{r}),0)))')); continue
             v = r.get(k, "")
             row.append(num(v) if k not in ("date", "game", "away", "home", "final_type", "away_goalie", "home_goalie", "lock_time") and num(v) is not None else (v or None))
         out.append(row)
@@ -73,25 +92,43 @@ def games_rows():
 
 
 def today_rows(board):
+    """Board with model probabilities and their fair (no-vig) odds. In Excel the fair odds are formulas of the
+    probability columns; the fair total is the half-goal line where the model's over/under is closest to 50/50."""
     hdr = ["Date", "Puck drop (MST)", "Away", "Home", "Away goalie", "Away goalie basis", "Home goalie", "Home goalie basis",
            "P(away)", "P(home)", "Fair ML away", "Fair ML home", "OT chance", "Proj away", "Proj home", "Exp. total",
-           "P(over 5.5)", "P(over 6.5)", "P(home -1.5)", "P(away -1.5)", "Locked", "Locked P(home)", "Locked exp. total"]
+           "P(over 5.5)", "Fair over 5.5", "Fair under 5.5", "P(over 6.5)", "Fair over 6.5", "Fair under 6.5",
+           "Fair total line", "P(over fair line)", "Fair over (fair line)", "Fair under (fair line)",
+           "P(home -1.5)", "Fair home -1.5", "Fair away +1.5", "P(away -1.5)", "Fair away -1.5", "Fair home +1.5",
+           "Locked", "Locked P(home)", "Locked fair ML home", "Locked exp. total"]
+    U = lambda col: f'=IF({col}{{r}}="","",IF(1-{col}{{r}}>=0.5,ROUND(-100*(1-{col}{{r}})/{col}{{r}},0),ROUND(100*{col}{{r}}/(1-{col}{{r}}),0)))'
     out = []
     for g in board.get("games", []):
         t = datetime.strptime(g["start_utc"], "%Y-%m-%dT%H:%M:%SZ")
         mst = (t.hour - 7) % 24
         lk = g.get("lock") or {}
+        T = g["totals"]
+        halves = sorted((k for k in T if k.endswith(".5")), key=lambda k: abs(T[k]["over"] - 0.5))
+        fl = halves[0] if halves else None
+        o55, o65, ofl = T.get("5.5", {}).get("over"), T.get("6.5", {}).get("over"), T[fl]["over"] if fl else None
+        ph15, pa15 = g["puck_line"].get("home_-1.5"), g["puck_line"].get("away_-1.5")
+        lp = lk.get("p_home")
         out.append([board["date"], f"{mst % 12 or 12}:{t.minute:02d} {'AM' if mst < 12 else 'PM'}", g["away"], g["home"],
                     g["away_goalie"]["name"], g["away_goalie"].get("basis"), g["home_goalie"]["name"], g["home_goalie"].get("basis"),
-                    g["p_away"], g["p_home"], g["fair_ml_away"], g["fair_ml_home"], g["p_ot"], g["proj_away"], g["proj_home"],
-                    g["exp_total"], g["totals"].get("5.5", {}).get("over"), g["totals"].get("6.5", {}).get("over"),
-                    g["puck_line"].get("home_-1.5"), g["puck_line"].get("away_-1.5"), lk.get("locked"), lk.get("p_home"), lk.get("exp_total")])
+                    g["p_away"], g["p_home"], (fair(g["p_away"]), fair_f("I")), (fair(g["p_home"]), fair_f("J")),
+                    g["p_ot"], g["proj_away"], g["proj_home"], g["exp_total"],
+                    o55, (fair(o55), fair_f("Q")), (fair(1 - o55) if o55 is not None else None, U("Q")),
+                    o65, (fair(o65), fair_f("T")), (fair(1 - o65) if o65 is not None else None, U("T")),
+                    float(fl) if fl else None, ofl, (fair(ofl), fair_f("X")), (fair(1 - ofl) if ofl is not None else None, U("X")),
+                    ph15, (fair(ph15), fair_f("AA")), (fair(1 - ph15) if ph15 is not None else None, U("AA")),
+                    pa15, (fair(pa15), fair_f("AD")), (fair(1 - pa15) if pa15 is not None else None, U("AD")),
+                    lk.get("locked"), lp, (fair(lp), fair_f("AH")), lk.get("exp_total")])
     return hdr, out
 
 
 def write_csv(path, hdr, rows):
     with open(path, "w", newline="") as f:
-        w = csv.writer(f); w.writerow(hdr); w.writerows(rows)
+        w = csv.writer(f); w.writerow(hdr)
+        w.writerows([[v[0] if isinstance(v, tuple) else v for v in r] for r in rows])
 
 
 def sheet(ws, title, note, hdr, rows, fmts):
@@ -103,12 +140,12 @@ def sheet(ws, title, note, hdr, rows, fmts):
         x = ws.cell(4, c, h); x.fill = NAVY; x.font = HEAD; x.alignment = Alignment(horizontal="center", wrap_text=True)
     for i, r in enumerate(rows, 5):
         for c, v in enumerate(r, 1):
-            x = ws.cell(i, c, v); x.font = BASE
+            x = ws.cell(i, c, v[1].replace("{r}", str(i)) if isinstance(v, tuple) else v); x.font = BASE
             if hdr[c - 1] in fmts:
                 x.number_format = fmts[hdr[c - 1]]
     ws.freeze_panes = "A5"
     for c, h in enumerate(hdr, 1):
-        w = max([len(str(h))] + [len(str(r[c - 1])) for r in rows[:300] if r[c - 1] is not None])
+        w = max([len(str(h))] + [len(str(r[c - 1][0] if isinstance(r[c - 1], tuple) else r[c - 1])) for r in rows[:300] if r[c - 1] is not None])
         ws.column_dimensions[get_column_letter(c)].width = min(max(9, w + 2), 34)
     if rows:
         ws.auto_filter.ref = f"A4:{get_column_letter(len(hdr))}{4 + len(rows)}"
@@ -118,7 +155,7 @@ def summary(ws, n):
     """Record by basis and market, computed with formulas from the Picks sheet."""
     last = 4 + max(n, 1)
     col = lambda L: f"Picks!${L}$5:${L}${last}"
-    B, M, E, R, U, V = col("D"), col("E"), col("H"), col("J"), col("K"), col("L")
+    B, M, E, R, U, V = col("D"), col("E"), col("J"), col("L"), col("M"), col("N")
     hdr = ["Basis", "Market", "Picks", "W", "L", "P", "Win %", "Units", "ROI", "Strong W", "Strong L", "Strong units",
            "Avg line move (pts)", "Moved toward pick %"]
     ws["A1"] = "NHL model record"; ws["A1"].font = TITLE
@@ -168,13 +205,16 @@ def main():
     summary(wb.active, len(pr)); wb.active.title = "Summary"
     sheet(wb.create_sheet("Picks"), "Every graded pick",
           "Newest first. Basis: opening line (primary record) or closing line (latest projection, for comparison).",
-          ph, pr, {"Odds": "+0;-0", "Edge (pts)": "+0.0;-0.0", "Units": "+0.00;-0.00;0.00", "Line move (pts)": "+0.00;-0.00;0.00"})
+          ph, pr, {"Odds": "+0;-0", "Model P": "0.0%", "Fair odds": "+0;-0", "Edge (pts)": "+0.0;-0.0", "Units": "+0.00;-0.00;0.00", "Line move (pts)": "+0.00;-0.00;0.00"})
     pct = {h: "0.0%" for h in ("Locked P(home)", "Final P(home)")}
+    pct.update({"Fair ML home (locked)": "+0;-0", "Fair ML away (locked)": "+0;-0"})
     sheet(wb.create_sheet("Games"), "Graded games", "DraftKings prices from ESPN's public feed (American odds).", gh, gr, pct)
-    tp = {h: "0.0%" for h in ("P(away)", "P(home)", "OT chance", "P(over 5.5)", "P(over 6.5)", "P(home -1.5)", "P(away -1.5)", "Locked P(home)")}
-    tp.update({"Fair ML away": "+0;-0", "Fair ML home": "+0;-0"})
+    tp = {h: "0.0%" for h in th if h.startswith("P(") or h in ("OT chance", "Locked P(home)")}
+    tp.update({h: "+0;-0" for h in th if "Fair" in h and "line" not in h.split("(")[0]})
+    tp["Fair total line"] = "0.0"
     sheet(wb.create_sheet("Today"), f"Board for {board.get('date', '')}",
-          f"Generated {board.get('generated', '')}. Data: MoneyPuck.com; injuries and lines: ESPN.", th, tr, tp)
+          f"Generated {board.get('generated', '')}. Fair odds = the model's probability as no-vig American odds (formulas of the P columns). "
+          "Data: MoneyPuck.com; injuries: ESPN.", th, tr, tp)
     for ws in wb.worksheets:
         ws.sheet_view.showGridLines = False
     wb.save(DATA / "nhl_model.xlsx")

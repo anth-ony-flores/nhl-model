@@ -164,6 +164,7 @@ function openOdds(o) {
   if (r.pointSpread) { const h = op(r.pointSpread, 'home'), a = op(r.pointSpread, 'away'); if (h.line != null) spread = {home: {line: parseFloat(h.line), odds: h.odds}, away: {line: parseFloat(a.line), odds: a.odds}}; }
   return {book: o.book, ml, total, spread, raw: r};
 }
+const fairO = p => (p == null || !isFinite(p)) ? null : (p >= 0.5 ? Math.round(-100 * p / (1 - p)) : Math.round(100 * (1 - p) / p));
 function lockedPicks(g, o) {
   if (!g.lock) return null;
   const oo = openOdds(o); if (!oo) return null;
@@ -197,15 +198,15 @@ function marketHTML(g, G) {
   const rows = [];
   if (mh != null) {
     const liveTxt = G && G.state === 'in' && ml.home.live ? ` · live ${fmtO(ml.away.live)}/${fmtO(ml.home.live)}` : '';
-    rows.push(`<div class="dkr"><span class="dkl">Moneyline</span><span>${esc(g.away)} ${fmtO(ml.away.close || ml.away.open)} / ${esc(g.home)} ${fmtO(ml.home.close || ml.home.open)} <span class="nm">(open ${fmtO(ml.away.open)}/${fmtO(ml.home.open)}${liveTxt})</span></span><span>Market ${esc(g.home)} ${pc1(mh)} · Model ${pc1(g.p_home)}</span><span>${pickTxt(P.ml)}${resChip(gradeOf('ml', P.ml, g, G))}</span></div>`);
+    rows.push(`<div class="dkr"><span class="dkl">Moneyline</span><span>${esc(g.away)} ${fmtO(ml.away.close || ml.away.open)} / ${esc(g.home)} ${fmtO(ml.home.close || ml.home.open)} <span class="nm">(open ${fmtO(ml.away.open)}/${fmtO(ml.home.open)}${liveTxt})</span></span><span>Market ${esc(g.home)} ${pc1(mh)} · Model ${pc1(g.p_home)} (fair ${fmtO(fairO(g.p_home))})</span><span>${pickTxt(P.ml)}${resChip(gradeOf('ml', P.ml, g, G))}</span></div>`);
   }
   if (o.total && o.total.line != null) {
     const {mo, mod} = P.totInfo;
-    rows.push(`<div class="dkr"><span class="dkl">Total ${o.total.line}</span><span>Over ${fmtO(o.total.over)} / Under ${fmtO(o.total.under)}</span><span>${mo != null ? 'Market over ' + pc1(mo) : ''}${mod != null ? ' · Model ' + pc1(mod) : ' · Model line not computed'}</span>${mod != null ? '<span>' + pickTxt(P.tot) + resChip(gradeOf('tot', P.tot, g, G)) + '</span>' : '<span class="nm">No pick at this line</span>'}</div>`);
+    rows.push(`<div class="dkr"><span class="dkl">Total ${o.total.line}</span><span>Over ${fmtO(o.total.over)} / Under ${fmtO(o.total.under)}</span><span>${mo != null ? 'Market over ' + pc1(mo) : ''}${mod != null ? ' · Model ' + pc1(mod) + ' (fair o ' + fmtO(fairO(mod)) + ' / u ' + fmtO(fairO(1 - mod)) + ')' : ' · Model line not computed'}</span>${mod != null ? '<span>' + pickTxt(P.tot) + resChip(gradeOf('tot', P.tot, g, G)) + '</span>' : '<span class="nm">No pick at this line</span>'}</div>`);
   }
   if (P.pl) {
     const x = P.pl;
-    rows.push(`<div class="dkr"><span class="dkl">Puck line</span><span>${esc(x.fav)} −1.5 ${fmtO(x.fo)} / ${esc(x.dog)} +1.5 ${fmtO(x.dO)}</span><span>${x.mf != null ? 'Market ' + esc(x.fav) + ' covers ' + pc1(x.mf) : ''} · Model ${pc1(x.modFav)}</span><span>${pickTxt(x)}${resChip(gradeOf('pl', x, g, G))}</span></div>`);
+    rows.push(`<div class="dkr"><span class="dkl">Puck line</span><span>${esc(x.fav)} −1.5 ${fmtO(x.fo)} / ${esc(x.dog)} +1.5 ${fmtO(x.dO)}</span><span>${x.mf != null ? 'Market ' + esc(x.fav) + ' covers ' + pc1(x.mf) : ''} · Model ${pc1(x.modFav)} (fair ${fmtO(fairO(x.modFav))})</span><span>${pickTxt(x)}${resChip(gradeOf('pl', x, g, G))}</span></div>`);
   }
   const pre = !(G && G.state !== 'pre');
   const LP = lockedPicks(g, o);
@@ -213,7 +214,7 @@ function marketHTML(g, G) {
   if (LP) {
     const t = (g.lock.locked || '').slice(11, 16);
     const one = (lab, m, x) => x && x.pick
-      ? `<div class="dkr lk"><span class="dkl">${lab}</span><span><span class="pk${x.edge >= STRONG ? ' strong' : ''}">${esc(x.pick)} ${fmtO(x.odds)}</span></span><span>Edge ${pp(x.edge)} vs open</span><span>${resChip(gradeOf(m, x, g, G))}</span></div>`
+      ? `<div class="dkr lk"><span class="dkl">${lab}</span><span><span class="pk${x.edge >= STRONG ? ' strong' : ''}">${esc(x.pick)} ${fmtO(x.odds)}</span> <span class="nm">fair ${fmtO(fairO(x.model_p))}</span></span><span>Edge ${pp(x.edge)} vs open</span><span>${resChip(gradeOf(m, x, g, G))}</span></div>`
       : `<div class="dkr lk"><span class="dkl">${lab}</span><span class="nm">${m === 'tot' && LP.oo.total && LP.totInfo && LP.totInfo.mod == null ? 'No model number at the opening total' : 'No pick'}</span><span></span><span></span></div>`;
     lock = `<div class="dkh"><span class="dl">Locked picks vs ${esc(o.book)} opening line</span><span class="nm">Model locked ${esc(t)} MST, before goalie and lineup news. These are the graded picks, at the opening odds.</span></div>`
       + one('Moneyline', 'ml', LP.ml) + one('Puck line', 'pl', LP.pl) + one('Total' + (LP.oo.total ? ' ' + LP.oo.total.line : ''), 'tot', LP.tot);
