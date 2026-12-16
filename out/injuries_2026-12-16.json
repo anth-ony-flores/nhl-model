@@ -1,7 +1,7 @@
 {
  "day": "2026-12-16",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-16 11:12",
+ "fetched": "2026-12-16 14:53",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -129,7 +129,7 @@
      "value": 0.0226,
      "regular": false,
      "applied": false,
-     "note": "Huberdeau sustained an upper-body injury in the third period of Tuesday's game versus the Sabres, Eric Francis of Sportsnet reports.",
+     "note": "The Flames announced Wednesday that Huberdeau (upper body) is considered day-to-day, Eric Francis of Sportsnet reports.",
      "date": "2026-12-16"
     },
     {
@@ -195,8 +195,19 @@
    ]
   },
   "COL": {
-   "missing_value": 0,
+   "missing_value": -0.0122,
    "players": [
+    {
+     "name": "Logan O'Connor",
+     "status": "Out",
+     "playerId": 8481186,
+     "position": "R",
+     "value": -0.0122,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-16"
+    },
     {
      "name": "Nathan MacKinnon",
      "status": "Injured Reserve",
@@ -634,8 +645,8 @@
      "value": 0.0489,
      "regular": true,
      "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-15"
+     "note": "Martone (illness) will be a game-time decision for Wednesday's matchup with the Rangers, Jackie Spiegel of The Philadelphia Inquirer reports.",
+     "date": "2026-12-16"
     },
     {
      "name": "Nikita Grebenkin",
@@ -653,6 +664,17 @@
   "PIT": {
    "missing_value": 0.0248,
    "players": [
+    {
+     "name": "Owen Pickering",
+     "status": "Out",
+     "playerId": 8483503,
+     "position": "D",
+     "value": -0.0197,
+     "regular": false,
+     "applied": false,
+     "note": "out",
+     "date": "2026-12-16"
+    },
     {
      "name": "Egor Chinakhov",
      "status": "Injured Reserve",
@@ -764,7 +786,7 @@
      "value": 0.117,
      "regular": true,
      "applied": false,
-     "note": "day-to-day",
+     "note": "Thomas (lower body) will travel with the Blues and might be an option for Thursday's game in Boston, per Lou Korac of NHL.com.",
      "date": "2026-12-16"
     },
     {

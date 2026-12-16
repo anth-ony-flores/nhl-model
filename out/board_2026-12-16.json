@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
  "data_through": "2026-12-15",
- "generated": "2026-12-16 11:12 MST",
+ "generated": "2026-12-16 14:53 MST",
  "league_xg60": 2.98,
  "b2b_effect": {
   "own_xg": -0.16,
@@ -63,8 +63,8 @@
      "value": 0.0489,
      "regular": true,
      "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-15"
+     "note": "Martone (illness) will be a game-time decision for Wednesday's matchup with the Rangers, Jackie Spiegel of The Philadelphia Inquirer reports.",
+     "date": "2026-12-16"
     },
     {
      "name": "Nikita Grebenkin",
@@ -293,6 +293,17 @@
    },
    "inj_home": [
     {
+     "name": "Logan O'Connor",
+     "status": "Out",
+     "playerId": 8481186,
+     "position": "R",
+     "value": -0.0122,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-16"
+    },
+    {
      "name": "Nathan MacKinnon",
      "status": "Injured Reserve",
      "playerId": 8477492,
@@ -361,42 +372,42 @@
      "date": "2026-10-19"
     }
    ],
-   "inj_adj_home": 0,
+   "inj_adj_home": -0.012,
    "inj_adj_away": 0,
-   "xg_home": 3.721,
-   "xg_away": 2.382,
+   "xg_home": 3.727,
+   "xg_away": 2.376,
    "proj_home": 3.86,
    "proj_away": 2.38,
-   "p_home": 0.7371,
-   "p_away": 0.2629,
-   "p_ot": 0.203,
-   "fair_ml_home": -280,
-   "fair_ml_away": 280,
+   "p_home": 0.7388,
+   "p_away": 0.2612,
+   "p_ot": 0.2024,
+   "fair_ml_home": -283,
+   "fair_ml_away": 283,
    "exp_total": 6.24,
    "totals": {
     "4.5": {
-     "over": 0.7623,
-     "under": 0.2377
+     "over": 0.7622,
+     "under": 0.2378
     },
     "5.0": {
-     "over": 0.5857,
-     "under": 0.2377
+     "over": 0.5856,
+     "under": 0.2378
     },
     "5.5": {
-     "over": 0.5857,
-     "under": 0.4143
+     "over": 0.5856,
+     "under": 0.4144
     },
     "6.0": {
-     "over": 0.4382,
-     "under": 0.4143
+     "over": 0.4381,
+     "under": 0.4144
     },
     "6.5": {
-     "over": 0.4382,
-     "under": 0.5618
+     "over": 0.4381,
+     "under": 0.5619
     },
     "7.0": {
      "over": 0.2769,
-     "under": 0.5618
+     "under": 0.5619
     },
     "7.5": {
      "over": 0.2769,
@@ -404,10 +415,10 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.5261,
-    "away_+1.5": 0.4739,
-    "away_-1.5": 0.1368,
-    "home_+1.5": 0.8632
+    "home_-1.5": 0.528,
+    "away_+1.5": 0.472,
+    "away_-1.5": 0.1358,
+    "home_+1.5": 0.8642
    },
    "lock": {
     "home": "COL",
