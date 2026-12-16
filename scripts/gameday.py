@@ -44,18 +44,40 @@ def refresh(day):
     sh("gh workflow run board.yml -f mode=publish")
 
 
+def lock_tomorrow(day):
+    """Overnight lock: build and lock the next game day's slate (DraftKings usually posts openers the evening
+    before), so every game gets a pick from an early projection even if the morning run is late. Board and lock
+    only; the site keeps showing today's games until the morning run."""
+    nxt = (datetime.strptime(day, "%Y-%m-%d") + timedelta(days=1)).strftime("%Y-%m-%d")
+    if not starts(nxt):
+        print(f"no games {nxt}; nothing to lock", flush=True); return
+    sh("git pull -q --rebase -X theirs origin main")
+    if sh(f"python injuries.py {nxt} && python board.py {nxt}", cwd=ROOT / "src") != 0:
+        print("overnight lock failed", flush=True); return
+    sh(f"git add out/lock_{nxt}.json out/board_{nxt}.json out/injuries_{nxt}.json")
+    if subprocess.run("git diff --cached --quiet", shell=True, cwd=ROOT).returncode == 0:
+        return
+    sh(f'git commit -q -m "overnight lock {nxt}"')
+    for _ in range(3):
+        if sh("git pull -q --rebase -X theirs origin main && git push -q") == 0:
+            break
+        time.sleep(5)
+
+
 def main():
     t0 = datetime.now(timezone.utc)
     day = datetime.now(MST).strftime("%Y-%m-%d")
     st = starts(day)
     if not st:
-        print("no games today"); return
+        print("no games today"); lock_tomorrow(day); return
     last = st[-1]
     print(f"{day}: {len(st)} games, first {st[0]:%H:%M}Z, last {last:%H:%M}Z", flush=True)
     while True:
         now = datetime.now(timezone.utc)
-        if now > last + timedelta(minutes=5) or now - t0 > BUDGET:
-            print("done", flush=True); return
+        if now > last + timedelta(minutes=5):
+            print("done", flush=True); lock_tomorrow(day); return
+        if now - t0 > BUDGET:
+            print("out of time budget", flush=True); return
         upcoming = [s for s in st if s > now - timedelta(minutes=5)]
         if upcoming and upcoming[0] - now <= WINDOW:
             refresh(day)
