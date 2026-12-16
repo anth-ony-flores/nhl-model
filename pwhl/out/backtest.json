@@ -1,0 +1,45 @@
+{
+ "params": {
+  "beta": 1.8,
+  "ridge": 25.0,
+  "hl": 15.0,
+  "carry": 0.9,
+  "tie_k": 1.739,
+  "scale": 1.089
+ },
+ "results": {
+  "tune_2024_25": {
+   "games": 102,
+   "model": 0.6883,
+   "home_rate": 0.6915,
+   "points_pct": 0.7307,
+   "accuracy": 0.51,
+   "pred_total": 4.97,
+   "actual_total": 5.0,
+   "pred_tie": 0.287,
+   "actual_tie": 0.324
+  },
+  "test_2025_26": {
+   "games": 133,
+   "model": 0.6689,
+   "home_rate": 0.6839,
+   "points_pct": 0.6713,
+   "accuracy": 0.556,
+   "pred_total": 4.39,
+   "actual_total": 4.6,
+   "pred_tie": 0.305,
+   "actual_tie": 0.263
+  },
+  "test_2026_27": {
+   "games": 17,
+   "model": 0.6629,
+   "home_rate": 0.6653,
+   "points_pct": 0.6643,
+   "accuracy": 0.588,
+   "pred_total": 4.84,
+   "actual_total": 5.0,
+   "pred_tie": 0.291,
+   "actual_tie": 0.294
+  }
+ }
+}
