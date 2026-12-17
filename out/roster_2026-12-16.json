@@ -1,7 +1,7 @@
 {
  "day": "2026-12-16",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-17 01:48 UTC",
+ "fetched": "2026-12-17 01:50 UTC",
  "teams": {
   "NYR": {
    "game_id": 2026020547,
@@ -272,21 +272,117 @@
    "game_id": 2026020549,
    "opp": "ANA",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8482447,
+     "name": "Leevi Meril\u00e4inen",
+     "starter": false
+    },
+    {
+     "id": 8480947,
+     "name": "Kevin Lankinen",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Tom Willander",
+     "pos": "D",
+     "playerId": 8484240,
+     "regular": true,
+     "value": 0.0207
+    },
+    {
+     "name": "Arshdeep Bains",
+     "pos": "L",
+     "playerId": 8483395,
+     "regular": false,
+     "value": 0.0123
+    }
+   ],
+   "dressed": [
+    "Luke Schenn",
+    "Jamie Oleksiak",
+    "Brock Boeser",
+    "Brendan Gallagher",
+    "Filip Hronek",
+    "Drew O'Connor",
+    "Chase Wouters",
+    "Marco Rossi",
+    "Elias Pettersson",
+    "Cole Reinhardt",
+    "Ty Mueller",
+    "Elias Pettersson",
+    "Paul Cotter",
+    "Cameron Crotty",
+    "Kirill Kudryavtsev",
+    "Jacob Quillan",
+    "Jonathan Lekkerimaki",
+    "Liam Ohgren",
+    "Linus Karlsson",
+    "Leevi Merilainen",
+    "Kevin Lankinen"
+   ]
   },
   "ANA": {
    "game_id": 2026020549,
    "opp": "VAN",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8480843,
+     "name": "Lukas Dostal",
+     "starter": false
+    },
+    {
+     "id": 8478024,
+     "name": "Ville Husso",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Troy Terry",
+     "pos": "R",
+     "playerId": 8478873,
+     "regular": true,
+     "value": 0.0301
+    },
+    {
+     "name": "Frank Vatrano",
+     "pos": "R",
+     "playerId": 8478366,
+     "regular": true,
+     "value": -0.0173
+    }
+   ],
+   "dressed": [
+    "Jackson Lacombe",
+    "Ian Moore",
+    "Sam Colangelo",
+    "Nikita Nesterenko",
+    "Drew Helleson",
+    "Alex Killorn",
+    "A.J. Greer",
+    "Anton Wahlberg",
+    "Ryan Poehling",
+    "Judd Caulfield",
+    "Jeff Malott",
+    "Beckett Sennecke",
+    "Stian Solberg",
+    "Tyson Hinds",
+    "Cutter Gauthier",
+    "Mikael Granlund",
+    "Tristan Luneau",
+    "Leo Carlsson",
+    "Pavel Mintyukov",
+    "Lukas Dostal",
+    "Ville Husso"
+   ]
   },
   "SJS": {
    "game_id": 2026020550,

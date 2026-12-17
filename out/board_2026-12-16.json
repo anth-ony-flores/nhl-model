@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
  "data_through": "2026-12-15",
- "generated": "2026-12-16 18:48 MST",
+ "generated": "2026-12-16 18:50 MST",
  "league_xg60": 2.98,
  "b2b_effect": {
   "own_xg": -0.16,
@@ -373,6 +373,17 @@
      "date": "2026-11-27"
     },
     {
+     "name": "Alexander Romanov",
+     "status": "Injured Reserve",
+     "playerId": 8481014,
+     "position": "D",
+     "value": -0.1821,
+     "regular": false,
+     "applied": false,
+     "note": "ir",
+     "date": "2026-10-19"
+    },
+    {
      "name": "Tony DeAngelo",
      "status": "Scratched (NHL game roster)",
      "playerId": 8477950,
@@ -551,6 +562,17 @@
      "applied": true,
      "note": "ir",
      "date": "2026-12-09"
+    },
+    {
+     "name": "Frank Vatrano",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8478366,
+     "position": "R",
+     "value": -0.0173,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-16"
     }
    ],
    "inj_away": [
@@ -608,55 +630,66 @@
      "applied": false,
      "note": "ir-nr",
      "date": "2026-09-29"
+    },
+    {
+     "name": "Tom Willander",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8484240,
+     "position": "D",
+     "value": 0.0207,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-16"
     }
    ],
-   "inj_adj_home": -0.036,
-   "inj_adj_away": 0.022,
-   "xg_home": 3.43,
-   "xg_away": 2.683,
-   "proj_home": 4.21,
-   "proj_away": 3.04,
-   "p_home": 0.678,
-   "p_away": 0.322,
-   "p_ot": 0.2027,
-   "fair_ml_home": -211,
-   "fair_ml_away": 211,
+   "inj_adj_home": -0.053,
+   "inj_adj_away": 0.043,
+   "xg_home": 3.449,
+   "xg_away": 2.664,
+   "proj_home": 4.23,
+   "proj_away": 3.02,
+   "p_home": 0.684,
+   "p_away": 0.316,
+   "p_ot": 0.2012,
+   "fair_ml_home": -216,
+   "fair_ml_away": 216,
    "exp_total": 7.25,
    "totals": {
     "4.5": {
-     "over": 0.862,
-     "under": 0.138
+     "over": 0.8619,
+     "under": 0.1381
     },
     "5.0": {
-     "over": 0.7274,
-     "under": 0.138
+     "over": 0.7275,
+     "under": 0.1381
     },
     "5.5": {
-     "over": 0.7274,
-     "under": 0.2726
+     "over": 0.7275,
+     "under": 0.2725
     },
     "6.0": {
      "over": 0.5969,
-     "under": 0.2726
+     "under": 0.2725
     },
     "6.5": {
      "over": 0.5969,
      "under": 0.4031
     },
     "7.0": {
-     "over": 0.428,
+     "over": 0.4281,
      "under": 0.4031
     },
     "7.5": {
-     "over": 0.428,
-     "under": 0.572
+     "over": 0.4281,
+     "under": 0.5719
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4808,
-    "away_+1.5": 0.5192,
-    "away_-1.5": 0.1828,
-    "home_+1.5": 0.8172
+    "home_-1.5": 0.4871,
+    "away_+1.5": 0.5129,
+    "away_-1.5": 0.1788,
+    "home_+1.5": 0.8212
    },
    "lock": {
     "home": "ANA",
