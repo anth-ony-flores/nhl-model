@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
  "data_through": "2026-12-16",
- "generated": "2026-12-17 16:41 MST",
+ "generated": "2026-12-17 16:51 MST",
  "league_xg60": 2.977,
  "b2b_effect": {
   "own_xg": -0.162,
@@ -68,17 +68,6 @@
     }
    ],
    "inj_away": [
-    {
-     "name": "Robert Thomas",
-     "status": "Day-To-Day",
-     "playerId": 8480023,
-     "position": "C",
-     "value": 0.117,
-     "regular": true,
-     "applied": false,
-     "note": "Thomas (lower body) is considered a game-time decision for Thursday's matchup against the Bruins, Jeremy Rutherford of The Athletic reports.",
-     "date": "2026-12-17"
-    },
     {
      "name": "Tyler Tucker",
      "status": "Injured Reserve",
@@ -249,33 +238,11 @@
    "away_goalie": {
     "id": 8481692,
     "name": "Dustin Wolf",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": -0.0052,
-    "options": [
-     {
-      "id": 8481692,
-      "name": "Dustin Wolf",
-      "gsax_per_xg": -0.0052
-     },
-     {
-      "id": 8482445,
-      "name": "Devin Cooley",
-      "gsax_per_xg": 0.047
-     }
-    ]
+    "options": []
    },
    "inj_home": [
-    {
-     "name": "Nikita Kucherov",
-     "status": "Day-To-Day",
-     "playerId": 8476453,
-     "position": "R",
-     "value": 0.1324,
-     "regular": false,
-     "applied": false,
-     "note": "Kucherov (upper body) is considered a game-time decision for Thursday's game against Calgary, Erik Erlendsson of LightningInsider.com reports.",
-     "date": "2026-12-17"
-    },
     {
      "name": "Emil Lilleberg",
      "status": "Injured Reserve",
@@ -481,20 +448,9 @@
    "away_goalie": {
     "id": 8475311,
     "name": "Darcy Kuemper",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": -0.0449,
-    "options": [
-     {
-      "id": 8475311,
-      "name": "Darcy Kuemper",
-      "gsax_per_xg": -0.0449
-     },
-     {
-      "id": 8476341,
-      "name": "Anton Forsberg",
-      "gsax_per_xg": 0.0256
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -711,27 +667,11 @@
     ]
    },
    "away_goalie": {
-    "id": 8480193,
-    "name": "Daniil Tarasov",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0039,
-    "options": [
-     {
-      "id": 8480193,
-      "name": "Daniil Tarasov",
-      "gsax_per_xg": -0.0039
-     },
-     {
-      "id": 8476434,
-      "name": "John Gibson",
-      "gsax_per_xg": -0.0068
-     },
-     {
-      "id": 8485545,
-      "name": "Michal Postava",
-      "gsax_per_xg": 0.0548
-     }
-    ]
+    "id": 8485545,
+    "name": "Michal Postava",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0548,
+    "options": []
    },
    "inj_home": [
     {
@@ -785,49 +725,49 @@
    "inj_adj_away": -0.01,
    "xg_home": 3.281,
    "xg_away": 2.884,
-   "proj_home": 3.67,
+   "proj_home": 3.48,
    "proj_away": 2.8,
-   "p_home": 0.6442,
-   "p_away": 0.3558,
-   "p_ot": 0.224,
-   "fair_ml_home": -181,
-   "fair_ml_away": 181,
-   "exp_total": 6.47,
+   "p_home": 0.614,
+   "p_away": 0.386,
+   "p_ot": 0.2335,
+   "fair_ml_home": -159,
+   "fair_ml_away": 159,
+   "exp_total": 6.27,
    "totals": {
     "4.5": {
-     "over": 0.7895,
-     "under": 0.2105
+     "over": 0.7674,
+     "under": 0.2326
     },
     "5.0": {
-     "over": 0.6195,
-     "under": 0.2105
+     "over": 0.5887,
+     "under": 0.2326
     },
     "5.5": {
-     "over": 0.6195,
-     "under": 0.3805
+     "over": 0.5887,
+     "under": 0.4113
     },
     "6.0": {
-     "over": 0.477,
-     "under": 0.3805
+     "over": 0.4456,
+     "under": 0.4113
     },
     "6.5": {
-     "over": 0.477,
-     "under": 0.523
+     "over": 0.4456,
+     "under": 0.5544
     },
     "7.0": {
-     "over": 0.3092,
-     "under": 0.523
+     "over": 0.2802,
+     "under": 0.5544
     },
     "7.5": {
-     "over": 0.3092,
-     "under": 0.6908
+     "over": 0.2802,
+     "under": 0.7198
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4333,
-    "away_+1.5": 0.5667,
-    "away_-1.5": 0.1986,
-    "home_+1.5": 0.8014
+    "home_-1.5": 0.4008,
+    "away_+1.5": 0.5992,
+    "away_-1.5": 0.2173,
+    "home_+1.5": 0.7827
    },
    "lock": {
     "home": "WSH",

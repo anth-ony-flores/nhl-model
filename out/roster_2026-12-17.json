@@ -1,7 +1,7 @@
 {
  "day": "2026-12-17",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-17 23:41 UTC",
+ "fetched": "2026-12-17 23:51 UTC",
  "teams": {
   "STL": {
    "game_id": 2026020551,
@@ -135,7 +135,10 @@
    "opp": "TBL",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8481692,
+    "name": "Dustin Wolf"
+   },
    "dressed_goalies": [
     {
      "id": 8482445,
@@ -145,7 +148,7 @@
     {
      "id": 8481692,
      "name": "Dustin Wolf",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -250,7 +253,10 @@
    "opp": "PIT",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8475311,
+    "name": "Darcy Kuemper"
+   },
    "dressed_goalies": [
     {
      "id": 8476341,
@@ -260,7 +266,7 @@
     {
      "id": 8475311,
      "name": "Darcy Kuemper",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -373,11 +379,46 @@
    "game_id": 2026020555,
    "opp": "WSH",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
+   "lineup_posted": true,
+   "starter": {
+    "id": 8485545,
+    "name": "Michal Postava"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8485545,
+     "name": "Michal Postava",
+     "starter": true
+    },
+    {
+     "id": 8480193,
+     "name": "Daniil Tarasov",
+     "starter": false
+    }
+   ],
    "scratches": [],
-   "dressed": []
+   "dressed": [
+    "Ben Chiarot",
+    "Kirby Dach",
+    "Andrew Copp",
+    "Albert Johansson",
+    "Lucas Raymond",
+    "Michael Brandsegg-Nyg\u00e3 Rd",
+    "Nate Danielson",
+    "Viktor Arvidsson",
+    "Carter Mazur",
+    "J.T. Compher",
+    "Moritz Seider",
+    "William Wallinder",
+    "Keegan Kolesar",
+    "Emmitt Finnie",
+    "Justin Faulk",
+    "Simon Edvinsson",
+    "Marco Kasper",
+    "Alex Debrincat",
+    "Michal Postava",
+    "Daniil Tarasov"
+   ]
   },
   "WSH": {
    "game_id": 2026020555,
