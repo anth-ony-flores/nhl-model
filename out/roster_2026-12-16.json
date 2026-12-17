@@ -1,27 +1,123 @@
 {
  "day": "2026-12-16",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-16 23:55 UTC",
+ "fetched": "2026-12-17 00:05 UTC",
  "teams": {
   "NYR": {
    "game_id": 2026020547,
    "opp": "PHI",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482193,
+    "name": "Dylan Garand"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482193,
+     "name": "Dylan Garand",
+     "starter": true
+    },
+    {
+     "id": 8476914,
+     "name": "Joonas Korpisalo",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Glenn Gawdin",
+     "pos": "C",
+     "playerId": 8478446,
+     "regular": true,
+     "value": 0.0056
+    }
+   ],
+   "dressed": [
+    "Sean Durzi",
+    "J.T. Miller",
+    "Alexis Lafreni\u00e3\u0088Re",
+    "Taylor Raddysh",
+    "Adam Fox",
+    "Tye Kartye",
+    "Anton Blidh",
+    "Marcus Pettersson",
+    "Marc Del Gaizo",
+    "Matthew Robertson",
+    "Noah Laba",
+    "Vladislav Gavrikov",
+    "Jaroslav Chmelar",
+    "Will Cuylle",
+    "Scott Morrow",
+    "Max Sasson",
+    "Ryan Mcleod",
+    "Matt Rempe",
+    "Vladimir Tarasenko",
+    "Mika Zibanejad",
+    "Dylan Garand",
+    "Joonas Korpisalo"
+   ]
   },
   "PHI": {
    "game_id": 2026020547,
    "opp": "NYR",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8479361,
+    "name": "Joseph Woll"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482783,
+     "name": "Aleksei Kolosov",
+     "starter": false
+    },
+    {
+     "id": 8479361,
+     "name": "Joseph Woll",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "David Jiricek",
+     "pos": "D",
+     "playerId": 8483460,
+     "regular": false,
+     "value": -0.0412
+    },
+    {
+     "name": "Noel Acciari",
+     "pos": "C",
+     "playerId": 8478569,
+     "regular": true,
+     "value": -0.023
+    }
+   ],
+   "dressed": [
+    "Travis Sanheim",
+    "Cam York",
+    "Jamie Drysdale",
+    "Travis Konecny",
+    "Sean Couturier",
+    "Christian Dvorak",
+    "Nick Seeler",
+    "Noah Cates",
+    "Matvei Michkov",
+    "Simon Benoit",
+    "Trevor Zegras",
+    "Cole Knuble",
+    "Rasmus Ristolainen",
+    "Michael Bunting",
+    "Oliver Bonk",
+    "Tyson Foerster",
+    "Owen Tippett",
+    "Denver Barkey",
+    "Porter Martone",
+    "Aleksei Kolosov",
+    "Joseph Woll"
+   ]
   },
   "NYI": {
    "game_id": 2026020548,

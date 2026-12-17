@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
  "data_through": "2026-12-15",
- "generated": "2026-12-16 16:55 MST",
+ "generated": "2026-12-16 17:05 MST",
  "league_xg60": 2.98,
  "b2b_effect": {
   "own_xg": -0.16,
@@ -21,38 +21,16 @@
    "home_goalie": {
     "id": 8479361,
     "name": "Joseph Woll",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": -0.0125,
-    "options": [
-     {
-      "id": 8479361,
-      "name": "Joseph Woll",
-      "gsax_per_xg": -0.0125
-     },
-     {
-      "id": 8478435,
-      "name": "Dan Vladar",
-      "gsax_per_xg": 0.0135
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
     "id": 8482193,
     "name": "Dylan Garand",
-    "basis": "back-to-back: rotated from yesterday's starter",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0238,
-    "options": [
-     {
-      "id": 8476914,
-      "name": "Joonas Korpisalo",
-      "gsax_per_xg": -0.0067
-     },
-     {
-      "id": 8482193,
-      "name": "Dylan Garand",
-      "gsax_per_xg": 0.0238
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -76,6 +54,17 @@
      "applied": false,
      "note": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
      "date": "2026-10-10"
+    },
+    {
+     "name": "Noel Acciari",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8478569,
+     "position": "C",
+     "value": -0.023,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-16"
     }
    ],
    "inj_away": [
@@ -144,44 +133,55 @@
      "applied": false,
      "note": "ir",
      "date": "2026-09-29"
+    },
+    {
+     "name": "Glenn Gawdin",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8478446,
+     "position": "C",
+     "value": 0.0056,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-16"
     }
    ],
-   "inj_adj_home": 0,
-   "inj_adj_away": -0.084,
-   "xg_home": 3.089,
-   "xg_away": 2.737,
-   "proj_home": 3.26,
-   "proj_away": 2.92,
-   "p_home": 0.5598,
-   "p_away": 0.4402,
-   "p_ot": 0.2422,
-   "fair_ml_home": -127,
-   "fair_ml_away": 127,
+   "inj_adj_home": -0.023,
+   "inj_adj_away": -0.078,
+   "xg_home": 3.103,
+   "xg_away": 2.723,
+   "proj_home": 3.28,
+   "proj_away": 2.9,
+   "p_home": 0.5646,
+   "p_away": 0.4354,
+   "p_ot": 0.2418,
+   "fair_ml_home": -130,
+   "fair_ml_away": 130,
    "exp_total": 6.18,
    "totals": {
     "4.5": {
-     "over": 0.756,
-     "under": 0.244
+     "over": 0.7559,
+     "under": 0.2441
     },
     "5.0": {
-     "over": 0.5727,
-     "under": 0.244
+     "over": 0.5726,
+     "under": 0.2441
     },
     "5.5": {
-     "over": 0.5727,
-     "under": 0.4273
+     "over": 0.5726,
+     "under": 0.4274
     },
     "6.0": {
-     "over": 0.4302,
-     "under": 0.4273
+     "over": 0.4301,
+     "under": 0.4274
     },
     "6.5": {
-     "over": 0.4302,
-     "under": 0.5698
+     "over": 0.4301,
+     "under": 0.5699
     },
     "7.0": {
      "over": 0.2659,
-     "under": 0.5698
+     "under": 0.5699
     },
     "7.5": {
      "over": 0.2659,
@@ -189,10 +189,10 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3504,
-    "away_+1.5": 0.6496,
-    "away_-1.5": 0.2549,
-    "home_+1.5": 0.7451
+    "home_-1.5": 0.3545,
+    "away_+1.5": 0.6455,
+    "away_-1.5": 0.2514,
+    "home_+1.5": 0.7486
    },
    "lock": {
     "home": "PHI",
