@@ -1,7 +1,7 @@
 {
  "day": "2026-12-16",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-17 01:50 UTC",
+ "fetched": "2026-12-17 02:00 UTC",
  "teams": {
   "NYR": {
    "game_id": 2026020547,
@@ -209,12 +209,15 @@
    "opp": "NYI",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8484996,
+    "name": "Ilya Nabokov"
+   },
    "dressed_goalies": [
     {
      "id": 8484996,
      "name": "Ilya Nabokov",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8475809,
@@ -273,12 +276,15 @@
    "opp": "ANA",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8482447,
+    "name": "Leevi Meril\u00e4inen"
+   },
    "dressed_goalies": [
     {
      "id": 8482447,
      "name": "Leevi Meril\u00e4inen",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8480947,
@@ -300,6 +306,13 @@
      "playerId": 8483395,
      "regular": false,
      "value": 0.0123
+    },
+    {
+     "name": "Cole Reinhardt",
+     "pos": "L",
+     "playerId": 8481133,
+     "regular": true,
+     "value": -0.0759
     }
    ],
    "dressed": [
@@ -312,7 +325,6 @@
     "Chase Wouters",
     "Marco Rossi",
     "Elias Pettersson",
-    "Cole Reinhardt",
     "Ty Mueller",
     "Elias Pettersson",
     "Paul Cotter",
