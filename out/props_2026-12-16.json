@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated": "2026-12-17T00:36:00Z",
+ "generated": "2026-12-17T00:46:10Z",
  "data_through": "2026-12-15",
  "picks_enabled": false,
  "params": {
@@ -11,13 +11,13 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 162,
-  "checked": 161,
-  "first_is_over": 161,
+  "pairs": 122,
+  "checked": 121,
+  "first_is_over": 121,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 305,
+ "lines": 230,
  "unmatched": [
   {
    "espn_id": "5275521",
@@ -28,7 +28,7 @@
    "why": "no MoneyPuck skater match (no recent games?)"
   }
  ],
- "unmatched_rate": 0.0033,
+ "unmatched_rate": 0.0043,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -64,9 +64,9 @@
    "away_name": "Rangers",
    "home_name": "Flyers",
    "start_utc": "2026-12-17T00:30:00Z",
-   "state": "pre",
-   "detail": "12/16 - 7:30 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "15:23 - 1st",
+   "frozen": true,
    "goal_factor": {
     "NYR": 0.911,
     "PHI": 1.086
@@ -2796,9 +2796,9 @@
       "opp": "NYI",
       "line": 2.5,
       "open_line": 2.5,
-      "over": "-120",
+      "over": "-115",
       "over_open": "-115",
-      "under": "-115",
+      "under": "-120",
       "under_open": "-115",
       "updated": "2026-12-16T11:23Z",
       "player_id": 8475172,
@@ -2817,11 +2817,11 @@
        "6.5": 0.0235,
        "7.5": 0.0084
       },
-      "mkt_over": 0.5049,
-      "edge_over": -0.0196,
-      "edge_under": 0.0196,
+      "mkt_over": 0.4951,
+      "edge_over": -0.0099,
+      "edge_under": 0.0099,
       "lean": "Under",
-      "edge": 0.0196,
+      "edge": 0.0099,
       "strong": false
      },
      {
@@ -2936,9 +2936,9 @@
       "opp": "NYI",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "-175",
+      "over": "-165",
       "over_open": "-175",
-      "under": "+130",
+      "under": "+125",
       "under_open": "+130",
       "updated": "2026-12-16T11:25Z",
       "player_id": 8486171,
@@ -2957,11 +2957,11 @@
        "6.5": 0.0071,
        "7.5": 0.002
       },
-      "mkt_over": 0.5941,
-      "edge_over": 0.0046,
-      "edge_under": -0.0046,
+      "mkt_over": 0.5835,
+      "edge_over": 0.0152,
+      "edge_under": -0.0152,
       "lean": "Over",
-      "edge": 0.0046,
+      "edge": 0.0152,
       "strong": false
      },
      {
@@ -3076,9 +3076,9 @@
       "opp": "NYI",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "-120",
+      "over": "-115",
       "over_open": "-120",
-      "under": "-115",
+      "under": "-120",
       "under_open": "-110",
       "updated": "2026-12-16T11:17Z",
       "player_id": 8475768,
@@ -3097,11 +3097,11 @@
        "6.5": 0.0029,
        "7.5": 0.0007
       },
-      "mkt_over": 0.5049,
-      "edge_over": 0.0027,
-      "edge_under": -0.0027,
+      "mkt_over": 0.4951,
+      "edge_over": 0.0125,
+      "edge_under": -0.0125,
       "lean": "Over",
-      "edge": 0.0027,
+      "edge": 0.0125,
       "strong": false
      },
      {
@@ -4791,9 +4791,9 @@
       "opp": "COL",
       "line": 27.5,
       "open_line": 27.5,
-      "over": "-110",
+      "over": "-120",
       "over_open": "-120",
-      "under": "-120",
+      "under": "-110",
       "under_open": "-110",
       "updated": "2026-12-16T20:43Z",
       "player_id": 8473575,
@@ -4834,11 +4834,11 @@
        "40.5": 0.0265,
        "41.5": 0.0191
       },
-      "mkt_over": 0.4899,
-      "edge_over": -0.0018,
-      "edge_under": 0.0018,
+      "mkt_over": 0.5101,
+      "edge_over": -0.0221,
+      "edge_under": 0.0221,
       "lean": "Under",
-      "edge": 0.0018,
+      "edge": 0.0221,
       "strong": false
      },
      {
