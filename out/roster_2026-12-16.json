@@ -1,7 +1,7 @@
 {
  "day": "2026-12-16",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-17 02:41 UTC",
+ "fetched": "2026-12-17 02:51 UTC",
  "teams": {
   "NYR": {
    "game_id": 2026020547,
@@ -409,21 +409,135 @@
    "game_id": 2026020550,
    "opp": "VGK",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482137,
+    "name": "Yaroslav Askarov"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482137,
+     "name": "Yaroslav Askarov",
+     "starter": true
+    },
+    {
+     "id": 8477968,
+     "name": "Alex Nedeljkovic",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nolan Allan",
+     "pos": "D",
+     "playerId": 8482700,
+     "regular": false,
+     "value": -0.0755
+    },
+    {
+     "name": "Cam Lund",
+     "pos": "C",
+     "playerId": 8483481,
+     "regular": true,
+     "value": -0.0266
+    },
+    {
+     "name": "Adam Gaudette",
+     "pos": "R",
+     "playerId": 8478874,
+     "regular": true,
+     "value": -0.0355
+    }
+   ],
+   "dressed": [
+    "Will Smith",
+    "Sam Dickinson",
+    "Michael Kesselring",
+    "Dmitry Orlov",
+    "Ty Dellandrea",
+    "Alexander Wennberg",
+    "Barclay Goodrow",
+    "Darnell Nurse",
+    "Mason Marchment",
+    "Ivar Stenberg",
+    "Luca Cagnoni",
+    "Kiefer Sherwood",
+    "Collin Graf",
+    "Zack Ostapchuk",
+    "Jacob Trouba",
+    "Macklin Celebrini",
+    "Tyler Toffoli",
+    "Michael Misa",
+    "Yaroslav Askarov",
+    "Alex Nedeljkovic"
+   ]
   },
   "VGK": {
    "game_id": 2026020550,
    "opp": "SJS",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8478499,
+    "name": "Adin Hill"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8478499,
+     "name": "Adin Hill",
+     "starter": true
+    },
+    {
+     "id": 8479394,
+     "name": "Carter Hart",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Raphael Lavoie",
+     "pos": "C",
+     "playerId": 8481534,
+     "regular": true,
+     "value": -0.053
+    },
+    {
+     "name": "Dylan Coghlan",
+     "pos": "D",
+     "playerId": 8479639,
+     "regular": true,
+     "value": 0.0353
+    },
+    {
+     "name": "Victor Olofsson",
+     "pos": "L",
+     "playerId": 8478109,
+     "regular": true,
+     "value": 0.0429
+    }
+   ],
+   "dressed": [
+    "Brayden Mcnabb",
+    "Rasmus Andersson",
+    "Jeremy Lauzon",
+    "Jack Eichel",
+    "Noah Hanifin",
+    "Marc Gatcomb",
+    "Trevor Connelly",
+    "Nic Dowd",
+    "Shea Theodore",
+    "Tanner Laczynski",
+    "Parker Wotherspoon",
+    "Braeden Bowman",
+    "Jonas Rondbjerg",
+    "Tomas Hertl",
+    "Ivan Barbashev",
+    "Mark Stone",
+    "William Karlsson",
+    "Mitch Marner",
+    "Adin Hill",
+    "Carter Hart"
+   ]
   }
  }
 }
