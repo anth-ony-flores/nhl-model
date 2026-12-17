@@ -1,12 +1,23 @@
 {
  "day": "2026-12-17",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-16 20:11",
+ "fetched": "2026-12-17 06:50",
  "k": 1.0,
  "teams": {
   "ANA": {
    "missing_value": -0.0356,
    "players": [
+    {
+     "name": "Jeff Malott",
+     "status": "Day-To-Day",
+     "playerId": 8482408,
+     "position": "L",
+     "value": 0.0804,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-17"
+    },
     {
      "name": "Troy Terry",
      "status": "Out",
@@ -972,7 +983,7 @@
    ]
   },
   "VAN": {
-   "missing_value": 0.043,
+   "missing_value": 0.0207,
    "players": [
     {
      "name": "Tom Willander",
@@ -982,7 +993,18 @@
      "value": 0.0207,
      "regular": true,
      "applied": true,
-     "note": "out",
+     "note": "Willander is dealing with a lower-body injury, which kept him out of Wednesday's game versus the Ducks, Canucks play-by-play announcer Brendan Batchelor reports.",
+     "date": "2026-12-17"
+    },
+    {
+     "name": "Elias Pettersson",
+     "status": "Day-To-Day",
+     "playerId": 8480012,
+     "position": "C",
+     "value": 0.0134,
+     "regular": false,
+     "applied": false,
+     "note": "day-to-day",
      "date": "2026-12-17"
     },
     {
@@ -991,8 +1013,8 @@
      "playerId": 8478498,
      "position": "L",
      "value": 0.0223,
-     "regular": true,
-     "applied": true,
+     "regular": false,
+     "applied": false,
      "note": "DeBrusk (upper body) was moved to injured reserve Saturday, per Ben Kuzma of Postmedia.",
      "date": "2026-12-12"
     },
