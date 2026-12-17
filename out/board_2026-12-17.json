@@ -1,0 +1,2296 @@
+{
+ "date": "2026-12-17",
+ "data_through": "2026-12-15",
+ "generated": "2026-12-16 20:11 MST",
+ "league_xg60": 2.98,
+ "b2b_effect": {
+  "own_xg": -0.16,
+  "opp_xg": 0.168
+ },
+ "games": [
+  {
+   "id": 2026020551,
+   "start_utc": "2026-12-18T00:00:00Z",
+   "venue": "TD Garden",
+   "home": "BOS",
+   "away": "STL",
+   "home_name": "Bruins",
+   "away_name": "Blues",
+   "home_b2b": false,
+   "away_b2b": false,
+   "home_goalie": {
+    "id": 8480280,
+    "name": "Jeremy Swayman",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": 0.0419,
+    "options": [
+     {
+      "id": 8480280,
+      "name": "Jeremy Swayman",
+      "gsax_per_xg": 0.0419
+     },
+     {
+      "id": 8480022,
+      "name": "Michael Dipietro",
+      "gsax_per_xg": 0.0614
+     }
+    ]
+   },
+   "away_goalie": {
+    "id": 8480981,
+    "name": "Joel Hofer",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": 0.1059,
+    "options": [
+     {
+      "id": 8480981,
+      "name": "Joel Hofer",
+      "gsax_per_xg": 0.1059
+     },
+     {
+      "id": 8476412,
+      "name": "Jordan Binnington",
+      "gsax_per_xg": -0.116
+     }
+    ]
+   },
+   "inj_home": [
+    {
+     "name": "Hampus Lindholm",
+     "status": "Out",
+     "playerId": 8476854,
+     "position": "D",
+     "value": 0.1643,
+     "regular": true,
+     "applied": true,
+     "note": "Lindholm (upper body) is expected to miss multiple weeks, per Scott McLaughlin of WEEI.",
+     "date": "2026-12-15"
+    },
+    {
+     "name": "Nikita Zadorov",
+     "status": "Injured Reserve",
+     "playerId": 8477507,
+     "position": "D",
+     "value": -0.045,
+     "regular": true,
+     "applied": true,
+     "note": "Zadorov (forearm) was moved to injured reserve Saturday, per the NHL media site.",
+     "date": "2026-12-12"
+    },
+    {
+     "name": "David Pastrnak",
+     "status": "Injured Reserve",
+     "playerId": 8477956,
+     "position": "R",
+     "value": 0.0583,
+     "regular": false,
+     "applied": false,
+     "note": "ir",
+     "date": "2026-12-09"
+    },
+    {
+     "name": "Elias Lindholm",
+     "status": "Injured Reserve",
+     "playerId": 8477496,
+     "position": "C",
+     "value": 0.032,
+     "regular": false,
+     "applied": false,
+     "note": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal.",
+     "date": "2026-12-01"
+    }
+   ],
+   "inj_away": [
+    {
+     "name": "Robert Thomas",
+     "status": "Day-To-Day",
+     "playerId": 8480023,
+     "position": "C",
+     "value": 0.117,
+     "regular": true,
+     "applied": false,
+     "note": "Thomas (lower body) will travel with the Blues and might be an option for Thursday's game in Boston, per Lou Korac of NHL.com.",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "Tyler Tucker",
+     "status": "Injured Reserve",
+     "playerId": 8481006,
+     "position": "D",
+     "value": 0.0615,
+     "regular": false,
+     "applied": false,
+     "note": "Tucker (knee) was assigned to AHL Springfield on Thursday for conditioning purposes.",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "Dillon Dube",
+     "status": "Injured Reserve",
+     "playerId": 8479346,
+     "position": "C",
+     "value": -0.0925,
+     "regular": false,
+     "applied": false,
+     "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "Torey Krug",
+     "status": "Injured Reserve",
+     "playerId": 8476792,
+     "position": "D",
+     "value": 0.0022,
+     "regular": false,
+     "applied": false,
+     "note": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
+     "date": "2026-10-13"
+    }
+   ],
+   "inj_adj_home": 0.119,
+   "inj_adj_away": 0,
+   "xg_home": 2.985,
+   "xg_away": 3.126,
+   "proj_home": 3.06,
+   "proj_away": 3.25,
+   "p_home": 0.4691,
+   "p_away": 0.5309,
+   "p_ot": 0.2412,
+   "fair_ml_home": 113,
+   "fair_ml_away": -113,
+   "exp_total": 6.31,
+   "totals": {
+    "4.5": {
+     "over": 0.7716,
+     "under": 0.2284
+    },
+    "5.0": {
+     "over": 0.5934,
+     "under": 0.2284
+    },
+    "5.5": {
+     "over": 0.5934,
+     "under": 0.4066
+    },
+    "6.0": {
+     "over": 0.4516,
+     "under": 0.4066
+    },
+    "6.5": {
+     "over": 0.4516,
+     "under": 0.5484
+    },
+    "7.0": {
+     "over": 0.2847,
+     "under": 0.5484
+    },
+    "7.5": {
+     "over": 0.2847,
+     "under": 0.7153
+    }
+   },
+   "puck_line": {
+    "home_-1.5": 0.2786,
+    "away_+1.5": 0.7214,
+    "away_-1.5": 0.3282,
+    "home_+1.5": 0.6718
+   },
+   "lock": {
+    "home": "BOS",
+    "away": "STL",
+    "locked": "2026-12-16 20:11 MST",
+    "p_home": 0.4691,
+    "exp_total": 6.31,
+    "totals": {
+     "4.5": {
+      "over": 0.7716,
+      "under": 0.2284
+     },
+     "5.0": {
+      "over": 0.5934,
+      "under": 0.2284
+     },
+     "5.5": {
+      "over": 0.5934,
+      "under": 0.4066
+     },
+     "6.0": {
+      "over": 0.4516,
+      "under": 0.4066
+     },
+     "6.5": {
+      "over": 0.4516,
+      "under": 0.5484
+     },
+     "7.0": {
+      "over": 0.2847,
+      "under": 0.5484
+     },
+     "7.5": {
+      "over": 0.2847,
+      "under": 0.7153
+     }
+    },
+    "puck_line": {
+     "home_-1.5": 0.2786,
+     "away_+1.5": 0.7214,
+     "away_-1.5": 0.3282,
+     "home_+1.5": 0.6718
+    },
+    "home_goalie": "Jeremy Swayman",
+    "away_goalie": "Joel Hofer"
+   }
+  },
+  {
+   "id": 2026020552,
+   "start_utc": "2026-12-18T00:00:00Z",
+   "venue": "Benchmark International Arena",
+   "home": "TBL",
+   "away": "CGY",
+   "home_name": "Lightning",
+   "away_name": "Flames",
+   "home_b2b": false,
+   "away_b2b": false,
+   "home_goalie": {
+    "id": 8476883,
+    "name": "Andrei Vasilevskiy",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": 0.0724,
+    "options": [
+     {
+      "id": 8476883,
+      "name": "Andrei Vasilevskiy",
+      "gsax_per_xg": 0.0724
+     },
+     {
+      "id": 8483710,
+      "name": "Dennis Hildeby",
+      "gsax_per_xg": -0.0275
+     }
+    ]
+   },
+   "away_goalie": {
+    "id": 8481692,
+    "name": "Dustin Wolf",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": -0.0052,
+    "options": [
+     {
+      "id": 8481692,
+      "name": "Dustin Wolf",
+      "gsax_per_xg": -0.0052
+     },
+     {
+      "id": 8482445,
+      "name": "Devin Cooley",
+      "gsax_per_xg": 0.0471
+     }
+    ]
+   },
+   "inj_home": [
+    {
+     "name": "Nikita Kucherov",
+     "status": "Day-To-Day",
+     "playerId": 8476453,
+     "position": "R",
+     "value": 0.1324,
+     "regular": false,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "Emil Lilleberg",
+     "status": "Injured Reserve",
+     "playerId": 8482929,
+     "position": "D",
+     "value": -0.0768,
+     "regular": true,
+     "applied": true,
+     "note": "ir",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "Brandon Hagel",
+     "status": "Injured Reserve",
+     "playerId": 8479542,
+     "position": "L",
+     "value": 0.2187,
+     "regular": false,
+     "applied": false,
+     "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
+     "date": "2026-12-05"
+    },
+    {
+     "name": "Pontus Holmberg",
+     "status": "Injured Reserve",
+     "playerId": 8480995,
+     "position": "R",
+     "value": -0.0161,
+     "regular": false,
+     "applied": false,
+     "note": "ir",
+     "date": "2026-11-27"
+    },
+    {
+     "name": "Conor Geekie",
+     "status": "Injured Reserve",
+     "playerId": 8483447,
+     "position": "C",
+     "value": -0.085,
+     "regular": false,
+     "applied": false,
+     "note": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months.",
+     "date": "2026-11-24"
+    }
+   ],
+   "inj_away": [
+    {
+     "name": "Jonathan Huberdeau",
+     "status": "Day-To-Day",
+     "playerId": 8476456,
+     "position": "L",
+     "value": 0.0226,
+     "regular": false,
+     "applied": false,
+     "note": "The Flames announced Wednesday that Huberdeau (upper body) is considered day-to-day, Eric Francis of Sportsnet reports.",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "Brennan Othmann",
+     "status": "Injured Reserve",
+     "playerId": 8482747,
+     "position": "L",
+     "value": -0.0431,
+     "regular": false,
+     "applied": false,
+     "note": "ir",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "Kevin Bahl",
+     "status": "Injured Reserve",
+     "playerId": 8480860,
+     "position": "D",
+     "value": -0.0702,
+     "regular": false,
+     "applied": false,
+     "note": "Bahl will undergo surgery for a ruptured Achilles tendon and won't play again in the 2026-27 season, the Flames announced Sunday.",
+     "date": "2026-11-08"
+    }
+   ],
+   "inj_adj_home": -0.077,
+   "inj_adj_away": 0,
+   "xg_home": 3.547,
+   "xg_away": 2.451,
+   "proj_home": 3.86,
+   "proj_away": 2.37,
+   "p_home": 0.7389,
+   "p_away": 0.2611,
+   "p_ot": 0.2025,
+   "fair_ml_home": -283,
+   "fair_ml_away": 283,
+   "exp_total": 6.23,
+   "totals": {
+    "4.5": {
+     "over": 0.7612,
+     "under": 0.2388
+    },
+    "5.0": {
+     "over": 0.5843,
+     "under": 0.2388
+    },
+    "5.5": {
+     "over": 0.5843,
+     "under": 0.4157
+    },
+    "6.0": {
+     "over": 0.4367,
+     "under": 0.4157
+    },
+    "6.5": {
+     "over": 0.4367,
+     "under": 0.5633
+    },
+    "7.0": {
+     "over": 0.2757,
+     "under": 0.5633
+    },
+    "7.5": {
+     "over": 0.2757,
+     "under": 0.7243
+    }
+   },
+   "puck_line": {
+    "home_-1.5": 0.528,
+    "away_+1.5": 0.472,
+    "away_-1.5": 0.1356,
+    "home_+1.5": 0.8644
+   },
+   "lock": {
+    "home": "TBL",
+    "away": "CGY",
+    "locked": "2026-12-16 20:11 MST",
+    "p_home": 0.7389,
+    "exp_total": 6.23,
+    "totals": {
+     "4.5": {
+      "over": 0.7612,
+      "under": 0.2388
+     },
+     "5.0": {
+      "over": 0.5843,
+      "under": 0.2388
+     },
+     "5.5": {
+      "over": 0.5843,
+      "under": 0.4157
+     },
+     "6.0": {
+      "over": 0.4367,
+      "under": 0.4157
+     },
+     "6.5": {
+      "over": 0.4367,
+      "under": 0.5633
+     },
+     "7.0": {
+      "over": 0.2757,
+      "under": 0.5633
+     },
+     "7.5": {
+      "over": 0.2757,
+      "under": 0.7243
+     }
+    },
+    "puck_line": {
+     "home_-1.5": 0.528,
+     "away_+1.5": 0.472,
+     "away_-1.5": 0.1356,
+     "home_+1.5": 0.8644
+    },
+    "home_goalie": "Andrei Vasilevskiy",
+    "away_goalie": "Dustin Wolf"
+   }
+  },
+  {
+   "id": 2026020554,
+   "start_utc": "2026-12-18T00:00:00Z",
+   "venue": "PPG Paints Arena",
+   "home": "PIT",
+   "away": "LAK",
+   "home_name": "Penguins",
+   "away_name": "Kings",
+   "home_b2b": false,
+   "away_b2b": false,
+   "home_goalie": {
+    "id": 8483703,
+    "name": "Sergei Murashov",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": -0.0233,
+    "options": [
+     {
+      "id": 8483703,
+      "name": "Sergei Murashov",
+      "gsax_per_xg": -0.0233
+     },
+     {
+      "id": 8481668,
+      "name": "Arturs Silovs",
+      "gsax_per_xg": -0.0607
+     }
+    ]
+   },
+   "away_goalie": {
+    "id": 8475311,
+    "name": "Darcy Kuemper",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": -0.0449,
+    "options": [
+     {
+      "id": 8475311,
+      "name": "Darcy Kuemper",
+      "gsax_per_xg": -0.0449
+     },
+     {
+      "id": 8476341,
+      "name": "Anton Forsberg",
+      "gsax_per_xg": 0.0256
+     }
+    ]
+   },
+   "inj_home": [
+    {
+     "name": "Owen Pickering",
+     "status": "Out",
+     "playerId": 8483503,
+     "position": "D",
+     "value": -0.0197,
+     "regular": false,
+     "applied": false,
+     "note": "out",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "Egor Chinakhov",
+     "status": "Injured Reserve",
+     "playerId": 8482475,
+     "position": "R",
+     "value": -0.0262,
+     "regular": false,
+     "applied": false,
+     "note": "The Penguins announced Wednesday that Chinakhov (lower body) is considered week-to-week and will be re-evaluated after Christmas.",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "Trevor van Riemsdyk",
+     "status": "Injured Reserve",
+     "playerId": 8477845,
+     "position": "D",
+     "value": 0.0248,
+     "regular": true,
+     "applied": true,
+     "note": "ir",
+     "date": "2026-12-14"
+    },
+    {
+     "name": "Elmer Soderblom",
+     "status": "Injured Reserve",
+     "playerId": 8481725,
+     "position": "L",
+     "value": 0.0144,
+     "regular": false,
+     "applied": false,
+     "note": "Soderblom (upper body) practiced in a non-contact sweater Friday, Seth Rorabaugh of Tribune-Review Sports reports.",
+     "date": "2026-12-04"
+    },
+    {
+     "name": "Ryan Graves",
+     "status": "Injured Reserve",
+     "playerId": 8477435,
+     "position": "D",
+     "value": 0.0175,
+     "regular": false,
+     "applied": false,
+     "note": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
+     "date": "2026-09-27"
+    }
+   ],
+   "inj_away": [],
+   "inj_adj_home": 0.025,
+   "inj_adj_away": 0.0,
+   "xg_home": 2.935,
+   "xg_away": 2.869,
+   "proj_home": 3.37,
+   "proj_away": 3.06,
+   "p_home": 0.5528,
+   "p_away": 0.4472,
+   "p_ot": 0.2374,
+   "fair_ml_home": -124,
+   "fair_ml_away": 124,
+   "exp_total": 6.43,
+   "totals": {
+    "4.5": {
+     "over": 0.7852,
+     "under": 0.2148
+    },
+    "5.0": {
+     "over": 0.6121,
+     "under": 0.2148
+    },
+    "5.5": {
+     "over": 0.6121,
+     "under": 0.3879
+    },
+    "6.0": {
+     "over": 0.471,
+     "under": 0.3879
+    },
+    "6.5": {
+     "over": 0.471,
+     "under": 0.529
+    },
+    "7.0": {
+     "over": 0.3023,
+     "under": 0.529
+    },
+    "7.5": {
+     "over": 0.3023,
+     "under": 0.6977
+    }
+   },
+   "puck_line": {
+    "home_-1.5": 0.3487,
+    "away_+1.5": 0.6513,
+    "away_-1.5": 0.2636,
+    "home_+1.5": 0.7364
+   },
+   "lock": {
+    "home": "PIT",
+    "away": "LAK",
+    "locked": "2026-12-16 20:11 MST",
+    "p_home": 0.5528,
+    "exp_total": 6.43,
+    "totals": {
+     "4.5": {
+      "over": 0.7852,
+      "under": 0.2148
+     },
+     "5.0": {
+      "over": 0.6121,
+      "under": 0.2148
+     },
+     "5.5": {
+      "over": 0.6121,
+      "under": 0.3879
+     },
+     "6.0": {
+      "over": 0.471,
+      "under": 0.3879
+     },
+     "6.5": {
+      "over": 0.471,
+      "under": 0.529
+     },
+     "7.0": {
+      "over": 0.3023,
+      "under": 0.529
+     },
+     "7.5": {
+      "over": 0.3023,
+      "under": 0.6977
+     }
+    },
+    "puck_line": {
+     "home_-1.5": 0.3487,
+     "away_+1.5": 0.6513,
+     "away_-1.5": 0.2636,
+     "home_+1.5": 0.7364
+    },
+    "home_goalie": "Sergei Murashov",
+    "away_goalie": "Darcy Kuemper"
+   }
+  },
+  {
+   "id": 2026020555,
+   "start_utc": "2026-12-18T00:00:00Z",
+   "venue": "Capital One Arena",
+   "home": "WSH",
+   "away": "DET",
+   "home_name": "Capitals",
+   "away_name": "Red Wings",
+   "home_b2b": false,
+   "away_b2b": false,
+   "home_goalie": {
+    "id": 8480313,
+    "name": "Logan Thompson",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": 0.0554,
+    "options": [
+     {
+      "id": 8480313,
+      "name": "Logan Thompson",
+      "gsax_per_xg": 0.0554
+     },
+     {
+      "id": 8483532,
+      "name": "Clay Stevenson",
+      "gsax_per_xg": 0.0033
+     }
+    ]
+   },
+   "away_goalie": {
+    "id": 8480193,
+    "name": "Daniil Tarasov",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": -0.0039,
+    "options": [
+     {
+      "id": 8480193,
+      "name": "Daniil Tarasov",
+      "gsax_per_xg": -0.0039
+     },
+     {
+      "id": 8476434,
+      "name": "John Gibson",
+      "gsax_per_xg": -0.0068
+     },
+     {
+      "id": 8485545,
+      "name": "Michal Postava",
+      "gsax_per_xg": 0.0551
+     }
+    ]
+   },
+   "inj_home": [
+    {
+     "name": "Jakob Chychrun",
+     "status": "Injured Reserve",
+     "playerId": 8479345,
+     "position": "D",
+     "value": 0.0113,
+     "regular": false,
+     "applied": false,
+     "note": "Chychrun (upper body) was placed on injured reserve Monday.",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Jordan Kyrou",
+     "status": "Injured Reserve",
+     "playerId": 8479385,
+     "position": "R",
+     "value": 0.105,
+     "regular": false,
+     "applied": false,
+     "note": "Kyrou (upper body) was put on injured reserve Friday.",
+     "date": "2026-11-27"
+    }
+   ],
+   "inj_away": [
+    {
+     "name": "Michael Rasmussen",
+     "status": "Day-To-Day",
+     "playerId": 8479992,
+     "position": "C",
+     "value": -0.0097,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "Mason Appleton",
+     "status": "Injured Reserve",
+     "playerId": 8478891,
+     "position": "C",
+     "value": -0.0337,
+     "regular": false,
+     "applied": false,
+     "note": "Appleton (undisclosed) was placed on injured reserve Friday.",
+     "date": "2026-12-05"
+    }
+   ],
+   "inj_adj_home": 0,
+   "inj_adj_away": 0,
+   "xg_home": 3.308,
+   "xg_away": 2.868,
+   "proj_home": 3.7,
+   "proj_away": 2.78,
+   "p_home": 0.6509,
+   "p_away": 0.3491,
+   "p_ot": 0.2224,
+   "fair_ml_home": -186,
+   "fair_ml_away": 186,
+   "exp_total": 6.48,
+   "totals": {
+    "4.5": {
+     "over": 0.7906,
+     "under": 0.2094
+    },
+    "5.0": {
+     "over": 0.6212,
+     "under": 0.2094
+    },
+    "5.5": {
+     "over": 0.6212,
+     "under": 0.3788
+    },
+    "6.0": {
+     "over": 0.4787,
+     "under": 0.3788
+    },
+    "6.5": {
+     "over": 0.4787,
+     "under": 0.5213
+    },
+    "7.0": {
+     "over": 0.3109,
+     "under": 0.5213
+    },
+    "7.5": {
+     "over": 0.3109,
+     "under": 0.6891
+    }
+   },
+   "puck_line": {
+    "home_-1.5": 0.44,
+    "away_+1.5": 0.56,
+    "away_-1.5": 0.1942,
+    "home_+1.5": 0.8058
+   },
+   "lock": {
+    "home": "WSH",
+    "away": "DET",
+    "locked": "2026-12-16 20:11 MST",
+    "p_home": 0.6509,
+    "exp_total": 6.48,
+    "totals": {
+     "4.5": {
+      "over": 0.7906,
+      "under": 0.2094
+     },
+     "5.0": {
+      "over": 0.6212,
+      "under": 0.2094
+     },
+     "5.5": {
+      "over": 0.6212,
+      "under": 0.3788
+     },
+     "6.0": {
+      "over": 0.4787,
+      "under": 0.3788
+     },
+     "6.5": {
+      "over": 0.4787,
+      "under": 0.5213
+     },
+     "7.0": {
+      "over": 0.3109,
+      "under": 0.5213
+     },
+     "7.5": {
+      "over": 0.3109,
+      "under": 0.6891
+     }
+    },
+    "puck_line": {
+     "home_-1.5": 0.44,
+     "away_+1.5": 0.56,
+     "away_-1.5": 0.1942,
+     "home_+1.5": 0.8058
+    },
+    "home_goalie": "Logan Thompson",
+    "away_goalie": "Daniil Tarasov"
+   }
+  },
+  {
+   "id": 2026020556,
+   "start_utc": "2026-12-18T00:00:00Z",
+   "venue": "Nationwide Arena",
+   "home": "CBJ",
+   "away": "SEA",
+   "home_name": "Blue Jackets",
+   "away_name": "Kraken",
+   "home_b2b": false,
+   "away_b2b": false,
+   "home_goalie": {
+    "id": 8482982,
+    "name": "Jet Greaves",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": 0.0386,
+    "options": [
+     {
+      "id": 8482982,
+      "name": "Jet Greaves",
+      "gsax_per_xg": 0.0386
+     },
+     {
+      "id": 8475660,
+      "name": "Cam Talbot",
+      "gsax_per_xg": 0.0
+     }
+    ]
+   },
+   "away_goalie": {
+    "id": 8478916,
+    "name": "Joey Daccord",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": -0.0397,
+    "options": [
+     {
+      "id": 8478916,
+      "name": "Joey Daccord",
+      "gsax_per_xg": -0.0397
+     },
+     {
+      "id": 8475831,
+      "name": "Philipp Grubauer",
+      "gsax_per_xg": 0.0024
+     },
+     {
+      "id": 8483668,
+      "name": "Nikke Kokko",
+      "gsax_per_xg": -0.0303
+     }
+    ]
+   },
+   "inj_home": [],
+   "inj_away": [
+    {
+     "name": "Mackie Samoskevich",
+     "status": "Injured Reserve",
+     "playerId": 8482713,
+     "position": "R",
+     "value": 0.0666,
+     "regular": true,
+     "applied": true,
+     "note": "ir",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "Berkly Catton",
+     "status": "Injured Reserve",
+     "playerId": 8484800,
+     "position": "C",
+     "value": 0.0565,
+     "regular": false,
+     "applied": false,
+     "note": "Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months.",
+     "date": "2026-12-02"
+    },
+    {
+     "name": "Jared McCann",
+     "status": "Injured Reserve",
+     "playerId": 8477955,
+     "position": "L",
+     "value": 0.0686,
+     "regular": false,
+     "applied": false,
+     "note": "McCann (lower body) will be out for approximately 10 weeks, the team announced Sunday.",
+     "date": "2026-10-25"
+    }
+   ],
+   "inj_adj_home": 0.0,
+   "inj_adj_away": 0.067,
+   "xg_home": 3.079,
+   "xg_away": 2.584,
+   "proj_home": 3.45,
+   "proj_away": 2.78,
+   "p_home": 0.6137,
+   "p_away": 0.3863,
+   "p_ot": 0.2345,
+   "fair_ml_home": -159,
+   "fair_ml_away": 159,
+   "exp_total": 6.23,
+   "totals": {
+    "4.5": {
+     "over": 0.7621,
+     "under": 0.2379
+    },
+    "5.0": {
+     "over": 0.5816,
+     "under": 0.2379
+    },
+    "5.5": {
+     "over": 0.5816,
+     "under": 0.4184
+    },
+    "6.0": {
+     "over": 0.4383,
+     "under": 0.4184
+    },
+    "6.5": {
+     "over": 0.4383,
+     "under": 0.5617
+    },
+    "7.0": {
+     "over": 0.2738,
+     "under": 0.5617
+    },
+    "7.5": {
+     "over": 0.2738,
+     "under": 0.7262
+    }
+   },
+   "puck_line": {
+    "home_-1.5": 0.3996,
+    "away_+1.5": 0.6004,
+    "away_-1.5": 0.217,
+    "home_+1.5": 0.783
+   },
+   "lock": {
+    "home": "CBJ",
+    "away": "SEA",
+    "locked": "2026-12-16 20:11 MST",
+    "p_home": 0.6137,
+    "exp_total": 6.23,
+    "totals": {
+     "4.5": {
+      "over": 0.7621,
+      "under": 0.2379
+     },
+     "5.0": {
+      "over": 0.5816,
+      "under": 0.2379
+     },
+     "5.5": {
+      "over": 0.5816,
+      "under": 0.4184
+     },
+     "6.0": {
+      "over": 0.4383,
+      "under": 0.4184
+     },
+     "6.5": {
+      "over": 0.4383,
+      "under": 0.5617
+     },
+     "7.0": {
+      "over": 0.2738,
+      "under": 0.5617
+     },
+     "7.5": {
+      "over": 0.2738,
+      "under": 0.7262
+     }
+    },
+    "puck_line": {
+     "home_-1.5": 0.3996,
+     "away_+1.5": 0.6004,
+     "away_-1.5": 0.217,
+     "home_+1.5": 0.783
+    },
+    "home_goalie": "Jet Greaves",
+    "away_goalie": "Joey Daccord"
+   }
+  },
+  {
+   "id": 2026020553,
+   "start_utc": "2026-12-18T00:30:00Z",
+   "venue": "Prudential Center",
+   "home": "NJD",
+   "away": "TOR",
+   "home_name": "Devils",
+   "away_name": "Maple Leafs",
+   "home_b2b": false,
+   "away_b2b": false,
+   "home_goalie": {
+    "id": 8476945,
+    "name": "Connor Hellebuyck",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": 0.0609,
+    "options": [
+     {
+      "id": 8476945,
+      "name": "Connor Hellebuyck",
+      "gsax_per_xg": 0.0609
+     },
+     {
+      "id": 8474596,
+      "name": "Jake Allen",
+      "gsax_per_xg": -0.0399
+     }
+    ]
+   },
+   "away_goalie": {
+    "id": 8476932,
+    "name": "Anthony Stolarz",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": 0.0377,
+    "options": [
+     {
+      "id": 8476932,
+      "name": "Anthony Stolarz",
+      "gsax_per_xg": 0.0377
+     },
+     {
+      "id": 8475683,
+      "name": "Sergei Bobrovsky",
+      "gsax_per_xg": -0.0232
+     }
+    ]
+   },
+   "inj_home": [
+    {
+     "name": "Brett Pesce",
+     "status": "Injured Reserve",
+     "playerId": 8477488,
+     "position": "D",
+     "value": 0.0367,
+     "regular": true,
+     "applied": true,
+     "note": "Pesce (throat) was moved from regular IR to long-term injured reserve Friday.",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "Cody Glass",
+     "status": "Injured Reserve",
+     "playerId": 8479996,
+     "position": "C",
+     "value": -0.0297,
+     "regular": true,
+     "applied": true,
+     "note": "ir",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "Johnathan Kovacevic",
+     "status": "Injured Reserve",
+     "playerId": 8480192,
+     "position": "D",
+     "value": -0.0022,
+     "regular": false,
+     "applied": false,
+     "note": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
+     "date": "2026-12-04"
+    }
+   ],
+   "inj_away": [
+    {
+     "name": "Chris Tanev",
+     "status": "Injured Reserve",
+     "playerId": 8475690,
+     "position": "D",
+     "value": -0.027,
+     "regular": false,
+     "applied": false,
+     "note": "Tanev (lower body) is week-to-week, according to Mark Masters of TSN on Monday.",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Miles Wood",
+     "status": "Injured Reserve",
+     "playerId": 8477425,
+     "position": "L",
+     "value": -0.0671,
+     "regular": false,
+     "applied": false,
+     "note": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
+     "date": "2026-10-29"
+    },
+    {
+     "name": "Marshall Rifai",
+     "status": "Injured Reserve",
+     "playerId": 8483546,
+     "position": "D",
+     "value": -0.0296,
+     "regular": false,
+     "applied": false,
+     "note": "ir",
+     "date": "2026-10-23"
+    },
+    {
+     "name": "Max Domi",
+     "status": "Injured Reserve",
+     "playerId": 8477503,
+     "position": "C",
+     "value": -0.0632,
+     "regular": false,
+     "applied": false,
+     "note": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
+     "date": "2026-09-30"
+    },
+    {
+     "name": "William Villeneuve",
+     "status": "Injured Reserve",
+     "playerId": 8482174,
+     "position": "D",
+     "value": -0.0028,
+     "regular": false,
+     "applied": false,
+     "note": "ir-nr",
+     "date": "2026-09-29"
+    }
+   ],
+   "inj_adj_home": 0.007,
+   "inj_adj_away": 0,
+   "xg_home": 3.347,
+   "xg_away": 2.469,
+   "proj_home": 3.6,
+   "proj_away": 2.54,
+   "p_home": 0.6775,
+   "p_away": 0.3225,
+   "p_ot": 0.2233,
+   "fair_ml_home": -210,
+   "fair_ml_away": 210,
+   "exp_total": 6.13,
+   "totals": {
+    "4.5": {
+     "over": 0.7495,
+     "under": 0.2505
+    },
+    "5.0": {
+     "over": 0.5666,
+     "under": 0.2505
+    },
+    "5.5": {
+     "over": 0.5666,
+     "under": 0.4334
+    },
+    "6.0": {
+     "over": 0.4212,
+     "under": 0.4334
+    },
+    "6.5": {
+     "over": 0.4212,
+     "under": 0.5788
+    },
+    "7.0": {
+     "over": 0.2602,
+     "under": 0.5788
+    },
+    "7.5": {
+     "over": 0.2602,
+     "under": 0.7398
+    }
+   },
+   "puck_line": {
+    "home_-1.5": 0.4598,
+    "away_+1.5": 0.5402,
+    "away_-1.5": 0.1731,
+    "home_+1.5": 0.8269
+   },
+   "lock": {
+    "home": "NJD",
+    "away": "TOR",
+    "locked": "2026-12-16 20:11 MST",
+    "p_home": 0.6775,
+    "exp_total": 6.13,
+    "totals": {
+     "4.5": {
+      "over": 0.7495,
+      "under": 0.2505
+     },
+     "5.0": {
+      "over": 0.5666,
+      "under": 0.2505
+     },
+     "5.5": {
+      "over": 0.5666,
+      "under": 0.4334
+     },
+     "6.0": {
+      "over": 0.4212,
+      "under": 0.4334
+     },
+     "6.5": {
+      "over": 0.4212,
+      "under": 0.5788
+     },
+     "7.0": {
+      "over": 0.2602,
+      "under": 0.5788
+     },
+     "7.5": {
+      "over": 0.2602,
+      "under": 0.7398
+     }
+    },
+    "puck_line": {
+     "home_-1.5": 0.4598,
+     "away_+1.5": 0.5402,
+     "away_-1.5": 0.1731,
+     "home_+1.5": 0.8269
+    },
+    "home_goalie": "Connor Hellebuyck",
+    "away_goalie": "Anthony Stolarz"
+   }
+  },
+  {
+   "id": 2026020557,
+   "start_utc": "2026-12-18T01:00:00Z",
+   "venue": "Rogers Place",
+   "home": "EDM",
+   "away": "DAL",
+   "home_name": "Oilers",
+   "away_name": "Stars",
+   "home_b2b": false,
+   "away_b2b": false,
+   "home_goalie": {
+    "id": 8482221,
+    "name": "Devon Levi",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": 0.0351,
+    "options": [
+     {
+      "id": 8482221,
+      "name": "Devon Levi",
+      "gsax_per_xg": 0.0351
+     },
+     {
+      "id": 8477465,
+      "name": "Tristan Jarry",
+      "gsax_per_xg": 0.0042
+     }
+    ]
+   },
+   "away_goalie": {
+    "id": 8479979,
+    "name": "Jake Oettinger",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": 0.0603,
+    "options": [
+     {
+      "id": 8479979,
+      "name": "Jake Oettinger",
+      "gsax_per_xg": 0.0603
+     },
+     {
+      "id": 8479193,
+      "name": "Casey DeSmith",
+      "gsax_per_xg": -0.0019
+     }
+    ]
+   },
+   "inj_home": [
+    {
+     "name": "Trent Frederic",
+     "status": "Day-To-Day",
+     "playerId": 8479365,
+     "position": "C",
+     "value": -0.041,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-15"
+    },
+    {
+     "name": "Mattias Janmark",
+     "status": "Injured Reserve",
+     "playerId": 8477406,
+     "position": "C",
+     "value": -0.0944,
+     "regular": false,
+     "applied": false,
+     "note": "Janmark (undisclosed) was loaned to AHL Bakersfield on Sunday for a conditioning stint.",
+     "date": "2026-12-06"
+    },
+    {
+     "name": "Zach Hyman",
+     "status": "Injured Reserve",
+     "playerId": 8475786,
+     "position": "L",
+     "value": 0.1267,
+     "regular": false,
+     "applied": false,
+     "note": "ir",
+     "date": "2026-12-05"
+    },
+    {
+     "name": "Filip Hallander",
+     "status": "Injured Reserve",
+     "playerId": 8480842,
+     "position": "C",
+     "value": 0.0414,
+     "regular": false,
+     "applied": false,
+     "note": "Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site.",
+     "date": "2026-11-28"
+    }
+   ],
+   "inj_away": [
+    {
+     "name": "Tyler Myers",
+     "status": "Out",
+     "playerId": 8474574,
+     "position": "D",
+     "value": -0.0747,
+     "regular": true,
+     "applied": true,
+     "note": "Myers (lower body) is expected to miss at least a week with the injury he sustained Saturday versus the Blues, Robert Tiffin of NHL.com reports.",
+     "date": "2026-12-13"
+    },
+    {
+     "name": "Radek Faksa",
+     "status": "Injured Reserve",
+     "playerId": 8476889,
+     "position": "C",
+     "value": -0.0296,
+     "regular": true,
+     "applied": true,
+     "note": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday.",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "Matt Duchene",
+     "status": "Injured Reserve",
+     "playerId": 8475168,
+     "position": "C",
+     "value": -0.0583,
+     "regular": false,
+     "applied": false,
+     "note": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports.",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "Lian Bichsel",
+     "status": "Injured Reserve",
+     "playerId": 8483425,
+     "position": "D",
+     "value": -0.0855,
+     "regular": false,
+     "applied": false,
+     "note": "Bichsel (lower body) got onto the ice for the first time Monday, Robert Tiffin of NHL.com reports.",
+     "date": "2026-12-07"
+    }
+   ],
+   "inj_adj_home": 0,
+   "inj_adj_away": -0.104,
+   "xg_home": 2.646,
+   "xg_away": 2.773,
+   "proj_home": 2.9,
+   "proj_away": 2.88,
+   "p_home": 0.5023,
+   "p_away": 0.4977,
+   "p_ot": 0.2542,
+   "fair_ml_home": -101,
+   "fair_ml_away": 101,
+   "exp_total": 5.78,
+   "totals": {
+    "4.5": {
+     "over": 0.7033,
+     "under": 0.2967
+    },
+    "5.0": {
+     "over": 0.5055,
+     "under": 0.2967
+    },
+    "5.5": {
+     "over": 0.5055,
+     "under": 0.4945
+    },
+    "6.0": {
+     "over": 0.3645,
+     "under": 0.4945
+    },
+    "6.5": {
+     "over": 0.3645,
+     "under": 0.6355
+    },
+    "7.0": {
+     "over": 0.2107,
+     "under": 0.6355
+    },
+    "7.5": {
+     "over": 0.2107,
+     "under": 0.7893
+    }
+   },
+   "puck_line": {
+    "home_-1.5": 0.2959,
+    "away_+1.5": 0.7041,
+    "away_-1.5": 0.2924,
+    "home_+1.5": 0.7076
+   },
+   "lock": {
+    "home": "EDM",
+    "away": "DAL",
+    "locked": "2026-12-16 20:11 MST",
+    "p_home": 0.5023,
+    "exp_total": 5.78,
+    "totals": {
+     "4.5": {
+      "over": 0.7033,
+      "under": 0.2967
+     },
+     "5.0": {
+      "over": 0.5055,
+      "under": 0.2967
+     },
+     "5.5": {
+      "over": 0.5055,
+      "under": 0.4945
+     },
+     "6.0": {
+      "over": 0.3645,
+      "under": 0.4945
+     },
+     "6.5": {
+      "over": 0.3645,
+      "under": 0.6355
+     },
+     "7.0": {
+      "over": 0.2107,
+      "under": 0.6355
+     },
+     "7.5": {
+      "over": 0.2107,
+      "under": 0.7893
+     }
+    },
+    "puck_line": {
+     "home_-1.5": 0.2959,
+     "away_+1.5": 0.7041,
+     "away_-1.5": 0.2924,
+     "home_+1.5": 0.7076
+    },
+    "home_goalie": "Devon Levi",
+    "away_goalie": "Jake Oettinger"
+   }
+  },
+  {
+   "id": 2026020558,
+   "start_utc": "2026-12-18T02:00:00Z",
+   "venue": "Delta Center",
+   "home": "UTA",
+   "away": "CAR",
+   "home_name": "Mammoth",
+   "away_name": "Hurricanes",
+   "home_b2b": false,
+   "away_b2b": false,
+   "home_goalie": {
+    "id": 8478872,
+    "name": "Karel Vejmelka",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": -0.0054,
+    "options": [
+     {
+      "id": 8478872,
+      "name": "Karel Vejmelka",
+      "gsax_per_xg": -0.0054
+     },
+     {
+      "id": 8482657,
+      "name": "Sebastian Cossa",
+      "gsax_per_xg": -0.0985
+     }
+    ]
+   },
+   "away_goalie": {
+    "id": 8483548,
+    "name": "Brandon Bussi",
+    "basis": "most starts in last 10",
+    "gsax_per_xg": 0.0542,
+    "options": [
+     {
+      "id": 8483548,
+      "name": "Brandon Bussi",
+      "gsax_per_xg": 0.0542
+     },
+     {
+      "id": 8481611,
+      "name": "Pyotr Kochetkov",
+      "gsax_per_xg": 0.0757
+     }
+    ]
+   },
+   "inj_home": [
+    {
+     "name": "Mikhail Sergachev",
+     "status": "Injured Reserve",
+     "playerId": 8479410,
+     "position": "D",
+     "value": -0.0544,
+     "regular": false,
+     "applied": false,
+     "note": "Sergachev (lower body) was placed on injured reserve Monday, per the NHL Media Site.",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "Michael Carcone",
+     "status": "Injured Reserve",
+     "playerId": 8479619,
+     "position": "L",
+     "value": 0.027,
+     "regular": false,
+     "applied": false,
+     "note": "ir",
+     "date": "2026-11-25"
+    },
+    {
+     "name": "Maveric Lamoureux",
+     "status": "Injured Reserve",
+     "playerId": 8483472,
+     "position": "D",
+     "value": -0.0012,
+     "regular": false,
+     "applied": false,
+     "note": "ir",
+     "date": "2026-09-28"
+    }
+   ],
+   "inj_away": [],
+   "inj_adj_home": 0,
+   "inj_adj_away": 0.0,
+   "xg_home": 2.696,
+   "xg_away": 3.511,
+   "proj_home": 2.85,
+   "proj_away": 3.69,
+   "p_home": 0.363,
+   "p_away": 0.637,
+   "p_ot": 0.224,
+   "fair_ml_home": 176,
+   "fair_ml_away": -176,
+   "exp_total": 6.54,
+   "totals": {
+    "4.5": {
+     "over": 0.7975,
+     "under": 0.2025
+    },
+    "5.0": {
+     "over": 0.6306,
+     "under": 0.2025
+    },
+    "5.5": {
+     "over": 0.6306,
+     "under": 0.3694
+    },
+    "6.0": {
+     "over": 0.489,
+     "under": 0.3694
+    },
+    "6.5": {
+     "over": 0.489,
+     "under": 0.511
+    },
+    "7.0": {
+     "over": 0.3201,
+     "under": 0.511
+    },
+    "7.5": {
+     "over": 0.3201,
+     "under": 0.6799
+    }
+   },
+   "puck_line": {
+    "home_-1.5": 0.2043,
+    "away_+1.5": 0.7957,
+    "away_-1.5": 0.4276,
+    "home_+1.5": 0.5724
+   },
+   "lock": {
+    "home": "UTA",
+    "away": "CAR",
+    "locked": "2026-12-16 20:11 MST",
+    "p_home": 0.363,
+    "exp_total": 6.54,
+    "totals": {
+     "4.5": {
+      "over": 0.7975,
+      "under": 0.2025
+     },
+     "5.0": {
+      "over": 0.6306,
+      "under": 0.2025
+     },
+     "5.5": {
+      "over": 0.6306,
+      "under": 0.3694
+     },
+     "6.0": {
+      "over": 0.489,
+      "under": 0.3694
+     },
+     "6.5": {
+      "over": 0.489,
+      "under": 0.511
+     },
+     "7.0": {
+      "over": 0.3201,
+      "under": 0.511
+     },
+     "7.5": {
+      "over": 0.3201,
+      "under": 0.6799
+     }
+    },
+    "puck_line": {
+     "home_-1.5": 0.2043,
+     "away_+1.5": 0.7957,
+     "away_-1.5": 0.4276,
+     "home_+1.5": 0.5724
+    },
+    "home_goalie": "Karel Vejmelka",
+    "away_goalie": "Brandon Bussi"
+   }
+  }
+ ],
+ "ratings": [
+  {
+   "team": "CAR",
+   "off": 3.64,
+   "def": 2.553,
+   "net": 1.086,
+   "finishing": -0.0052
+  },
+  {
+   "team": "COL",
+   "off": 3.334,
+   "def": 2.665,
+   "net": 0.669,
+   "finishing": 0.0055
+  },
+  {
+   "team": "MIN",
+   "off": 3.242,
+   "def": 2.691,
+   "net": 0.551,
+   "finishing": 0.003
+  },
+  {
+   "team": "NJD",
+   "off": 3.254,
+   "def": 2.726,
+   "net": 0.527,
+   "finishing": 0.0134
+  },
+  {
+   "team": "OTT",
+   "off": 3.086,
+   "def": 2.64,
+   "net": 0.446,
+   "finishing": -0.0051
+  },
+  {
+   "team": "VGK",
+   "off": 3.157,
+   "def": 2.811,
+   "net": 0.346,
+   "finishing": -0.0001
+  },
+  {
+   "team": "TBL",
+   "off": 3.087,
+   "def": 2.756,
+   "net": 0.331,
+   "finishing": -0.0104
+  },
+  {
+   "team": "UTA",
+   "off": 3.122,
+   "def": 2.852,
+   "net": 0.271,
+   "finishing": -0.0052
+  },
+  {
+   "team": "WSH",
+   "off": 3.253,
+   "def": 3.006,
+   "net": 0.247,
+   "finishing": 0.0118
+  },
+  {
+   "team": "DAL",
+   "off": 2.903,
+   "def": 2.761,
+   "net": 0.141,
+   "finishing": 0.0034
+  },
+  {
+   "team": "EDM",
+   "off": 2.917,
+   "def": 2.798,
+   "net": 0.119,
+   "finishing": 0.0342
+  },
+  {
+   "team": "MTL",
+   "off": 3.111,
+   "def": 3.037,
+   "net": 0.074,
+   "finishing": -0.0274
+  },
+  {
+   "team": "NSH",
+   "off": 2.988,
+   "def": 2.938,
+   "net": 0.05,
+   "finishing": -0.0081
+  },
+  {
+   "team": "BUF",
+   "off": 3.113,
+   "def": 3.073,
+   "net": 0.04,
+   "finishing": 0.0068
+  },
+  {
+   "team": "PIT",
+   "off": 3.067,
+   "def": 3.028,
+   "net": 0.039,
+   "finishing": -0.0116
+  },
+  {
+   "team": "FLA",
+   "off": 3.017,
+   "def": 2.981,
+   "net": 0.036,
+   "finishing": -0.0083
+  },
+  {
+   "team": "PHI",
+   "off": 2.875,
+   "def": 2.854,
+   "net": 0.022,
+   "finishing": -0.0288
+  },
+  {
+   "team": "LAK",
+   "off": 2.809,
+   "def": 2.861,
+   "net": -0.052,
+   "finishing": -0.026
+  },
+  {
+   "team": "NYR",
+   "off": 2.981,
+   "def": 3.067,
+   "net": -0.086,
+   "finishing": -0.0196
+  },
+  {
+   "team": "WPG",
+   "off": 2.996,
+   "def": 3.083,
+   "net": -0.087,
+   "finishing": -0.0211
+  },
+  {
+   "team": "CBJ",
+   "off": 2.847,
+   "def": 2.973,
+   "net": -0.127,
+   "finishing": -0.027
+  },
+  {
+   "team": "STL",
+   "off": 2.888,
+   "def": 3.059,
+   "net": -0.17,
+   "finishing": 0.0186
+  },
+  {
+   "team": "BOS",
+   "off": 2.966,
+   "def": 3.158,
+   "net": -0.192,
+   "finishing": 0.0238
+  },
+  {
+   "team": "DET",
+   "off": 2.842,
+   "def": 3.035,
+   "net": -0.194,
+   "finishing": -0.0443
+  },
+  {
+   "team": "ANA",
+   "off": 2.936,
+   "def": 3.147,
+   "net": -0.211,
+   "finishing": 0.023
+  },
+  {
+   "team": "NYI",
+   "off": 2.857,
+   "def": 3.199,
+   "net": -0.342,
+   "finishing": -0.0259
+  },
+  {
+   "team": "TOR",
+   "off": 2.719,
+   "def": 3.076,
+   "net": -0.357,
+   "finishing": 0.0129
+  },
+  {
+   "team": "SJS",
+   "off": 2.853,
+   "def": 3.22,
+   "net": -0.367,
+   "finishing": -0.0145
+  },
+  {
+   "team": "SEA",
+   "off": 2.624,
+   "def": 3.179,
+   "net": -0.555,
+   "finishing": 0.0401
+  },
+  {
+   "team": "CHI",
+   "off": 2.618,
+   "def": 3.283,
+   "net": -0.665,
+   "finishing": -0.0205
+  },
+  {
+   "team": "CGY",
+   "off": 2.713,
+   "def": 3.402,
+   "net": -0.689,
+   "finishing": -0.0321
+  },
+  {
+   "team": "VAN",
+   "off": 2.544,
+   "def": 3.445,
+   "net": -0.901,
+   "finishing": -0.0158
+  }
+ ],
+ "scorecard": [
+  {
+   "group": "2021",
+   "model": "Model (xG + goalie + finishing)",
+   "n": 1311,
+   "logloss": 0.6472877789350592,
+   "brier": 0.2276875917502225,
+   "acc": 0.6262395118230358
+  },
+  {
+   "group": "2021",
+   "model": "xG ratings only",
+   "n": 1311,
+   "logloss": 0.6523515419644245,
+   "brier": 0.2300205103876602,
+   "acc": 0.6323417238749046
+  },
+  {
+   "group": "2021",
+   "model": "Goals-based ratings",
+   "n": 1311,
+   "logloss": 0.6488560780284489,
+   "brier": 0.2283997423928978,
+   "acc": 0.6270022883295194
+  },
+  {
+   "group": "2021",
+   "model": "Season points %",
+   "n": 1311,
+   "logloss": 0.6631960096127093,
+   "brier": 0.2352690959632782,
+   "acc": 0.623951182303585
+  },
+  {
+   "group": "2021",
+   "model": "Home team (constant)",
+   "n": 1311,
+   "logloss": 0.6904972502110099,
+   "brier": 0.2486760957314855,
+   "acc": 0.5369946605644547
+  },
+  {
+   "group": "2022",
+   "model": "Model (xG + goalie + finishing)",
+   "n": 1312,
+   "logloss": 0.6552730710409845,
+   "brier": 0.2316620329112773,
+   "acc": 0.6051829268292683
+  },
+  {
+   "group": "2022",
+   "model": "xG ratings only",
+   "n": 1312,
+   "logloss": 0.6559859996687012,
+   "brier": 0.2319411124347457,
+   "acc": 0.6074695121951219
+  },
+  {
+   "group": "2022",
+   "model": "Goals-based ratings",
+   "n": 1312,
+   "logloss": 0.6594185177942893,
+   "brier": 0.2337328964080021,
+   "acc": 0.5960365853658537
+  },
+  {
+   "group": "2022",
+   "model": "Season points %",
+   "n": 1312,
+   "logloss": 0.6741939322126971,
+   "brier": 0.240284019017833,
+   "acc": 0.5960365853658537
+  },
+  {
+   "group": "2022",
+   "model": "Home team (constant)",
+   "n": 1312,
+   "logloss": 0.6921197436551199,
+   "brier": 0.2494863478373379,
+   "acc": 0.5236280487804879
+  },
+  {
+   "group": "2023",
+   "model": "Model (xG + goalie + finishing)",
+   "n": 1312,
+   "logloss": 0.6613396840052935,
+   "brier": 0.2345647082586149,
+   "acc": 0.6067073170731707
+  },
+  {
+   "group": "2023",
+   "model": "xG ratings only",
+   "n": 1312,
+   "logloss": 0.6621768228925746,
+   "brier": 0.234992862340983,
+   "acc": 0.6013719512195121
+  },
+  {
+   "group": "2023",
+   "model": "Goals-based ratings",
+   "n": 1312,
+   "logloss": 0.665546185117258,
+   "brier": 0.2365213126649001,
+   "acc": 0.5960365853658537
+  },
+  {
+   "group": "2023",
+   "model": "Season points %",
+   "n": 1312,
+   "logloss": 0.6823408134827308,
+   "brier": 0.2439721618279049,
+   "acc": 0.5754573170731707
+  },
+  {
+   "group": "2023",
+   "model": "Home team (constant)",
+   "n": 1312,
+   "logloss": 0.6899918220849296,
+   "brier": 0.2484236915045221,
+   "acc": 0.5411585365853658
+  },
+  {
+   "group": "2024",
+   "model": "Model (xG + goalie + finishing)",
+   "n": 1312,
+   "logloss": 0.6636417673733729,
+   "brier": 0.2356800144362315,
+   "acc": 0.5899390243902439
+  },
+  {
+   "group": "2024",
+   "model": "xG ratings only",
+   "n": 1312,
+   "logloss": 0.6664168753492353,
+   "brier": 0.2369821180084339,
+   "acc": 0.5815548780487805
+  },
+  {
+   "group": "2024",
+   "model": "Goals-based ratings",
+   "n": 1312,
+   "logloss": 0.6691183410035375,
+   "brier": 0.2382480795666909,
+   "acc": 0.5846036585365854
+  },
+  {
+   "group": "2024",
+   "model": "Season points %",
+   "n": 1312,
+   "logloss": 0.6837595105533922,
+   "brier": 0.2447277678599035,
+   "acc": 0.5701219512195121
+  },
+  {
+   "group": "2024",
+   "model": "Home team (constant)",
+   "n": 1312,
+   "logloss": 0.6874938271981846,
+   "brier": 0.247176225374695,
+   "acc": 0.5617378048780488
+  },
+  {
+   "group": "2025",
+   "model": "Model (xG + goalie + finishing)",
+   "n": 1312,
+   "logloss": 0.6829736714831296,
+   "brier": 0.2450597075247446,
+   "acc": 0.5403963414634146
+  },
+  {
+   "group": "2025",
+   "model": "xG ratings only",
+   "n": 1312,
+   "logloss": 0.6804465172481237,
+   "brier": 0.2438243039189096,
+   "acc": 0.5510670731707317
+  },
+  {
+   "group": "2025",
+   "model": "Goals-based ratings",
+   "n": 1312,
+   "logloss": 0.6875121250571671,
+   "brier": 0.24715795695668,
+   "acc": 0.5289634146341463
+  },
+  {
+   "group": "2025",
+   "model": "Season points %",
+   "n": 1312,
+   "logloss": 0.6989754783912784,
+   "brier": 0.2520109765014232,
+   "acc": 0.53125
+  },
+  {
+   "group": "2025",
+   "model": "Home team (constant)",
+   "n": 1312,
+   "logloss": 0.6923047803133972,
+   "brier": 0.2495787527358436,
+   "acc": 0.5221036585365854
+  },
+  {
+   "group": "2026",
+   "model": "Model (xG + goalie + finishing)",
+   "n": 165,
+   "logloss": 0.6558725891945731,
+   "brier": 0.2320721794029706,
+   "acc": 0.593939393939394
+  },
+  {
+   "group": "2026",
+   "model": "xG ratings only",
+   "n": 165,
+   "logloss": 0.6631410342633971,
+   "brier": 0.2355019624510538,
+   "acc": 0.5878787878787879
+  },
+  {
+   "group": "2026",
+   "model": "Goals-based ratings",
+   "n": 165,
+   "logloss": 0.6690662950391715,
+   "brier": 0.2381465882667076,
+   "acc": 0.6121212121212121
+  },
+  {
+   "group": "2026",
+   "model": "Season points %",
+   "n": 165,
+   "logloss": 0.7419282969857053,
+   "brier": 0.2693023840331412,
+   "acc": 0.5151515151515151
+  },
+  {
+   "group": "2026",
+   "model": "Home team (constant)",
+   "n": 165,
+   "logloss": 0.6843207288673002,
+   "brier": 0.245591621372744,
+   "acc": 0.5878787878787879
+  },
+  {
+   "group": "Test 2023-25",
+   "model": "Model (xG + goalie + finishing)",
+   "n": 3936,
+   "logloss": 0.6693183742872654,
+   "brier": 0.238434810073197,
+   "acc": 0.5790142276422764
+  },
+  {
+   "group": "Test 2023-25",
+   "model": "xG ratings only",
+   "n": 3936,
+   "logloss": 0.6696800718299779,
+   "brier": 0.2385997614227755,
+   "acc": 0.5779979674796748
+  },
+  {
+   "group": "Test 2023-25",
+   "model": "Goals-based ratings",
+   "n": 3936,
+   "logloss": 0.6740588837259875,
+   "brier": 0.2406424497294237,
+   "acc": 0.5698678861788617
+  },
+  {
+   "group": "Test 2023-25",
+   "model": "Season points %",
+   "n": 3936,
+   "logloss": 0.6883586008091338,
+   "brier": 0.2469036353964105,
+   "acc": 0.5589430894308943
+  },
+  {
+   "group": "Test 2023-25",
+   "model": "Home team (constant)",
+   "n": 3936,
+   "logloss": 0.6899301431988372,
+   "brier": 0.2483928898716869,
+   "acc": 0.5416666666666666
+  }
+ ],
+ "calibration": [
+  {
+   "p_home": "(0.0, 0.35]",
+   "n": 165,
+   "pred": 0.311996014137658,
+   "actual": 0.3272727272727272
+  },
+  {
+   "p_home": "(0.35, 0.45]",
+   "n": 692,
+   "pred": 0.4112289005666795,
+   "actual": 0.4219653179190751
+  },
+  {
+   "p_home": "(0.45, 0.5]",
+   "n": 674,
+   "pred": 0.4761129270182256,
+   "actual": 0.5133531157270029
+  },
+  {
+   "p_home": "(0.5, 0.55]",
+   "n": 714,
+   "pred": 0.5256760110851446,
+   "actual": 0.5252100840336135
+  },
+  {
+   "p_home": "(0.55, 0.65]",
+   "n": 1232,
+   "pred": 0.5952015701466121,
+   "actual": 0.5982142857142857
+  },
+  {
+   "p_home": "(0.65, 1.0]",
+   "n": 459,
+   "pred": 0.698509112675993,
+   "actual": 0.7145969498910676
+  }
+ ],
+ "market_calibration": [
+  {
+   "market": "Goes to OT/SO",
+   "pred": 0.23897448566613222,
+   "actual": 0.21951219512195122,
+   "n": 3936
+  },
+  {
+   "market": "Over 5.5",
+   "pred": 0.5723848409849603,
+   "actual": 0.5591971544715447,
+   "n": 3936
+  },
+  {
+   "market": "Over 6.5",
+   "pred": 0.4306412112058537,
+   "actual": 0.44740853658536583,
+   "n": 3936
+  },
+  {
+   "market": "Home -1.5 covers",
+   "pred": 0.3294768137880082,
+   "actual": 0.33028455284552843,
+   "n": 3936
+  },
+  {
+   "market": "Away -1.5 covers",
+   "pred": 0.28069918794902865,
+   "actual": 0.27134146341463417,
+   "n": 3936
+  },
+  {
+   "market": "Favorite -1.5 covers",
+   "pred": 0.3642227517093859,
+   "actual": 0.36534552845528456,
+   "n": 3936
+  }
+ ],
+ "goals_per_xg": 1.0243,
+ "params": {
+  "team": {
+   "hl": 70,
+   "carry": 0.5,
+   "ridge": 5.0,
+   "lookback": 500
+  },
+  "goalie_K": 60,
+  "goalie_hl": 150,
+  "shoot_K": 300,
+  "dist": {
+   "tie_k": 1.45,
+   "ot_s": 1.0,
+   "en_q": 0.45
+  },
+  "c_home": 1.0790460812120686,
+  "c_away": 1.028791459108919,
+  "pct_logit": [
+   0.13287168486459167,
+   2.0448074662780864
+  ],
+  "home_rate": 0.5303088067098742
+ }
+}
