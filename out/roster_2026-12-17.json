@@ -1,7 +1,7 @@
 {
  "day": "2026-12-17",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-17 23:51 UTC",
+ "fetched": "2026-12-17 23:55 UTC",
  "teams": {
   "STL": {
    "game_id": 2026020551,
@@ -196,7 +196,10 @@
    "opp": "CGY",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8483710,
+    "name": "Dennis Hildeby"
+   },
    "dressed_goalies": [
     {
      "id": 8481544,
@@ -206,7 +209,7 @@
     {
      "id": 8483710,
      "name": "Dennis Hildeby",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -396,7 +399,29 @@
      "starter": false
     }
    ],
-   "scratches": [],
+   "scratches": [
+    {
+     "name": "Michael Rasmussen",
+     "pos": "C",
+     "playerId": 8479992,
+     "regular": true,
+     "value": -0.0097
+    },
+    {
+     "name": "Anton Johansson",
+     "pos": "D",
+     "playerId": 8483679,
+     "regular": true,
+     "value": -0.1396
+    },
+    {
+     "name": "John Gibson",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
    "dressed": [
     "Ben Chiarot",
     "Kirby Dach",
@@ -424,11 +449,68 @@
    "game_id": 2026020555,
    "opp": "DET",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8480313,
+    "name": "Logan Thompson"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480313,
+     "name": "Logan Thompson",
+     "starter": true
+    },
+    {
+     "id": 8479292,
+     "name": "Charlie Lindgren",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Boone Jenner",
+     "pos": "C",
+     "playerId": 8476432,
+     "regular": true,
+     "value": 0.0361
+    },
+    {
+     "name": "Jack St. Ivany",
+     "pos": "D",
+     "playerId": 8481030,
+     "regular": true,
+     "value": -0.0488
+    },
+    {
+     "name": "Ivan Miroshnichenko",
+     "pos": "L",
+     "playerId": 8483491,
+     "regular": true,
+     "value": 0.0657
+    }
+   ],
+   "dressed": [
+    "Matt Roy",
+    "Alex Ovechkin",
+    "Ryan Leonard",
+    "Dylan Strome",
+    "Aliaksei Protas",
+    "Jordan Kyrou",
+    "Timothy Liljegren",
+    "Justin Sourdif",
+    "Rasmus Sandin",
+    "Martin Fehervary",
+    "Tom Wilson",
+    "Cole Hutson",
+    "Ethen Frank",
+    "Ilya Protas",
+    "Anthony Beauvillier",
+    "Vincent Desharnais",
+    "Pierre-Luc Dubois",
+    "Alex Tuch",
+    "Logan Thompson",
+    "Charlie Lindgren"
+   ]
   },
   "SEA": {
    "game_id": 2026020556,
