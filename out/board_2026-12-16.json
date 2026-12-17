@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
  "data_through": "2026-12-15",
- "generated": "2026-12-16 18:36 MST",
+ "generated": "2026-12-16 18:38 MST",
  "league_xg60": 2.98,
  "b2b_effect": {
   "own_xg": -0.16,
@@ -336,6 +336,17 @@
      "applied": false,
      "note": "Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports.",
      "date": "2026-12-09"
+    },
+    {
+     "name": "Mike Reilly",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8476422,
+     "position": "D",
+     "value": -0.0095,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-16"
     }
    ],
    "inj_away": [
@@ -373,53 +384,53 @@
      "date": "2026-11-27"
     },
     {
-     "name": "Alexander Romanov",
-     "status": "Injured Reserve",
-     "playerId": 8481014,
+     "name": "Tony DeAngelo",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8477950,
      "position": "D",
-     "value": -0.1821,
-     "regular": false,
-     "applied": false,
-     "note": "ir",
-     "date": "2026-10-19"
+     "value": -0.0296,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-16"
     }
    ],
-   "inj_adj_home": -0.012,
-   "inj_adj_away": 0,
-   "xg_home": 3.727,
-   "xg_away": 2.376,
+   "inj_adj_home": -0.022,
+   "inj_adj_away": -0.03,
+   "xg_home": 3.717,
+   "xg_away": 2.386,
    "proj_home": 3.86,
-   "proj_away": 2.38,
-   "p_home": 0.7388,
-   "p_away": 0.2612,
-   "p_ot": 0.2024,
-   "fair_ml_home": -283,
-   "fair_ml_away": 283,
+   "proj_away": 2.39,
+   "p_home": 0.736,
+   "p_away": 0.264,
+   "p_ot": 0.2034,
+   "fair_ml_home": -279,
+   "fair_ml_away": 279,
    "exp_total": 6.24,
    "totals": {
     "4.5": {
-     "over": 0.7622,
-     "under": 0.2378
+     "over": 0.7624,
+     "under": 0.2376
     },
     "5.0": {
-     "over": 0.5856,
-     "under": 0.2378
+     "over": 0.5857,
+     "under": 0.2376
     },
     "5.5": {
-     "over": 0.5856,
-     "under": 0.4144
+     "over": 0.5857,
+     "under": 0.4143
     },
     "6.0": {
-     "over": 0.4381,
-     "under": 0.4144
+     "over": 0.4383,
+     "under": 0.4143
     },
     "6.5": {
-     "over": 0.4381,
-     "under": 0.5619
+     "over": 0.4383,
+     "under": 0.5617
     },
     "7.0": {
      "over": 0.2769,
-     "under": 0.5619
+     "under": 0.5617
     },
     "7.5": {
      "over": 0.2769,
@@ -427,10 +438,10 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.528,
-    "away_+1.5": 0.472,
-    "away_-1.5": 0.1358,
-    "home_+1.5": 0.8642
+    "home_-1.5": 0.5249,
+    "away_+1.5": 0.4751,
+    "away_-1.5": 0.1375,
+    "home_+1.5": 0.8625
    },
    "lock": {
     "home": "COL",
