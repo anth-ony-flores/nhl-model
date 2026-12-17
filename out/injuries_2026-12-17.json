@@ -1,7 +1,7 @@
 {
  "day": "2026-12-17",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-17 06:50",
+ "fetched": "2026-12-17 11:35",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -46,6 +46,17 @@
    "missing_value": 0.1193,
    "players": [
     {
+     "name": "David Pastrnak",
+     "status": "Injured Reserve",
+     "playerId": 8477956,
+     "position": "R",
+     "value": 0.0583,
+     "regular": false,
+     "applied": false,
+     "note": "Pastrnak (lower body) is considered a game-time decision for Thursday's home clash against the Blues, per Scott McLaughlin of WEEI.",
+     "date": "2026-12-17"
+    },
+    {
      "name": "Hampus Lindholm",
      "status": "Out",
      "playerId": 8476854,
@@ -66,17 +77,6 @@
      "applied": true,
      "note": "Zadorov (forearm) was moved to injured reserve Saturday, per the NHL media site.",
      "date": "2026-12-12"
-    },
-    {
-     "name": "David Pastrnak",
-     "status": "Injured Reserve",
-     "playerId": 8477956,
-     "position": "R",
-     "value": 0.0583,
-     "regular": false,
-     "applied": false,
-     "note": "ir",
-     "date": "2026-12-09"
     },
     {
      "name": "Elias Lindholm",
@@ -132,17 +132,6 @@
   "CGY": {
    "missing_value": 0,
    "players": [
-    {
-     "name": "Jonathan Huberdeau",
-     "status": "Day-To-Day",
-     "playerId": 8476456,
-     "position": "L",
-     "value": 0.0226,
-     "regular": false,
-     "applied": false,
-     "note": "The Flames announced Wednesday that Huberdeau (upper body) is considered day-to-day, Eric Francis of Sportsnet reports.",
-     "date": "2026-12-16"
-    },
     {
      "name": "Brennan Othmann",
      "status": "Injured Reserve",
@@ -293,18 +282,18 @@
    ]
   },
   "DET": {
-   "missing_value": 0,
+   "missing_value": -0.0097,
    "players": [
     {
      "name": "Michael Rasmussen",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8479992,
      "position": "C",
      "value": -0.0097,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-16"
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-17"
     },
     {
      "name": "Mason Appleton",
@@ -320,18 +309,18 @@
    ]
   },
   "EDM": {
-   "missing_value": 0,
+   "missing_value": -0.041,
    "players": [
     {
      "name": "Trent Frederic",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8479365,
      "position": "C",
      "value": -0.041,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-15"
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-17"
     },
     {
      "name": "Mattias Janmark",
@@ -434,7 +423,7 @@
      "regular": false,
      "applied": false,
      "note": "out",
-     "date": "2026-12-15"
+     "date": "2026-12-17"
     },
     {
      "name": "Kaiden Guhle",
@@ -444,8 +433,8 @@
      "value": -0.0923,
      "regular": false,
      "applied": false,
-     "note": "Guhle (upper body) was placed on injured reserve Saturday, according to Arpon Basu of The Athletic.",
-     "date": "2026-12-12"
+     "note": "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday.",
+     "date": "2026-12-17"
     },
     {
      "name": "Chris Kreider",
@@ -455,8 +444,8 @@
      "value": -0.0246,
      "regular": false,
      "applied": false,
-     "note": "Kreider (lower body) was moved to long-term injured reserve Thursday, per PuckPedia.",
-     "date": "2026-12-10"
+     "note": "Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of Sportsnet reports.",
+     "date": "2026-12-17"
     }
    ]
   },
@@ -662,8 +651,19 @@
    ]
   },
   "PIT": {
-   "missing_value": 0.0248,
+   "missing_value": 0.033,
    "players": [
+    {
+     "name": "Blake Lizotte",
+     "status": "Out",
+     "playerId": 8481481,
+     "position": "C",
+     "value": 0.0082,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-17"
+    },
     {
      "name": "Owen Pickering",
      "status": "Out",
@@ -835,8 +835,8 @@
      "value": 0.1324,
      "regular": false,
      "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-16"
+     "note": "Kucherov (upper body) is considered a game-time decision for Thursday's game against Calgary, Erik Erlendsson of LightningInsider.com reports.",
+     "date": "2026-12-17"
     },
     {
      "name": "Emil Lilleberg",
@@ -955,8 +955,8 @@
      "value": -0.0544,
      "regular": false,
      "applied": false,
-     "note": "Sergachev (lower body) was placed on injured reserve Monday, per the NHL Media Site.",
-     "date": "2026-11-30"
+     "note": "Sergachev was on the ice in a regular jersey for Thursday's game-day skate, Cole Bagley of KSL Sports reports.",
+     "date": "2026-12-17"
     },
     {
      "name": "Michael Carcone",
@@ -983,17 +983,17 @@
    ]
   },
   "VAN": {
-   "missing_value": 0.0207,
+   "missing_value": 0,
    "players": [
     {
      "name": "Tom Willander",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8484240,
      "position": "D",
      "value": 0.0207,
      "regular": true,
-     "applied": true,
-     "note": "Willander is dealing with a lower-body injury, which kept him out of Wednesday's game versus the Ducks, Canucks play-by-play announcer Brendan Batchelor reports.",
+     "applied": false,
+     "note": "day-to-day",
      "date": "2026-12-17"
     },
     {
@@ -1065,17 +1065,17 @@
    ]
   },
   "VGK": {
-   "missing_value": -0.029,
+   "missing_value": -0.0719,
    "players": [
     {
      "name": "Victor Olofsson",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8478109,
      "position": "L",
      "value": 0.0429,
      "regular": true,
-     "applied": true,
-     "note": "out",
+     "applied": false,
+     "note": "day-to-day",
      "date": "2026-12-17"
     },
     {
@@ -1092,8 +1092,19 @@
    ]
   },
   "WSH": {
-   "missing_value": 0,
+   "missing_value": 0.0361,
    "players": [
+    {
+     "name": "Boone Jenner",
+     "status": "Out",
+     "playerId": 8476432,
+     "position": "C",
+     "value": 0.0361,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-17"
+    },
     {
      "name": "Jakob Chychrun",
      "status": "Injured Reserve",
@@ -1104,17 +1115,6 @@
      "applied": false,
      "note": "Chychrun (upper body) was placed on injured reserve Monday.",
      "date": "2026-11-30"
-    },
-    {
-     "name": "Jordan Kyrou",
-     "status": "Injured Reserve",
-     "playerId": 8479385,
-     "position": "R",
-     "value": 0.105,
-     "regular": false,
-     "applied": false,
-     "note": "Kyrou (upper body) was put on injured reserve Friday.",
-     "date": "2026-11-27"
     }
    ]
   },
