@@ -1,14 +1,17 @@
 {
  "day": "2026-12-18",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-18 17:42 UTC",
+ "fetched": "2026-12-18 17:52 UTC",
  "teams": {
   "CHI": {
    "game_id": 2026020560,
    "opp": "OTT",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8482123,
+    "name": "Drew Commesso"
+   },
    "dressed_goalies": [
     {
      "id": 8481519,
@@ -18,7 +21,7 @@
     {
      "id": 8482123,
      "name": "Drew Commesso",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [

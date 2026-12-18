@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "data_through": "2026-12-17",
- "generated": "2026-12-18 10:42 MST",
+ "generated": "2026-12-18 10:52 MST",
  "league_xg60": 2.976,
  "b2b_effect": {
   "own_xg": -0.16,
@@ -37,22 +37,11 @@
     ]
    },
    "away_goalie": {
-    "id": 8481519,
-    "name": "Spencer Knight",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0207,
-    "options": [
-     {
-      "id": 8481519,
-      "name": "Spencer Knight",
-      "gsax_per_xg": -0.0207
-     },
-     {
-      "id": 8482123,
-      "name": "Drew Commesso",
-      "gsax_per_xg": 0.0285
-     }
-    ]
+    "id": 8482123,
+    "name": "Drew Commesso",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0285,
+    "options": []
    },
    "inj_home": [
     {
@@ -128,49 +117,49 @@
    "inj_adj_away": -0.012,
    "xg_home": 3.384,
    "xg_away": 2.281,
-   "proj_home": 3.76,
-   "proj_away": 2.23,
-   "p_home": 0.7497,
-   "p_away": 0.2503,
-   "p_ot": 0.2034,
-   "fair_ml_home": -300,
-   "fair_ml_away": 300,
-   "exp_total": 6.0,
+   "proj_home": 3.6,
+   "proj_away": 2.24,
+   "p_home": 0.7279,
+   "p_away": 0.2721,
+   "p_ot": 0.2147,
+   "fair_ml_home": -268,
+   "fair_ml_away": 268,
+   "exp_total": 5.84,
    "totals": {
     "4.5": {
-     "over": 0.7308,
-     "under": 0.2692
+     "over": 0.7091,
+     "under": 0.2909
     },
     "5.0": {
-     "over": 0.5455,
-     "under": 0.2692
+     "over": 0.5177,
+     "under": 0.2909
     },
     "5.5": {
-     "over": 0.5455,
-     "under": 0.4545
+     "over": 0.5177,
+     "under": 0.4823
     },
     "6.0": {
-     "over": 0.397,
-     "under": 0.4545
+     "over": 0.3707,
+     "under": 0.4823
     },
     "6.5": {
-     "over": 0.397,
-     "under": 0.603
+     "over": 0.3707,
+     "under": 0.6293
     },
     "7.0": {
-     "over": 0.2419,
-     "under": 0.603
+     "over": 0.2195,
+     "under": 0.6293
     },
     "7.5": {
-     "over": 0.2419,
-     "under": 0.7581
+     "over": 0.2195,
+     "under": 0.7805
     }
    },
    "puck_line": {
-    "home_-1.5": 0.535,
-    "away_+1.5": 0.465,
-    "away_-1.5": 0.1273,
-    "home_+1.5": 0.8727
+    "home_-1.5": 0.5065,
+    "away_+1.5": 0.4935,
+    "away_-1.5": 0.139,
+    "home_+1.5": 0.861
    },
    "lock": {
     "home": "OTT",
