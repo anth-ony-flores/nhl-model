@@ -1,7 +1,7 @@
 {
  "day": "2026-12-18",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-18 17:52 UTC",
+ "fetched": "2026-12-18 18:02 UTC",
  "teams": {
   "CHI": {
    "game_id": 2026020560,
@@ -75,7 +75,10 @@
    "opp": "CHI",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8476999,
+    "name": "Linus Ullmark"
+   },
    "dressed_goalies": [
     {
      "id": 8481035,
@@ -85,7 +88,7 @@
     {
      "id": 8476999,
      "name": "Linus Ullmark",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
