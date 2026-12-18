@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated": "2026-12-18T01:07:16Z",
+ "generated": "2026-12-18T01:17:27Z",
  "data_through": "2026-12-16",
  "picks_enabled": false,
  "params": {
@@ -11,24 +11,15 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 66,
-  "checked": 65,
-  "first_is_over": 65,
+  "pairs": 36,
+  "checked": 35,
+  "first_is_over": 35,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 138,
- "unmatched": [
-  {
-   "espn_id": "5080153",
-   "name": "Matt Savoie",
-   "team": "EDM",
-   "market": "goal",
-   "game": "DAL@EDM",
-   "why": "no MoneyPuck skater match (no recent games?)"
-  }
- ],
- "unmatched_rate": 0.0072,
+ "lines": 72,
+ "unmatched": [],
+ "unmatched_rate": 0.0,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -65,7 +56,7 @@
    "home_name": "Bruins",
    "start_utc": "2026-12-18T00:00:00Z",
    "state": "in",
-   "detail": "13:44 - 2nd",
+   "detail": "9:38 - 2nd",
    "frozen": true,
    "goal_factor": {
     "STL": 1.09,
@@ -2564,7 +2555,7 @@
    "home_name": "Lightning",
    "start_utc": "2026-12-18T00:00:00Z",
    "state": "in",
-   "detail": "17:35 - 2nd",
+   "detail": "11:43 - 2nd",
    "frozen": true,
    "goal_factor": {
     "CGY": 0.902,
@@ -4864,7 +4855,7 @@
    "home_name": "Penguins",
    "start_utc": "2026-12-18T00:00:00Z",
    "state": "in",
-   "detail": "20:00 - 2nd",
+   "detail": "14:26 - 2nd",
    "frozen": true,
    "goal_factor": {
     "LAK": 1.024,
@@ -7137,7 +7128,7 @@
    "home_name": "Capitals",
    "start_utc": "2026-12-18T00:00:00Z",
    "state": "in",
-   "detail": "15:09 - 2nd",
+   "detail": "10:14 - 2nd",
    "frozen": true,
    "goal_factor": {
     "DET": 1.036,
@@ -9654,7 +9645,7 @@
    "home_name": "Blue Jackets",
    "start_utc": "2026-12-18T00:00:00Z",
    "state": "in",
-   "detail": "16:42 - 2nd",
+   "detail": "10:53 - 2nd",
    "frozen": true,
    "goal_factor": {
     "SEA": 0.947,
@@ -11993,7 +11984,7 @@
    "home_name": "Devils",
    "start_utc": "2026-12-18T00:30:00Z",
    "state": "in",
-   "detail": "3:44 - 1st",
+   "detail": "End of 1st",
    "frozen": true,
    "goal_factor": {
     "TOR": 0.899,
@@ -14397,9 +14388,9 @@
    "away_name": "Stars",
    "home_name": "Oilers",
    "start_utc": "2026-12-18T01:00:00Z",
-   "state": "pre",
-   "detail": "12/17 - 8:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "13:56 - 1st",
+   "frozen": true,
    "goal_factor": {
     "DAL": 0.925,
     "EDM": 0.916
