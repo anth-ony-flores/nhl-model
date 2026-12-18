@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
  "data_through": "2026-12-16",
- "generated": "2026-12-17 17:16 MST",
+ "generated": "2026-12-17 17:26 MST",
  "league_xg60": 2.977,
  "b2b_effect": {
   "own_xg": -0.162,
@@ -1021,38 +1021,16 @@
    "home_goalie": {
     "id": 8476945,
     "name": "Connor Hellebuyck",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0608,
-    "options": [
-     {
-      "id": 8476945,
-      "name": "Connor Hellebuyck",
-      "gsax_per_xg": 0.0608
-     },
-     {
-      "id": 8474596,
-      "name": "Jake Allen",
-      "gsax_per_xg": -0.0398
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
     "id": 8476932,
     "name": "Anthony Stolarz",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0376,
-    "options": [
-     {
-      "id": 8476932,
-      "name": "Anthony Stolarz",
-      "gsax_per_xg": 0.0376
-     },
-     {
-      "id": 8475683,
-      "name": "Sergei Bobrovsky",
-      "gsax_per_xg": -0.0232
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -1541,17 +1519,6 @@
     ]
    },
    "inj_home": [
-    {
-     "name": "Mikhail Sergachev",
-     "status": "Injured Reserve",
-     "playerId": 8479410,
-     "position": "D",
-     "value": -0.0544,
-     "regular": false,
-     "applied": false,
-     "note": "Sergachev (lower body) is considered a game-time decision for Thursday's matchup against the Hurricanes, Cole Bagley of KSL Sports reports.",
-     "date": "2026-12-17"
-    },
     {
      "name": "Michael Carcone",
      "status": "Injured Reserve",
