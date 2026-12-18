@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "data_through": "2026-12-17",
- "generated": "2026-12-18 16:21 MST",
+ "generated": "2026-12-18 16:31 MST",
  "league_xg60": 2.976,
  "b2b_effect": {
   "own_xg": -0.16,
@@ -419,20 +419,9 @@
    "home_goalie": {
     "id": 8479361,
     "name": "Joseph Woll",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": -0.0111,
-    "options": [
-     {
-      "id": 8479361,
-      "name": "Joseph Woll",
-      "gsax_per_xg": -0.0111
-     },
-     {
-      "id": 8478435,
-      "name": "Dan Vladar",
-      "gsax_per_xg": 0.0135
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
     "id": 8480193,
@@ -468,17 +457,28 @@
      "applied": false,
      "note": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
      "date": "2026-10-10"
+    },
+    {
+     "name": "Noel Acciari",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8478569,
+     "position": "C",
+     "value": -0.023,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-18"
     }
    ],
    "inj_away": [
     {
      "name": "Nate Danielson",
-     "status": "Day-To-Day",
+     "status": "Day-To-Day (scratched per NHL game roster)",
      "playerId": 8484160,
      "position": "C",
      "value": -0.036,
      "regular": true,
-     "applied": false,
+     "applied": true,
      "note": "day-to-day",
      "date": "2026-12-18"
     },
@@ -505,42 +505,42 @@
      "date": "2026-12-05"
     }
    ],
-   "inj_adj_home": 0,
-   "inj_adj_away": 0,
-   "xg_home": 3.138,
-   "xg_away": 2.524,
-   "proj_home": 3.39,
-   "proj_away": 2.64,
-   "p_home": 0.6281,
-   "p_away": 0.3719,
-   "p_ot": 0.2364,
-   "fair_ml_home": -169,
-   "fair_ml_away": 169,
+   "inj_adj_home": -0.023,
+   "inj_adj_away": -0.036,
+   "xg_home": 3.132,
+   "xg_away": 2.53,
+   "proj_home": 3.38,
+   "proj_away": 2.65,
+   "p_home": 0.626,
+   "p_away": 0.374,
+   "p_ot": 0.2368,
+   "fair_ml_home": -167,
+   "fair_ml_away": 167,
    "exp_total": 6.03,
    "totals": {
     "4.5": {
-     "over": 0.7371,
-     "under": 0.2629
+     "over": 0.7372,
+     "under": 0.2628
     },
     "5.0": {
      "over": 0.5493,
-     "under": 0.2629
+     "under": 0.2628
     },
     "5.5": {
      "over": 0.5493,
      "under": 0.4507
     },
     "6.0": {
-     "over": 0.4054,
+     "over": 0.4055,
      "under": 0.4507
     },
     "6.5": {
-     "over": 0.4054,
-     "under": 0.5946
+     "over": 0.4055,
+     "under": 0.5945
     },
     "7.0": {
      "over": 0.2456,
-     "under": 0.5946
+     "under": 0.5945
     },
     "7.5": {
      "over": 0.2456,
@@ -548,10 +548,10 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4092,
-    "away_+1.5": 0.5908,
-    "away_-1.5": 0.2047,
-    "home_+1.5": 0.7953
+    "home_-1.5": 0.4072,
+    "away_+1.5": 0.5928,
+    "away_-1.5": 0.2061,
+    "home_+1.5": 0.7939
    },
    "lock": {
     "home": "PHI",
