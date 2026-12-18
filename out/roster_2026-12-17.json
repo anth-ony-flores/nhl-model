@@ -1,7 +1,7 @@
 {
  "day": "2026-12-17",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-18 01:50 UTC",
+ "fetched": "2026-12-18 02:01 UTC",
  "teams": {
   "STL": {
    "game_id": 2026020551,
@@ -964,7 +964,10 @@
    "opp": "CAR",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8478872,
+    "name": "Karel Vejmelka"
+   },
    "dressed_goalies": [
     {
      "id": 8482657,
@@ -974,10 +977,17 @@
     {
      "id": 8478872,
      "name": "Karel Vejmelka",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
+    {
+     "name": "Zac Jones",
+     "pos": "D",
+     "playerId": 8481708,
+     "regular": true,
+     "value": 0.0023
+    },
     {
      "name": "Liam O'Brien",
      "pos": "C",
@@ -998,7 +1008,6 @@
     "Nick Schmaltz",
     "Clayton Keller",
     "Dylan Guenther",
-    "Zac Jones",
     "Vincent Trocheck",
     "Andrew Peeke",
     "Jack Mcbain",
