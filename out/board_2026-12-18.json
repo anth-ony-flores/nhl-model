@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "data_through": "2026-12-17",
- "generated": "2026-12-18 06:50 MST",
+ "generated": "2026-12-18 09:00 MST",
  "league_xg60": 2.976,
  "b2b_effect": {
   "own_xg": -0.16,
@@ -56,6 +56,17 @@
    },
    "inj_home": [
     {
+     "name": "William Eklund",
+     "status": "Injured Reserve",
+     "playerId": 8482667,
+     "position": "L",
+     "value": 0.0839,
+     "regular": false,
+     "applied": false,
+     "note": "Eklund (ankle) will not be back until the New Year, TSN 1200 Ottawa reports Friday.",
+     "date": "2026-12-18"
+    },
+    {
      "name": "Warren Foegele",
      "status": "Injured Reserve",
      "playerId": 8477998,
@@ -65,31 +76,9 @@
      "applied": false,
      "note": "ir",
      "date": "2026-12-07"
-    },
-    {
-     "name": "William Eklund",
-     "status": "Injured Reserve",
-     "playerId": 8482667,
-     "position": "L",
-     "value": 0.0839,
-     "regular": false,
-     "applied": false,
-     "note": "Eklund (ankle) is unlikely to return before the NHL's Christmas break, with head coach Travis Green telling reporters Wednesday, \"Hopefully, some time after Christmas. If we're lucky, maybe before. Bu",
-     "date": "2026-12-02"
     }
    ],
    "inj_away": [
-    {
-     "name": "Patrick Kane",
-     "status": "Injured Reserve",
-     "playerId": 8474141,
-     "position": "R",
-     "value": 0.0241,
-     "regular": false,
-     "applied": false,
-     "note": "Kane (lower body) will join the Blackhawks on their trip to Germany for the NHL Global Series, Ben Pope of the Chicago Sun-Times reports Saturday.",
-     "date": "2026-12-13"
-    },
     {
      "name": "Bowen Byram",
      "status": "Injured Reserve",
@@ -98,8 +87,19 @@
      "value": -0.0564,
      "regular": false,
      "applied": false,
-     "note": "Byram (upper body) will join the Blackhawks on their trip to Germany for the NHL Global Series, Ben Pope of the Chicago Sun-Times reports Saturday.",
-     "date": "2026-12-13"
+     "note": "Byram (upper body) will not be in action against the Senators on Friday, Scott Powers of The Athletic reports.",
+     "date": "2026-12-18"
+    },
+    {
+     "name": "Patrick Kane",
+     "status": "Injured Reserve",
+     "playerId": 8474141,
+     "position": "R",
+     "value": 0.0241,
+     "regular": false,
+     "applied": false,
+     "note": "Kane (lower body) will not be in the lineup versus Ottawa on Friday, Scott Powers of The Athletic reports.",
+     "date": "2026-12-18"
     },
     {
      "name": "Connor Bedard",
@@ -288,17 +288,6 @@
      "date": "2026-11-26"
     },
     {
-     "name": "Oliver Bjorkstrand",
-     "status": "Injured Reserve",
-     "playerId": 8477416,
-     "position": "R",
-     "value": -0.0171,
-     "regular": false,
-     "applied": false,
-     "note": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
-     "date": "2026-11-21"
-    },
-    {
      "name": "Alberts Smits",
      "status": "Injured Reserve",
      "playerId": 8485957,
@@ -456,19 +445,7 @@
      }
     ]
    },
-   "inj_home": [
-    {
-     "name": "Nikita Grebenkin",
-     "status": "Injured Reserve",
-     "playerId": 8483733,
-     "position": "R",
-     "value": -0.043,
-     "regular": false,
-     "applied": false,
-     "note": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
-     "date": "2026-10-10"
-    }
-   ],
+   "inj_home": [],
    "inj_away": [
     {
      "name": "Nate Danielson",
@@ -504,7 +481,7 @@
      "date": "2026-12-05"
     }
    ],
-   "inj_adj_home": 0,
+   "inj_adj_home": 0.0,
    "inj_adj_away": -0.01,
    "xg_home": 3.133,
    "xg_away": 2.529,
@@ -651,6 +628,17 @@
    },
    "inj_home": [
     {
+     "name": "Blake Lizotte",
+     "status": "Day-To-Day",
+     "playerId": 8481481,
+     "position": "C",
+     "value": 0.0082,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-18"
+    },
+    {
      "name": "Rickard Rakell",
      "status": "Day-To-Day",
      "playerId": 8476483,
@@ -660,17 +648,6 @@
      "applied": false,
      "note": "day-to-day",
      "date": "2026-12-18"
-    },
-    {
-     "name": "Blake Lizotte",
-     "status": "Out",
-     "playerId": 8481481,
-     "position": "C",
-     "value": 0.0082,
-     "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2026-12-17"
     },
     {
      "name": "Owen Pickering",
@@ -715,17 +692,6 @@
      "applied": false,
      "note": "Soderblom (upper body) practiced in a non-contact sweater Friday, Seth Rorabaugh of Tribune-Review Sports reports.",
      "date": "2026-12-04"
-    },
-    {
-     "name": "Ryan Graves",
-     "status": "Injured Reserve",
-     "playerId": 8477435,
-     "position": "D",
-     "value": 0.0175,
-     "regular": false,
-     "applied": false,
-     "note": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
-     "date": "2026-09-27"
     }
    ],
    "inj_away": [
@@ -750,30 +716,19 @@
      "applied": false,
      "note": "Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months.",
      "date": "2026-12-02"
-    },
-    {
-     "name": "Jared McCann",
-     "status": "Injured Reserve",
-     "playerId": 8477955,
-     "position": "L",
-     "value": 0.0686,
-     "regular": false,
-     "applied": false,
-     "note": "McCann (lower body) will be out for approximately 10 weeks, the team announced Sunday.",
-     "date": "2026-10-25"
     }
    ],
-   "inj_adj_home": 0.033,
+   "inj_adj_home": 0.025,
    "inj_adj_away": 0.067,
-   "xg_home": 3.321,
-   "xg_away": 2.721,
-   "proj_home": 3.76,
-   "proj_away": 3.2,
-   "p_home": 0.5906,
-   "p_away": 0.4094,
-   "p_ot": 0.2234,
-   "fair_ml_home": -144,
-   "fair_ml_away": 144,
+   "xg_home": 3.325,
+   "xg_away": 2.716,
+   "proj_home": 3.77,
+   "proj_away": 3.19,
+   "p_home": 0.5919,
+   "p_away": 0.4081,
+   "p_ot": 0.2233,
+   "fair_ml_home": -145,
+   "fair_ml_away": 145,
    "exp_total": 6.96,
    "totals": {
     "4.5": {
@@ -781,24 +736,24 @@
      "under": 0.162
     },
     "5.0": {
-     "over": 0.689,
+     "over": 0.6889,
      "under": 0.162
     },
     "5.5": {
-     "over": 0.689,
-     "under": 0.311
+     "over": 0.6889,
+     "under": 0.3111
     },
     "6.0": {
-     "over": 0.5544,
-     "under": 0.311
+     "over": 0.5543,
+     "under": 0.3111
     },
     "6.5": {
-     "over": 0.5544,
-     "under": 0.4456
+     "over": 0.5543,
+     "under": 0.4457
     },
     "7.0": {
      "over": 0.3826,
-     "under": 0.4456
+     "under": 0.4457
     },
     "7.5": {
      "over": 0.3826,
@@ -806,10 +761,10 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3908,
-    "away_+1.5": 0.6092,
-    "away_-1.5": 0.2419,
-    "home_+1.5": 0.7581
+    "home_-1.5": 0.392,
+    "away_+1.5": 0.608,
+    "away_-1.5": 0.2409,
+    "home_+1.5": 0.7591
    },
    "lock": {
     "home": "PIT",
@@ -925,17 +880,6 @@
      "applied": false,
      "note": "Ostlund (undisclosed) will miss at least one more and likely more time than that, Mike Harrington of The Buffalo News reports.",
      "date": "2026-11-28"
-    },
-    {
-     "name": "Matt Grzelcyk",
-     "status": "Injured Reserve",
-     "playerId": 8476891,
-     "position": "D",
-     "value": -0.0025,
-     "regular": false,
-     "applied": false,
-     "note": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
-     "date": "2026-10-13"
     }
    ],
    "inj_away": [
@@ -1555,17 +1499,6 @@
      "applied": false,
      "note": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday.",
      "date": "2026-11-27"
-    },
-    {
-     "name": "Alexander Romanov",
-     "status": "Injured Reserve",
-     "playerId": 8481014,
-     "position": "D",
-     "value": -0.1821,
-     "regular": false,
-     "applied": false,
-     "note": "ir",
-     "date": "2026-10-19"
     }
    ],
    "inj_adj_home": -0.072,
