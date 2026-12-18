@@ -1,27 +1,135 @@
 {
  "day": "2026-12-18",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-18 17:21 UTC",
+ "fetched": "2026-12-18 17:31 UTC",
  "teams": {
   "CHI": {
    "game_id": 2026020560,
    "opp": "OTT",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8481519,
+     "name": "Spencer Knight",
+     "starter": false
+    },
+    {
+     "id": 8482123,
+     "name": "Drew Commesso",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Kevin Korchinski",
+     "pos": "D",
+     "playerId": 8483466,
+     "regular": false,
+     "value": 0.0113
+    },
+    {
+     "name": "Dillon Boucher",
+     "pos": "L",
+     "playerId": 8485554,
+     "regular": true,
+     "value": -0.012
+    },
+    {
+     "name": "Landon Slaggert",
+     "pos": "L",
+     "playerId": 8482172,
+     "regular": false,
+     "value": -0.0279
+    }
+   ],
+   "dressed": [
+    "Sam Rinzel",
+    "Ryan Donato",
+    "Oliver Moore",
+    "Jordan Greenway",
+    "Anton Frondell",
+    "Ryan Greene",
+    "Cole Smith",
+    "Lucas Glendening",
+    "Andrew Mangiapane",
+    "Ian Cole",
+    "Ethan Del Mastro",
+    "Wyatt Kaiser",
+    "Artyom Levshunov",
+    "Tyler Bertuzzi",
+    "Alex Vlasic",
+    "Roman Kantserov",
+    "Teuvo Teravainen",
+    "Frank Nazar",
+    "Spencer Knight",
+    "Drew Commesso"
+   ]
   },
   "OTT": {
    "game_id": 2026020560,
    "opp": "CHI",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8481035,
+     "name": "Samuel Ersson",
+     "starter": false
+    },
+    {
+     "id": 8476999,
+     "name": "Linus Ullmark",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Carter Yakemchuk",
+     "pos": "D",
+     "playerId": 8484759,
+     "regular": false,
+     "value": -0.1106
+    },
+    {
+     "name": "Jorian Donovan",
+     "pos": "D",
+     "playerId": 8483435,
+     "regular": false,
+     "value": -0.0047
+    },
+    {
+     "name": "Philip Tomasino",
+     "pos": "R",
+     "playerId": 8481577,
+     "regular": false,
+     "value": -0.0173
+    }
+   ],
+   "dressed": [
+    "Artem Zub",
+    "Jordan Spence",
+    "Shane Pinto",
+    "Tim St\u00e3\u009cTzle",
+    "Drake Batherson",
+    "Fabian Zetterlund",
+    "Nick Cousins",
+    "Michael Amadio",
+    "Dylan Cozens",
+    "Claude Giroux",
+    "Nikolas Matinpalo",
+    "Stephen Halliday",
+    "Hayden Hodgson",
+    "Tyler Kleven",
+    "Ridly Greig",
+    "Thomas Chabot",
+    "Jake Sanderson",
+    "Andre Burakovsky",
+    "Samuel Ersson",
+    "Linus Ullmark"
+   ]
   },
   "NSH": {
    "game_id": 2026020561,
