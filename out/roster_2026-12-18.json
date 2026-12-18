@@ -1,7 +1,7 @@
 {
  "day": "2026-12-18",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-18 23:41 UTC",
+ "fetched": "2026-12-18 23:51 UTC",
  "teams": {
   "CHI": {
    "game_id": 2026020560,
@@ -142,7 +142,10 @@
    "opp": "NYR",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8477424,
+    "name": "Juuse Saros"
+   },
    "dressed_goalies": [
     {
      "id": 8481020,
@@ -152,7 +155,7 @@
     {
      "id": 8477424,
      "name": "Juuse Saros",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -261,12 +264,15 @@
    "opp": "PHI",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8476434,
+    "name": "John Gibson"
+   },
    "dressed_goalies": [
     {
      "id": 8476434,
      "name": "John Gibson",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8480193,
@@ -281,6 +287,13 @@
      "playerId": 8484160,
      "regular": true,
      "value": -0.036
+    },
+    {
+     "name": "William Wallinder",
+     "pos": "D",
+     "playerId": 8482171,
+     "regular": true,
+     "value": -0.01
     },
     {
      "name": "Michal Postava",
@@ -303,7 +316,6 @@
     "J.T. Compher",
     "Anton Johansson",
     "Moritz Seider",
-    "William Wallinder",
     "Keegan Kolesar",
     "Emmitt Finnie",
     "Justin Faulk",
@@ -349,6 +361,13 @@
      "playerId": 8478569,
      "regular": true,
      "value": -0.023
+    },
+    {
+     "name": "Oliver Bonk",
+     "pos": "D",
+     "playerId": 8484148,
+     "regular": true,
+     "value": -0.0243
     }
    ],
    "dressed": [
@@ -366,7 +385,6 @@
     "Cole Knuble",
     "Rasmus Ristolainen",
     "Michael Bunting",
-    "Oliver Bonk",
     "Tyson Foerster",
     "Owen Tippett",
     "Denver Barkey",
@@ -380,7 +398,10 @@
    "opp": "PIT",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8478916,
+    "name": "Joey Daccord"
+   },
    "dressed_goalies": [
     {
      "id": 8475831,
@@ -390,7 +411,7 @@
     {
      "id": 8478916,
      "name": "Joey Daccord",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
