@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated": "2026-12-18T01:37:50Z",
+ "generated": "2026-12-18T01:48:01Z",
  "data_through": "2026-12-16",
  "picks_enabled": false,
  "params": {
@@ -56,7 +56,7 @@
    "home_name": "Bruins",
    "start_utc": "2026-12-18T00:00:00Z",
    "state": "in",
-   "detail": "0:08 - 2nd",
+   "detail": "End of 2nd",
    "frozen": true,
    "goal_factor": {
     "STL": 1.09,
@@ -2555,7 +2555,7 @@
    "home_name": "Lightning",
    "start_utc": "2026-12-18T00:00:00Z",
    "state": "in",
-   "detail": "2:40 - 2nd",
+   "detail": "End of 2nd",
    "frozen": true,
    "goal_factor": {
     "CGY": 0.902,
@@ -4855,7 +4855,7 @@
    "home_name": "Penguins",
    "start_utc": "2026-12-18T00:00:00Z",
    "state": "in",
-   "detail": "5:34 - 2nd",
+   "detail": "End of 2nd",
    "frozen": true,
    "goal_factor": {
     "LAK": 1.024,
@@ -7128,7 +7128,7 @@
    "home_name": "Capitals",
    "start_utc": "2026-12-18T00:00:00Z",
    "state": "in",
-   "detail": "1:34 - 2nd",
+   "detail": "End of 2nd",
    "frozen": true,
    "goal_factor": {
     "DET": 1.036,
@@ -9645,7 +9645,7 @@
    "home_name": "Blue Jackets",
    "start_utc": "2026-12-18T00:00:00Z",
    "state": "in",
-   "detail": "1:07 - 2nd",
+   "detail": "End of 2nd",
    "frozen": true,
    "goal_factor": {
     "SEA": 0.947,
@@ -11984,7 +11984,7 @@
    "home_name": "Devils",
    "start_utc": "2026-12-18T00:30:00Z",
    "state": "in",
-   "detail": "15:33 - 2nd",
+   "detail": "9:57 - 2nd",
    "frozen": true,
    "goal_factor": {
     "TOR": 0.899,
@@ -14389,7 +14389,7 @@
    "home_name": "Oilers",
    "start_utc": "2026-12-18T01:00:00Z",
    "state": "in",
-   "detail": "5:33 - 1st",
+   "detail": "0:29 - 1st",
    "frozen": true,
    "goal_factor": {
     "DAL": 0.925,
@@ -16469,8 +16469,8 @@
    "detail": "12/17 - 9:00 PM EST",
    "frozen": false,
    "goal_factor": {
-    "CAR": 0.948,
-    "UTA": 0.869
+    "CAR": 0.958,
+    "UTA": 0.857
    },
    "home_goalie": "Karel Vejmelka",
    "away_goalie": "Brandon Bussi",
@@ -17124,19 +17124,19 @@
       "pos": "F",
       "proj_toi": 19.49,
       "games_weight": 46.2,
-      "mean": 1.089,
-      "p_over": 0.6635,
+      "mean": 1.1,
+      "p_over": 0.6672,
       "curve": {
-       "0.5": 0.6635,
-       "1.5": 0.297,
-       "2.5": 0.0974,
-       "3.5": 0.0249
+       "0.5": 0.6672,
+       "1.5": 0.3011,
+       "2.5": 0.0996,
+       "3.5": 0.0258
       },
       "mkt_over": 0.6472,
-      "edge_over": 0.0163,
-      "edge_under": -0.0163,
+      "edge_over": 0.02,
+      "edge_under": -0.02,
       "lean": "Over",
-      "edge": 0.0163,
+      "edge": 0.02,
       "strong": false
      },
      {
@@ -17155,19 +17155,19 @@
       "pos": "F",
       "proj_toi": 18.13,
       "games_weight": 43.3,
-      "mean": 0.882,
-      "p_over": 0.586,
+      "mean": 0.891,
+      "p_over": 0.5898,
       "curve": {
-       "0.5": 0.586,
-       "1.5": 0.2209,
-       "2.5": 0.0599,
-       "3.5": 0.0126
+       "0.5": 0.5898,
+       "1.5": 0.2242,
+       "2.5": 0.0614,
+       "3.5": 0.013
       },
       "mkt_over": 0.5147,
-      "edge_over": 0.0713,
-      "edge_under": -0.0713,
+      "edge_over": 0.075,
+      "edge_under": -0.075,
       "lean": "Over",
-      "edge": 0.0713,
+      "edge": 0.075,
       "strong": true
      },
      {
@@ -17186,19 +17186,19 @@
       "pos": "F",
       "proj_toi": 17.06,
       "games_weight": 45.7,
-      "mean": 0.859,
-      "p_over": 0.5764,
+      "mean": 0.868,
+      "p_over": 0.5801,
       "curve": {
-       "0.5": 0.5764,
-       "1.5": 0.2126,
-       "2.5": 0.0563,
-       "3.5": 0.0115
+       "0.5": 0.5801,
+       "1.5": 0.2158,
+       "2.5": 0.0577,
+       "3.5": 0.0119
       },
       "mkt_over": 0.5965,
-      "edge_over": -0.0201,
-      "edge_under": 0.0201,
+      "edge_over": -0.0164,
+      "edge_under": 0.0164,
       "lean": "Under",
-      "edge": 0.0201,
+      "edge": 0.0164,
       "strong": false
      },
      {
@@ -17217,19 +17217,19 @@
       "pos": "F",
       "proj_toi": 16.21,
       "games_weight": 44.5,
-      "mean": 0.826,
-      "p_over": 0.5623,
+      "mean": 0.835,
+      "p_over": 0.566,
       "curve": {
-       "0.5": 0.5623,
-       "1.5": 0.2007,
-       "2.5": 0.0513,
-       "3.5": 0.0101
+       "0.5": 0.566,
+       "1.5": 0.2037,
+       "2.5": 0.0525,
+       "3.5": 0.0105
       },
       "mkt_over": 0.5665,
-      "edge_over": -0.0042,
-      "edge_under": 0.0042,
+      "edge_over": -0.0005,
+      "edge_under": 0.0005,
       "lean": "Under",
-      "edge": 0.0042,
+      "edge": 0.0005,
       "strong": false
      },
      {
@@ -17248,19 +17248,19 @@
       "pos": "F",
       "proj_toi": 17.02,
       "games_weight": 45.7,
-      "mean": 0.782,
-      "p_over": 0.5424,
+      "mean": 0.79,
+      "p_over": 0.5461,
       "curve": {
-       "0.5": 0.5424,
-       "1.5": 0.1847,
-       "2.5": 0.0449,
-       "3.5": 0.0084
+       "0.5": 0.5461,
+       "1.5": 0.1876,
+       "2.5": 0.046,
+       "3.5": 0.0087
       },
       "mkt_over": 0.5665,
-      "edge_over": -0.0241,
-      "edge_under": 0.0241,
+      "edge_over": -0.0204,
+      "edge_under": 0.0204,
       "lean": "Under",
-      "edge": 0.0241,
+      "edge": 0.0204,
       "strong": false
      },
      {
@@ -17279,19 +17279,19 @@
       "pos": "F",
       "proj_toi": 15.92,
       "games_weight": 45.7,
-      "mean": 0.739,
-      "p_over": 0.5222,
+      "mean": 0.746,
+      "p_over": 0.5258,
       "curve": {
-       "0.5": 0.5222,
-       "1.5": 0.1693,
-       "2.5": 0.039,
-       "3.5": 0.0069
+       "0.5": 0.5258,
+       "1.5": 0.172,
+       "2.5": 0.04,
+       "3.5": 0.0072
       },
       "mkt_over": 0.4899,
-      "edge_over": 0.0323,
-      "edge_under": -0.0323,
+      "edge_over": 0.036,
+      "edge_under": -0.036,
       "lean": "Over",
-      "edge": 0.0323,
+      "edge": 0.036,
       "strong": true
      },
      {
@@ -17310,19 +17310,19 @@
       "pos": "D",
       "proj_toi": 18.3,
       "games_weight": 45.0,
-      "mean": 0.724,
-      "p_over": 0.5153,
+      "mean": 0.732,
+      "p_over": 0.5189,
       "curve": {
-       "0.5": 0.5153,
-       "1.5": 0.1642,
-       "2.5": 0.0371,
-       "3.5": 0.0065
+       "0.5": 0.5189,
+       "1.5": 0.1669,
+       "2.5": 0.0381,
+       "3.5": 0.0067
       },
       "mkt_over": 0.5347,
-      "edge_over": -0.0194,
-      "edge_under": 0.0194,
+      "edge_over": -0.0158,
+      "edge_under": 0.0158,
       "lean": "Under",
-      "edge": 0.0194,
+      "edge": 0.0158,
       "strong": false
      },
      {
@@ -17341,19 +17341,19 @@
       "pos": "F",
       "proj_toi": 14.51,
       "games_weight": 44.0,
-      "mean": 0.679,
-      "p_over": 0.4927,
+      "mean": 0.686,
+      "p_over": 0.4962,
       "curve": {
-       "0.5": 0.4927,
-       "1.5": 0.1484,
-       "2.5": 0.0316,
-       "3.5": 0.0052
+       "0.5": 0.4962,
+       "1.5": 0.1508,
+       "2.5": 0.0324,
+       "3.5": 0.0054
       },
       "mkt_over": 0.4554,
-      "edge_over": 0.0373,
-      "edge_under": -0.0373,
+      "edge_over": 0.0408,
+      "edge_under": -0.0408,
       "lean": "Over",
-      "edge": 0.0373,
+      "edge": 0.0408,
       "strong": true
      },
      {
@@ -17372,19 +17372,19 @@
       "pos": "F",
       "proj_toi": 15.82,
       "games_weight": 42.7,
-      "mean": 0.445,
-      "p_over": 0.3592,
+      "mean": 0.45,
+      "p_over": 0.3621,
       "curve": {
-       "0.5": 0.3592,
-       "1.5": 0.074,
-       "2.5": 0.0106,
-       "3.5": 0.0011
+       "0.5": 0.3621,
+       "1.5": 0.0753,
+       "2.5": 0.0109,
+       "3.5": 0.0012
       },
       "mkt_over": 0.3866,
-      "edge_over": -0.0274,
-      "edge_under": 0.0274,
+      "edge_over": -0.0245,
+      "edge_under": 0.0245,
       "lean": "Under",
-      "edge": 0.0274,
+      "edge": 0.0245,
       "strong": false
      },
      {
@@ -17403,19 +17403,19 @@
       "pos": "F",
       "proj_toi": 12.87,
       "games_weight": 44.4,
-      "mean": 0.353,
-      "p_over": 0.2972,
+      "mean": 0.356,
+      "p_over": 0.2997,
       "curve": {
-       "0.5": 0.2972,
-       "1.5": 0.0493,
-       "2.5": 0.0056,
+       "0.5": 0.2997,
+       "1.5": 0.0502,
+       "2.5": 0.0058,
        "3.5": 0.0005
       },
       "mkt_over": 0.3232,
-      "edge_over": -0.026,
-      "edge_under": 0.026,
+      "edge_over": -0.0234,
+      "edge_under": 0.0234,
       "lean": "Under",
-      "edge": 0.026,
+      "edge": 0.0234,
       "strong": false
      },
      {
@@ -17434,19 +17434,19 @@
       "pos": "F",
       "proj_toi": 19.09,
       "games_weight": 46.7,
-      "mean": 0.948,
-      "p_over": 0.6123,
+      "mean": 0.935,
+      "p_over": 0.6074,
       "curve": {
-       "0.5": 0.6123,
-       "1.5": 0.245,
-       "2.5": 0.0709,
-       "3.5": 0.0159
+       "0.5": 0.6074,
+       "1.5": 0.2403,
+       "2.5": 0.0687,
+       "3.5": 0.0153
       },
       "mkt_over": 0.6182,
-      "edge_over": -0.0059,
-      "edge_under": 0.0059,
+      "edge_over": -0.0109,
+      "edge_under": 0.0109,
       "lean": "Under",
-      "edge": 0.0059,
+      "edge": 0.0109,
       "strong": false
      },
      {
@@ -17465,19 +17465,19 @@
       "pos": "F",
       "proj_toi": 18.15,
       "games_weight": 44.6,
-      "mean": 0.789,
-      "p_over": 0.5455,
+      "mean": 0.778,
+      "p_over": 0.5407,
       "curve": {
-       "0.5": 0.5455,
-       "1.5": 0.1871,
-       "2.5": 0.0458,
-       "3.5": 0.0087
+       "0.5": 0.5407,
+       "1.5": 0.1834,
+       "2.5": 0.0443,
+       "3.5": 0.0083
       },
       "mkt_over": 0.5862,
-      "edge_over": -0.0407,
-      "edge_under": 0.0407,
+      "edge_over": -0.0455,
+      "edge_under": 0.0455,
       "lean": "Under",
-      "edge": 0.0407,
+      "edge": 0.0455,
       "strong": true
      },
      {
@@ -17496,19 +17496,19 @@
       "pos": "F",
       "proj_toi": 18.38,
       "games_weight": 44.1,
-      "mean": 0.774,
-      "p_over": 0.539,
+      "mean": 0.764,
+      "p_over": 0.5342,
       "curve": {
-       "0.5": 0.539,
-       "1.5": 0.182,
-       "2.5": 0.0438,
-       "3.5": 0.0081
+       "0.5": 0.5342,
+       "1.5": 0.1783,
+       "2.5": 0.0424,
+       "3.5": 0.0078
       },
       "mkt_over": 0.5347,
-      "edge_over": 0.0043,
-      "edge_under": -0.0043,
-      "lean": "Over",
-      "edge": 0.0043,
+      "edge_over": -0.0005,
+      "edge_under": 0.0005,
+      "lean": null,
+      "edge": null,
       "strong": false
      },
      {
@@ -17527,19 +17527,19 @@
       "pos": "F",
       "proj_toi": 17.36,
       "games_weight": 45.3,
-      "mean": 0.701,
-      "p_over": 0.5039,
+      "mean": 0.692,
+      "p_over": 0.4992,
       "curve": {
-       "0.5": 0.5039,
-       "1.5": 0.1561,
-       "2.5": 0.0343,
-       "3.5": 0.0058
+       "0.5": 0.4992,
+       "1.5": 0.1529,
+       "2.5": 0.0331,
+       "3.5": 0.0055
       },
       "mkt_over": 0.5575,
-      "edge_over": -0.0536,
-      "edge_under": 0.0536,
+      "edge_over": -0.0583,
+      "edge_under": 0.0583,
       "lean": "Under",
-      "edge": 0.0536,
+      "edge": 0.0583,
       "strong": true
      },
      {
@@ -17558,19 +17558,19 @@
       "pos": "F",
       "proj_toi": 19.61,
       "games_weight": 46.4,
-      "mean": 0.597,
-      "p_over": 0.4494,
+      "mean": 0.589,
+      "p_over": 0.445,
       "curve": {
-       "0.5": 0.4494,
-       "1.5": 0.1208,
-       "2.5": 0.0228,
-       "3.5": 0.0033
+       "0.5": 0.445,
+       "1.5": 0.1182,
+       "2.5": 0.022,
+       "3.5": 0.0031
       },
       "mkt_over": 0.4248,
-      "edge_over": 0.0245,
-      "edge_under": -0.0245,
+      "edge_over": 0.0201,
+      "edge_under": -0.0201,
       "lean": "Over",
-      "edge": 0.0245,
+      "edge": 0.0201,
       "strong": false
      },
      {
@@ -17589,19 +17589,19 @@
       "pos": "F",
       "proj_toi": 14.85,
       "games_weight": 46.9,
-      "mean": 0.514,
-      "p_over": 0.402,
+      "mean": 0.507,
+      "p_over": 0.3979,
       "curve": {
-       "0.5": 0.402,
-       "1.5": 0.0945,
-       "2.5": 0.0155,
-       "3.5": 0.0019
+       "0.5": 0.3979,
+       "1.5": 0.0924,
+       "2.5": 0.0149,
+       "3.5": 0.0018
       },
       "mkt_over": 0.3333,
-      "edge_over": 0.0686,
-      "edge_under": -0.0686,
+      "edge_over": 0.0645,
+      "edge_under": -0.0645,
       "lean": "Over",
-      "edge": 0.0686,
+      "edge": 0.0645,
       "strong": true
      }
     ],
@@ -17622,14 +17622,14 @@
       "pos": "F",
       "proj_toi": 19.49,
       "games_weight": 46.2,
-      "mean": 0.397,
-      "p_over": 0.3274,
+      "mean": 0.401,
+      "p_over": 0.3301,
       "curve": {
-       "0.5": 0.3274
+       "0.5": 0.3301
       },
       "mkt_over": 0.3704,
       "vig_included": true,
-      "edge_over": -0.043,
+      "edge_over": -0.0402,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -17651,14 +17651,14 @@
       "pos": "F",
       "proj_toi": 17.02,
       "games_weight": 45.7,
-      "mean": 0.38,
-      "p_over": 0.3164,
+      "mean": 0.384,
+      "p_over": 0.319,
       "curve": {
-       "0.5": 0.3164
+       "0.5": 0.319
       },
       "mkt_over": 0.3774,
       "vig_included": true,
-      "edge_over": -0.061,
+      "edge_over": -0.0583,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -17680,14 +17680,14 @@
       "pos": "F",
       "proj_toi": 17.06,
       "games_weight": 45.7,
-      "mean": 0.36,
-      "p_over": 0.3023,
+      "mean": 0.364,
+      "p_over": 0.3049,
       "curve": {
-       "0.5": 0.3023
+       "0.5": 0.3049
       },
       "mkt_over": 0.3333,
       "vig_included": true,
-      "edge_over": -0.031,
+      "edge_over": -0.0284,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -17709,17 +17709,17 @@
       "pos": "F",
       "proj_toi": 18.13,
       "games_weight": 43.3,
-      "mean": 0.343,
-      "p_over": 0.2903,
+      "mean": 0.346,
+      "p_over": 0.2928,
       "curve": {
-       "0.5": 0.2903
+       "0.5": 0.2928
       },
       "mkt_over": 0.274,
       "vig_included": true,
-      "edge_over": 0.0163,
+      "edge_over": 0.0188,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0163,
+      "edge": 0.0188,
       "strong": false
      },
      {
@@ -17738,14 +17738,14 @@
       "pos": "F",
       "proj_toi": 15.92,
       "games_weight": 45.7,
-      "mean": 0.33,
-      "p_over": 0.281,
+      "mean": 0.333,
+      "p_over": 0.2834,
       "curve": {
-       "0.5": 0.281
+       "0.5": 0.2834
       },
       "mkt_over": 0.2985,
       "vig_included": true,
-      "edge_over": -0.0175,
+      "edge_over": -0.0151,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -17767,14 +17767,14 @@
       "pos": "F",
       "proj_toi": 16.21,
       "games_weight": 44.5,
-      "mean": 0.271,
-      "p_over": 0.2374,
+      "mean": 0.274,
+      "p_over": 0.2395,
       "curve": {
-       "0.5": 0.2374
+       "0.5": 0.2395
       },
       "mkt_over": 0.2899,
       "vig_included": true,
-      "edge_over": -0.0525,
+      "edge_over": -0.0503,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -17796,14 +17796,14 @@
       "pos": "F",
       "proj_toi": 14.51,
       "games_weight": 44.0,
-      "mean": 0.229,
-      "p_over": 0.2044,
+      "mean": 0.231,
+      "p_over": 0.2062,
       "curve": {
-       "0.5": 0.2044
+       "0.5": 0.2062
       },
       "mkt_over": 0.2128,
       "vig_included": true,
-      "edge_over": -0.0084,
+      "edge_over": -0.0065,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -17825,18 +17825,18 @@
       "pos": "F",
       "proj_toi": 12.87,
       "games_weight": 44.4,
-      "mean": 0.228,
-      "p_over": 0.2037,
+      "mean": 0.23,
+      "p_over": 0.2055,
       "curve": {
-       "0.5": 0.2037
+       "0.5": 0.2055
       },
       "mkt_over": 0.1739,
       "vig_included": true,
-      "edge_over": 0.0298,
+      "edge_over": 0.0316,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0298,
-      "strong": false
+      "edge": 0.0316,
+      "strong": true
      },
      {
       "espn_id": "3541",
@@ -17854,14 +17854,14 @@
       "pos": "F",
       "proj_toi": 15.82,
       "games_weight": 42.7,
-      "mean": 0.214,
-      "p_over": 0.1926,
+      "mean": 0.216,
+      "p_over": 0.1944,
       "curve": {
-       "0.5": 0.1926
+       "0.5": 0.1944
       },
       "mkt_over": 0.2273,
       "vig_included": true,
-      "edge_over": -0.0346,
+      "edge_over": -0.0329,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -17883,17 +17883,17 @@
       "pos": "F",
       "proj_toi": 14.64,
       "games_weight": 46.1,
-      "mean": 0.191,
-      "p_over": 0.1735,
+      "mean": 0.192,
+      "p_over": 0.1751,
       "curve": {
-       "0.5": 0.1735
+       "0.5": 0.1751
       },
       "mkt_over": 0.1333,
       "vig_included": true,
-      "edge_over": 0.0401,
+      "edge_over": 0.0417,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0401,
+      "edge": 0.0417,
       "strong": true
      },
      {
@@ -17912,14 +17912,14 @@
       "pos": "F",
       "proj_toi": 11.98,
       "games_weight": 45.3,
-      "mean": 0.151,
-      "p_over": 0.1401,
+      "mean": 0.153,
+      "p_over": 0.1415,
       "curve": {
-       "0.5": 0.1401
+       "0.5": 0.1415
       },
       "mkt_over": 0.1429,
       "vig_included": true,
-      "edge_over": -0.0027,
+      "edge_over": -0.0014,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -17941,14 +17941,14 @@
       "pos": "F",
       "proj_toi": 11.83,
       "games_weight": 45.2,
-      "mean": 0.149,
-      "p_over": 0.1385,
+      "mean": 0.151,
+      "p_over": 0.1398,
       "curve": {
-       "0.5": 0.1385
+       "0.5": 0.1398
       },
       "mkt_over": 0.1739,
       "vig_included": true,
-      "edge_over": -0.0354,
+      "edge_over": -0.0341,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -17970,17 +17970,17 @@
       "pos": "D",
       "proj_toi": 20.64,
       "games_weight": 46.3,
-      "mean": 0.138,
-      "p_over": 0.1285,
+      "mean": 0.139,
+      "p_over": 0.1298,
       "curve": {
-       "0.5": 0.1285
+       "0.5": 0.1298
       },
       "mkt_over": 0.0952,
       "vig_included": true,
-      "edge_over": 0.0333,
+      "edge_over": 0.0345,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0333,
+      "edge": 0.0345,
       "strong": true
      },
      {
@@ -17999,14 +17999,14 @@
       "pos": "D",
       "proj_toi": 18.3,
       "games_weight": 45.0,
-      "mean": 0.136,
-      "p_over": 0.1268,
+      "mean": 0.137,
+      "p_over": 0.128,
       "curve": {
-       "0.5": 0.1268
+       "0.5": 0.128
       },
       "mkt_over": 0.1739,
       "vig_included": true,
-      "edge_over": -0.0471,
+      "edge_over": -0.0459,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -18028,14 +18028,14 @@
       "pos": "D",
       "proj_toi": 17.44,
       "games_weight": 36.7,
-      "mean": 0.118,
-      "p_over": 0.1116,
+      "mean": 0.12,
+      "p_over": 0.1127,
       "curve": {
-       "0.5": 0.1116
+       "0.5": 0.1127
       },
       "mkt_over": 0.1176,
       "vig_included": true,
-      "edge_over": -0.006,
+      "edge_over": -0.0049,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -18057,17 +18057,17 @@
       "pos": "D",
       "proj_toi": 21.49,
       "games_weight": 45.7,
-      "mean": 0.085,
-      "p_over": 0.0818,
+      "mean": 0.086,
+      "p_over": 0.0826,
       "curve": {
-       "0.5": 0.0818
+       "0.5": 0.0826
       },
       "mkt_over": 0.0769,
       "vig_included": true,
-      "edge_over": 0.0049,
+      "edge_over": 0.0057,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0049,
+      "edge": 0.0057,
       "strong": false
      },
      {
@@ -18087,16 +18087,16 @@
       "proj_toi": 21.27,
       "games_weight": 44.1,
       "mean": 0.078,
-      "p_over": 0.0747,
+      "p_over": 0.0755,
       "curve": {
-       "0.5": 0.0747
+       "0.5": 0.0755
       },
       "mkt_over": 0.0667,
       "vig_included": true,
-      "edge_over": 0.0081,
+      "edge_over": 0.0088,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0081,
+      "edge": 0.0088,
       "strong": false
      },
      {
@@ -18116,16 +18116,16 @@
       "proj_toi": 20.16,
       "games_weight": 45.9,
       "mean": 0.067,
-      "p_over": 0.0646,
+      "p_over": 0.0652,
       "curve": {
-       "0.5": 0.0646
+       "0.5": 0.0652
       },
       "mkt_over": 0.0588,
       "vig_included": true,
-      "edge_over": 0.0057,
+      "edge_over": 0.0064,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0057,
+      "edge": 0.0064,
       "strong": false
      },
      {
@@ -18144,14 +18144,14 @@
       "pos": "F",
       "proj_toi": 18.15,
       "games_weight": 44.6,
-      "mean": 0.345,
-      "p_over": 0.2917,
+      "mean": 0.34,
+      "p_over": 0.2885,
       "curve": {
-       "0.5": 0.2917
+       "0.5": 0.2885
       },
       "mkt_over": 0.3571,
       "vig_included": true,
-      "edge_over": -0.0654,
+      "edge_over": -0.0687,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -18173,14 +18173,14 @@
       "pos": "F",
       "proj_toi": 18.38,
       "games_weight": 44.1,
-      "mean": 0.333,
-      "p_over": 0.2831,
+      "mean": 0.328,
+      "p_over": 0.2799,
       "curve": {
-       "0.5": 0.2831
+       "0.5": 0.2799
       },
       "mkt_over": 0.2857,
       "vig_included": true,
-      "edge_over": -0.0026,
+      "edge_over": -0.0058,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -18202,14 +18202,14 @@
       "pos": "F",
       "proj_toi": 17.36,
       "games_weight": 45.3,
-      "mean": 0.323,
-      "p_over": 0.2757,
+      "mean": 0.318,
+      "p_over": 0.2725,
       "curve": {
-       "0.5": 0.2757
+       "0.5": 0.2725
       },
       "mkt_over": 0.339,
       "vig_included": true,
-      "edge_over": -0.0633,
+      "edge_over": -0.0664,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -18231,14 +18231,14 @@
       "pos": "F",
       "proj_toi": 19.09,
       "games_weight": 46.7,
-      "mean": 0.254,
-      "p_over": 0.2242,
+      "mean": 0.251,
+      "p_over": 0.2216,
       "curve": {
-       "0.5": 0.2242
+       "0.5": 0.2216
       },
       "mkt_over": 0.3125,
       "vig_included": true,
-      "edge_over": -0.0883,
+      "edge_over": -0.0909,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -18260,14 +18260,14 @@
       "pos": "F",
       "proj_toi": 19.61,
       "games_weight": 46.4,
-      "mean": 0.239,
-      "p_over": 0.2126,
+      "mean": 0.236,
+      "p_over": 0.2101,
       "curve": {
-       "0.5": 0.2126
+       "0.5": 0.2101
       },
       "mkt_over": 0.2326,
       "vig_included": true,
-      "edge_over": -0.0199,
+      "edge_over": -0.0224,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -18289,17 +18289,17 @@
       "pos": "F",
       "proj_toi": 14.85,
       "games_weight": 46.9,
-      "mean": 0.237,
-      "p_over": 0.2107,
+      "mean": 0.233,
+      "p_over": 0.2082,
       "curve": {
-       "0.5": 0.2107
+       "0.5": 0.2082
       },
       "mkt_over": 0.1818,
       "vig_included": true,
-      "edge_over": 0.0289,
+      "edge_over": 0.0264,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0289,
+      "edge": 0.0264,
       "strong": false
      },
      {
@@ -18318,17 +18318,17 @@
       "pos": "F",
       "proj_toi": 15.83,
       "games_weight": 46.9,
-      "mean": 0.214,
-      "p_over": 0.1924,
+      "mean": 0.211,
+      "p_over": 0.1901,
       "curve": {
-       "0.5": 0.1924
+       "0.5": 0.1901
       },
       "mkt_over": 0.1667,
       "vig_included": true,
-      "edge_over": 0.0257,
+      "edge_over": 0.0234,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0257,
+      "edge": 0.0234,
       "strong": false
      },
      {
@@ -18347,17 +18347,17 @@
       "pos": "F",
       "proj_toi": 14.84,
       "games_weight": 46.3,
-      "mean": 0.182,
-      "p_over": 0.1665,
+      "mean": 0.18,
+      "p_over": 0.1645,
       "curve": {
-       "0.5": 0.1665
+       "0.5": 0.1645
       },
       "mkt_over": 0.1429,
       "vig_included": true,
-      "edge_over": 0.0236,
+      "edge_over": 0.0216,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0236,
+      "edge": 0.0216,
       "strong": false
      },
      {
@@ -18376,17 +18376,17 @@
       "pos": "F",
       "proj_toi": 13.71,
       "games_weight": 41.9,
-      "mean": 0.157,
-      "p_over": 0.1456,
+      "mean": 0.155,
+      "p_over": 0.1438,
       "curve": {
-       "0.5": 0.1456
+       "0.5": 0.1438
       },
       "mkt_over": 0.1429,
       "vig_included": true,
-      "edge_over": 0.0027,
+      "edge_over": 0.0009,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0027,
+      "edge": 0.0009,
       "strong": false
      },
      {
@@ -18405,14 +18405,14 @@
       "pos": "D",
       "proj_toi": 24.19,
       "games_weight": 45.0,
-      "mean": 0.134,
-      "p_over": 0.1253,
+      "mean": 0.132,
+      "p_over": 0.1237,
       "curve": {
-       "0.5": 0.1253
+       "0.5": 0.1237
       },
       "mkt_over": 0.1429,
       "vig_included": true,
-      "edge_over": -0.0176,
+      "edge_over": -0.0192,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -18434,17 +18434,17 @@
       "pos": "F",
       "proj_toi": 13.3,
       "games_weight": 46.7,
-      "mean": 0.13,
-      "p_over": 0.1217,
+      "mean": 0.128,
+      "p_over": 0.1202,
       "curve": {
-       "0.5": 0.1217
+       "0.5": 0.1202
       },
       "mkt_over": 0.1053,
       "vig_included": true,
-      "edge_over": 0.0165,
+      "edge_over": 0.0149,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0165,
+      "edge": 0.0149,
       "strong": false
      },
      {
@@ -18463,17 +18463,17 @@
       "pos": "F",
       "proj_toi": 11.98,
       "games_weight": 8.4,
-      "mean": 0.126,
-      "p_over": 0.1188,
+      "mean": 0.125,
+      "p_over": 0.1173,
       "curve": {
-       "0.5": 0.1188
+       "0.5": 0.1173
       },
       "mkt_over": 0.0952,
       "vig_included": true,
-      "edge_over": 0.0235,
+      "edge_over": 0.0221,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0235,
+      "edge": 0.0221,
       "strong": false
      },
      {
@@ -18492,14 +18492,14 @@
       "pos": "D",
       "proj_toi": 18.16,
       "games_weight": 35.4,
-      "mean": 0.12,
-      "p_over": 0.1133,
+      "mean": 0.119,
+      "p_over": 0.1118,
       "curve": {
-       "0.5": 0.1133
+       "0.5": 0.1118
       },
       "mkt_over": 0.125,
       "vig_included": true,
-      "edge_over": -0.0117,
+      "edge_over": -0.0132,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -18521,17 +18521,17 @@
       "pos": "F",
       "proj_toi": 13.9,
       "games_weight": 46.9,
-      "mean": 0.089,
-      "p_over": 0.0849,
+      "mean": 0.088,
+      "p_over": 0.0838,
       "curve": {
-       "0.5": 0.0849
+       "0.5": 0.0838
       },
       "mkt_over": 0.0769,
       "vig_included": true,
-      "edge_over": 0.0079,
+      "edge_over": 0.0069,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0079,
+      "edge": 0.0069,
       "strong": false
      },
      {
@@ -18550,14 +18550,14 @@
       "pos": "D",
       "proj_toi": 22.15,
       "games_weight": 46.8,
-      "mean": 0.06,
-      "p_over": 0.058,
+      "mean": 0.059,
+      "p_over": 0.0572,
       "curve": {
-       "0.5": 0.058
+       "0.5": 0.0572
       },
       "mkt_over": 0.0667,
       "vig_included": true,
-      "edge_over": -0.0087,
+      "edge_over": -0.0095,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -18579,17 +18579,17 @@
       "pos": "D",
       "proj_toi": 19.04,
       "games_weight": 46.7,
-      "mean": 0.06,
-      "p_over": 0.0585,
+      "mean": 0.059,
+      "p_over": 0.0577,
       "curve": {
-       "0.5": 0.0585
+       "0.5": 0.0577
       },
       "mkt_over": 0.0435,
       "vig_included": true,
-      "edge_over": 0.015,
+      "edge_over": 0.0142,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.015,
+      "edge": 0.0142,
       "strong": false
      },
      {
@@ -18608,14 +18608,14 @@
       "pos": "D",
       "proj_toi": 20.27,
       "games_weight": 40.7,
-      "mean": 0.055,
-      "p_over": 0.0533,
+      "mean": 0.054,
+      "p_over": 0.0526,
       "curve": {
-       "0.5": 0.0533
+       "0.5": 0.0526
       },
       "mkt_over": 0.0556,
       "vig_included": true,
-      "edge_over": -0.0023,
+      "edge_over": -0.0029,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -18637,17 +18637,17 @@
       "pos": "D",
       "proj_toi": 19.05,
       "games_weight": 43.6,
-      "mean": 0.05,
-      "p_over": 0.0485,
+      "mean": 0.049,
+      "p_over": 0.0479,
       "curve": {
-       "0.5": 0.0485
+       "0.5": 0.0479
       },
       "mkt_over": 0.0476,
       "vig_included": true,
-      "edge_over": 0.0009,
+      "edge_over": 0.0002,
       "edge_under": null,
-      "lean": "Yes",
-      "edge": 0.0009,
+      "lean": null,
+      "edge": null,
       "strong": false
      }
     ],

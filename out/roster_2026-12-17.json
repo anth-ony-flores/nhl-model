@@ -1,7 +1,7 @@
 {
  "day": "2026-12-17",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-18 01:37 UTC",
+ "fetched": "2026-12-18 01:47 UTC",
  "teams": {
   "STL": {
    "game_id": 2026020551,
@@ -896,21 +896,111 @@
    "game_id": 2026020558,
    "opp": "UTA",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8483548,
+     "name": "Brandon Bussi",
+     "starter": false
+    },
+    {
+     "id": 8481611,
+     "name": "Pyotr Kochetkov",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Jesperi Kotkaniemi",
+     "pos": "C",
+     "playerId": 8480829,
+     "regular": true,
+     "value": -0.0714
+    }
+   ],
+   "dressed": [
+    "Shayne Gostisbehere",
+    "Jalen Chatfield",
+    "Juuso Valimaki",
+    "Jordan Staal",
+    "K'Andre Miller",
+    "Sebastian Aho",
+    "Alexander Nikishin",
+    "Logan Stankoven",
+    "Seth Jarvis",
+    "Sean Walker",
+    "Nikolaj Ehlers",
+    "William Carrier",
+    "Andrei Svechnikov",
+    "Nicolas Deslauriers",
+    "Jordan Martinook",
+    "Eric Robinson",
+    "Jackson Blake",
+    "Taylor Hall",
+    "Jaccob Slavin",
+    "Mark Jankowski",
+    "Brandon Bussi",
+    "Pyotr Kochetkov"
+   ]
   },
   "UTA": {
    "game_id": 2026020558,
    "opp": "CAR",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8482657,
+     "name": "Sebastian Cossa",
+     "starter": false
+    },
+    {
+     "id": 8478872,
+     "name": "Karel Vejmelka",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Liam O'Brien",
+     "pos": "C",
+     "playerId": 8477070,
+     "regular": false,
+     "value": -0.0368
+    },
+    {
+     "name": "Nick DeSimone",
+     "pos": "D",
+     "playerId": 8480084,
+     "regular": false,
+     "value": -0.0001
+    }
+   ],
+   "dressed": [
+    "John Marino",
+    "Nick Schmaltz",
+    "Clayton Keller",
+    "Dylan Guenther",
+    "Zac Jones",
+    "Vincent Trocheck",
+    "Andrew Peeke",
+    "Jack Mcbain",
+    "Dmitri Simashev",
+    "Barrett Hayton",
+    "Mackenzie Weegar",
+    "Kailer Yamamoto",
+    "Yegor Borikov",
+    "Lawson Crouse",
+    "Anders Lee",
+    "Kevin Stenlund",
+    "Nate Schmidt",
+    "Logan Cooley",
+    "Mikhail Sergachev",
+    "Sebastian Cossa",
+    "Karel Vejmelka"
+   ]
   }
  }
 }
