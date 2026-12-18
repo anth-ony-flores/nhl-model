@@ -1,7 +1,7 @@
 {
  "day": "2026-12-17",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-17 23:55 UTC",
+ "fetched": "2026-12-18 00:06 UTC",
  "teams": {
   "STL": {
    "game_id": 2026020551,
@@ -160,6 +160,13 @@
      "value": -0.015
     },
     {
+     "name": "Maksim Tsyplakov",
+     "pos": "R",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
      "name": "Brayden Pachal",
      "pos": "D",
      "playerId": 8481167,
@@ -183,7 +190,6 @@
     "Jacob Middleton",
     "Aydar Suniev",
     "Simon Nemec",
-    "Maksim Tsyplakov",
     "Martin Pospisil",
     "Joel Farabee",
     "Matvei Gridin",
@@ -643,21 +649,122 @@
    "game_id": 2026020553,
    "opp": "NJD",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8476932,
+     "name": "Anthony Stolarz",
+     "starter": false
+    },
+    {
+     "id": 8475683,
+     "name": "Sergei Bobrovsky",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nick Blankenburg",
+     "pos": "D",
+     "playerId": 8483565,
+     "regular": false,
+     "value": 0.0264
+    },
+    {
+     "name": "Zack MacEwen",
+     "pos": "R",
+     "playerId": 8479772,
+     "regular": false,
+     "value": -0.0122
+    },
+    {
+     "name": "Dakota Mermis",
+     "pos": "D",
+     "playerId": 8477541,
+     "regular": true,
+     "value": 0.0577
+    }
+   ],
+   "dressed": [
+    "Colton Sissons",
+    "Nick Paul",
+    "Jake Mccabe",
+    "Brandon Duhaime",
+    "Troy Stecher",
+    "Auston Matthews",
+    "Ben Danford",
+    "Darren Raddysh",
+    "Morgan Rielly",
+    "Easton Cowan",
+    "Teddy Blueger",
+    "Dakota Joshua",
+    "Kirill Marchenko",
+    "William Nylander",
+    "John Tavares",
+    "Gavin Mckenna",
+    "Oliver Ekman-Larsson",
+    "Jack Roslovic",
+    "Anthony Stolarz",
+    "Sergei Bobrovsky"
+   ]
   },
   "NJD": {
    "game_id": 2026020553,
    "opp": "TOR",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8474596,
+     "name": "Jake Allen",
+     "starter": false
+    },
+    {
+     "id": 8476945,
+     "name": "Connor Hellebuyck",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Stefan Noesen",
+     "pos": "R",
+     "playerId": 8476474,
+     "regular": true,
+     "value": -0.0398
+    },
+    {
+     "name": "Topias Vilen",
+     "pos": "D",
+     "playerId": 8482873,
+     "regular": false,
+     "value": 0.0246
+    }
+   ],
+   "dressed": [
+    "Brenden Dillon",
+    "Dougie Hamilton",
+    "Nico Hischier",
+    "Connor Brown",
+    "Evan Rodrigues",
+    "Timo Meier",
+    "Lenni Hameenaho",
+    "Anthony Mantha",
+    "Luke Hughes",
+    "Declan Chisholm",
+    "Anton Silaev",
+    "Jesper Bratt",
+    "Jesper Boqvist",
+    "Jonas Siegenthaler",
+    "Luke Evangelista",
+    "Arseny Gritsyuk",
+    "Jack Hughes",
+    "Amadeus Lombardi",
+    "Jake Allen",
+    "Connor Hellebuyck"
+   ]
   },
   "DAL": {
    "game_id": 2026020557,

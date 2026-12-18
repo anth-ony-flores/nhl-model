@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
  "data_through": "2026-12-16",
- "generated": "2026-12-17 16:55 MST",
+ "generated": "2026-12-17 17:06 MST",
  "league_xg60": 2.977,
  "b2b_effect": {
   "own_xg": -0.162,
@@ -205,7 +205,8 @@
     },
     "home_goalie": "Jeremy Swayman",
     "away_goalie": "Joel Hofer"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020552,
@@ -415,7 +416,8 @@
     },
     "home_goalie": "Andrei Vasilevskiy",
     "away_goalie": "Dustin Wolf"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020554,
@@ -625,7 +627,8 @@
     },
     "home_goalie": "Sergei Murashov",
     "away_goalie": "Darcy Kuemper"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020555,
@@ -824,7 +827,8 @@
     },
     "home_goalie": "Logan Thompson",
     "away_goalie": "Daniil Tarasov"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020556,
@@ -1001,7 +1005,8 @@
     },
     "home_goalie": "Jet Greaves",
     "away_goalie": "Joey Daccord"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020553,
@@ -1082,6 +1087,17 @@
      "applied": false,
      "note": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
      "date": "2026-12-04"
+    },
+    {
+     "name": "Stefan Noesen",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8476474,
+     "position": "R",
+     "value": -0.0398,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-17"
     }
    ],
    "inj_away": [
@@ -1139,55 +1155,66 @@
      "applied": false,
      "note": "ir-nr",
      "date": "2026-09-29"
+    },
+    {
+     "name": "Dakota Mermis",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8477541,
+     "position": "D",
+     "value": 0.0577,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-17"
     }
    ],
-   "inj_adj_home": 0.007,
-   "inj_adj_away": 0,
-   "xg_home": 3.338,
-   "xg_away": 2.466,
-   "proj_home": 3.59,
-   "proj_away": 2.53,
-   "p_home": 0.6767,
-   "p_away": 0.3233,
-   "p_ot": 0.2238,
-   "fair_ml_home": -209,
-   "fair_ml_away": 209,
+   "inj_adj_home": -0.033,
+   "inj_adj_away": 0.058,
+   "xg_home": 3.386,
+   "xg_away": 2.417,
+   "proj_home": 3.64,
+   "proj_away": 2.48,
+   "p_home": 0.6916,
+   "p_away": 0.3084,
+   "p_ot": 0.2198,
+   "fair_ml_home": -224,
+   "fair_ml_away": 224,
    "exp_total": 6.12,
    "totals": {
     "4.5": {
-     "over": 0.7481,
-     "under": 0.2519
+     "over": 0.7476,
+     "under": 0.2524
     },
     "5.0": {
-     "over": 0.5648,
-     "under": 0.2519
+     "over": 0.5646,
+     "under": 0.2524
     },
     "5.5": {
-     "over": 0.5648,
-     "under": 0.4352
+     "over": 0.5646,
+     "under": 0.4354
     },
     "6.0": {
-     "over": 0.4194,
-     "under": 0.4352
+     "over": 0.4187,
+     "under": 0.4354
     },
     "6.5": {
-     "over": 0.4194,
-     "under": 0.5806
+     "over": 0.4187,
+     "under": 0.5813
     },
     "7.0": {
-     "over": 0.2586,
-     "under": 0.5806
+     "over": 0.2585,
+     "under": 0.5813
     },
     "7.5": {
-     "over": 0.2586,
-     "under": 0.7414
+     "over": 0.2585,
+     "under": 0.7415
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4587,
-    "away_+1.5": 0.5413,
-    "away_-1.5": 0.1736,
-    "home_+1.5": 0.8264
+    "home_-1.5": 0.474,
+    "away_+1.5": 0.526,
+    "away_-1.5": 0.164,
+    "home_+1.5": 0.836
    },
    "lock": {
     "home": "NJD",
