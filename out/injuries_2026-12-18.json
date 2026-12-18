@@ -1,7 +1,7 @@
 {
  "day": "2026-12-18",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-18 16:31",
+ "fetched": "2026-12-18 16:41",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -684,8 +684,19 @@
    ]
   },
   "PIT": {
-   "missing_value": -0.0078,
+   "missing_value": 0.0252,
    "players": [
+    {
+     "name": "Evgeni Malkin",
+     "status": "Out",
+     "playerId": 8471215,
+     "position": "C",
+     "value": 0.033,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-18"
+    },
     {
      "name": "Rickard Rakell",
      "status": "Injured Reserve",
