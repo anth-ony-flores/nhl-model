@@ -1,7 +1,7 @@
 {
  "day": "2026-12-19",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-19 20:13 UTC",
+ "fetched": "2026-12-19 20:24 UTC",
  "teams": {
   "BOS": {
    "game_id": 2026020567,
@@ -261,11 +261,46 @@
    "game_id": 2026020569,
    "opp": "EDM",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
+   "lineup_posted": true,
+   "starter": {
+    "id": 8478872,
+    "name": "Karel Vejmelka"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482657,
+     "name": "Sebastian Cossa",
+     "starter": false
+    },
+    {
+     "id": 8478872,
+     "name": "Karel Vejmelka",
+     "starter": true
+    }
+   ],
    "scratches": [],
-   "dressed": []
+   "dressed": [
+    "John Marino",
+    "Nick Schmaltz",
+    "Clayton Keller",
+    "Dylan Guenther",
+    "Vincent Trocheck",
+    "Andrew Peeke",
+    "Jack Mcbain",
+    "Dmitri Simashev",
+    "Barrett Hayton",
+    "Liam O'Brien",
+    "Mackenzie Weegar",
+    "Kailer Yamamoto",
+    "Yegor Borikov",
+    "Lawson Crouse",
+    "Anders Lee",
+    "Kevin Stenlund",
+    "Nate Schmidt",
+    "Mikhail Sergachev",
+    "Sebastian Cossa",
+    "Karel Vejmelka"
+   ]
   },
   "EDM": {
    "game_id": 2026020569,

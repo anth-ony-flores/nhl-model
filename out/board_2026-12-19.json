@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "data_through": "2026-12-18",
- "generated": "2026-12-19 13:13 MST",
+ "generated": "2026-12-19 13:24 MST",
  "league_xg60": 2.973,
  "b2b_effect": {
   "own_xg": -0.149,
@@ -483,32 +483,21 @@
    "away_goalie": {
     "id": 8478872,
     "name": "Karel Vejmelka",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0073,
-    "options": [
-     {
-      "id": 8478872,
-      "name": "Karel Vejmelka",
-      "gsax_per_xg": 0.0073
-     },
-     {
-      "id": 8482657,
-      "name": "Sebastian Cossa",
-      "gsax_per_xg": -0.0976
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
      "name": "Shakir Mukhamadullin",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8482166,
      "position": "D",
      "value": -0.1052,
      "regular": true,
-     "applied": false,
-     "note": "Head coach Mike Babcock said Friday that Mukhamadullin (undisclosed) is considered day-to-day, Oilers play-by-play announcer Jack Michaels reports.",
-     "date": "2026-12-18"
+     "applied": true,
+     "note": "Mukhamadullin (undisclosed) won't play against Utah on Saturday, per Janson Duench of The Athletic.",
+     "date": "2026-12-19"
     },
     {
      "name": "Trent Frederic",
@@ -557,6 +546,17 @@
    ],
    "inj_away": [
     {
+     "name": "Logan Cooley",
+     "status": "Out",
+     "playerId": 8483431,
+     "position": "C",
+     "value": 0.0072,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-19"
+    },
+    {
      "name": "Michael Carcone",
      "status": "Injured Reserve",
      "playerId": 8479619,
@@ -579,53 +579,53 @@
      "date": "2026-09-28"
     }
    ],
-   "inj_adj_home": -0.041,
-   "inj_adj_away": 0,
-   "xg_home": 2.818,
-   "xg_away": 2.903,
-   "proj_home": 3.23,
-   "proj_away": 2.95,
-   "p_home": 0.548,
-   "p_away": 0.452,
-   "p_ot": 0.243,
-   "fair_ml_home": -121,
-   "fair_ml_away": 121,
+   "inj_adj_home": -0.146,
+   "inj_adj_away": 0.007,
+   "xg_home": 2.874,
+   "xg_away": 2.847,
+   "proj_home": 3.29,
+   "proj_away": 2.9,
+   "p_home": 0.5671,
+   "p_away": 0.4329,
+   "p_ot": 0.2413,
+   "fair_ml_home": -131,
+   "fair_ml_away": 131,
    "exp_total": 6.19,
    "totals": {
     "4.5": {
-     "over": 0.7568,
-     "under": 0.2432
+     "over": 0.7574,
+     "under": 0.2426
     },
     "5.0": {
-     "over": 0.5737,
-     "under": 0.2432
+     "over": 0.5746,
+     "under": 0.2426
     },
     "5.5": {
-     "over": 0.5737,
-     "under": 0.4263
+     "over": 0.5746,
+     "under": 0.4254
     },
     "6.0": {
-     "over": 0.4313,
-     "under": 0.4263
+     "over": 0.432,
+     "under": 0.4254
     },
     "6.5": {
-     "over": 0.4313,
-     "under": 0.5687
+     "over": 0.432,
+     "under": 0.568
     },
     "7.0": {
-     "over": 0.2668,
-     "under": 0.5687
+     "over": 0.2676,
+     "under": 0.568
     },
     "7.5": {
-     "over": 0.2668,
-     "under": 0.7332
+     "over": 0.2676,
+     "under": 0.7324
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3405,
-    "away_+1.5": 0.6595,
-    "away_-1.5": 0.2638,
-    "home_+1.5": 0.7362
+    "home_-1.5": 0.357,
+    "away_+1.5": 0.643,
+    "away_-1.5": 0.2497,
+    "home_+1.5": 0.7503
    },
    "lock": {
     "home": "EDM",

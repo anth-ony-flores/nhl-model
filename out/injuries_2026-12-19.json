@@ -1,7 +1,7 @@
 {
  "day": "2026-12-19",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-19 13:13",
+ "fetched": "2026-12-19 13:24",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -342,18 +342,18 @@
    ]
   },
   "EDM": {
-   "missing_value": -0.041,
+   "missing_value": -0.1462,
    "players": [
     {
      "name": "Shakir Mukhamadullin",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8482166,
      "position": "D",
      "value": -0.1052,
      "regular": true,
-     "applied": false,
-     "note": "Head coach Mike Babcock said Friday that Mukhamadullin (undisclosed) is considered day-to-day, Oilers play-by-play announcer Jack Michaels reports.",
-     "date": "2026-12-18"
+     "applied": true,
+     "note": "Mukhamadullin (undisclosed) won't play against Utah on Saturday, per Janson Duench of The Athletic.",
+     "date": "2026-12-19"
     },
     {
      "name": "Trent Frederic",
@@ -978,8 +978,19 @@
    ]
   },
   "UTA": {
-   "missing_value": 0,
+   "missing_value": 0.0072,
    "players": [
+    {
+     "name": "Logan Cooley",
+     "status": "Out",
+     "playerId": 8483431,
+     "position": "C",
+     "value": 0.0072,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-19"
+    },
     {
      "name": "Michael Carcone",
      "status": "Injured Reserve",
