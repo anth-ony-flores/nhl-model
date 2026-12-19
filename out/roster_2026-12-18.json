@@ -1,7 +1,7 @@
 {
  "day": "2026-12-18",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-19 01:50 UTC",
+ "fetched": "2026-12-19 02:00 UTC",
  "teams": {
   "CHI": {
    "game_id": 2026020560,
@@ -858,7 +858,10 @@
    "opp": "CAR",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8475809,
+    "name": "Scott Wedgewood"
+   },
    "dressed_goalies": [
     {
      "id": 8484996,
@@ -868,7 +871,7 @@
     {
      "id": 8475809,
      "name": "Scott Wedgewood",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
