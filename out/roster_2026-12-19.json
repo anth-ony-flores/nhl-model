@@ -1,7 +1,7 @@
 {
  "day": "2026-12-19",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-19 23:46 UTC",
+ "fetched": "2026-12-19 23:56 UTC",
  "teams": {
   "BOS": {
    "game_id": 2026020567,
@@ -509,11 +509,46 @@
    "game_id": 2026020571,
    "opp": "WSH",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
+   "lineup_posted": true,
+   "starter": {
+    "id": 8480981,
+    "name": "Joel Hofer"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480981,
+     "name": "Joel Hofer",
+     "starter": true
+    },
+    {
+     "id": 8476412,
+     "name": "Jordan Binnington",
+     "starter": false
+    }
+   ],
    "scratches": [],
-   "dressed": []
+   "dressed": [
+    "Philip Broberg",
+    "Alexey Toropchenko",
+    "Cam Fowler",
+    "Robert Thomas",
+    "Jimmy Snuggerud",
+    "Pius Suter",
+    "Logan Mailloux",
+    "Brandon Carlo",
+    "Otto Stenberg",
+    "Jonatan Berggren",
+    "Aleksanteri Kaskimaki",
+    "Ross Johnston",
+    "Colton Parayko",
+    "Jake Neighbours",
+    "Justin Barron",
+    "Connor Mcmichael",
+    "Dylan Holloway",
+    "Mason Mctavish",
+    "Joel Hofer",
+    "Jordan Binnington"
+   ]
   },
   "WSH": {
    "game_id": 2026020571,
@@ -663,11 +698,46 @@
    "game_id": 2026020573,
    "opp": "MIN",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
+   "lineup_posted": true,
+   "starter": {
+    "id": 8484170,
+    "name": "Jacob Fowler"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8484170,
+     "name": "Jacob Fowler",
+     "starter": true
+    },
+    {
+     "id": 8482487,
+     "name": "Jakub Dobes",
+     "starter": false
+    }
+   ],
    "scratches": [],
-   "dressed": []
+   "dressed": [
+    "Mike Matheson",
+    "Cole Caufield",
+    "Nick Suzuki",
+    "Alex Newhook",
+    "Josh Anderson",
+    "Juraj Slafkovsk\u00e3\u009d",
+    "Phillip Danault",
+    "Adam Engstrom",
+    "Alexandre Carrier",
+    "Lane Hutson",
+    "Noah Dobson",
+    "Owen Beck",
+    "Jake Evans",
+    "Arber Xhekaj",
+    "Zachary Bolduc",
+    "Alexandre Texier",
+    "Dylan Larkin",
+    "Oliver Kapanen",
+    "Jacob Fowler",
+    "Jakub Dobes"
+   ]
   },
   "MIN": {
    "game_id": 2026020573,
@@ -734,7 +804,10 @@
    "opp": "DAL",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8479973,
+    "name": "Stuart Skinner"
+   },
    "dressed_goalies": [
     {
      "id": 8482076,
@@ -744,7 +817,7 @@
     {
      "id": 8479973,
      "name": "Stuart Skinner",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
