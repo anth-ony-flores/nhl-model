@@ -1,7 +1,7 @@
 {
  "day": "2026-12-19",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-18 20:12",
+ "fetched": "2026-12-19 06:50",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -410,6 +410,17 @@
    "missing_value": 0.0565,
    "players": [
     {
+     "name": "Kirill Kaprizov",
+     "status": "Injured Reserve",
+     "playerId": 8478864,
+     "position": "L",
+     "value": 0.0918,
+     "regular": true,
+     "applied": true,
+     "note": "Kaprizov (lower body) will skate Saturday morning, and a determination on his status for that night's game versus the Canadiens will be made afterward, Dylan Loucks of The Hockey News reports.",
+     "date": "2026-12-19"
+    },
+    {
      "name": "Yakov Trenin",
      "status": "Injured Reserve",
      "playerId": 8478508,
@@ -418,17 +429,6 @@
      "regular": true,
      "applied": true,
      "note": "Trenin (lower body) is expected to undergo surgery and miss the next 10-12 weeks, Michael Russo of The Athletic reports Saturday.",
-     "date": "2026-12-12"
-    },
-    {
-     "name": "Kirill Kaprizov",
-     "status": "Injured Reserve",
-     "playerId": 8478864,
-     "position": "L",
-     "value": 0.0918,
-     "regular": true,
-     "applied": true,
-     "note": "Kaprizov (lower body) is expected to be unavailable for the next 7-14 days.",
      "date": "2026-12-12"
     }
    ]
@@ -513,6 +513,28 @@
    "missing_value": 0,
    "players": [
     {
+     "name": "Bo Horvat",
+     "status": "Day-To-Day",
+     "playerId": 8477500,
+     "position": "C",
+     "value": 0.0228,
+     "regular": true,
+     "applied": false,
+     "note": "Horvat left Friday's game versus the Golden Knights due to an undisclosed injury, and there was no update on his status after the contest, Stefen Rosner of NHL.com reports.",
+     "date": "2026-12-19"
+    },
+    {
+     "name": "Mitchell Chaffee",
+     "status": "Day-To-Day",
+     "playerId": 8482070,
+     "position": "R",
+     "value": -0.0485,
+     "regular": true,
+     "applied": false,
+     "note": "Chaffee (lower body) won't return to Friday's game versus the Golden Knights.",
+     "date": "2026-12-19"
+    },
+    {
      "name": "Ryan Pulock",
      "status": "Out",
      "playerId": 8477506,
@@ -550,6 +572,17 @@
   "NYR": {
    "missing_value": -0.0837,
    "players": [
+    {
+     "name": "Sean Durzi",
+     "status": "Day-To-Day",
+     "playerId": 8480434,
+     "position": "D",
+     "value": -0.0592,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-19"
+    },
     {
      "name": "Pavel Dorofeyev",
      "status": "Injured Reserve",
