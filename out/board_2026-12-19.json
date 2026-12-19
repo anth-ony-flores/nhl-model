@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "data_through": "2026-12-18",
- "generated": "2026-12-19 16:31 MST",
+ "generated": "2026-12-19 16:36 MST",
  "league_xg60": 2.973,
  "b2b_effect": {
   "own_xg": -0.149,
@@ -733,17 +733,6 @@
      "date": "2026-12-19"
     },
     {
-     "name": "Miles Wood",
-     "status": "Injured Reserve",
-     "playerId": 8477425,
-     "position": "L",
-     "value": -0.0671,
-     "regular": false,
-     "applied": false,
-     "note": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
-     "date": "2026-10-29"
-    },
-    {
      "name": "Marshall Rifai",
      "status": "Injured Reserve",
      "playerId": 8483546,
@@ -753,17 +742,6 @@
      "applied": false,
      "note": "ir",
      "date": "2026-10-23"
-    },
-    {
-     "name": "Max Domi",
-     "status": "Injured Reserve",
-     "playerId": 8477503,
-     "position": "C",
-     "value": -0.0632,
-     "regular": false,
-     "applied": false,
-     "note": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
-     "date": "2026-09-30"
     },
     {
      "name": "William Villeneuve",
@@ -1031,17 +1009,6 @@
      "applied": false,
      "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
      "date": "2026-12-07"
-    },
-    {
-     "name": "Torey Krug",
-     "status": "Injured Reserve",
-     "playerId": 8476792,
-     "position": "D",
-     "value": 0.0022,
-     "regular": false,
-     "applied": false,
-     "note": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
-     "date": "2026-10-13"
     }
    ],
    "inj_adj_home": 0.036,
@@ -1167,72 +1134,61 @@
     ]
    },
    "away_goalie": {
-    "id": 8475311,
-    "name": "Darcy Kuemper",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0445,
-    "options": [
-     {
-      "id": 8475311,
-      "name": "Darcy Kuemper",
-      "gsax_per_xg": -0.0445
-     },
-     {
-      "id": 8476341,
-      "name": "Anton Forsberg",
-      "gsax_per_xg": 0.0323
-     }
-    ]
+    "id": 8476341,
+    "name": "Anton Forsberg",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0323,
+    "options": []
    },
    "inj_home": [],
    "inj_away": [],
    "inj_adj_home": 0.0,
-   "inj_adj_away": 0.0,
+   "inj_adj_away": 0,
    "xg_home": 2.727,
    "xg_away": 2.834,
-   "proj_home": 3.1,
+   "proj_home": 2.89,
    "proj_away": 2.85,
-   "p_home": 0.5445,
-   "p_away": 0.4555,
-   "p_ot": 0.2488,
-   "fair_ml_home": -120,
-   "fair_ml_away": 120,
-   "exp_total": 5.95,
+   "p_home": 0.5077,
+   "p_away": 0.4923,
+   "p_ot": 0.2553,
+   "fair_ml_home": -103,
+   "fair_ml_away": 103,
+   "exp_total": 5.74,
    "totals": {
     "4.5": {
-     "over": 0.7261,
-     "under": 0.2739
+     "over": 0.697,
+     "under": 0.303
     },
     "5.0": {
-     "over": 0.5339,
-     "under": 0.2739
+     "over": 0.4978,
+     "under": 0.303
     },
     "5.5": {
-     "over": 0.5339,
-     "under": 0.4661
+     "over": 0.4978,
+     "under": 0.5022
     },
     "6.0": {
-     "over": 0.3918,
-     "under": 0.4661
+     "over": 0.3572,
+     "under": 0.5022
     },
     "6.5": {
-     "over": 0.3918,
-     "under": 0.6082
+     "over": 0.3572,
+     "under": 0.6428
     },
     "7.0": {
-     "over": 0.2331,
-     "under": 0.6082
+     "over": 0.2048,
+     "under": 0.6428
     },
     "7.5": {
-     "over": 0.2331,
-     "under": 0.7669
+     "over": 0.2048,
+     "under": 0.7952
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3332,
-    "away_+1.5": 0.6668,
-    "away_-1.5": 0.2629,
-    "home_+1.5": 0.7371
+    "home_-1.5": 0.2994,
+    "away_+1.5": 0.7006,
+    "away_-1.5": 0.2873,
+    "home_+1.5": 0.7127
    },
    "lock": {
     "home": "CBJ",
@@ -1525,17 +1481,6 @@
      "applied": false,
      "note": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnip",
      "date": "2026-12-10"
-    },
-    {
-     "name": "Nick Bjugstad",
-     "status": "Injured Reserve",
-     "playerId": 8475760,
-     "position": "C",
-     "value": -0.0609,
-     "regular": false,
-     "applied": false,
-     "note": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
-     "date": "2026-10-23"
     }
    ],
    "inj_away": [

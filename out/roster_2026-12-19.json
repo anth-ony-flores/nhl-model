@@ -1,7 +1,7 @@
 {
  "day": "2026-12-19",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-19 23:31 UTC",
+ "fetched": "2026-12-19 23:36 UTC",
  "teams": {
   "BOS": {
    "game_id": 2026020567,
@@ -428,11 +428,46 @@
    "game_id": 2026020572,
    "opp": "CBJ",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
+   "lineup_posted": true,
+   "starter": {
+    "id": 8476341,
+    "name": "Anton Forsberg"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8476341,
+     "name": "Anton Forsberg",
+     "starter": true
+    },
+    {
+     "id": 8484857,
+     "name": "Carter George",
+     "starter": false
+    }
+   ],
    "scratches": [],
-   "dressed": []
+   "dressed": [
+    "Brian Dumoulin",
+    "Joel Edmundson",
+    "Drew Doughty",
+    "Adrian Kempe",
+    "Artemi Panarin",
+    "Trevor Moore",
+    "Alex Laferriere",
+    "Alex Turcotte",
+    "Scott Laughton",
+    "Kevin Fiala",
+    "Mats Zuccarello",
+    "Joel Armia",
+    "Mikey Anderson",
+    "Andre Lee",
+    "Quinton Byfield",
+    "Erik Haula",
+    "Erik Gustafsson",
+    "Brandt Clarke",
+    "Anton Forsberg",
+    "Carter George"
+   ]
   },
   "CBJ": {
    "game_id": 2026020572,
