@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "data_through": "2026-12-17",
- "generated": "2026-12-18 19:21 MST",
+ "generated": "2026-12-18 19:31 MST",
  "league_xg60": 2.976,
  "b2b_effect": {
   "own_xg": -0.16,
@@ -1514,6 +1514,17 @@
      "applied": true,
      "note": "ir",
      "date": "2026-12-15"
+    },
+    {
+     "name": "Victor Olofsson",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8478109,
+     "position": "L",
+     "value": 0.0429,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-18"
     }
    ],
    "inj_away": [
@@ -1549,55 +1560,66 @@
      "applied": false,
      "note": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday.",
      "date": "2026-11-27"
+    },
+    {
+     "name": "Tony DeAngelo",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8477950,
+     "position": "D",
+     "value": -0.0296,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-18"
     }
    ],
-   "inj_adj_home": -0.072,
-   "inj_adj_away": 0,
-   "xg_home": 3.434,
-   "xg_away": 2.661,
-   "proj_home": 3.37,
-   "proj_away": 2.82,
-   "p_home": 0.5944,
-   "p_away": 0.4056,
-   "p_ot": 0.2383,
-   "fair_ml_home": -147,
-   "fair_ml_away": 147,
-   "exp_total": 6.18,
+   "inj_adj_home": -0.029,
+   "inj_adj_away": -0.03,
+   "xg_home": 3.398,
+   "xg_away": 2.698,
+   "proj_home": 3.34,
+   "proj_away": 2.85,
+   "p_home": 0.5829,
+   "p_away": 0.4171,
+   "p_ot": 0.2397,
+   "fair_ml_home": -140,
+   "fair_ml_away": 140,
+   "exp_total": 6.19,
    "totals": {
     "4.5": {
-     "over": 0.7566,
-     "under": 0.2434
+     "over": 0.7572,
+     "under": 0.2428
     },
     "5.0": {
-     "over": 0.574,
-     "under": 0.2434
+     "over": 0.5746,
+     "under": 0.2428
     },
     "5.5": {
-     "over": 0.574,
-     "under": 0.426
+     "over": 0.5746,
+     "under": 0.4254
     },
     "6.0": {
-     "over": 0.431,
-     "under": 0.426
+     "over": 0.4318,
+     "under": 0.4254
     },
     "6.5": {
-     "over": 0.431,
-     "under": 0.569
+     "over": 0.4318,
+     "under": 0.5682
     },
     "7.0": {
-     "over": 0.267,
-     "under": 0.569
+     "over": 0.2675,
+     "under": 0.5682
     },
     "7.5": {
-     "over": 0.267,
-     "under": 0.733
+     "over": 0.2675,
+     "under": 0.7325
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3811,
-    "away_+1.5": 0.6189,
-    "away_-1.5": 0.2299,
-    "home_+1.5": 0.7701
+    "home_-1.5": 0.3708,
+    "away_+1.5": 0.6292,
+    "away_-1.5": 0.2382,
+    "home_+1.5": 0.7618
    },
    "lock": {
     "home": "VGK",

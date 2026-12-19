@@ -1,7 +1,7 @@
 {
  "day": "2026-12-18",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-19 02:21 UTC",
+ "fetched": "2026-12-19 02:31 UTC",
  "teams": {
   "CHI": {
    "game_id": 2026020560,
@@ -924,21 +924,117 @@
    "game_id": 2026020566,
    "opp": "VGK",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8478009,
+     "name": "Ilya Sorokin",
+     "starter": false
+    },
+    {
+     "id": 8473575,
+     "name": "Semyon Varlamov",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Ryan Pulock",
+     "pos": "D",
+     "playerId": 8477506,
+     "regular": false,
+     "value": -0.0863
+    },
+    {
+     "name": "Pierre Engvall",
+     "pos": "L",
+     "playerId": 8478115,
+     "regular": false,
+     "value": 0.0359
+    },
+    {
+     "name": "Tony DeAngelo",
+     "pos": "D",
+     "playerId": 8477950,
+     "regular": true,
+     "value": -0.0296
+    }
+   ],
+   "dressed": [
+    "Adam Pelech",
+    "Matthew Kessel",
+    "Logan Stanley",
+    "Brayden Schenn",
+    "Quinn Finley",
+    "Mathew Barzal",
+    "Bo Horvat",
+    "Scott Mayfield",
+    "Mitchell Chaffee",
+    "Victor Eklund",
+    "Jean-Gabriel Pageau",
+    "Matthew Schaefer",
+    "Emil Heineman",
+    "Casey Cizikas",
+    "Matias Maccelli",
+    "Ben Hutton",
+    "Ondrej Palat",
+    "Simon Holmstrom",
+    "Ilya Sorokin",
+    "Semyon Varlamov"
+   ]
   },
   "VGK": {
    "game_id": 2026020566,
    "opp": "NYI",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8478499,
+     "name": "Adin Hill",
+     "starter": false
+    },
+    {
+     "id": 8479394,
+     "name": "Carter Hart",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Victor Olofsson",
+     "pos": "L",
+     "playerId": 8478109,
+     "regular": true,
+     "value": 0.0429
+    }
+   ],
+   "dressed": [
+    "Brayden Mcnabb",
+    "Rasmus Andersson",
+    "Jeremy Lauzon",
+    "Jack Eichel",
+    "Noah Hanifin",
+    "Marc Gatcomb",
+    "Trevor Connelly",
+    "Nic Dowd",
+    "Shea Theodore",
+    "Tanner Laczynski",
+    "Parker Wotherspoon",
+    "Raphael Lavoie",
+    "Braeden Bowman",
+    "Jonas Rondbjerg",
+    "Tomas Hertl",
+    "Ivan Barbashev",
+    "Dylan Coghlan",
+    "Mark Stone",
+    "William Karlsson",
+    "Mitch Marner",
+    "Adin Hill",
+    "Carter Hart"
+   ]
   }
  }
 }
