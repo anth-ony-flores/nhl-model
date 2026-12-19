@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "data_through": "2026-12-18",
- "generated": "2026-12-19 10:02 MST",
+ "generated": "2026-12-19 10:12 MST",
  "league_xg60": 2.973,
  "b2b_effect": {
   "own_xg": -0.149,
@@ -755,6 +755,17 @@
    ],
    "inj_away": [
     {
+     "name": "Yanni Gourde",
+     "status": "Out",
+     "playerId": 8476826,
+     "position": "C",
+     "value": -0.0222,
+     "regular": true,
+     "applied": true,
+     "note": "Gourde (undisclosed) is not expected to play in Saturday's road contest against the Maple Leafs, per Gabby Shirley of the Lightning's official site.",
+     "date": "2026-12-19"
+    },
+    {
      "name": "Emil Lilleberg",
      "status": "Injured Reserve",
      "playerId": 8482929,
@@ -800,52 +811,52 @@
     }
    ],
    "inj_adj_home": 0,
-   "inj_adj_away": 0,
-   "xg_home": 2.502,
-   "xg_away": 3.148,
-   "proj_home": 2.65,
-   "proj_away": 3.19,
-   "p_home": 0.4063,
-   "p_away": 0.5937,
-   "p_ot": 0.2464,
-   "fair_ml_home": 146,
-   "fair_ml_away": -146,
+   "inj_adj_away": -0.022,
+   "xg_home": 2.491,
+   "xg_away": 3.159,
+   "proj_home": 2.64,
+   "proj_away": 3.2,
+   "p_home": 0.4027,
+   "p_away": 0.5973,
+   "p_ot": 0.2459,
+   "fair_ml_home": 148,
+   "fair_ml_away": -148,
    "exp_total": 5.84,
    "totals": {
     "4.5": {
-     "over": 0.7115,
-     "under": 0.2885
+     "over": 0.7113,
+     "under": 0.2887
     },
     "5.0": {
-     "over": 0.5164,
-     "under": 0.2885
+     "over": 0.5162,
+     "under": 0.2887
     },
     "5.5": {
-     "over": 0.5164,
-     "under": 0.4836
+     "over": 0.5162,
+     "under": 0.4838
     },
     "6.0": {
-     "over": 0.374,
-     "under": 0.4836
+     "over": 0.3738,
+     "under": 0.4838
     },
     "6.5": {
-     "over": 0.374,
-     "under": 0.626
+     "over": 0.3738,
+     "under": 0.6262
     },
     "7.0": {
-     "over": 0.219,
-     "under": 0.626
+     "over": 0.2188,
+     "under": 0.6262
     },
     "7.5": {
-     "over": 0.219,
-     "under": 0.781
+     "over": 0.2188,
+     "under": 0.7812
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2259,
-    "away_+1.5": 0.7741,
-    "away_-1.5": 0.3736,
-    "home_+1.5": 0.6264
+    "home_-1.5": 0.2233,
+    "away_+1.5": 0.7767,
+    "away_-1.5": 0.3769,
+    "home_+1.5": 0.6231
    },
    "lock": {
     "home": "TOR",
