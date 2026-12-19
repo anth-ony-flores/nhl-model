@@ -1,7 +1,7 @@
 {
  "day": "2026-12-19",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-19 17:48 UTC",
+ "fetched": "2026-12-19 17:53 UTC",
  "teams": {
   "BOS": {
    "game_id": 2026020567,
@@ -134,21 +134,125 @@
    "game_id": 2026020568,
    "opp": "FLA",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482445,
+    "name": "Devin Cooley"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482445,
+     "name": "Devin Cooley",
+     "starter": true
+    },
+    {
+     "id": 8481692,
+     "name": "Dustin Wolf",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Zayne Parekh",
+     "pos": "D",
+     "playerId": 8484768,
+     "regular": true,
+     "value": 0.1217
+    },
+    {
+     "name": "Joel Hanley",
+     "pos": "D",
+     "playerId": 8477810,
+     "regular": true,
+     "value": -0.015
+    },
+    {
+     "name": "Maksim Tsyplakov",
+     "pos": "R",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Andreas Englund",
+    "Jonathan Huberdeau",
+    "Mikael Backlund",
+    "Morgan Frost",
+    "Yegor Sharangovich",
+    "Ryan Strome",
+    "Matt Coronato",
+    "Zach Whitecloud",
+    "Yan Kuznetsov",
+    "Jonathan Castagna",
+    "Adam Klapka",
+    "Jacob Middleton",
+    "Aydar Suniev",
+    "Simon Nemec",
+    "Martin Pospisil",
+    "Joel Farabee",
+    "Matvei Gridin",
+    "Brayden Pachal",
+    "Devin Cooley",
+    "Dustin Wolf"
+   ]
   },
   "FLA": {
    "game_id": 2026020568,
    "opp": "CGY",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8474593,
+     "name": "Jacob Markstrom",
+     "starter": false
+    },
+    {
+     "id": 8481033,
+     "name": "Akira Schmid",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Radko Gudas",
+     "pos": "D",
+     "playerId": 8475462,
+     "regular": true,
+     "value": 0.001
+    },
+    {
+     "name": "Bokondji Imama",
+     "pos": "L",
+     "playerId": 8478147,
+     "regular": true,
+     "value": -0.0606
+    }
+   ],
+   "dressed": [
+    "Seth Jones",
+    "Aaron Ekblad",
+    "Dmitry Kulikov",
+    "Brady Tkachuk",
+    "Sam Bennett",
+    "Sam Reinhart",
+    "Anton Lundell",
+    "Aleksander Barkov",
+    "Matthew Tkachuk",
+    "Lars Eller",
+    "Garnet Hathaway",
+    "Carter Verhaeghe",
+    "Uvis Balinskis",
+    "Eetu Luostarinen",
+    "Gustav Forsling",
+    "Brad Marchand",
+    "Niko Mikkola",
+    "Sandis Vilmanis",
+    "Jacob Markstrom",
+    "Akira Schmid"
+   ]
   },
   "UTA": {
    "game_id": 2026020569,

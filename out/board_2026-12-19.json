@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "data_through": "2026-12-18",
- "generated": "2026-12-19 10:48 MST",
+ "generated": "2026-12-19 10:53 MST",
  "league_xg60": 2.973,
  "b2b_effect": {
   "own_xg": -0.149,
@@ -261,20 +261,9 @@
    "away_goalie": {
     "id": 8482445,
     "name": "Devin Cooley",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0468,
-    "options": [
-     {
-      "id": 8482445,
-      "name": "Devin Cooley",
-      "gsax_per_xg": 0.0468
-     },
-     {
-      "id": 8481692,
-      "name": "Dustin Wolf",
-      "gsax_per_xg": -0.0075
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -287,6 +276,39 @@
      "applied": false,
      "note": "day-to-day",
      "date": "2026-12-16"
+    },
+    {
+     "name": "Jonah Gadjovich",
+     "status": "Injured Reserve",
+     "playerId": 8479981,
+     "position": "L",
+     "value": -0.0089,
+     "regular": false,
+     "applied": false,
+     "note": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
+     "date": "2026-11-19"
+    },
+    {
+     "name": "Radko Gudas",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8475462,
+     "position": "D",
+     "value": 0.001,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-19"
+    },
+    {
+     "name": "Bokondji Imama",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8478147,
+     "position": "L",
+     "value": -0.0606,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-19"
     }
    ],
    "inj_away": [
@@ -322,55 +344,66 @@
      "applied": false,
      "note": "Bahl will undergo surgery for a ruptured Achilles tendon and won't play again in the 2026-27 season, the Flames announced Sunday.",
      "date": "2026-11-08"
+    },
+    {
+     "name": "Joel Hanley",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8477810,
+     "position": "D",
+     "value": -0.015,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-19"
     }
    ],
-   "inj_adj_home": 0,
-   "inj_adj_away": 0.122,
-   "xg_home": 3.48,
-   "xg_away": 2.661,
-   "proj_home": 3.63,
-   "proj_away": 2.73,
-   "p_home": 0.648,
-   "p_away": 0.352,
-   "p_ot": 0.2254,
-   "fair_ml_home": -184,
-   "fair_ml_away": 184,
+   "inj_adj_home": -0.06,
+   "inj_adj_away": 0.107,
+   "xg_home": 3.502,
+   "xg_away": 2.638,
+   "proj_home": 3.65,
+   "proj_away": 2.71,
+   "p_home": 0.6548,
+   "p_away": 0.3452,
+   "p_ot": 0.2239,
+   "fair_ml_home": -190,
+   "fair_ml_away": 190,
    "exp_total": 6.36,
    "totals": {
     "4.5": {
-     "over": 0.7774,
-     "under": 0.2226
+     "over": 0.7772,
+     "under": 0.2228
     },
     "5.0": {
-     "over": 0.603,
-     "under": 0.2226
+     "over": 0.6029,
+     "under": 0.2228
     },
     "5.5": {
-     "over": 0.603,
-     "under": 0.397
+     "over": 0.6029,
+     "under": 0.3971
     },
     "6.0": {
-     "over": 0.4596,
-     "under": 0.397
+     "over": 0.4593,
+     "under": 0.3971
     },
     "6.5": {
-     "over": 0.4596,
-     "under": 0.5404
+     "over": 0.4593,
+     "under": 0.5407
     },
     "7.0": {
-     "over": 0.2934,
-     "under": 0.5404
+     "over": 0.2932,
+     "under": 0.5407
     },
     "7.5": {
-     "over": 0.2934,
-     "under": 0.7066
+     "over": 0.2932,
+     "under": 0.7068
     }
    },
    "puck_line": {
-    "home_-1.5": 0.435,
-    "away_+1.5": 0.565,
-    "away_-1.5": 0.1949,
-    "home_+1.5": 0.8051
+    "home_-1.5": 0.4416,
+    "away_+1.5": 0.5584,
+    "away_-1.5": 0.1904,
+    "home_+1.5": 0.8096
    },
    "lock": {
     "home": "FLA",
@@ -698,6 +731,17 @@
      "date": "2026-12-19"
     },
     {
+     "name": "Miles Wood",
+     "status": "Injured Reserve",
+     "playerId": 8477425,
+     "position": "L",
+     "value": -0.0671,
+     "regular": false,
+     "applied": false,
+     "note": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
+     "date": "2026-10-29"
+    },
+    {
      "name": "Marshall Rifai",
      "status": "Injured Reserve",
      "playerId": 8483546,
@@ -707,6 +751,17 @@
      "applied": false,
      "note": "ir",
      "date": "2026-10-23"
+    },
+    {
+     "name": "Max Domi",
+     "status": "Injured Reserve",
+     "playerId": 8477503,
+     "position": "C",
+     "value": -0.0632,
+     "regular": false,
+     "applied": false,
+     "note": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
+     "date": "2026-09-30"
     },
     {
      "name": "William Villeneuve",
@@ -974,6 +1029,17 @@
      "applied": false,
      "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
      "date": "2026-12-07"
+    },
+    {
+     "name": "Torey Krug",
+     "status": "Injured Reserve",
+     "playerId": 8476792,
+     "position": "D",
+     "value": 0.0022,
+     "regular": false,
+     "applied": false,
+     "note": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
+     "date": "2026-10-13"
     }
    ],
    "inj_adj_home": 0.036,
@@ -1457,6 +1523,17 @@
      "applied": false,
      "note": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnip",
      "date": "2026-12-10"
+    },
+    {
+     "name": "Nick Bjugstad",
+     "status": "Injured Reserve",
+     "playerId": 8475760,
+     "position": "C",
+     "value": -0.0609,
+     "regular": false,
+     "applied": false,
+     "note": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
+     "date": "2026-10-23"
     }
    ],
    "inj_away": [
