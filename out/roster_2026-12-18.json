@@ -1,7 +1,7 @@
 {
  "day": "2026-12-18",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-19 00:16 UTC",
+ "fetched": "2026-12-19 00:26 UTC",
  "teams": {
   "CHI": {
    "game_id": 2026020560,
@@ -530,7 +530,10 @@
    "opp": "BUF",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8482487,
+    "name": "Jakub Dobes"
+   },
    "dressed_goalies": [
     {
      "id": 8484170,
@@ -540,7 +543,7 @@
     {
      "id": 8482487,
      "name": "Jakub Dobes",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
