@@ -1,7 +1,7 @@
 {
  "day": "2026-12-19",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-19 17:53 UTC",
+ "fetched": "2026-12-19 18:03 UTC",
  "teams": {
   "BOS": {
    "game_id": 2026020567,
@@ -202,12 +202,15 @@
    "opp": "CGY",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8474593,
+    "name": "Jacob Markstrom"
+   },
    "dressed_goalies": [
     {
      "id": 8474593,
      "name": "Jacob Markstrom",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8481033,
