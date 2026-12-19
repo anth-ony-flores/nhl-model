@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "data_through": "2026-12-17",
- "generated": "2026-12-18 16:56 MST",
+ "generated": "2026-12-18 17:06 MST",
  "league_xg60": 2.976,
  "b2b_effect": {
   "own_xg": -0.16,
@@ -405,7 +405,8 @@
     },
     "home_goalie": "Joonas Korpisalo",
     "away_goalie": "Juuse Saros"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020562,
@@ -604,7 +605,8 @@
     },
     "home_goalie": "Joseph Woll",
     "away_goalie": "Daniil Tarasov"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020563,
@@ -825,7 +827,8 @@
     },
     "home_goalie": "Sergei Murashov",
     "away_goalie": "Joey Daccord"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020559,
@@ -838,22 +841,11 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8480045,
-    "name": "Ukko-Pekka Luukkonen",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0171,
-    "options": [
-     {
-      "id": 8480045,
-      "name": "Ukko-Pekka Luukkonen",
-      "gsax_per_xg": 0.0171
-     },
-     {
-      "id": 8481551,
-      "name": "Colten Ellis",
-      "gsax_per_xg": 0.0071
-     }
-    ]
+    "id": 8481551,
+    "name": "Colten Ellis",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0071,
+    "options": []
    },
    "away_goalie": {
     "id": 8484170,
@@ -906,6 +898,17 @@
      "applied": false,
      "note": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
      "date": "2026-10-13"
+    },
+    {
+     "name": "Louis Crevier",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8481806,
+     "position": "D",
+     "value": -0.1285,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-18"
     }
    ],
    "inj_away": [
@@ -941,55 +944,77 @@
      "applied": false,
      "note": "Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of Sportsnet reports.",
      "date": "2026-12-17"
+    },
+    {
+     "name": "Adam Engstrom",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8483686,
+     "position": "D",
+     "value": -0.0088,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-18"
+    },
+    {
+     "name": "Florian Xhekaj",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8484403,
+     "position": "L",
+     "value": 0.0584,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-18"
     }
    ],
-   "inj_adj_home": 0,
-   "inj_adj_away": 0,
-   "xg_home": 3.172,
-   "xg_away": 3.201,
-   "proj_home": 3.26,
-   "proj_away": 3.26,
-   "p_home": 0.5016,
-   "p_away": 0.4984,
-   "p_ot": 0.2374,
-   "fair_ml_home": -101,
-   "fair_ml_away": 101,
-   "exp_total": 6.52,
+   "inj_adj_home": -0.129,
+   "inj_adj_away": 0.05,
+   "xg_home": 3.261,
+   "xg_away": 3.112,
+   "proj_home": 3.35,
+   "proj_away": 3.2,
+   "p_home": 0.5246,
+   "p_away": 0.4754,
+   "p_ot": 0.2364,
+   "fair_ml_home": -110,
+   "fair_ml_away": 110,
+   "exp_total": 6.55,
    "totals": {
     "4.5": {
-     "over": 0.7955,
-     "under": 0.2045
+     "over": 0.7987,
+     "under": 0.2013
     },
     "5.0": {
-     "over": 0.6262,
-     "under": 0.2045
+     "over": 0.6308,
+     "under": 0.2013
     },
     "5.5": {
-     "over": 0.6262,
-     "under": 0.3738
+     "over": 0.6308,
+     "under": 0.3692
     },
     "6.0": {
-     "over": 0.4862,
-     "under": 0.3738
+     "over": 0.4911,
+     "under": 0.3692
     },
     "6.5": {
-     "over": 0.4862,
-     "under": 0.5138
+     "over": 0.4911,
+     "under": 0.5089
     },
     "7.0": {
-     "over": 0.3161,
-     "under": 0.5138
+     "over": 0.3207,
+     "under": 0.5089
     },
     "7.5": {
-     "over": 0.3161,
-     "under": 0.6839
+     "over": 0.3207,
+     "under": 0.6793
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3074,
-    "away_+1.5": 0.6926,
-    "away_-1.5": 0.3049,
-    "home_+1.5": 0.6951
+    "home_-1.5": 0.3268,
+    "away_+1.5": 0.6732,
+    "away_-1.5": 0.287,
+    "home_+1.5": 0.713
    },
    "lock": {
     "home": "BUF",
