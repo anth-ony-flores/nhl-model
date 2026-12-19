@@ -1,7 +1,7 @@
 {
  "day": "2026-12-18",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-19 00:47 UTC",
+ "fetched": "2026-12-19 00:57 UTC",
  "teams": {
   "CHI": {
    "game_id": 2026020560,
@@ -663,21 +663,128 @@
    "game_id": 2026020564,
    "opp": "MIN",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8478024,
+    "name": "Ville Husso"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480843,
+     "name": "Lukas Dostal",
+     "starter": false
+    },
+    {
+     "id": 8478024,
+     "name": "Ville Husso",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Troy Terry",
+     "pos": "R",
+     "playerId": 8478873,
+     "regular": true,
+     "value": 0.0301
+    },
+    {
+     "name": "Tyson Hinds",
+     "pos": "D",
+     "playerId": 8482731,
+     "regular": false,
+     "value": 0.1646
+    },
+    {
+     "name": "Frank Vatrano",
+     "pos": "R",
+     "playerId": 8478366,
+     "regular": false,
+     "value": -0.0173
+    }
+   ],
+   "dressed": [
+    "Jackson Lacombe",
+    "Ian Moore",
+    "Sam Colangelo",
+    "Nikita Nesterenko",
+    "Drew Helleson",
+    "Alex Killorn",
+    "A.J. Greer",
+    "Anton Wahlberg",
+    "Ryan Poehling",
+    "Judd Caulfield",
+    "Beckett Sennecke",
+    "Nico Myatovic",
+    "Stian Solberg",
+    "Cutter Gauthier",
+    "Mikael Granlund",
+    "Tristan Luneau",
+    "Leo Carlsson",
+    "Pavel Mintyukov",
+    "Lukas Dostal",
+    "Ville Husso"
+   ]
   },
   "MIN": {
    "game_id": 2026020564,
    "opp": "ANA",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8479406,
+    "name": "Filip Gustavsson"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482661,
+     "name": "Jesper Wallstedt",
+     "starter": false
+    },
+    {
+     "id": 8479406,
+     "name": "Filip Gustavsson",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Matt Kiersted",
+     "pos": "D",
+     "playerId": 8482641,
+     "regular": true,
+     "value": -0.007
+    },
+    {
+     "name": "David Spacek",
+     "pos": "D",
+     "playerId": 8483766,
+     "regular": true,
+     "value": 0.0029
+    }
+   ],
+   "dressed": [
+    "Olli Maatta",
+    "Brock Faber",
+    "Bobby Brink",
+    "Matt Boldy",
+    "Joel Eriksson Ek",
+    "Marcus Foligno",
+    "Blake Coleman",
+    "Danila Yurov",
+    "Dylan Gambrell",
+    "Zach Bogosian",
+    "Jonas Brodin",
+    "Ryan Hartman",
+    "Quinn Hughes",
+    "Jared Spurgeon",
+    "Michael Mccarron",
+    "Maxim Shabanov",
+    "Nick Foligno",
+    "Nico Sturm",
+    "Jesper Wallstedt",
+    "Filip Gustavsson"
+   ]
   },
   "CAR": {
    "game_id": 2026020565,

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "data_through": "2026-12-17",
- "generated": "2026-12-18 17:47 MST",
+ "generated": "2026-12-18 17:57 MST",
  "league_xg60": 2.976,
  "b2b_effect": {
   "own_xg": -0.16,
@@ -1063,45 +1063,18 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8482661,
-    "name": "Jesper Wallstedt",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0776,
-    "options": [
-     {
-      "id": 8482661,
-      "name": "Jesper Wallstedt",
-      "gsax_per_xg": 0.0776
-     },
-     {
-      "id": 8479406,
-      "name": "Filip Gustavsson",
-      "gsax_per_xg": -0.0193
-     }
-    ]
+    "id": 8479406,
+    "name": "Filip Gustavsson",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": -0.0193,
+    "options": []
    },
    "away_goalie": {
-    "id": 8480843,
-    "name": "Lukas Dostal",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0805,
-    "options": [
-     {
-      "id": 8480843,
-      "name": "Lukas Dostal",
-      "gsax_per_xg": -0.0805
-     },
-     {
-      "id": 8478024,
-      "name": "Ville Husso",
-      "gsax_per_xg": -0.0511
-     },
-     {
-      "id": 8476316,
-      "name": "Laurent Brossoit",
-      "gsax_per_xg": -0.0228
-     }
-    ]
+    "id": 8478024,
+    "name": "Ville Husso",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": -0.0511,
+    "options": []
    },
    "inj_home": [
     {
@@ -1125,6 +1098,28 @@
      "applied": true,
      "note": "Kaprizov (lower body) is expected to be unavailable for the next 7-14 days.",
      "date": "2026-12-12"
+    },
+    {
+     "name": "Matt Kiersted",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8482641,
+     "position": "D",
+     "value": -0.007,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-18"
+    },
+    {
+     "name": "David Spacek",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8483766,
+     "position": "D",
+     "value": 0.0029,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-18"
     }
    ],
    "inj_away": [
@@ -1162,53 +1157,53 @@
      "date": "2026-12-09"
     }
    ],
-   "inj_adj_home": 0.057,
+   "inj_adj_home": 0.052,
    "inj_adj_away": 0.045,
-   "xg_home": 3.356,
-   "xg_away": 2.639,
-   "proj_home": 3.98,
-   "proj_away": 2.67,
-   "p_home": 0.7056,
-   "p_away": 0.2944,
-   "p_ot": 0.2054,
-   "fair_ml_home": -240,
-   "fair_ml_away": 240,
-   "exp_total": 6.65,
+   "xg_home": 3.358,
+   "xg_away": 2.636,
+   "proj_home": 3.89,
+   "proj_away": 2.94,
+   "p_home": 0.6501,
+   "p_away": 0.3499,
+   "p_ot": 0.2159,
+   "fair_ml_home": -186,
+   "fair_ml_away": 186,
+   "exp_total": 6.83,
    "totals": {
     "4.5": {
-     "over": 0.8085,
-     "under": 0.1915
+     "over": 0.8263,
+     "under": 0.1737
     },
     "5.0": {
-     "over": 0.648,
-     "under": 0.1915
+     "over": 0.6724,
+     "under": 0.1737
     },
     "5.5": {
-     "over": 0.648,
-     "under": 0.352
+     "over": 0.6724,
+     "under": 0.3276
     },
     "6.0": {
-     "over": 0.5057,
-     "under": 0.352
+     "over": 0.5345,
+     "under": 0.3276
     },
     "6.5": {
-     "over": 0.5057,
-     "under": 0.4943
+     "over": 0.5345,
+     "under": 0.4655
     },
     "7.0": {
-     "over": 0.3376,
-     "under": 0.4943
+     "over": 0.3639,
+     "under": 0.4655
     },
     "7.5": {
-     "over": 0.3376,
-     "under": 0.6624
+     "over": 0.3639,
+     "under": 0.6361
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4998,
-    "away_+1.5": 0.5002,
-    "away_-1.5": 0.1598,
-    "home_+1.5": 0.8402
+    "home_-1.5": 0.4456,
+    "away_+1.5": 0.5544,
+    "away_-1.5": 0.1982,
+    "home_+1.5": 0.8018
    },
    "lock": {
     "home": "MIN",
