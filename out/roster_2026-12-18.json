@@ -1,7 +1,7 @@
 {
  "day": "2026-12-18",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-19 01:27 UTC",
+ "fetched": "2026-12-19 01:38 UTC",
  "teams": {
   "CHI": {
    "game_id": 2026020560,
@@ -790,21 +790,129 @@
    "game_id": 2026020565,
    "opp": "COL",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8483548,
+     "name": "Brandon Bussi",
+     "starter": false
+    },
+    {
+     "id": 8481611,
+     "name": "Pyotr Kochetkov",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Juuso Valimaki",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Nicolas Deslauriers",
+     "pos": "L",
+     "playerId": 8475235,
+     "regular": true,
+     "value": -0.0503
+    },
+    {
+     "name": "Jesperi Kotkaniemi",
+     "pos": "C",
+     "playerId": 8480829,
+     "regular": true,
+     "value": -0.0714
+    }
+   ],
+   "dressed": [
+    "Shayne Gostisbehere",
+    "Jalen Chatfield",
+    "Jordan Staal",
+    "K'Andre Miller",
+    "Sebastian Aho",
+    "Alexander Nikishin",
+    "Logan Stankoven",
+    "Seth Jarvis",
+    "Sean Walker",
+    "Nikolaj Ehlers",
+    "William Carrier",
+    "Andrei Svechnikov",
+    "Jordan Martinook",
+    "Eric Robinson",
+    "Jackson Blake",
+    "Taylor Hall",
+    "Jaccob Slavin",
+    "Mark Jankowski",
+    "Brandon Bussi",
+    "Pyotr Kochetkov"
+   ]
   },
   "COL": {
    "game_id": 2026020565,
    "opp": "CAR",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8484996,
+     "name": "Ilya Nabokov",
+     "starter": false
+    },
+    {
+     "id": 8475809,
+     "name": "Scott Wedgewood",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Logan O'Connor",
+     "pos": "R",
+     "playerId": 8481186,
+     "regular": true,
+     "value": -0.0122
+    },
+    {
+     "name": "Noah Juulsen",
+     "pos": "D",
+     "playerId": 8478454,
+     "regular": true,
+     "value": -0.067
+    },
+    {
+     "name": "Mackenzie Blackwood",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Mike Reilly",
+    "Devon Toews",
+    "Cale Makar",
+    "Fedor Svechkov",
+    "Nicolas Roy",
+    "Brock Nelson",
+    "T.J. Hughes",
+    "Parker Kelly",
+    "Fabian Lysell",
+    "Brett Kulak",
+    "Artturi Lehkonen",
+    "Zachary L'Heureux",
+    "Sam Malinski",
+    "Jaden Schwartz",
+    "Brent Burns",
+    "Martin Necas",
+    "Nazem Kadri",
+    "Gabriel Landeskog",
+    "Ilya Nabokov",
+    "Scott Wedgewood"
+   ]
   },
   "NYI": {
    "game_id": 2026020566,

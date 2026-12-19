@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "data_through": "2026-12-17",
- "generated": "2026-12-18 18:27 MST",
+ "generated": "2026-12-18 18:38 MST",
  "league_xg60": 2.976,
  "b2b_effect": {
   "own_xg": -0.16,
@@ -1336,56 +1336,90 @@
      "applied": false,
      "note": "Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports.",
      "date": "2026-12-09"
+    },
+    {
+     "name": "Noah Juulsen",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8478454,
+     "position": "D",
+     "value": -0.067,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-18"
     }
    ],
-   "inj_away": [],
-   "inj_adj_home": -0.012,
-   "inj_adj_away": 0.0,
-   "xg_home": 3.139,
-   "xg_away": 3.157,
-   "proj_home": 3.25,
-   "proj_away": 3.17,
-   "p_home": 0.5133,
-   "p_away": 0.4867,
-   "p_ot": 0.2393,
-   "fair_ml_home": -105,
-   "fair_ml_away": 105,
-   "exp_total": 6.43,
+   "inj_away": [
+    {
+     "name": "Nicolas Deslauriers",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8475235,
+     "position": "L",
+     "value": -0.0503,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-18"
+    },
+    {
+     "name": "Jesperi Kotkaniemi",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8480829,
+     "position": "C",
+     "value": -0.0714,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-18"
+    }
+   ],
+   "inj_adj_home": -0.079,
+   "inj_adj_away": -0.122,
+   "xg_home": 3.111,
+   "xg_away": 3.184,
+   "proj_home": 3.23,
+   "proj_away": 3.2,
+   "p_home": 0.5047,
+   "p_away": 0.4953,
+   "p_ot": 0.2394,
+   "fair_ml_home": -102,
+   "fair_ml_away": 102,
+   "exp_total": 6.42,
    "totals": {
     "4.5": {
-     "over": 0.7851,
-     "under": 0.2149
+     "over": 0.785,
+     "under": 0.215
     },
     "5.0": {
-     "over": 0.6118,
-     "under": 0.2149
+     "over": 0.6116,
+     "under": 0.215
     },
     "5.5": {
-     "over": 0.6118,
-     "under": 0.3882
+     "over": 0.6116,
+     "under": 0.3884
     },
     "6.0": {
-     "over": 0.4709,
-     "under": 0.3882
+     "over": 0.4707,
+     "under": 0.3884
     },
     "6.5": {
-     "over": 0.4709,
-     "under": 0.5291
+     "over": 0.4707,
+     "under": 0.5293
     },
     "7.0": {
-     "over": 0.302,
-     "under": 0.5291
+     "over": 0.3019,
+     "under": 0.5293
     },
     "7.5": {
-     "over": 0.302,
-     "under": 0.698
+     "over": 0.3019,
+     "under": 0.6981
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3155,
-    "away_+1.5": 0.6845,
-    "away_-1.5": 0.2941,
-    "home_+1.5": 0.7059
+    "home_-1.5": 0.3085,
+    "away_+1.5": 0.6915,
+    "away_-1.5": 0.301,
+    "home_+1.5": 0.699
    },
    "lock": {
     "home": "COL",
