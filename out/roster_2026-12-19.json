@@ -1,7 +1,7 @@
 {
  "day": "2026-12-19",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-19 20:24 UTC",
+ "fetched": "2026-12-19 20:34 UTC",
  "teams": {
   "BOS": {
    "game_id": 2026020567,
@@ -278,7 +278,29 @@
      "starter": true
     }
    ],
-   "scratches": [],
+   "scratches": [
+    {
+     "name": "Zac Jones",
+     "pos": "D",
+     "playerId": 8481708,
+     "regular": true,
+     "value": 0.0023
+    },
+    {
+     "name": "Nick DeSimone",
+     "pos": "D",
+     "playerId": 8480084,
+     "regular": false,
+     "value": -0.0001
+    },
+    {
+     "name": "Logan Cooley",
+     "pos": "C",
+     "playerId": 8483431,
+     "regular": true,
+     "value": 0.0072
+    }
+   ],
    "dressed": [
     "John Marino",
     "Nick Schmaltz",
@@ -306,11 +328,61 @@
    "game_id": 2026020569,
    "opp": "UTA",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8477465,
+    "name": "Tristan Jarry"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482221,
+     "name": "Devon Levi",
+     "starter": false
+    },
+    {
+     "id": 8477465,
+     "name": "Tristan Jarry",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Max Jones",
+     "pos": "L",
+     "playerId": 8479368,
+     "regular": true,
+     "value": -0.034
+    },
+    {
+     "name": "Shakir Mukhamadullin",
+     "pos": "D",
+     "playerId": 8482166,
+     "regular": true,
+     "value": -0.1052
+    }
+   ],
+   "dressed": [
+    "Evan Bouchard",
+    "Connor Murphy",
+    "Ryan Shea",
+    "Mattias Ekholm",
+    "Justin Brazeau",
+    "Jason Dickinson",
+    "Mathieu Joseph",
+    "Matt Savoie",
+    "Alex Formenton",
+    "Leon Draisaitl",
+    "Colton Dach",
+    "Kasperi Kapanen",
+    "Owen Michaels",
+    "Ty Emberson",
+    "Vasily Podkolzin",
+    "Ryan Nugent-Hopkins",
+    "Jake Walman",
+    "Connor Mcdavid",
+    "Devon Levi",
+    "Tristan Jarry"
+   ]
   },
   "TBL": {
    "game_id": 2026020570,
