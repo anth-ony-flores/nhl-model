@@ -1,7 +1,7 @@
 {
  "day": "2026-12-19",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-19 16:41 UTC",
+ "fetched": "2026-12-19 16:52 UTC",
  "teams": {
   "BOS": {
    "game_id": 2026020567,
@@ -24,7 +24,29 @@
      "starter": true
     }
    ],
-   "scratches": [],
+   "scratches": [
+    {
+     "name": "William Borgen",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Jordan Harris",
+     "pos": "D",
+     "playerId": 8480887,
+     "regular": false,
+     "value": 0.0149
+    },
+    {
+     "name": "Sean Kuraly",
+     "pos": "C",
+     "playerId": 8476374,
+     "regular": true,
+     "value": 0.0182
+    }
+   ],
    "dressed": [
     "Mason Lohrei",
     "Jj Peterka",
@@ -69,7 +91,22 @@
      "starter": false
     }
    ],
-   "scratches": [],
+   "scratches": [
+    {
+     "name": "Lenni Hameenaho",
+     "pos": "R",
+     "playerId": 8484177,
+     "regular": true,
+     "value": -0.0746
+    },
+    {
+     "name": "Topias Vilen",
+     "pos": "D",
+     "playerId": 8482873,
+     "regular": false,
+     "value": 0.0246
+    }
+   ],
    "dressed": [
     "Brenden Dillon",
     "Dougie Hamilton",
@@ -78,8 +115,6 @@
     "Connor Brown",
     "Evan Rodrigues",
     "Timo Meier",
-    "Lenni Hameenaho",
-    "Topias Vilen",
     "Anthony Mantha",
     "Luke Hughes",
     "Declan Chisholm",

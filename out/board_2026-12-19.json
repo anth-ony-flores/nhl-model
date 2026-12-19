@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "data_through": "2026-12-18",
- "generated": "2026-12-19 09:41 MST",
+ "generated": "2026-12-19 09:52 MST",
  "league_xg60": 2.973,
  "b2b_effect": {
   "own_xg": -0.149,
@@ -65,20 +65,20 @@
      "applied": false,
      "note": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
      "date": "2026-12-04"
+    },
+    {
+     "name": "Lenni Hameenaho",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8484177,
+     "position": "R",
+     "value": -0.0746,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-19"
     }
    ],
    "inj_away": [
-    {
-     "name": "Charlie McAvoy",
-     "status": "Day-To-Day",
-     "playerId": 8479325,
-     "position": "D",
-     "value": 0.1342,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-18"
-    },
     {
      "name": "Will Borgen",
      "status": "Out",
@@ -122,55 +122,66 @@
      "applied": false,
      "note": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal.",
      "date": "2026-12-01"
+    },
+    {
+     "name": "Sean Kuraly",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8476374,
+     "position": "C",
+     "value": 0.0182,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-19"
     }
    ],
-   "inj_adj_home": 0.007,
-   "inj_adj_away": 0.031,
-   "xg_home": 3.441,
-   "xg_away": 2.691,
-   "proj_home": 3.57,
-   "proj_away": 3.06,
-   "p_home": 0.5838,
-   "p_away": 0.4162,
-   "p_ot": 0.2304,
-   "fair_ml_home": -140,
-   "fair_ml_away": 140,
-   "exp_total": 6.63,
+   "inj_adj_home": -0.068,
+   "inj_adj_away": 0.049,
+   "xg_home": 3.487,
+   "xg_away": 2.645,
+   "proj_home": 3.61,
+   "proj_away": 3.01,
+   "p_home": 0.599,
+   "p_away": 0.401,
+   "p_ot": 0.2286,
+   "fair_ml_home": -149,
+   "fair_ml_away": 149,
+   "exp_total": 6.62,
    "totals": {
     "4.5": {
-     "over": 0.8069,
-     "under": 0.1931
+     "over": 0.8061,
+     "under": 0.1939
     },
     "5.0": {
-     "over": 0.643,
-     "under": 0.1931
+     "over": 0.6421,
+     "under": 0.1939
     },
     "5.5": {
-     "over": 0.643,
-     "under": 0.357
+     "over": 0.6421,
+     "under": 0.3579
     },
     "6.0": {
-     "over": 0.5035,
-     "under": 0.357
+     "over": 0.5023,
+     "under": 0.3579
     },
     "6.5": {
-     "over": 0.5035,
-     "under": 0.4965
+     "over": 0.5023,
+     "under": 0.4977
     },
     "7.0": {
-     "over": 0.3329,
-     "under": 0.4965
+     "over": 0.332,
+     "under": 0.4977
     },
     "7.5": {
-     "over": 0.3329,
-     "under": 0.6671
+     "over": 0.332,
+     "under": 0.668
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3794,
-    "away_+1.5": 0.6206,
-    "away_-1.5": 0.2431,
-    "home_+1.5": 0.7569
+    "home_-1.5": 0.3931,
+    "away_+1.5": 0.6069,
+    "away_-1.5": 0.232,
+    "home_+1.5": 0.768
    },
    "lock": {
     "home": "NJD",
