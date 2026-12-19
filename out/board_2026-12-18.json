@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "data_through": "2026-12-17",
- "generated": "2026-12-18 18:48 MST",
+ "generated": "2026-12-18 18:50 MST",
  "league_xg60": 2.976,
  "b2b_effect": {
   "own_xg": -0.16,
@@ -1288,20 +1288,9 @@
    "away_goalie": {
     "id": 8481611,
     "name": "Pyotr Kochetkov",
-    "basis": "back-to-back: rotated from yesterday's starter",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0754,
-    "options": [
-     {
-      "id": 8483548,
-      "name": "Brandon Bussi",
-      "gsax_per_xg": 0.0669
-     },
-     {
-      "id": 8481611,
-      "name": "Pyotr Kochetkov",
-      "gsax_per_xg": 0.0754
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -1559,17 +1548,6 @@
      "applied": false,
      "note": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday.",
      "date": "2026-11-27"
-    },
-    {
-     "name": "Alexander Romanov",
-     "status": "Injured Reserve",
-     "playerId": 8481014,
-     "position": "D",
-     "value": -0.1821,
-     "regular": false,
-     "applied": false,
-     "note": "ir",
-     "date": "2026-10-19"
     }
    ],
    "inj_adj_home": -0.072,

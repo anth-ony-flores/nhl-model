@@ -1,7 +1,7 @@
 {
  "day": "2026-12-18",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-19 01:48 UTC",
+ "fetched": "2026-12-19 01:50 UTC",
  "teams": {
   "CHI": {
    "game_id": 2026020560,
@@ -791,7 +791,10 @@
    "opp": "COL",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8481611,
+    "name": "Pyotr Kochetkov"
+   },
    "dressed_goalies": [
     {
      "id": 8483548,
@@ -801,7 +804,7 @@
     {
      "id": 8481611,
      "name": "Pyotr Kochetkov",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
