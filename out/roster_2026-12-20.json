@@ -1,7 +1,7 @@
 {
  "day": "2026-12-20",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-20 21:31 UTC",
+ "fetched": "2026-12-20 21:41 UTC",
  "teams": {
   "OTT": {
    "game_id": 2026020577,
@@ -268,21 +268,123 @@
    "game_id": 2026020578,
    "opp": "DET",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8481544,
+     "name": "Mads Sogaard",
+     "starter": false
+    },
+    {
+     "id": 8483710,
+     "name": "Dennis Hildeby",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Yanni Gourde",
+     "pos": "C",
+     "playerId": 8476826,
+     "regular": true,
+     "value": -0.0222
+    },
+    {
+     "name": "Andrei Vasilevskiy",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Lucas Mercuri",
+    "Brayden Point",
+    "Jakob Pelletier",
+    "Sam O'Reilly",
+    "Max Crozier",
+    "Jeff Viel",
+    "Ryan Mcdonagh",
+    "Zemgus Girgensons",
+    "Scott Sabourin",
+    "Charle-Edouard D'Astous",
+    "Jake Guentzel",
+    "Anthony Cirelli",
+    "John Carlson",
+    "Victor Hedman",
+    "Erik Cernak",
+    "Nikita Kucherov",
+    "J.J. Moser",
+    "Gage Goncalves",
+    "Ilya Mikheyev",
+    "Mads Sogaard",
+    "Dennis Hildeby"
+   ]
   },
   "DET": {
    "game_id": 2026020578,
    "opp": "TBL",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8485545,
+     "name": "Michal Postava",
+     "starter": false
+    },
+    {
+     "id": 8480193,
+     "name": "Daniil Tarasov",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Ben Chiarot",
+     "pos": "D",
+     "playerId": 8475279,
+     "regular": true,
+     "value": -0.0872
+    },
+    {
+     "name": "Michael Rasmussen",
+     "pos": "C",
+     "playerId": 8479992,
+     "regular": false,
+     "value": -0.0121
+    },
+    {
+     "name": "John Gibson",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Kirby Dach",
+    "Andrew Copp",
+    "Albert Johansson",
+    "Lucas Raymond",
+    "Michael Brandsegg-Nyg\u00e3 Rd",
+    "Nate Danielson",
+    "Viktor Arvidsson",
+    "Carter Mazur",
+    "J.T. Compher",
+    "Anton Johansson",
+    "Moritz Seider",
+    "William Wallinder",
+    "Keegan Kolesar",
+    "Emmitt Finnie",
+    "Justin Faulk",
+    "Simon Edvinsson",
+    "Marco Kasper",
+    "Alex Debrincat",
+    "Michal Postava",
+    "Daniil Tarasov"
+   ]
   },
   "DAL": {
    "game_id": 2026020580,
