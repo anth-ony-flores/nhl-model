@@ -1,7 +1,7 @@
 {
  "day": "2026-12-20",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-20 23:43 UTC",
+ "fetched": "2026-12-20 23:54 UTC",
  "teams": {
   "OTT": {
    "game_id": 2026020577,
@@ -797,11 +797,68 @@
    "game_id": 2026020582,
    "opp": "NYI",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482193,
+    "name": "Dylan Garand"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482193,
+     "name": "Dylan Garand",
+     "starter": true
+    },
+    {
+     "id": 8476914,
+     "name": "Joonas Korpisalo",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Taylor Raddysh",
+     "pos": "R",
+     "playerId": 8479390,
+     "regular": true,
+     "value": -0.0015
+    },
+    {
+     "name": "Marc Del Gaizo",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Matt Rempe",
+     "pos": "C",
+     "playerId": 8482460,
+     "regular": true,
+     "value": 0.0147
+    }
+   ],
+   "dressed": [
+    "Sean Durzi",
+    "J.T. Miller",
+    "Alexis Lafreni\u00e3\u0088Re",
+    "Pavel Dorofeyev",
+    "Adam Fox",
+    "Tye Kartye",
+    "Marcus Pettersson",
+    "Matthew Robertson",
+    "Noah Laba",
+    "Vladislav Gavrikov",
+    "Jaroslav Chmelar",
+    "Will Cuylle",
+    "Scott Morrow",
+    "Max Sasson",
+    "Ryan Mcleod",
+    "Vladimir Tarasenko",
+    "Mika Zibanejad",
+    "Gabe Perreault",
+    "Dylan Garand",
+    "Joonas Korpisalo"
+   ]
   },
   "NYI": {
    "game_id": 2026020582,
@@ -824,7 +881,29 @@
      "starter": false
     }
    ],
-   "scratches": [],
+   "scratches": [
+    {
+     "name": "Bo Horvat",
+     "pos": "C",
+     "playerId": 8477500,
+     "regular": true,
+     "value": 0.0157
+    },
+    {
+     "name": "Mitchell Chaffee",
+     "pos": "R",
+     "playerId": 8482070,
+     "regular": true,
+     "value": -0.0533
+    },
+    {
+     "name": "Tony DeAngelo",
+     "pos": "D",
+     "playerId": 8477950,
+     "regular": true,
+     "value": -0.0296
+    }
+   ],
    "dressed": [
     "Adam Pelech",
     "Matthew Kessel",
@@ -852,21 +931,128 @@
    "game_id": 2026020583,
    "opp": "EDM",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8480843,
+    "name": "Lukas Dostal"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480843,
+     "name": "Lukas Dostal",
+     "starter": true
+    },
+    {
+     "id": 8478024,
+     "name": "Ville Husso",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Sam Colangelo",
+     "pos": "R",
+     "playerId": 8482118,
+     "regular": true,
+     "value": -0.0478
+    },
+    {
+     "name": "Troy Terry",
+     "pos": "R",
+     "playerId": 8478873,
+     "regular": true,
+     "value": 0.0301
+    },
+    {
+     "name": "Tyson Hinds",
+     "pos": "D",
+     "playerId": 8482731,
+     "regular": false,
+     "value": 0.1646
+    }
+   ],
+   "dressed": [
+    "Jackson Lacombe",
+    "Ian Moore",
+    "Nikita Nesterenko",
+    "Drew Helleson",
+    "Alex Killorn",
+    "A.J. Greer",
+    "Anton Wahlberg",
+    "Ryan Poehling",
+    "Judd Caulfield",
+    "Beckett Sennecke",
+    "Nico Myatovic",
+    "Stian Solberg",
+    "Cutter Gauthier",
+    "Mikael Granlund",
+    "Tristan Luneau",
+    "Frank Vatrano",
+    "Leo Carlsson",
+    "Pavel Mintyukov",
+    "Lukas Dostal",
+    "Ville Husso"
+   ]
   },
   "EDM": {
    "game_id": 2026020583,
    "opp": "ANA",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482221,
+    "name": "Devon Levi"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482221,
+     "name": "Devon Levi",
+     "starter": true
+    },
+    {
+     "id": 8477035,
+     "name": "Matt Tomkins",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Max Jones",
+     "pos": "L",
+     "playerId": 8479368,
+     "regular": false,
+     "value": -0.034
+    },
+    {
+     "name": "Shakir Mukhamadullin",
+     "pos": "D",
+     "playerId": 8482166,
+     "regular": true,
+     "value": -0.1052
+    }
+   ],
+   "dressed": [
+    "Evan Bouchard",
+    "Connor Murphy",
+    "Ryan Shea",
+    "Mattias Ekholm",
+    "Justin Brazeau",
+    "Jason Dickinson",
+    "Mathieu Joseph",
+    "Matt Savoie",
+    "Alex Formenton",
+    "Leon Draisaitl",
+    "Colton Dach",
+    "Kasperi Kapanen",
+    "Owen Michaels",
+    "Ty Emberson",
+    "Vasily Podkolzin",
+    "Ryan Nugent-Hopkins",
+    "Jake Walman",
+    "Connor Mcdavid",
+    "Devon Levi",
+    "Matt Tomkins"
+   ]
   },
   "SEA": {
    "game_id": 2026020584,

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "data_through": "2026-12-19",
- "generated": "2026-12-20 16:43 MST",
+ "generated": "2026-12-20 16:54 MST",
  "league_xg60": 2.984,
  "b2b_effect": {
   "own_xg": -0.162,
@@ -1274,22 +1274,11 @@
     "options": []
    },
    "away_goalie": {
-    "id": 8476914,
-    "name": "Joonas Korpisalo",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0132,
-    "options": [
-     {
-      "id": 8476914,
-      "name": "Joonas Korpisalo",
-      "gsax_per_xg": -0.0132
-     },
-     {
-      "id": 8482193,
-      "name": "Dylan Garand",
-      "gsax_per_xg": 0.0246
-     }
-    ]
+    "id": 8482193,
+    "name": "Dylan Garand",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0246,
+    "options": []
    },
    "inj_home": [
     {
@@ -1357,6 +1346,17 @@
      "applied": false,
      "note": "ir",
      "date": "2026-10-19"
+    },
+    {
+     "name": "Tony DeAngelo",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8477950,
+     "position": "D",
+     "value": -0.0296,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-20"
     }
    ],
    "inj_away": [
@@ -1392,55 +1392,77 @@
      "applied": false,
      "note": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday.",
      "date": "2026-11-21"
+    },
+    {
+     "name": "Taylor Raddysh",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8479390,
+     "position": "R",
+     "value": -0.0015,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-20"
+    },
+    {
+     "name": "Matt Rempe",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8482460,
+     "position": "C",
+     "value": 0.0147,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-20"
     }
    ],
-   "inj_adj_home": -0.038,
-   "inj_adj_away": 0,
-   "xg_home": 3.027,
-   "xg_away": 3.168,
-   "proj_home": 3.33,
-   "proj_away": 2.92,
-   "p_home": 0.5703,
-   "p_away": 0.4297,
-   "p_ot": 0.2399,
-   "fair_ml_home": -133,
-   "fair_ml_away": 133,
-   "exp_total": 6.24,
+   "inj_adj_home": -0.067,
+   "inj_adj_away": 0.013,
+   "xg_home": 3.048,
+   "xg_away": 3.147,
+   "proj_home": 3.23,
+   "proj_away": 2.9,
+   "p_home": 0.558,
+   "p_away": 0.442,
+   "p_ot": 0.2434,
+   "fair_ml_home": -126,
+   "fair_ml_away": 126,
+   "exp_total": 6.13,
    "totals": {
     "4.5": {
-     "over": 0.7638,
-     "under": 0.2362
+     "over": 0.7501,
+     "under": 0.2499
     },
     "5.0": {
-     "over": 0.5832,
-     "under": 0.2362
+     "over": 0.565,
+     "under": 0.2499
     },
     "5.5": {
-     "over": 0.5832,
-     "under": 0.4168
+     "over": 0.565,
+     "under": 0.435
     },
     "6.0": {
-     "over": 0.4407,
-     "under": 0.4168
+     "over": 0.4225,
+     "under": 0.435
     },
     "6.5": {
-     "over": 0.4407,
-     "under": 0.5593
+     "over": 0.4225,
+     "under": 0.5775
     },
     "7.0": {
-     "over": 0.2753,
-     "under": 0.5593
+     "over": 0.2592,
+     "under": 0.5775
     },
     "7.5": {
-     "over": 0.2753,
-     "under": 0.7247
+     "over": 0.2592,
+     "under": 0.7408
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3607,
-    "away_+1.5": 0.6393,
-    "away_-1.5": 0.2481,
-    "home_+1.5": 0.7519
+    "home_-1.5": 0.348,
+    "away_+1.5": 0.652,
+    "away_-1.5": 0.2556,
+    "home_+1.5": 0.7444
    },
    "lock": {
     "home": "NYI",
@@ -1501,53 +1523,26 @@
    "home_goalie": {
     "id": 8482221,
     "name": "Devon Levi",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0425,
-    "options": [
-     {
-      "id": 8482221,
-      "name": "Devon Levi",
-      "gsax_per_xg": 0.0425
-     },
-     {
-      "id": 8477465,
-      "name": "Tristan Jarry",
-      "gsax_per_xg": 0.0086
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
-    "id": 8478024,
-    "name": "Ville Husso",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0537,
-    "options": [
-     {
-      "id": 8478024,
-      "name": "Ville Husso",
-      "gsax_per_xg": -0.0537
-     },
-     {
-      "id": 8480843,
-      "name": "Lukas Dostal",
-      "gsax_per_xg": -0.0803
-     },
-     {
-      "id": 8476316,
-      "name": "Laurent Brossoit",
-      "gsax_per_xg": -0.0226
-     }
-    ]
+    "id": 8480843,
+    "name": "Lukas Dostal",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": -0.0803,
+    "options": []
    },
    "inj_home": [
     {
      "name": "Shakir Mukhamadullin",
-     "status": "Day-To-Day",
+     "status": "Day-To-Day (scratched per NHL game roster)",
      "playerId": 8482166,
      "position": "D",
      "value": -0.1052,
      "regular": true,
-     "applied": false,
+     "applied": true,
      "note": "day-to-day",
      "date": "2026-12-20"
     },
@@ -1629,55 +1624,66 @@
      "applied": false,
      "note": "ir",
      "date": "2026-12-09"
+    },
+    {
+     "name": "Sam Colangelo",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8482118,
+     "position": "R",
+     "value": -0.0478,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-20"
     }
    ],
-   "inj_adj_home": -0.041,
-   "inj_adj_away": 0.111,
-   "xg_home": 2.95,
-   "xg_away": 2.809,
-   "proj_home": 3.56,
-   "proj_away": 2.95,
-   "p_home": 0.6014,
-   "p_away": 0.3986,
-   "p_ot": 0.2305,
-   "fair_ml_home": -151,
-   "fair_ml_away": 151,
-   "exp_total": 6.51,
+   "inj_adj_home": -0.146,
+   "inj_adj_away": 0.063,
+   "xg_home": 2.978,
+   "xg_away": 2.78,
+   "proj_home": 3.68,
+   "proj_away": 2.92,
+   "p_home": 0.6237,
+   "p_away": 0.3763,
+   "p_ot": 0.2253,
+   "fair_ml_home": -166,
+   "fair_ml_away": 166,
+   "exp_total": 6.6,
    "totals": {
     "4.5": {
-     "over": 0.7944,
-     "under": 0.2056
+     "over": 0.8033,
+     "under": 0.1967
     },
     "5.0": {
-     "over": 0.6256,
-     "under": 0.2056
+     "over": 0.6385,
+     "under": 0.1967
     },
     "5.5": {
-     "over": 0.6256,
-     "under": 0.3744
+     "over": 0.6385,
+     "under": 0.3615
     },
     "6.0": {
-     "over": 0.4845,
-     "under": 0.3744
+     "over": 0.4979,
+     "under": 0.3615
     },
     "6.5": {
-     "over": 0.4845,
-     "under": 0.5155
+     "over": 0.4979,
+     "under": 0.5021
     },
     "7.0": {
-     "over": 0.3153,
-     "under": 0.5155
+     "over": 0.3282,
+     "under": 0.5021
     },
     "7.5": {
-     "over": 0.3153,
-     "under": 0.6847
+     "over": 0.3282,
+     "under": 0.6718
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3934,
-    "away_+1.5": 0.6066,
-    "away_-1.5": 0.229,
-    "home_+1.5": 0.771
+    "home_-1.5": 0.4158,
+    "away_+1.5": 0.5842,
+    "away_-1.5": 0.2141,
+    "home_+1.5": 0.7859
    },
    "lock": {
     "home": "EDM",
