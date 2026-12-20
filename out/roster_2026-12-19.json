@@ -1,7 +1,7 @@
 {
  "day": "2026-12-19",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-20 02:41 UTC",
+ "fetched": "2026-12-20 02:51 UTC",
  "teams": {
   "BOS": {
    "game_id": 2026020567,
@@ -1023,21 +1023,132 @@
    "game_id": 2026020575,
    "opp": "VAN",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482137,
+    "name": "Yaroslav Askarov"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482137,
+     "name": "Yaroslav Askarov",
+     "starter": true
+    },
+    {
+     "id": 8477968,
+     "name": "Alex Nedeljkovic",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nolan Allan",
+     "pos": "D",
+     "playerId": 8482700,
+     "regular": false,
+     "value": -0.0755
+    },
+    {
+     "name": "Ty Dellandrea",
+     "pos": "C",
+     "playerId": 8480848,
+     "regular": true,
+     "value": -0.0869
+    },
+    {
+     "name": "Adam Gaudette",
+     "pos": "R",
+     "playerId": 8478874,
+     "regular": true,
+     "value": -0.0355
+    }
+   ],
+   "dressed": [
+    "Will Smith",
+    "Sam Dickinson",
+    "Michael Kesselring",
+    "Dmitry Orlov",
+    "Alexander Wennberg",
+    "Barclay Goodrow",
+    "Darnell Nurse",
+    "Mason Marchment",
+    "Ivar Stenberg",
+    "Luca Cagnoni",
+    "Kiefer Sherwood",
+    "Cam Lund",
+    "Collin Graf",
+    "Zack Ostapchuk",
+    "Jacob Trouba",
+    "Macklin Celebrini",
+    "Tyler Toffoli",
+    "Michael Misa",
+    "Yaroslav Askarov",
+    "Alex Nedeljkovic"
+   ]
   },
   "VAN": {
    "game_id": 2026020575,
    "opp": "SJS",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8482447,
+     "name": "Leevi Meril\u00e4inen",
+     "starter": false
+    },
+    {
+     "id": 8480947,
+     "name": "Kevin Lankinen",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Arshdeep Bains",
+     "pos": "L",
+     "playerId": 8483395,
+     "regular": false,
+     "value": 0.0123
+    },
+    {
+     "name": "Elias Pettersson",
+     "pos": "C",
+     "playerId": 8480012,
+     "regular": false,
+     "value": 0.0134
+    },
+    {
+     "name": "Cameron Crotty",
+     "pos": "D",
+     "playerId": 8480075,
+     "regular": false,
+     "value": 0.0706
+    }
+   ],
+   "dressed": [
+    "Luke Schenn",
+    "Jamie Oleksiak",
+    "Tom Willander",
+    "Brock Boeser",
+    "Brendan Gallagher",
+    "Filip Hronek",
+    "Drew O'Connor",
+    "Chase Wouters",
+    "Marco Rossi",
+    "Elias Pettersson",
+    "Cole Reinhardt",
+    "Ty Mueller",
+    "Paul Cotter",
+    "Kirill Kudryavtsev",
+    "Jacob Quillan",
+    "Jonathan Lekkerimaki",
+    "Liam Ohgren",
+    "Linus Karlsson",
+    "Leevi Merilainen",
+    "Kevin Lankinen"
+   ]
   }
  }
 }
