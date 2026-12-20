@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "data_through": "2026-12-19",
- "generated": "2026-12-20 10:41 MST",
+ "generated": "2026-12-20 10:52 MST",
  "league_xg60": 2.984,
  "b2b_effect": {
   "own_xg": -0.162,
@@ -311,55 +311,66 @@
      "applied": false,
      "note": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
      "date": "2026-10-10"
+    },
+    {
+     "name": "Oliver Bonk",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8484148,
+     "position": "D",
+     "value": -0.0243,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-20"
     }
    ],
    "inj_adj_home": 0.049,
-   "inj_adj_away": -0.003,
-   "xg_home": 2.638,
-   "xg_away": 3.34,
-   "proj_home": 3.13,
-   "proj_away": 3.36,
-   "p_home": 0.4605,
-   "p_away": 0.5395,
-   "p_ot": 0.2369,
-   "fair_ml_home": 117,
-   "fair_ml_away": -117,
+   "inj_adj_away": -0.027,
+   "xg_home": 2.626,
+   "xg_away": 3.352,
+   "proj_home": 3.11,
+   "proj_away": 3.37,
+   "p_home": 0.4564,
+   "p_away": 0.5436,
+   "p_ot": 0.2367,
+   "fair_ml_home": 119,
+   "fair_ml_away": -119,
    "exp_total": 6.49,
    "totals": {
     "4.5": {
-     "over": 0.7923,
-     "under": 0.2077
+     "over": 0.7921,
+     "under": 0.2079
     },
     "5.0": {
-     "over": 0.6219,
-     "under": 0.2077
+     "over": 0.6216,
+     "under": 0.2079
     },
     "5.5": {
-     "over": 0.6219,
-     "under": 0.3781
+     "over": 0.6216,
+     "under": 0.3784
     },
     "6.0": {
-     "over": 0.4815,
-     "under": 0.3781
+     "over": 0.4811,
+     "under": 0.3784
     },
     "6.5": {
-     "over": 0.4815,
-     "under": 0.5185
+     "over": 0.4811,
+     "under": 0.5189
     },
     "7.0": {
-     "over": 0.3118,
-     "under": 0.5185
+     "over": 0.3115,
+     "under": 0.5189
     },
     "7.5": {
-     "over": 0.3118,
-     "under": 0.6882
+     "over": 0.3115,
+     "under": 0.6885
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2746,
-    "away_+1.5": 0.7254,
-    "away_-1.5": 0.3384,
-    "home_+1.5": 0.6616
+    "home_-1.5": 0.2714,
+    "away_+1.5": 0.7286,
+    "away_-1.5": 0.3418,
+    "home_+1.5": 0.6582
    },
    "lock": {
     "home": "BOS",
