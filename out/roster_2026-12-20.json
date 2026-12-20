@@ -1,7 +1,7 @@
 {
  "day": "2026-12-20",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-20 21:51 UTC",
+ "fetched": "2026-12-20 22:02 UTC",
  "teams": {
   "OTT": {
    "game_id": 2026020577,
@@ -336,12 +336,15 @@
    "opp": "TBL",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8485545,
+    "name": "Michal Postava"
+   },
    "dressed_goalies": [
     {
      "id": 8485545,
      "name": "Michal Postava",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8480193,
@@ -416,7 +419,29 @@
      "starter": false
     }
    ],
-   "scratches": [],
+   "scratches": [
+    {
+     "name": "Matthew Seminoff",
+     "pos": "R",
+     "playerId": 8483514,
+     "regular": false,
+     "value": 0.0012
+    },
+    {
+     "name": "Dylan Hryckowian",
+     "pos": "R",
+     "playerId": 8486130,
+     "regular": false,
+     "value": -0.0026
+    },
+    {
+     "name": "Tyler Myers",
+     "pos": "D",
+     "playerId": 8474574,
+     "regular": true,
+     "value": -0.0747
+    }
+   ],
    "dressed": [
     "Miro Heiskanen",
     "Nils Lundkvist",
@@ -444,11 +469,68 @@
    "game_id": 2026020580,
    "opp": "DAL",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8479973,
+    "name": "Stuart Skinner"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8483659,
+     "name": "Isaac Poulter",
+     "starter": false
+    },
+    {
+     "id": 8479973,
+     "name": "Stuart Skinner",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Haydn Fleury",
+     "pos": "D",
+     "playerId": 8477938,
+     "regular": false,
+     "value": -0.1285
+    },
+    {
+     "name": "Tyrel Bauer",
+     "pos": "D",
+     "playerId": 8482459,
+     "regular": true,
+     "value": -0.0617
+    },
+    {
+     "name": "Nico Daws",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Neal Pionk",
+    "Vladislav Namestnikov",
+    "Henry Thrun",
+    "Alex Iafallo",
+    "Gabriel Vilardi",
+    "Adam Lowry",
+    "Dawson Mercer",
+    "Isak Ros\u00e3\u0089N",
+    "Morgan Barron",
+    "Mario Ferraro",
+    "Josh Morrissey",
+    "Cole Koepke",
+    "Dylan Samberg",
+    "Mark Scheifele",
+    "Elias Salomonsson",
+    "Viggo Bj\u00e3\u0096Rck",
+    "Kyle Connor",
+    "Cole Perfetti",
+    "Isaac Poulter",
+    "Stuart Skinner"
+   ]
   },
   "LAK": {
    "game_id": 2026020579,
