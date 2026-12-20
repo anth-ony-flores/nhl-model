@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "data_through": "2026-12-19",
- "generated": "2026-12-20 16:33 MST",
+ "generated": "2026-12-20 16:43 MST",
  "league_xg60": 2.984,
  "b2b_effect": {
   "own_xg": -0.162,
@@ -1092,38 +1092,16 @@
    "home_goalie": {
     "id": 8476945,
     "name": "Connor Hellebuyck",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0678,
-    "options": [
-     {
-      "id": 8476945,
-      "name": "Connor Hellebuyck",
-      "gsax_per_xg": 0.0678
-     },
-     {
-      "id": 8474596,
-      "name": "Jake Allen",
-      "gsax_per_xg": -0.0254
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
-    "id": 8477424,
-    "name": "Juuse Saros",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0034,
-    "options": [
-     {
-      "id": 8477424,
-      "name": "Juuse Saros",
-      "gsax_per_xg": 0.0034
-     },
-     {
-      "id": 8481020,
-      "name": "Justus Annunen",
-      "gsax_per_xg": 0.0097
-     }
-    ]
+    "id": 8481020,
+    "name": "Justus Annunen",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0097,
+    "options": []
    },
    "inj_home": [
     {
@@ -1147,56 +1125,90 @@
      "applied": false,
      "note": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
      "date": "2026-12-04"
+    },
+    {
+     "name": "Stefan Noesen",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8476474,
+     "position": "R",
+     "value": -0.0498,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-20"
     }
    ],
-   "inj_away": [],
-   "inj_adj_home": 0,
-   "inj_adj_away": 0.0,
-   "xg_home": 3.056,
-   "xg_away": 2.949,
-   "proj_home": 3.41,
-   "proj_away": 2.93,
-   "p_home": 0.581,
-   "p_away": 0.419,
-   "p_ot": 0.2365,
-   "fair_ml_home": -139,
-   "fair_ml_away": 139,
-   "exp_total": 6.35,
+   "inj_away": [
+    {
+     "name": "Nick Perbix",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8480246,
+     "position": "D",
+     "value": -0.1213,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-20"
+    },
+    {
+     "name": "Reid Schaefer",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8483513,
+     "position": "L",
+     "value": -0.046,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-20"
+    }
+   ],
+   "inj_adj_home": -0.05,
+   "inj_adj_away": -0.167,
+   "xg_home": 2.997,
+   "xg_away": 3.007,
+   "proj_home": 3.33,
+   "proj_away": 2.99,
+   "p_home": 0.5587,
+   "p_away": 0.4413,
+   "p_ot": 0.2392,
+   "fair_ml_home": -127,
+   "fair_ml_away": 127,
+   "exp_total": 6.32,
    "totals": {
     "4.5": {
-     "over": 0.776,
-     "under": 0.224
+     "over": 0.7733,
+     "under": 0.2267
     },
     "5.0": {
-     "over": 0.5998,
-     "under": 0.224
+     "over": 0.5958,
+     "under": 0.2267
     },
     "5.5": {
-     "over": 0.5998,
-     "under": 0.4002
+     "over": 0.5958,
+     "under": 0.4042
     },
     "6.0": {
-     "over": 0.4577,
-     "under": 0.4002
+     "over": 0.4539,
+     "under": 0.4042
     },
     "6.5": {
-     "over": 0.4577,
-     "under": 0.5423
+     "over": 0.4539,
+     "under": 0.5461
     },
     "7.0": {
-     "over": 0.2905,
-     "under": 0.5423
+     "over": 0.2869,
+     "under": 0.5461
     },
     "7.5": {
-     "over": 0.2905,
-     "under": 0.7095
+     "over": 0.2869,
+     "under": 0.7131
     }
    },
    "puck_line": {
-    "home_-1.5": 0.372,
-    "away_+1.5": 0.628,
-    "away_-1.5": 0.2416,
-    "home_+1.5": 0.7584
+    "home_-1.5": 0.352,
+    "away_+1.5": 0.648,
+    "away_-1.5": 0.2578,
+    "home_+1.5": 0.7422
    },
    "lock": {
     "home": "NJD",
@@ -1348,17 +1360,6 @@
     }
    ],
    "inj_away": [
-    {
-     "name": "Sean Durzi",
-     "status": "Day-To-Day",
-     "playerId": 8480434,
-     "position": "D",
-     "value": -0.06,
-     "regular": true,
-     "applied": false,
-     "note": "Durzi (undisclosed) is considered a game-time decision for Sunday's road contest against the Islanders, per Vince Z. Mercogliano of The Athletic.",
-     "date": "2026-12-19"
-    },
     {
      "name": "Eeli Tolvanen",
      "status": "Injured Reserve",

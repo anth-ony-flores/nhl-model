@@ -1,7 +1,7 @@
 {
  "day": "2026-12-20",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-20 23:33 UTC",
+ "fetched": "2026-12-20 23:43 UTC",
  "teams": {
   "OTT": {
    "game_id": 2026020577,
@@ -670,21 +670,128 @@
    "game_id": 2026020581,
    "opp": "NJD",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8481020,
+    "name": "Justus Annunen"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8481020,
+     "name": "Justus Annunen",
+     "starter": true
+    },
+    {
+     "id": 8477424,
+     "name": "Juuse Saros",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nick Perbix",
+     "pos": "D",
+     "playerId": 8480246,
+     "regular": true,
+     "value": -0.1213
+    },
+    {
+     "name": "Reid Schaefer",
+     "pos": "L",
+     "playerId": 8483513,
+     "regular": true,
+     "value": -0.046
+    },
+    {
+     "name": "Vitali Pinchuk",
+     "pos": "C",
+     "playerId": 8486189,
+     "regular": false,
+     "value": -0.025
+    }
+   ],
+   "dressed": [
+    "Adam Wilsby",
+    "Jayden Struble",
+    "Filip Forsberg",
+    "Alexander Kerfoot",
+    "Shane Wright",
+    "Jack Drury",
+    "Nils Hoglander",
+    "Mavrik Bourque",
+    "Nino Niederreiter",
+    "Nicolas Hague",
+    "Daemon Hunt",
+    "Roman Josi",
+    "Brady Skjei",
+    "Ross Colton",
+    "Jonathan Marchessault",
+    "Adam Edstrom",
+    "Ryan O'Reilly",
+    "Steven Stamkos",
+    "Justus Annunen",
+    "Juuse Saros"
+   ]
   },
   "NJD": {
    "game_id": 2026020581,
    "opp": "NSH",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8476945,
+    "name": "Connor Hellebuyck"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8474596,
+     "name": "Jake Allen",
+     "starter": false
+    },
+    {
+     "id": 8476945,
+     "name": "Connor Hellebuyck",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Stefan Noesen",
+     "pos": "R",
+     "playerId": 8476474,
+     "regular": true,
+     "value": -0.0498
+    },
+    {
+     "name": "Topias Vilen",
+     "pos": "D",
+     "playerId": 8482873,
+     "regular": false,
+     "value": 0.0246
+    }
+   ],
+   "dressed": [
+    "Brenden Dillon",
+    "Dougie Hamilton",
+    "Cody Glass",
+    "Nico Hischier",
+    "Connor Brown",
+    "Evan Rodrigues",
+    "Timo Meier",
+    "Anthony Mantha",
+    "Luke Hughes",
+    "Declan Chisholm",
+    "Anton Silaev",
+    "Jesper Bratt",
+    "Jesper Boqvist",
+    "Jonas Siegenthaler",
+    "Luke Evangelista",
+    "Arseny Gritsyuk",
+    "Jack Hughes",
+    "Amadeus Lombardi",
+    "Jake Allen",
+    "Connor Hellebuyck"
+   ]
   },
   "NYR": {
    "game_id": 2026020582,
