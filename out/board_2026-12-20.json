@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "data_through": "2026-12-19",
- "generated": "2026-12-20 10:11 MST",
+ "generated": "2026-12-20 10:21 MST",
  "league_xg60": 2.984,
  "b2b_effect": {
   "own_xg": -0.162,
@@ -257,13 +257,13 @@
    "inj_home": [
     {
      "name": "Will Borgen",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8478840,
      "position": "D",
      "value": -0.0881,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
+     "applied": true,
+     "note": "out",
      "date": "2026-12-20"
     },
     {
@@ -324,53 +324,53 @@
      "date": "2026-10-10"
     }
    ],
-   "inj_adj_home": 0.119,
+   "inj_adj_home": 0.031,
    "inj_adj_away": -0.003,
-   "xg_home": 2.603,
-   "xg_away": 3.375,
-   "proj_home": 3.01,
-   "proj_away": 3.39,
-   "p_home": 0.4358,
-   "p_away": 0.5642,
-   "p_ot": 0.2369,
-   "fair_ml_home": 129,
-   "fair_ml_away": -129,
-   "exp_total": 6.41,
+   "xg_home": 2.647,
+   "xg_away": 3.331,
+   "proj_home": 3.06,
+   "proj_away": 3.35,
+   "p_home": 0.4505,
+   "p_away": 0.5495,
+   "p_ot": 0.2379,
+   "fair_ml_home": 122,
+   "fair_ml_away": -122,
+   "exp_total": 6.42,
    "totals": {
     "4.5": {
-     "over": 0.783,
-     "under": 0.217
+     "over": 0.7839,
+     "under": 0.2161
     },
     "5.0": {
-     "over": 0.6092,
-     "under": 0.217
+     "over": 0.6103,
+     "under": 0.2161
     },
     "5.5": {
-     "over": 0.6092,
-     "under": 0.3908
+     "over": 0.6103,
+     "under": 0.3897
     },
     "6.0": {
-     "over": 0.4678,
-     "under": 0.3908
+     "over": 0.4691,
+     "under": 0.3897
     },
     "6.5": {
-     "over": 0.4678,
-     "under": 0.5322
+     "over": 0.4691,
+     "under": 0.5309
     },
     "7.0": {
-     "over": 0.2995,
-     "under": 0.5322
+     "over": 0.3005,
+     "under": 0.5309
     },
     "7.5": {
-     "over": 0.2995,
-     "under": 0.7005
+     "over": 0.3005,
+     "under": 0.6995
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2548,
-    "away_+1.5": 0.7452,
-    "away_-1.5": 0.3582,
-    "home_+1.5": 0.6418
+    "home_-1.5": 0.266,
+    "away_+1.5": 0.734,
+    "away_-1.5": 0.3456,
+    "home_+1.5": 0.6544
    },
    "lock": {
     "home": "BOS",
