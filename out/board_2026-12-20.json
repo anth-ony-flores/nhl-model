@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "data_through": "2026-12-19",
- "generated": "2026-12-20 09:30 MST",
+ "generated": "2026-12-20 09:40 MST",
  "league_xg60": 2.984,
  "b2b_effect": {
   "own_xg": -0.162,
@@ -716,6 +716,17 @@
    ],
    "inj_away": [
     {
+     "name": "Mikko Rantanen",
+     "status": "Out",
+     "playerId": 8478420,
+     "position": "R",
+     "value": 0.121,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-20"
+    },
+    {
      "name": "Tyler Myers",
      "status": "Day-To-Day",
      "playerId": 8474574,
@@ -735,17 +746,6 @@
      "regular": true,
      "applied": false,
      "note": "Lundkvist left Saturday's game against the Jets due to an illness, per Mike Heika of the Stars' official site.",
-     "date": "2026-12-20"
-    },
-    {
-     "name": "Mikko Rantanen",
-     "status": "Day-To-Day",
-     "playerId": 8478420,
-     "position": "R",
-     "value": 0.121,
-     "regular": true,
-     "applied": false,
-     "note": "Rantanen (upper body) isn't likely to play Sunday versus Winnipeg, per Mike Heika of the Stars' official site.",
      "date": "2026-12-20"
     },
     {
@@ -794,52 +794,52 @@
     }
    ],
    "inj_adj_home": 0,
-   "inj_adj_away": -0.043,
-   "xg_home": 2.841,
-   "xg_away": 3.017,
-   "proj_home": 3.15,
-   "proj_away": 3.05,
-   "p_home": 0.5164,
-   "p_away": 0.4836,
-   "p_ot": 0.244,
-   "fair_ml_home": -107,
-   "fair_ml_away": 107,
-   "exp_total": 6.2,
+   "inj_adj_away": 0.078,
+   "xg_home": 2.901,
+   "xg_away": 2.956,
+   "proj_home": 3.21,
+   "proj_away": 3.0,
+   "p_home": 0.5366,
+   "p_away": 0.4634,
+   "p_ot": 0.2431,
+   "fair_ml_home": -116,
+   "fair_ml_away": 116,
+   "exp_total": 6.21,
    "totals": {
     "4.5": {
-     "over": 0.7591,
-     "under": 0.2409
+     "over": 0.7597,
+     "under": 0.2403
     },
     "5.0": {
-     "over": 0.5766,
-     "under": 0.2409
+     "over": 0.5774,
+     "under": 0.2403
     },
     "5.5": {
-     "over": 0.5766,
-     "under": 0.4234
+     "over": 0.5774,
+     "under": 0.4226
     },
     "6.0": {
-     "over": 0.4345,
-     "under": 0.4234
+     "over": 0.4352,
+     "under": 0.4226
     },
     "6.5": {
-     "over": 0.4345,
-     "under": 0.5655
+     "over": 0.4352,
+     "under": 0.5648
     },
     "7.0": {
-     "over": 0.2695,
-     "under": 0.5655
+     "over": 0.2701,
+     "under": 0.5648
     },
     "7.5": {
-     "over": 0.2695,
-     "under": 0.7305
+     "over": 0.2701,
+     "under": 0.7299
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3145,
-    "away_+1.5": 0.6855,
-    "away_-1.5": 0.2883,
-    "home_+1.5": 0.7117
+    "home_-1.5": 0.3313,
+    "away_+1.5": 0.6687,
+    "away_-1.5": 0.2728,
+    "home_+1.5": 0.7272
    },
    "lock": {
     "home": "WPG",
