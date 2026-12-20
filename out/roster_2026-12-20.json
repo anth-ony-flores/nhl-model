@@ -1,7 +1,7 @@
 {
  "day": "2026-12-20",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-20 22:42 UTC",
+ "fetched": "2026-12-20 22:52 UTC",
  "teams": {
   "OTT": {
    "game_id": 2026020577,
@@ -536,21 +536,135 @@
    "game_id": 2026020579,
    "opp": "BUF",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8484857,
+    "name": "Carter George"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8476341,
+     "name": "Anton Forsberg",
+     "starter": false
+    },
+    {
+     "id": 8484857,
+     "name": "Carter George",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Cody Ceci",
+     "pos": "D",
+     "playerId": 8476879,
+     "regular": true,
+     "value": -0.0724
+    },
+    {
+     "name": "Samuel Helenius",
+     "pos": "C",
+     "playerId": 8482726,
+     "regular": false,
+     "value": -0.0246
+    },
+    {
+     "name": "Corey Perry",
+     "pos": "R",
+     "playerId": 8470621,
+     "regular": true,
+     "value": -0.0221
+    }
+   ],
+   "dressed": [
+    "Brian Dumoulin",
+    "Joel Edmundson",
+    "Drew Doughty",
+    "Adrian Kempe",
+    "Artemi Panarin",
+    "Trevor Moore",
+    "Alex Laferriere",
+    "Alex Turcotte",
+    "Scott Laughton",
+    "Kevin Fiala",
+    "Mats Zuccarello",
+    "Joel Armia",
+    "Mikey Anderson",
+    "Andre Lee",
+    "Quinton Byfield",
+    "Erik Haula",
+    "Erik Gustafsson",
+    "Brandt Clarke",
+    "Anton Forsberg",
+    "Carter George"
+   ]
   },
   "BUF": {
    "game_id": 2026020579,
    "opp": "LAK",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8480045,
+    "name": "Ukko-Pekka Luukkonen"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480045,
+     "name": "Ukko-Pekka Luukkonen",
+     "starter": true
+    },
+    {
+     "id": 8479312,
+     "name": "Alex Lyon",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Jason Polin",
+     "pos": "R",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Louis Crevier",
+     "pos": "D",
+     "playerId": 8481806,
+     "regular": true,
+     "value": -0.1285
+    },
+    {
+     "name": "Colten Ellis",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Braden Schneider",
+    "Zach Benson",
+    "Olen Zellweger",
+    "Josh Norris",
+    "Sam Carrick",
+    "Justin Danforth",
+    "Peyton Krebs",
+    "Jiri Kulich",
+    "Conor Timmins",
+    "Jack Quinn",
+    "Owen Power",
+    "Rasmus Dahlin",
+    "Beck Malenstyn",
+    "Tyson Kozak",
+    "Tage Thompson",
+    "Zach Metsa",
+    "Josh Doan",
+    "Konsta Helenius",
+    "Ukko-Pekka Luukkonen",
+    "Alex Lyon"
+   ]
   },
   "NSH": {
    "game_id": 2026020581,

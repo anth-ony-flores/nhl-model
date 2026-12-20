@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "data_through": "2026-12-19",
- "generated": "2026-12-20 15:42 MST",
+ "generated": "2026-12-20 15:52 MST",
  "league_xg60": 2.984,
  "b2b_effect": {
   "own_xg": -0.162,
@@ -892,38 +892,16 @@
    "home_goalie": {
     "id": 8480045,
     "name": "Ukko-Pekka Luukkonen",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0171,
-    "options": [
-     {
-      "id": 8480045,
-      "name": "Ukko-Pekka Luukkonen",
-      "gsax_per_xg": 0.0171
-     },
-     {
-      "id": 8481551,
-      "name": "Colten Ellis",
-      "gsax_per_xg": 0.0116
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
-    "id": 8475311,
-    "name": "Darcy Kuemper",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0445,
-    "options": [
-     {
-      "id": 8475311,
-      "name": "Darcy Kuemper",
-      "gsax_per_xg": -0.0445
-     },
-     {
-      "id": 8476341,
-      "name": "Anton Forsberg",
-      "gsax_per_xg": 0.0147
-     }
-    ]
+    "id": 8484857,
+    "name": "Carter George",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0,
+    "options": []
    },
    "inj_home": [
     {
@@ -969,56 +947,90 @@
      "applied": false,
      "note": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
      "date": "2026-10-13"
+    },
+    {
+     "name": "Louis Crevier",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8481806,
+     "position": "D",
+     "value": -0.1285,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-20"
     }
    ],
-   "inj_away": [],
-   "inj_adj_home": 0.005,
-   "inj_adj_away": 0.0,
-   "xg_home": 3.119,
-   "xg_away": 2.829,
-   "proj_home": 3.63,
-   "proj_away": 2.9,
-   "p_home": 0.62,
-   "p_away": 0.38,
-   "p_ot": 0.2273,
-   "fair_ml_home": -163,
-   "fair_ml_away": 163,
-   "exp_total": 6.53,
+   "inj_away": [
+    {
+     "name": "Cody Ceci",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8476879,
+     "position": "D",
+     "value": -0.0724,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-20"
+    },
+    {
+     "name": "Corey Perry",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8470621,
+     "position": "R",
+     "value": -0.0221,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-20"
+    }
+   ],
+   "inj_adj_home": -0.123,
+   "inj_adj_away": -0.095,
+   "xg_home": 3.136,
+   "xg_away": 2.812,
+   "proj_home": 3.5,
+   "proj_away": 2.88,
+   "p_home": 0.6035,
+   "p_away": 0.3965,
+   "p_ot": 0.2327,
+   "fair_ml_home": -152,
+   "fair_ml_away": 152,
+   "exp_total": 6.39,
    "totals": {
     "4.5": {
-     "over": 0.7958,
-     "under": 0.2042
+     "over": 0.7805,
+     "under": 0.2195
     },
     "5.0": {
-     "over": 0.6279,
-     "under": 0.2042
+     "over": 0.6063,
+     "under": 0.2195
     },
     "5.5": {
-     "over": 0.6279,
-     "under": 0.3721
+     "over": 0.6063,
+     "under": 0.3937
     },
     "6.0": {
-     "over": 0.4866,
-     "under": 0.3721
+     "over": 0.4641,
+     "under": 0.3937
     },
     "6.5": {
-     "over": 0.4866,
-     "under": 0.5134
+     "over": 0.4641,
+     "under": 0.5359
     },
     "7.0": {
-     "over": 0.3175,
-     "under": 0.5134
+     "over": 0.2966,
+     "under": 0.5359
     },
     "7.5": {
-     "over": 0.3175,
-     "under": 0.6825
+     "over": 0.2966,
+     "under": 0.7034
     }
    },
    "puck_line": {
-    "home_-1.5": 0.411,
-    "away_+1.5": 0.589,
-    "away_-1.5": 0.216,
-    "home_+1.5": 0.784
+    "home_-1.5": 0.3931,
+    "away_+1.5": 0.6069,
+    "away_-1.5": 0.226,
+    "home_+1.5": 0.774
    },
    "lock": {
     "home": "BUF",
