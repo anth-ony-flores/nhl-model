@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated": "2026-12-19T23:56:40Z",
+ "generated": "2026-12-20T01:00:10Z",
  "data_through": "2026-12-18",
  "picks_enabled": false,
  "params": {
@@ -11,24 +11,15 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 223,
-  "checked": 216,
-  "first_is_over": 216,
+  "pairs": 39,
+  "checked": 39,
+  "first_is_over": 39,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 439,
- "unmatched": [
-  {
-   "espn_id": "4697648",
-   "name": "Tyrel Bauer",
-   "team": "WPG",
-   "market": "goal",
-   "game": "DAL@WPG",
-   "why": "scratched per NHL official game roster"
-  }
- ],
- "unmatched_rate": 0.0023,
+ "lines": 75,
+ "unmatched": [],
+ "unmatched_rate": 0.0,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -6982,9 +6973,9 @@
    "away_name": "Lightning",
    "home_name": "Maple Leafs",
    "start_utc": "2026-12-20T00:00:00Z",
-   "state": "pre",
-   "detail": "12/19 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "End of 1st",
+   "frozen": true,
    "goal_factor": {
     "TBL": 1.045,
     "TOR": 0.905
@@ -9317,9 +9308,9 @@
    "away_name": "Blues",
    "home_name": "Capitals",
    "start_utc": "2026-12-20T00:00:00Z",
-   "state": "pre",
-   "detail": "12/19 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "End of 1st",
+   "frozen": true,
    "goal_factor": {
     "STL": 1.016,
     "WSH": 1.024
@@ -11788,9 +11779,9 @@
    "away_name": "Kings",
    "home_name": "Blue Jackets",
    "start_utc": "2026-12-20T00:00:00Z",
-   "state": "pre",
-   "detail": "12/19 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "End of 1st",
+   "frozen": true,
    "goal_factor": {
     "LAK": 0.965,
     "CBJ": 0.984
@@ -14185,9 +14176,9 @@
    "away_name": "Canadiens",
    "home_name": "Wild",
    "start_utc": "2026-12-20T00:00:00Z",
-   "state": "pre",
-   "detail": "12/19 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "End of 1st",
+   "frozen": true,
    "goal_factor": {
     "MTL": 0.93,
     "MIN": 1.023
@@ -16326,9 +16317,9 @@
    "away_name": "Stars",
    "home_name": "Jets",
    "start_utc": "2026-12-20T00:00:00Z",
-   "state": "pre",
-   "detail": "12/19 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "End of 1st",
+   "frozen": true,
    "goal_factor": {
     "DAL": 1.02,
     "WPG": 0.95

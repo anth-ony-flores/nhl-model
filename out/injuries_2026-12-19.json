@@ -1,7 +1,7 @@
 {
  "day": "2026-12-19",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-19 16:56",
+ "fetched": "2026-12-19 18:00",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -244,8 +244,19 @@
    ]
   },
   "DAL": {
-   "missing_value": -0.043,
+   "missing_value": -0.1177,
    "players": [
+    {
+     "name": "Tyler Myers",
+     "status": "Out",
+     "playerId": 8474574,
+     "position": "D",
+     "value": -0.0747,
+     "regular": true,
+     "applied": true,
+     "note": "Myers (lower body) is expected to miss Saturday's game against Dallas, per Mike Heika of the Stars' official site.",
+     "date": "2026-12-19"
+    },
     {
      "name": "Tyler Seguin",
      "status": "Injured Reserve",
@@ -256,17 +267,6 @@
      "applied": true,
      "note": "ir",
      "date": "2026-12-19"
-    },
-    {
-     "name": "Tyler Myers",
-     "status": "Day-To-Day",
-     "playerId": 8474574,
-     "position": "D",
-     "value": -0.0747,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-18"
     },
     {
      "name": "Radek Faksa",
