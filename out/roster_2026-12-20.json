@@ -1,7 +1,7 @@
 {
  "day": "2026-12-20",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-20 21:41 UTC",
+ "fetched": "2026-12-20 21:51 UTC",
  "teams": {
   "OTT": {
    "game_id": 2026020577,
@@ -269,12 +269,15 @@
    "opp": "DET",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8481544,
+    "name": "Mads Sogaard"
+   },
    "dressed_goalies": [
     {
      "id": 8481544,
      "name": "Mads Sogaard",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8483710,
@@ -283,6 +286,13 @@
     }
    ],
    "scratches": [
+    {
+     "name": "Lucas Mercuri",
+     "pos": "C",
+     "playerId": 8482518,
+     "regular": true,
+     "value": -0.001
+    },
     {
      "name": "Yanni Gourde",
      "pos": "C",
@@ -299,7 +309,6 @@
     }
    ],
    "dressed": [
-    "Lucas Mercuri",
     "Brayden Point",
     "Jakob Pelletier",
     "Sam O'Reilly",
@@ -390,11 +399,46 @@
    "game_id": 2026020580,
    "opp": "WPG",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
+   "lineup_posted": true,
+   "starter": {
+    "id": 8479193,
+    "name": "Casey DeSmith"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8479193,
+     "name": "Casey DeSmith",
+     "starter": true
+    },
+    {
+     "id": 8479979,
+     "name": "Jake Oettinger",
+     "starter": false
+    }
+   ],
    "scratches": [],
-   "dressed": []
+   "dressed": [
+    "Miro Heiskanen",
+    "Nils Lundkvist",
+    "Lian Bichsel",
+    "Oskar B\u00e3\u0084Ck",
+    "Jamie Benn",
+    "Colin Blackwell",
+    "David Perron",
+    "Sam Steel",
+    "Kyle Capobianco",
+    "Jason Robertson",
+    "Joel Kiviranta",
+    "Esa Lindell",
+    "Roope Hintz",
+    "Arttu Hyry",
+    "Kyle Burroughs",
+    "Justin Hryckowian",
+    "Wyatt Johnston",
+    "Thomas Harley",
+    "Casey Desmith",
+    "Jake Oettinger"
+   ]
   },
   "WPG": {
    "game_id": 2026020580,

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T21:41:47Z",
+ "generated": "2026-12-20T21:51:57Z",
  "data_through": "2026-12-19",
  "picks_enabled": false,
  "params": {
@@ -36,6 +36,14 @@
    "why": "scratched per NHL official game roster"
   },
   {
+   "espn_id": "4997078",
+   "name": "Lucas Mercuri",
+   "team": "TBL",
+   "market": "goal",
+   "game": "TBL@DET",
+   "why": "scratched per NHL official game roster"
+  },
+  {
    "espn_id": "5275580",
    "name": null,
    "team": null,
@@ -52,7 +60,7 @@
    "why": "no MoneyPuck goalie match"
   }
  ],
- "unmatched_rate": 0.0072,
+ "unmatched_rate": 0.0091,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -4581,7 +4589,7 @@
     "DET": 1.006
    },
    "home_goalie": "Daniil Tarasov",
-   "away_goalie": "Dennis Hildeby",
+   "away_goalie": "Mads Sogaard",
    "markets": {
     "sog": [
      {
@@ -5636,35 +5644,6 @@
       "strong": false
      },
      {
-      "espn_id": "4997078",
-      "player": "Lucas Mercuri",
-      "team": "TBL",
-      "opp": "DET",
-      "line": 0.5,
-      "open_line": 0.5,
-      "over": "+650",
-      "over_open": "+600",
-      "under": null,
-      "under_open": null,
-      "updated": "2026-12-20T09:00Z",
-      "player_id": 8482518,
-      "pos": "F",
-      "proj_toi": 10.26,
-      "games_weight": 8.4,
-      "mean": 0.124,
-      "p_over": 0.1165,
-      "curve": {
-       "0.5": 0.1165
-      },
-      "mkt_over": 0.1333,
-      "vig_included": true,
-      "edge_over": -0.0168,
-      "edge_under": null,
-      "lean": null,
-      "edge": null,
-      "strong": false
-     },
-     {
       "espn_id": "5157",
       "player": "Victor Hedman",
       "team": "TBL",
@@ -6405,8 +6384,8 @@
       "updated": "2026-12-20T19:33Z",
       "player_id": 8481544,
       "pos": "G",
-      "starter": false,
-      "starter_basis": null,
+      "starter": true,
+      "starter_basis": "confirmed: NHL official game roster (starting lineup)",
       "proj_sa": 24.7,
       "proj_sv": 0.8898,
       "mean": 21.98,
@@ -8558,7 +8537,7 @@
       "player_id": 8479193,
       "pos": "G",
       "starter": true,
-      "starter_basis": "back-to-back: rotated from yesterday's starter",
+      "starter_basis": "confirmed: NHL official game roster (starting lineup)",
       "proj_sa": 23.4,
       "proj_sv": 0.8907,
       "mean": 20.86,
