@@ -1,7 +1,7 @@
 {
  "day": "2026-12-20",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-20 17:21 UTC",
+ "fetched": "2026-12-20 17:31 UTC",
  "teams": {
   "OTT": {
    "game_id": 2026020577,
@@ -141,21 +141,110 @@
    "game_id": 2026020576,
    "opp": "BOS",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482783,
+    "name": "Aleksei Kolosov"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482783,
+     "name": "Aleksei Kolosov",
+     "starter": true
+    },
+    {
+     "id": 8479361,
+     "name": "Joseph Woll",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Owen Tippett",
+     "pos": "R",
+     "playerId": 8480015,
+     "regular": true,
+     "value": -0.0027
+    }
+   ],
+   "dressed": [
+    "David Jiricek",
+    "Travis Sanheim",
+    "Cam York",
+    "Jamie Drysdale",
+    "Travis Konecny",
+    "Sean Couturier",
+    "Christian Dvorak",
+    "Nick Seeler",
+    "Noah Cates",
+    "Matvei Michkov",
+    "Simon Benoit",
+    "Trevor Zegras",
+    "Noel Acciari",
+    "Cole Knuble",
+    "Rasmus Ristolainen",
+    "Michael Bunting",
+    "Oliver Bonk",
+    "Tyson Foerster",
+    "Denver Barkey",
+    "Porter Martone",
+    "Aleksei Kolosov",
+    "Joseph Woll"
+   ]
   },
   "BOS": {
    "game_id": 2026020576,
    "opp": "PHI",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8480280,
+    "name": "Jeremy Swayman"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480280,
+     "name": "Jeremy Swayman",
+     "starter": true
+    },
+    {
+     "id": 8480022,
+     "name": "Michael DiPietro",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "William Borgen",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Mason Lohrei",
+    "Jj Peterka",
+    "Casey Mittelstadt",
+    "Pavel Zacha",
+    "Henri Jokiharju",
+    "Morgan Geekie",
+    "Frederic Brunet",
+    "James Hagens",
+    "Jonathan Aspirot",
+    "Mark Kastelic",
+    "Ivan Ivan",
+    "Matthew Poitras",
+    "Sean Kuraly",
+    "Charlie Mcavoy",
+    "Connor Clifton",
+    "Tanner Jeannot",
+    "David Pastrnak",
+    "Marat Khusnutdinov",
+    "Fraser Minten",
+    "Jeremy Swayman",
+    "Michael Dipietro"
+   ]
   },
   "TBL": {
    "game_id": 2026020578,
