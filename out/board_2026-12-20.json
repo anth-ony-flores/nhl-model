@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "data_through": "2026-12-19",
- "generated": "2026-12-20 06:50 MST",
+ "generated": "2026-12-20 09:00 MST",
  "league_xg60": 2.984,
  "b2b_effect": {
   "own_xg": -0.162,
@@ -300,9 +300,21 @@
      "date": "2026-12-01"
     }
    ],
-   "inj_away": [],
+   "inj_away": [
+    {
+     "name": "Nikita Grebenkin",
+     "status": "Injured Reserve",
+     "playerId": 8483733,
+     "position": "R",
+     "value": -0.043,
+     "regular": false,
+     "applied": false,
+     "note": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
+     "date": "2026-10-10"
+    }
+   ],
    "inj_adj_home": 0.119,
-   "inj_adj_away": 0.0,
+   "inj_adj_away": 0,
    "xg_home": 2.605,
    "xg_away": 3.374,
    "proj_home": 3.01,
@@ -678,6 +690,17 @@
      "applied": false,
      "note": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnip",
      "date": "2026-12-10"
+    },
+    {
+     "name": "Nick Bjugstad",
+     "status": "Injured Reserve",
+     "playerId": 8475760,
+     "position": "C",
+     "value": -0.0609,
+     "regular": false,
+     "applied": false,
+     "note": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
+     "date": "2026-10-23"
     }
    ],
    "inj_away": [
@@ -902,14 +925,14 @@
    "inj_home": [
     {
      "name": "Jason Zucker",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8475722,
      "position": "L",
      "value": 0.0052,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-19"
+     "applied": true,
+     "note": "Zucker (upper body) is week-to-week, per Heather Engel of NHL.com on Sunday.",
+     "date": "2026-12-20"
     },
     {
      "name": "Mattias Samuelsson",
@@ -932,29 +955,40 @@
      "applied": false,
      "note": "Ostlund (lower body) remains 7-10 days from returning to the lineup, Joe Yerdon of Bleacher Report reports Friday.",
      "date": "2026-12-18"
+    },
+    {
+     "name": "Matt Grzelcyk",
+     "status": "Injured Reserve",
+     "playerId": 8476891,
+     "position": "D",
+     "value": -0.0025,
+     "regular": false,
+     "applied": false,
+     "note": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
+     "date": "2026-10-13"
     }
    ],
    "inj_away": [],
-   "inj_adj_home": 0,
+   "inj_adj_home": 0.005,
    "inj_adj_away": 0.0,
-   "xg_home": 3.121,
-   "xg_away": 2.827,
+   "xg_home": 3.119,
+   "xg_away": 2.829,
    "proj_home": 3.63,
    "proj_away": 2.9,
-   "p_home": 0.6208,
-   "p_away": 0.3792,
-   "p_ot": 0.2272,
-   "fair_ml_home": -164,
-   "fair_ml_away": 164,
+   "p_home": 0.62,
+   "p_away": 0.38,
+   "p_ot": 0.2273,
+   "fair_ml_home": -163,
+   "fair_ml_away": 163,
    "exp_total": 6.53,
    "totals": {
     "4.5": {
-     "over": 0.7959,
-     "under": 0.2041
+     "over": 0.7958,
+     "under": 0.2042
     },
     "5.0": {
      "over": 0.6279,
-     "under": 0.2041
+     "under": 0.2042
     },
     "5.5": {
      "over": 0.6279,
@@ -969,19 +1003,19 @@
      "under": 0.5134
     },
     "7.0": {
-     "over": 0.3176,
+     "over": 0.3175,
      "under": 0.5134
     },
     "7.5": {
-     "over": 0.3176,
-     "under": 0.6824
+     "over": 0.3175,
+     "under": 0.6825
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4118,
-    "away_+1.5": 0.5882,
-    "away_-1.5": 0.2154,
-    "home_+1.5": 0.7846
+    "home_-1.5": 0.411,
+    "away_+1.5": 0.589,
+    "away_-1.5": 0.216,
+    "home_+1.5": 0.784
    },
    "lock": {
     "home": "BUF",
@@ -1306,6 +1340,17 @@
      "applied": false,
      "note": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday.",
      "date": "2026-11-27"
+    },
+    {
+     "name": "Alexander Romanov",
+     "status": "Injured Reserve",
+     "playerId": 8481014,
+     "position": "D",
+     "value": -0.1821,
+     "regular": false,
+     "applied": false,
+     "note": "ir",
+     "date": "2026-10-19"
     }
    ],
    "inj_away": [
@@ -1330,6 +1375,17 @@
      "applied": false,
      "note": "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic.",
      "date": "2026-12-10"
+    },
+    {
+     "name": "Oliver Bjorkstrand",
+     "status": "Injured Reserve",
+     "playerId": 8477416,
+     "position": "R",
+     "value": -0.0171,
+     "regular": false,
+     "applied": false,
+     "note": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
+     "date": "2026-11-21"
     },
     {
      "name": "Alberts Smits",
