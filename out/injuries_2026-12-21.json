@@ -1,18 +1,18 @@
 {
  "day": "2026-12-21",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-21 12:02",
+ "fetched": "2026-12-21 14:48",
  "k": 1.0,
  "teams": {
   "ANA": {
-   "missing_value": 0.1105,
+   "missing_value": 0.0804,
    "players": [
     {
      "name": "Ryan Poehling",
      "status": "Day-To-Day",
      "playerId": 8480068,
      "position": "C",
-     "value": -0.0297,
+     "value": -0.0333,
      "regular": true,
      "applied": false,
      "note": "day-to-day",
@@ -35,8 +35,8 @@
      "playerId": 8478873,
      "position": "R",
      "value": 0.0301,
-     "regular": true,
-     "applied": true,
+     "regular": false,
+     "applied": false,
      "note": "out",
      "date": "2026-12-10"
     },
@@ -54,7 +54,7 @@
    ]
   },
   "BOS": {
-   "missing_value": 0.0312,
+   "missing_value": 0.0762,
    "players": [
     {
      "name": "Will Borgen",
@@ -84,8 +84,8 @@
      "playerId": 8477507,
      "position": "D",
      "value": -0.045,
-     "regular": true,
-     "applied": true,
+     "regular": false,
+     "applied": false,
      "note": "Zadorov (forearm) was moved to injured reserve Saturday, per the NHL media site.",
      "date": "2026-12-12"
     },
@@ -103,14 +103,14 @@
    ]
   },
   "BUF": {
-   "missing_value": 0.0548,
+   "missing_value": 0.0531,
    "players": [
     {
      "name": "Beck Malenstyn",
      "status": "Day-To-Day",
      "playerId": 8479359,
      "position": "L",
-     "value": -0.0263,
+     "value": -0.0296,
      "regular": true,
      "applied": false,
      "note": "Malenstyn is dealing with an illness, according to Joe Yerdon of Bleacher Report on Sunday.",
@@ -121,7 +121,7 @@
      "status": "Out",
      "playerId": 8483468,
      "position": "C",
-     "value": 0.0496,
+     "value": 0.0479,
      "regular": true,
      "applied": true,
      "note": "Head coach Lindy Ruff said that Kulich played through a lower-body injury during Sunday's 5-2 win over the Kings and is doubtful for Tuesday's game in Pittsburgh, Joe Yerdon of Bleacher Report reports",
@@ -700,7 +700,7 @@
    ]
   },
   "SEA": {
-   "missing_value": 0.0666,
+   "missing_value": 0,
    "players": [
     {
      "name": "Mackie Samoskevich",
@@ -708,8 +708,8 @@
      "playerId": 8482713,
      "position": "R",
      "value": 0.0666,
-     "regular": true,
-     "applied": true,
+     "regular": false,
+     "applied": false,
      "note": "ir",
      "date": "2026-12-10"
     },
@@ -953,17 +953,6 @@
    "missing_value": -0.0719,
    "players": [
     {
-     "name": "Victor Olofsson",
-     "status": "Day-To-Day",
-     "playerId": 8478109,
-     "position": "L",
-     "value": 0.0429,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-21"
-    },
-    {
      "name": "Brett Howden",
      "status": "Injured Reserve",
      "playerId": 8479353,
@@ -1011,7 +1000,7 @@
      "status": "Day-To-Day",
      "playerId": 8483510,
      "position": "D",
-     "value": 0.0723,
+     "value": 0.0633,
      "regular": true,
      "applied": false,
      "note": "day-to-day",
@@ -1022,7 +1011,7 @@
      "status": "Day-To-Day",
      "playerId": 8478398,
      "position": "L",
-     "value": 0.0371,
+     "value": 0.0374,
      "regular": true,
      "applied": false,
      "note": "Connor (undisclosed) exited Sunday's 5-3 loss to the Stars late in the third period, and there was no update on his status after the game, according to Ken Wiebe of The Winnipeg Free Press.",
