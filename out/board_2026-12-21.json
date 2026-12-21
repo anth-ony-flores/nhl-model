@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
  "data_through": "2026-12-20",
- "generated": "2026-12-21 11:41 MST",
+ "generated": "2026-12-21 11:51 MST",
  "league_xg60": 2.986,
  "b2b_effect": {
   "own_xg": -0.176,
@@ -19,40 +19,18 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8476932,
-    "name": "Anthony Stolarz",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0342,
-    "options": [
-     {
-      "id": 8476932,
-      "name": "Anthony Stolarz",
-      "gsax_per_xg": 0.0342
-     },
-     {
-      "id": 8475683,
-      "name": "Sergei Bobrovsky",
-      "gsax_per_xg": -0.0231
-     }
-    ]
+    "id": 8475683,
+    "name": "Sergei Bobrovsky",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": -0.0231,
+    "options": []
    },
    "away_goalie": {
     "id": 8480313,
     "name": "Logan Thompson",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0468,
-    "options": [
-     {
-      "id": 8480313,
-      "name": "Logan Thompson",
-      "gsax_per_xg": 0.0468
-     },
-     {
-      "id": 8483532,
-      "name": "Clay Stevenson",
-      "gsax_per_xg": 0.0033
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -87,6 +65,17 @@
      "applied": false,
      "note": "ir-nr",
      "date": "2026-09-29"
+    },
+    {
+     "name": "Dakota Mermis",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8477541,
+     "position": "D",
+     "value": 0.0577,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-21"
     }
    ],
    "inj_away": [
@@ -111,55 +100,77 @@
      "applied": false,
      "note": "Chychrun (upper body) was placed on injured reserve Monday.",
      "date": "2026-11-30"
+    },
+    {
+     "name": "Jack St. Ivany",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8481030,
+     "position": "D",
+     "value": -0.0463,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-21"
+    },
+    {
+     "name": "Ethen Frank",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8483573,
+     "position": "R",
+     "value": 0.0313,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-21"
     }
    ],
-   "inj_adj_home": 0,
-   "inj_adj_away": 0.036,
-   "xg_home": 2.812,
-   "xg_away": 3.319,
-   "proj_home": 3.01,
-   "proj_away": 3.41,
-   "p_home": 0.4339,
-   "p_away": 0.5661,
-   "p_ot": 0.2365,
-   "fair_ml_home": 130,
-   "fair_ml_away": -130,
-   "exp_total": 6.42,
+   "inj_adj_home": 0.058,
+   "inj_adj_away": 0.021,
+   "xg_home": 2.776,
+   "xg_away": 3.355,
+   "proj_home": 2.97,
+   "proj_away": 3.63,
+   "p_home": 0.3927,
+   "p_away": 0.6073,
+   "p_ot": 0.2278,
+   "fair_ml_home": 155,
+   "fair_ml_away": -155,
+   "exp_total": 6.6,
    "totals": {
     "4.5": {
-     "over": 0.7843,
-     "under": 0.2157
+     "over": 0.8039,
+     "under": 0.1961
     },
     "5.0": {
-     "over": 0.611,
-     "under": 0.2157
+     "over": 0.639,
+     "under": 0.1961
     },
     "5.5": {
-     "over": 0.611,
-     "under": 0.389
+     "over": 0.639,
+     "under": 0.361
     },
     "6.0": {
-     "over": 0.4697,
-     "under": 0.389
+     "over": 0.4988,
+     "under": 0.361
     },
     "6.5": {
-     "over": 0.4697,
-     "under": 0.5303
+     "over": 0.4988,
+     "under": 0.5012
     },
     "7.0": {
-     "over": 0.3012,
-     "under": 0.5303
+     "over": 0.3288,
+     "under": 0.5012
     },
     "7.5": {
-     "over": 0.3012,
-     "under": 0.6988
+     "over": 0.3288,
+     "under": 0.6712
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2535,
-    "away_+1.5": 0.7465,
-    "away_-1.5": 0.3601,
-    "home_+1.5": 0.6399
+    "home_-1.5": 0.2258,
+    "away_+1.5": 0.7742,
+    "away_-1.5": 0.4004,
+    "home_+1.5": 0.5996
    },
    "lock": {
     "home": "TOR",

@@ -1,27 +1,127 @@
 {
  "day": "2026-12-21",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-21 18:41 UTC",
+ "fetched": "2026-12-21 18:51 UTC",
  "teams": {
   "WSH": {
    "game_id": 2026020585,
    "opp": "TOR",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8480313,
+    "name": "Logan Thompson"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480313,
+     "name": "Logan Thompson",
+     "starter": true
+    },
+    {
+     "id": 8479292,
+     "name": "Charlie Lindgren",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Jack St. Ivany",
+     "pos": "D",
+     "playerId": 8481030,
+     "regular": true,
+     "value": -0.0463
+    },
+    {
+     "name": "Ethen Frank",
+     "pos": "R",
+     "playerId": 8483573,
+     "regular": true,
+     "value": 0.0313
+    }
+   ],
+   "dressed": [
+    "Matt Roy",
+    "Alex Ovechkin",
+    "Ryan Leonard",
+    "Dylan Strome",
+    "Aliaksei Protas",
+    "Jordan Kyrou",
+    "Timothy Liljegren",
+    "Justin Sourdif",
+    "Rasmus Sandin",
+    "Martin Fehervary",
+    "Tom Wilson",
+    "Cole Hutson",
+    "Ilya Protas",
+    "Ivan Miroshnichenko",
+    "Anthony Beauvillier",
+    "Vincent Desharnais",
+    "Pierre-Luc Dubois",
+    "Alex Tuch",
+    "Logan Thompson",
+    "Charlie Lindgren"
+   ]
   },
   "TOR": {
    "game_id": 2026020585,
    "opp": "WSH",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8475683,
+    "name": "Sergei Bobrovsky"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8476932,
+     "name": "Anthony Stolarz",
+     "starter": false
+    },
+    {
+     "id": 8475683,
+     "name": "Sergei Bobrovsky",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Zack MacEwen",
+     "pos": "R",
+     "playerId": 8479772,
+     "regular": false,
+     "value": -0.009
+    },
+    {
+     "name": "Dakota Mermis",
+     "pos": "D",
+     "playerId": 8477541,
+     "regular": true,
+     "value": 0.0577
+    }
+   ],
+   "dressed": [
+    "Colton Sissons",
+    "Nick Paul",
+    "Jake Mccabe",
+    "Brandon Duhaime",
+    "Troy Stecher",
+    "Auston Matthews",
+    "Ben Danford",
+    "Darren Raddysh",
+    "Morgan Rielly",
+    "Easton Cowan",
+    "Teddy Blueger",
+    "Dakota Joshua",
+    "Kirill Marchenko",
+    "William Nylander",
+    "John Tavares",
+    "Gavin Mckenna",
+    "Oliver Ekman-Larsson",
+    "Jack Roslovic",
+    "Anthony Stolarz",
+    "Sergei Bobrovsky"
+   ]
   },
   "STL": {
    "game_id": 2026020586,
