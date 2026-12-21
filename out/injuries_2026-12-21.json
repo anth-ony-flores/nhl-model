@@ -1,12 +1,23 @@
 {
  "day": "2026-12-21",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-20 18:50",
+ "fetched": "2026-12-21 06:50",
  "k": 1.0,
  "teams": {
   "ANA": {
    "missing_value": 0.1105,
    "players": [
+    {
+     "name": "Ryan Poehling",
+     "status": "Day-To-Day",
+     "playerId": 8480068,
+     "position": "C",
+     "value": -0.0297,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-21"
+    },
     {
      "name": "Jeff Malott",
      "status": "Injured Reserve",
@@ -92,8 +103,30 @@
    ]
   },
   "BUF": {
-   "missing_value": 0.0052,
+   "missing_value": 0.0548,
    "players": [
+    {
+     "name": "Beck Malenstyn",
+     "status": "Day-To-Day",
+     "playerId": 8479359,
+     "position": "L",
+     "value": -0.0263,
+     "regular": true,
+     "applied": false,
+     "note": "Malenstyn is dealing with an illness, according to Joe Yerdon of Bleacher Report on Sunday.",
+     "date": "2026-12-21"
+    },
+    {
+     "name": "Jiri Kulich",
+     "status": "Out",
+     "playerId": 8483468,
+     "position": "C",
+     "value": 0.0496,
+     "regular": true,
+     "applied": true,
+     "note": "Head coach Lindy Ruff said that Kulich played through a lower-body injury during Sunday's 5-2 win over the Kings and is doubtful for Tuesday's game in Pittsburgh, Joe Yerdon of Bleacher Report reports",
+     "date": "2026-12-21"
+    },
     {
      "name": "Jason Zucker",
      "status": "Injured Reserve",
@@ -244,18 +277,18 @@
    ]
   },
   "DAL": {
-   "missing_value": 0.0033,
+   "missing_value": 0.078,
    "players": [
     {
      "name": "Tyler Myers",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8474574,
      "position": "D",
      "value": -0.0747,
      "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2026-12-20"
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-21"
     },
     {
      "name": "Mikko Rantanen",
@@ -307,6 +340,17 @@
    "missing_value": 0,
    "players": [
     {
+     "name": "Ben Chiarot",
+     "status": "Day-To-Day",
+     "playerId": 8475279,
+     "position": "D",
+     "value": -0.0872,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-21"
+    },
+    {
      "name": "Mason Appleton",
      "status": "Injured Reserve",
      "playerId": 8478891,
@@ -320,18 +364,18 @@
    ]
   },
   "EDM": {
-   "missing_value": -0.1462,
+   "missing_value": -0.041,
    "players": [
     {
      "name": "Shakir Mukhamadullin",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8482166,
      "position": "D",
      "value": -0.1052,
      "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2026-12-20"
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-21"
     },
     {
      "name": "Trent Frederic",
@@ -1088,6 +1132,28 @@
   "WPG": {
    "missing_value": 0,
    "players": [
+    {
+     "name": "Elias Salomonsson",
+     "status": "Day-To-Day",
+     "playerId": 8483510,
+     "position": "D",
+     "value": 0.0723,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-21"
+    },
+    {
+     "name": "Kyle Connor",
+     "status": "Day-To-Day",
+     "playerId": 8478398,
+     "position": "L",
+     "value": 0.0371,
+     "regular": true,
+     "applied": false,
+     "note": "Connor (undisclosed) exited Sunday's 5-3 loss to the Stars late in the third period, and there was no update on his status after the game, according to Ken Wiebe of The Winnipeg Free Press.",
+     "date": "2026-12-21"
+    },
     {
      "name": "Dylan DeMelo",
      "status": "Injured Reserve",
