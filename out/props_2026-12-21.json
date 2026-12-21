@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21T23:18:13Z",
+ "generated": "2026-12-21T23:28:23Z",
  "data_through": "2026-12-20",
  "picks_enabled": false,
  "params": {
@@ -11,13 +11,13 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 153,
-  "checked": 149,
-  "first_is_over": 149,
+  "pairs": 154,
+  "checked": 150,
+  "first_is_over": 150,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 297,
+ "lines": 298,
  "unmatched": [],
  "unmatched_rate": 0.0,
  "strong": 0.03,
@@ -5644,9 +5644,9 @@
       "opp": "CBJ",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+110",
+      "over": "+115",
       "over_open": "+130",
-      "under": "-150",
+      "under": "-155",
       "under_open": "-175",
       "updated": "2026-12-22T00:29Z",
       "player_id": 8477989,
@@ -5661,11 +5661,11 @@
        "2.5": 0.0203,
        "3.5": 0.0028
       },
-      "mkt_over": 0.4425,
-      "edge_over": -0.0077,
-      "edge_under": 0.0077,
-      "lean": "Under",
-      "edge": 0.0077,
+      "mkt_over": 0.4335,
+      "edge_over": 0.0012,
+      "edge_under": -0.0012,
+      "lean": "Over",
+      "edge": 0.0012,
       "strong": false
      },
      {
@@ -5884,6 +5884,37 @@
       "lean": "Over",
       "edge": 0.0589,
       "strong": true
+     },
+     {
+      "espn_id": "3149603",
+      "player": "Michael Bunting",
+      "team": "PHI",
+      "opp": "CBJ",
+      "line": 0.5,
+      "open_line": 0.5,
+      "over": "+175",
+      "over_open": "+175",
+      "under": "-245",
+      "under_open": "-245",
+      "updated": "2026-12-22T02:23Z",
+      "player_id": 8478047,
+      "pos": "F",
+      "proj_toi": 13.49,
+      "games_weight": 43.7,
+      "mean": 0.405,
+      "p_over": 0.3331,
+      "curve": {
+       "0.5": 0.3331,
+       "1.5": 0.0629,
+       "2.5": 0.0082,
+       "3.5": 0.0008
+      },
+      "mkt_over": 0.3387,
+      "edge_over": -0.0056,
+      "edge_under": 0.0056,
+      "lean": "Under",
+      "edge": 0.0056,
+      "strong": false
      },
      {
       "espn_id": "3114757",
