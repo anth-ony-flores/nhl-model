@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "data_through": "2026-12-19",
- "generated": "2026-12-20 17:46 MST",
+ "generated": "2026-12-20 17:56 MST",
  "league_xg60": 2.984,
  "b2b_effect": {
   "own_xg": -0.162,
@@ -1745,50 +1745,18 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8475809,
-    "name": "Scott Wedgewood",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0421,
-    "options": [
-     {
-      "id": 8475809,
-      "name": "Scott Wedgewood",
-      "gsax_per_xg": 0.0421
-     },
-     {
-      "id": 8484996,
-      "name": "Ilya Nabokov",
-      "gsax_per_xg": 0.0194
-     },
-     {
-      "id": 8478406,
-      "name": "Mackenzie Blackwood",
-      "gsax_per_xg": 0.0364
-     }
-    ]
+    "id": 8484996,
+    "name": "Ilya Nabokov",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0194,
+    "options": []
    },
    "away_goalie": {
-    "id": 8478916,
-    "name": "Joey Daccord",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0475,
-    "options": [
-     {
-      "id": 8478916,
-      "name": "Joey Daccord",
-      "gsax_per_xg": -0.0475
-     },
-     {
-      "id": 8483668,
-      "name": "Nikke Kokko",
-      "gsax_per_xg": -0.0298
-     },
-     {
-      "id": 8475831,
-      "name": "Philipp Grubauer",
-      "gsax_per_xg": 0.007
-     }
-    ]
+    "id": 8475831,
+    "name": "Philipp Grubauer",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.007,
+    "options": []
    },
    "inj_home": [
     {
@@ -1812,6 +1780,17 @@
      "applied": false,
      "note": "Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports.",
      "date": "2026-12-09"
+    },
+    {
+     "name": "Noah Juulsen",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8478454,
+     "position": "D",
+     "value": -0.067,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-20"
     }
    ],
    "inj_away": [
@@ -1838,53 +1817,53 @@
      "date": "2026-12-02"
     }
    ],
-   "inj_adj_home": -0.012,
+   "inj_adj_home": -0.079,
    "inj_adj_away": 0.067,
-   "xg_home": 3.642,
-   "xg_away": 2.351,
-   "proj_home": 4.16,
-   "proj_away": 2.51,
-   "p_home": 0.7529,
-   "p_away": 0.2471,
-   "p_ot": 0.1894,
-   "fair_ml_home": -305,
-   "fair_ml_away": 305,
-   "exp_total": 6.68,
+   "xg_home": 3.675,
+   "xg_away": 2.318,
+   "proj_home": 4.0,
+   "proj_away": 2.54,
+   "p_home": 0.729,
+   "p_away": 0.271,
+   "p_ot": 0.2002,
+   "fair_ml_home": -269,
+   "fair_ml_away": 269,
+   "exp_total": 6.54,
    "totals": {
     "4.5": {
-     "over": 0.8105,
-     "under": 0.1895
+     "over": 0.7963,
+     "under": 0.2037
     },
     "5.0": {
-     "over": 0.6525,
-     "under": 0.1895
+     "over": 0.6314,
+     "under": 0.2037
     },
     "5.5": {
-     "over": 0.6525,
-     "under": 0.3475
+     "over": 0.6314,
+     "under": 0.3686
     },
     "6.0": {
-     "over": 0.5087,
-     "under": 0.3475
+     "over": 0.4868,
+     "under": 0.3686
     },
     "6.5": {
-     "over": 0.5087,
-     "under": 0.4913
+     "over": 0.4868,
+     "under": 0.5132
     },
     "7.0": {
-     "over": 0.3421,
-     "under": 0.4913
+     "over": 0.3206,
+     "under": 0.5132
     },
     "7.5": {
-     "over": 0.3421,
-     "under": 0.6579
+     "over": 0.3206,
+     "under": 0.6794
     }
    },
    "puck_line": {
-    "home_-1.5": 0.5531,
-    "away_+1.5": 0.4469,
-    "away_-1.5": 0.1304,
-    "home_+1.5": 0.8696
+    "home_-1.5": 0.5231,
+    "away_+1.5": 0.4769,
+    "away_-1.5": 0.1441,
+    "home_+1.5": 0.8559
    },
    "lock": {
     "home": "COL",
