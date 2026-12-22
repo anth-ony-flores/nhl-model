@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
  "data_through": "2026-12-21",
- "generated": "2026-12-22 06:51 MST",
+ "generated": "2026-12-22 13:00 MST",
  "league_xg60": 2.988,
  "b2b_effect": {
   "own_xg": -0.18,
@@ -61,6 +61,17 @@
    },
    "inj_home": [
     {
+     "name": "Brandon Hagel",
+     "status": "Injured Reserve",
+     "playerId": 8479542,
+     "position": "L",
+     "value": 0.2187,
+     "regular": false,
+     "applied": false,
+     "note": "Hagel (lower body) is hoping to play against the Panthers on Saturday, Erik Erlendsson of LightningInsider.com reports.",
+     "date": "2026-12-22"
+    },
+    {
      "name": "Yanni Gourde",
      "status": "Out",
      "playerId": 8476826,
@@ -81,17 +92,6 @@
      "applied": false,
      "note": "ir",
      "date": "2026-12-07"
-    },
-    {
-     "name": "Brandon Hagel",
-     "status": "Injured Reserve",
-     "playerId": 8479542,
-     "position": "L",
-     "value": 0.2187,
-     "regular": false,
-     "applied": false,
-     "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
-     "date": "2026-12-05"
     },
     {
      "name": "Pontus Holmberg",
@@ -127,6 +127,17 @@
      "applied": false,
      "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
      "date": "2026-12-07"
+    },
+    {
+     "name": "Torey Krug",
+     "status": "Injured Reserve",
+     "playerId": 8476792,
+     "position": "D",
+     "value": 0.0022,
+     "regular": false,
+     "applied": false,
+     "note": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
+     "date": "2026-10-13"
     }
    ],
    "inj_adj_home": -0.022,
@@ -324,6 +335,17 @@
      "applied": false,
      "note": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday.",
      "date": "2026-11-27"
+    },
+    {
+     "name": "Alexander Romanov",
+     "status": "Injured Reserve",
+     "playerId": 8481014,
+     "position": "D",
+     "value": -0.1821,
+     "regular": false,
+     "applied": false,
+     "note": "ir",
+     "date": "2026-10-19"
     }
    ],
    "inj_away": [
@@ -525,6 +547,17 @@
      "date": "2026-12-10"
     },
     {
+     "name": "Oliver Bjorkstrand",
+     "status": "Injured Reserve",
+     "playerId": 8477416,
+     "position": "R",
+     "value": -0.0171,
+     "regular": false,
+     "applied": false,
+     "note": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
+     "date": "2026-11-21"
+    },
+    {
      "name": "Alberts Smits",
      "status": "Injured Reserve",
      "playerId": 8485957,
@@ -702,15 +735,26 @@
    },
    "inj_home": [
     {
+     "name": "Samuel Girard",
+     "status": "Out",
+     "playerId": 8479398,
+     "position": "D",
+     "value": 0.0413,
+     "regular": true,
+     "applied": true,
+     "note": "Girard (lower body) won't play against Buffalo on Tuesday, Michelle Crechiolo of the Penguins' official site reports.",
+     "date": "2026-12-22"
+    },
+    {
      "name": "Evgeni Malkin",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8471215,
      "position": "C",
      "value": 0.033,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-21"
+     "applied": true,
+     "note": "Malkin (upper body) won't play against Buffalo on Tuesday, per Michelle Crechiolo of the Penguins' official site.",
+     "date": "2026-12-22"
     },
     {
      "name": "Rickard Rakell",
@@ -766,20 +810,20 @@
      "applied": true,
      "note": "ir",
      "date": "2026-12-14"
+    },
+    {
+     "name": "Ryan Graves",
+     "status": "Injured Reserve",
+     "playerId": 8477435,
+     "position": "D",
+     "value": 0.0175,
+     "regular": false,
+     "applied": false,
+     "note": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
+     "date": "2026-09-27"
     }
    ],
    "inj_away": [
-    {
-     "name": "Beck Malenstyn",
-     "status": "Day-To-Day",
-     "playerId": 8479359,
-     "position": "L",
-     "value": -0.0296,
-     "regular": true,
-     "applied": false,
-     "note": "Malenstyn is dealing with an illness, according to Joe Yerdon of Bleacher Report on Sunday.",
-     "date": "2026-12-21"
-    },
     {
      "name": "Jiri Kulich",
      "status": "Out",
@@ -788,8 +832,8 @@
      "value": 0.0479,
      "regular": true,
      "applied": true,
-     "note": "Head coach Lindy Ruff said that Kulich played through a lower-body injury during Sunday's 5-2 win over the Kings and is doubtful for Tuesday's game in Pittsburgh, Joe Yerdon of Bleacher Report reports",
-     "date": "2026-12-21"
+     "note": "Kulich (lower body) won't play against Pittsburgh on Tuesday, Rachel Lenzi of The Buffalo News reports.",
+     "date": "2026-12-22"
     },
     {
      "name": "Jason Zucker",
@@ -823,55 +867,66 @@
      "applied": false,
      "note": "Ostlund (lower body) remains 7-10 days from returning to the lineup, Joe Yerdon of Bleacher Report reports Friday.",
      "date": "2026-12-18"
+    },
+    {
+     "name": "Matt Grzelcyk",
+     "status": "Injured Reserve",
+     "playerId": 8476891,
+     "position": "D",
+     "value": -0.0025,
+     "regular": false,
+     "applied": false,
+     "note": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
+     "date": "2026-10-13"
     }
    ],
-   "inj_adj_home": -0.008,
+   "inj_adj_home": 0.067,
    "inj_adj_away": 0.053,
-   "xg_home": 3.164,
-   "xg_away": 3.197,
-   "proj_home": 3.45,
-   "proj_away": 3.41,
-   "p_home": 0.5051,
-   "p_away": 0.4949,
+   "xg_home": 3.127,
+   "xg_away": 3.234,
+   "proj_home": 3.41,
+   "proj_away": 3.45,
+   "p_home": 0.493,
+   "p_away": 0.507,
    "p_ot": 0.2307,
-   "fair_ml_home": -102,
-   "fair_ml_away": 102,
+   "fair_ml_home": 103,
+   "fair_ml_away": -103,
    "exp_total": 6.86,
    "totals": {
     "4.5": {
-     "over": 0.8295,
-     "under": 0.1705
+     "over": 0.8294,
+     "under": 0.1706
     },
     "5.0": {
-     "over": 0.6756,
-     "under": 0.1705
+     "over": 0.6755,
+     "under": 0.1706
     },
     "5.5": {
-     "over": 0.6756,
-     "under": 0.3244
+     "over": 0.6755,
+     "under": 0.3245
     },
     "6.0": {
-     "over": 0.54,
-     "under": 0.3244
+     "over": 0.5399,
+     "under": 0.3245
     },
     "6.5": {
-     "over": 0.54,
-     "under": 0.46
+     "over": 0.5399,
+     "under": 0.4601
     },
     "7.0": {
-     "over": 0.3677,
-     "under": 0.46
+     "over": 0.3676,
+     "under": 0.4601
     },
     "7.5": {
-     "over": 0.3677,
-     "under": 0.6323
+     "over": 0.3676,
+     "under": 0.6324
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3151,
-    "away_+1.5": 0.6849,
-    "away_-1.5": 0.3069,
-    "home_+1.5": 0.6931
+    "home_-1.5": 0.3053,
+    "away_+1.5": 0.6947,
+    "away_-1.5": 0.3167,
+    "home_+1.5": 0.6833
    },
    "lock": {
     "home": "PIT",
@@ -987,17 +1042,6 @@
      "regular": false,
      "applied": false,
      "note": "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday.",
-     "date": "2026-12-17"
-    },
-    {
-     "name": "Chris Kreider",
-     "status": "Injured Reserve",
-     "playerId": 8475184,
-     "position": "L",
-     "value": -0.0246,
-     "regular": false,
-     "applied": false,
-     "note": "Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of Sportsnet reports.",
      "date": "2026-12-17"
     }
    ],
@@ -1149,14 +1193,14 @@
    "inj_home": [
     {
      "name": "Ben Chiarot",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8475279,
      "position": "D",
      "value": -0.0872,
      "regular": true,
-     "applied": false,
-     "note": "Chiarot (upper body) is considered questionable heading into Tuesday's matchup with Toronto, Ansar Khan of MLive.com reports.",
-     "date": "2026-12-21"
+     "applied": true,
+     "note": "Chiarot (upper body) won't play against Toronto on Tuesday, according to Michael Whitaker of The Hockey News.",
+     "date": "2026-12-22"
     },
     {
      "name": "Mason Appleton",
@@ -1183,6 +1227,17 @@
      "date": "2026-12-19"
     },
     {
+     "name": "Miles Wood",
+     "status": "Injured Reserve",
+     "playerId": 8477425,
+     "position": "L",
+     "value": -0.0671,
+     "regular": false,
+     "applied": false,
+     "note": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
+     "date": "2026-10-29"
+    },
+    {
      "name": "Marshall Rifai",
      "status": "Injured Reserve",
      "playerId": 8483546,
@@ -1192,6 +1247,17 @@
      "applied": false,
      "note": "ir",
      "date": "2026-10-23"
+    },
+    {
+     "name": "Max Domi",
+     "status": "Injured Reserve",
+     "playerId": 8477503,
+     "position": "C",
+     "value": -0.0632,
+     "regular": false,
+     "applied": false,
+     "note": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
+     "date": "2026-09-30"
     },
     {
      "name": "William Villeneuve",
@@ -1205,53 +1271,53 @@
      "date": "2026-09-29"
     }
    ],
-   "inj_adj_home": 0,
+   "inj_adj_home": -0.087,
    "inj_adj_away": 0,
-   "xg_home": 3.112,
-   "xg_away": 2.583,
-   "proj_home": 3.23,
-   "proj_away": 2.78,
-   "p_home": 0.5782,
-   "p_away": 0.4218,
-   "p_ot": 0.2443,
-   "fair_ml_home": -137,
-   "fair_ml_away": 137,
-   "exp_total": 6.01,
+   "xg_home": 3.155,
+   "xg_away": 2.539,
+   "proj_home": 3.27,
+   "proj_away": 2.73,
+   "p_home": 0.5928,
+   "p_away": 0.4072,
+   "p_ot": 0.2426,
+   "fair_ml_home": -146,
+   "fair_ml_away": 146,
+   "exp_total": 6.0,
    "totals": {
     "4.5": {
-     "over": 0.7342,
-     "under": 0.2658
+     "over": 0.7336,
+     "under": 0.2664
     },
     "5.0": {
-     "over": 0.5446,
-     "under": 0.2658
+     "over": 0.5441,
+     "under": 0.2664
     },
     "5.5": {
-     "over": 0.5446,
-     "under": 0.4554
+     "over": 0.5441,
+     "under": 0.4559
     },
     "6.0": {
-     "over": 0.4018,
-     "under": 0.4554
+     "over": 0.4011,
+     "under": 0.4559
     },
     "6.5": {
-     "over": 0.4018,
-     "under": 0.5982
+     "over": 0.4011,
+     "under": 0.5989
     },
     "7.0": {
-     "over": 0.2418,
-     "under": 0.5982
+     "over": 0.2414,
+     "under": 0.5989
     },
     "7.5": {
-     "over": 0.2418,
-     "under": 0.7582
+     "over": 0.2414,
+     "under": 0.7586
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3633,
-    "away_+1.5": 0.6367,
-    "away_-1.5": 0.2391,
-    "home_+1.5": 0.7609
+    "home_-1.5": 0.3761,
+    "away_+1.5": 0.6239,
+    "away_-1.5": 0.2287,
+    "home_+1.5": 0.7713
    },
    "lock": {
     "home": "DET",
@@ -1348,26 +1414,26 @@
    "inj_home": [],
    "inj_away": [
     {
+     "name": "Tyrel Bauer",
+     "status": "Injured Reserve",
+     "playerId": 8482459,
+     "position": "D",
+     "value": -0.0617,
+     "regular": true,
+     "applied": true,
+     "note": "Bauer (personal) was granted non-roster status and won't play against Nashville on Tuesday, Ken Wiebe of The Winnipeg Free Press reports.",
+     "date": "2026-12-22"
+    },
+    {
      "name": "Elias Salomonsson",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8483510,
      "position": "D",
      "value": 0.0633,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-21"
-    },
-    {
-     "name": "Kyle Connor",
-     "status": "Day-To-Day",
-     "playerId": 8478398,
-     "position": "L",
-     "value": 0.0374,
-     "regular": true,
-     "applied": false,
-     "note": "Connor (undisclosed) exited Sunday's 5-3 loss to the Stars late in the third period, and there was no update on his status after the game, according to Ken Wiebe of The Winnipeg Free Press.",
-     "date": "2026-12-21"
+     "applied": true,
+     "note": "Salomonsson (undisclosed) is not expected to be in the lineup against the Predators on Tuesday.",
+     "date": "2026-12-22"
     },
     {
      "name": "Dylan DeMelo",
@@ -1379,16 +1445,27 @@
      "applied": false,
      "note": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnip",
      "date": "2026-12-10"
+    },
+    {
+     "name": "Nick Bjugstad",
+     "status": "Injured Reserve",
+     "playerId": 8475760,
+     "position": "C",
+     "value": -0.0609,
+     "regular": false,
+     "applied": false,
+     "note": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
+     "date": "2026-10-23"
     }
    ],
    "inj_adj_home": 0.0,
-   "inj_adj_away": 0,
-   "xg_home": 3.15,
-   "xg_away": 2.887,
+   "inj_adj_away": 0.002,
+   "xg_home": 3.151,
+   "xg_away": 2.886,
    "proj_home": 3.43,
    "proj_away": 3.02,
-   "p_home": 0.5677,
-   "p_away": 0.4323,
+   "p_home": 0.5679,
+   "p_away": 0.4321,
    "p_ot": 0.2357,
    "fair_ml_home": -131,
    "fair_ml_away": 131,
@@ -1424,10 +1501,10 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.362,
-    "away_+1.5": 0.638,
-    "away_-1.5": 0.2528,
-    "home_+1.5": 0.7472
+    "home_-1.5": 0.3622,
+    "away_+1.5": 0.6378,
+    "away_-1.5": 0.2526,
+    "home_+1.5": 0.7474
    },
    "lock": {
     "home": "NSH",
@@ -1523,15 +1600,15 @@
    },
    "inj_home": [
     {
-     "name": "Tyler Myers",
-     "status": "Day-To-Day",
-     "playerId": 8474574,
-     "position": "D",
-     "value": -0.0747,
+     "name": "Tyler Seguin",
+     "status": "Injured Reserve",
+     "playerId": 8475794,
+     "position": "C",
+     "value": -0.043,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-21"
+     "applied": true,
+     "note": "Seguin (lower body) is expected to miss several weeks, Stars radio analyst Bruce LeVine reports Tuesday.",
+     "date": "2026-12-22"
     },
     {
      "name": "Mikko Rantanen",
@@ -1543,17 +1620,6 @@
      "applied": true,
      "note": "ir",
      "date": "2026-12-20"
-    },
-    {
-     "name": "Tyler Seguin",
-     "status": "Injured Reserve",
-     "playerId": 8475794,
-     "position": "C",
-     "value": -0.043,
-     "regular": true,
-     "applied": true,
-     "note": "ir",
-     "date": "2026-12-19"
     },
     {
      "name": "Radek Faksa",
@@ -1581,14 +1647,14 @@
    "inj_away": [
     {
      "name": "Zayne Parekh",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8484768,
      "position": "D",
      "value": 0.1217,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-20"
+     "applied": true,
+     "note": "Parekh  (upper body) is slated to miss Tuesday's matchup against Dallas, according to Pat Steinberg of QR Calgary 770 AM.",
+     "date": "2026-12-22"
     },
     {
      "name": "Brennan Othmann",
@@ -1614,16 +1680,16 @@
     }
    ],
    "inj_adj_home": 0.078,
-   "inj_adj_away": 0,
-   "xg_home": 3.298,
-   "xg_away": 2.579,
-   "proj_home": 3.64,
-   "proj_away": 2.53,
-   "p_home": 0.6848,
-   "p_away": 0.3152,
-   "p_ot": 0.2207,
-   "fair_ml_home": -217,
-   "fair_ml_away": 217,
+   "inj_adj_away": 0.122,
+   "xg_home": 3.359,
+   "xg_away": 2.518,
+   "proj_home": 3.7,
+   "proj_away": 2.47,
+   "p_home": 0.7029,
+   "p_away": 0.2971,
+   "p_ot": 0.2155,
+   "fair_ml_home": -237,
+   "fair_ml_away": 237,
    "exp_total": 6.17,
    "totals": {
     "4.5": {
@@ -1631,35 +1697,35 @@
      "under": 0.2463
     },
     "5.0": {
-     "over": 0.5724,
+     "over": 0.573,
      "under": 0.2463
     },
     "5.5": {
-     "over": 0.5724,
-     "under": 0.4276
+     "over": 0.573,
+     "under": 0.427
     },
     "6.0": {
-     "over": 0.4268,
-     "under": 0.4276
+     "over": 0.4267,
+     "under": 0.427
     },
     "6.5": {
-     "over": 0.4268,
-     "under": 0.5732
+     "over": 0.4267,
+     "under": 0.5733
     },
     "7.0": {
-     "over": 0.2653,
-     "under": 0.5732
+     "over": 0.2657,
+     "under": 0.5733
     },
     "7.5": {
-     "over": 0.2653,
-     "under": 0.7347
+     "over": 0.2657,
+     "under": 0.7343
     }
    },
    "puck_line": {
-    "home_-1.5": 0.468,
-    "away_+1.5": 0.532,
-    "away_-1.5": 0.1688,
-    "home_+1.5": 0.8312
+    "home_-1.5": 0.487,
+    "away_+1.5": 0.513,
+    "away_-1.5": 0.1573,
+    "home_+1.5": 0.8427
    },
    "lock": {
     "home": "DAL",
@@ -1771,18 +1837,30 @@
      "date": "2026-12-12"
     }
    ],
-   "inj_away": [],
+   "inj_away": [
+    {
+     "name": "Kevin Fiala",
+     "status": "Out",
+     "playerId": 8477942,
+     "position": "L",
+     "value": -0.002,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-22"
+    }
+   ],
    "inj_adj_home": 0,
-   "inj_adj_away": 0.0,
-   "xg_home": 3.12,
-   "xg_away": 2.544,
+   "inj_adj_away": -0.002,
+   "xg_home": 3.119,
+   "xg_away": 2.545,
    "proj_home": 3.6,
    "proj_away": 2.5,
-   "p_home": 0.6833,
-   "p_away": 0.3167,
+   "p_home": 0.6829,
+   "p_away": 0.3171,
    "p_ot": 0.2226,
-   "fair_ml_home": -216,
-   "fair_ml_away": 216,
+   "fair_ml_home": -215,
+   "fair_ml_away": 215,
    "exp_total": 6.1,
    "totals": {
     "4.5": {
@@ -1806,19 +1884,19 @@
      "under": 0.5848
     },
     "7.0": {
-     "over": 0.2553,
+     "over": 0.2552,
      "under": 0.5848
     },
     "7.5": {
-     "over": 0.2553,
-     "under": 0.7447
+     "over": 0.2552,
+     "under": 0.7448
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4649,
-    "away_+1.5": 0.5351,
-    "away_-1.5": 0.1691,
-    "home_+1.5": 0.8309
+    "home_-1.5": 0.4646,
+    "away_+1.5": 0.5354,
+    "away_-1.5": 0.1693,
+    "home_+1.5": 0.8307
    },
    "lock": {
     "home": "MIN",
@@ -1918,17 +1996,6 @@
     ]
    },
    "inj_home": [
-    {
-     "name": "Ryan Poehling",
-     "status": "Day-To-Day",
-     "playerId": 8480068,
-     "position": "C",
-     "value": -0.0333,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-21"
-    },
     {
      "name": "Jeff Malott",
      "status": "Injured Reserve",
