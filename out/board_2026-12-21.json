@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
  "data_through": "2026-12-20",
- "generated": "2026-12-21 19:26 MST",
+ "generated": "2026-12-21 19:36 MST",
  "league_xg60": 2.986,
  "b2b_effect": {
   "own_xg": -0.176,
@@ -841,40 +841,18 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8479394,
-    "name": "Carter Hart",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0151,
-    "options": [
-     {
-      "id": 8479394,
-      "name": "Carter Hart",
-      "gsax_per_xg": -0.0151
-     },
-     {
-      "id": 8478499,
-      "name": "Adin Hill",
-      "gsax_per_xg": -0.0082
-     }
-    ]
+    "id": 8478499,
+    "name": "Adin Hill",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": -0.0082,
+    "options": []
    },
    "away_goalie": {
-    "id": 8481611,
-    "name": "Pyotr Kochetkov",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0769,
-    "options": [
-     {
-      "id": 8481611,
-      "name": "Pyotr Kochetkov",
-      "gsax_per_xg": 0.0769
-     },
-     {
-      "id": 8483548,
-      "name": "Brandon Bussi",
-      "gsax_per_xg": 0.0665
-     }
-    ]
+    "id": 8483548,
+    "name": "Brandon Bussi",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0665,
+    "options": []
    },
    "inj_home": [
     {
@@ -887,56 +865,79 @@
      "applied": true,
      "note": "ir",
      "date": "2026-12-15"
+    },
+    {
+     "name": "Victor Olofsson",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8478109,
+     "position": "L",
+     "value": 0.0429,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-21"
     }
    ],
-   "inj_away": [],
-   "inj_adj_home": -0.072,
-   "inj_adj_away": 0.0,
-   "xg_home": 2.759,
-   "xg_away": 3.384,
-   "proj_home": 2.85,
-   "proj_away": 3.58,
-   "p_home": 0.3798,
-   "p_away": 0.6202,
-   "p_ot": 0.2292,
-   "fair_ml_home": 163,
-   "fair_ml_away": -163,
-   "exp_total": 6.43,
+   "inj_away": [
+    {
+     "name": "Nicolas Deslauriers",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8475235,
+     "position": "L",
+     "value": -0.0503,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-21"
+    }
+   ],
+   "inj_adj_home": -0.029,
+   "inj_adj_away": -0.05,
+   "xg_home": 2.712,
+   "xg_away": 3.43,
+   "proj_home": 2.84,
+   "proj_away": 3.6,
+   "p_home": 0.3737,
+   "p_away": 0.6263,
+   "p_ot": 0.228,
+   "fair_ml_home": 168,
+   "fair_ml_away": -168,
+   "exp_total": 6.44,
    "totals": {
     "4.5": {
-     "over": 0.7857,
-     "under": 0.2143
+     "over": 0.7863,
+     "under": 0.2137
     },
     "5.0": {
-     "over": 0.6137,
-     "under": 0.2143
+     "over": 0.6148,
+     "under": 0.2137
     },
     "5.5": {
-     "over": 0.6137,
-     "under": 0.3863
+     "over": 0.6148,
+     "under": 0.3852
     },
     "6.0": {
-     "over": 0.4715,
-     "under": 0.3863
+     "over": 0.4725,
+     "under": 0.3852
     },
     "6.5": {
-     "over": 0.4715,
-     "under": 0.5285
+     "over": 0.4725,
+     "under": 0.5275
     },
     "7.0": {
-     "over": 0.3037,
-     "under": 0.5285
+     "over": 0.3046,
+     "under": 0.5275
     },
     "7.5": {
-     "over": 0.3037,
-     "under": 0.6963
+     "over": 0.3046,
+     "under": 0.6954
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2148,
-    "away_+1.5": 0.7852,
-    "away_-1.5": 0.4095,
-    "home_+1.5": 0.5905
+    "home_-1.5": 0.2106,
+    "away_+1.5": 0.7894,
+    "away_-1.5": 0.4155,
+    "home_+1.5": 0.5845
    },
    "lock": {
     "home": "VGK",
