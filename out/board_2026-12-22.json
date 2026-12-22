@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
  "data_through": "2026-12-21",
- "generated": "2026-12-22 16:31 MST",
+ "generated": "2026-12-22 16:42 MST",
  "league_xg60": 2.988,
  "b2b_effect": {
   "own_xg": -0.18,
@@ -245,22 +245,11 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8478009,
-    "name": "Ilya Sorokin",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.1211,
-    "options": [
-     {
-      "id": 8478009,
-      "name": "Ilya Sorokin",
-      "gsax_per_xg": 0.1211
-     },
-     {
-      "id": 8473575,
-      "name": "Semyon Varlamov",
-      "gsax_per_xg": 0.0562
-     }
-    ]
+    "id": 8473575,
+    "name": "Semyon Varlamov",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0562,
+    "options": []
    },
    "away_goalie": {
     "id": 8480280,
@@ -399,48 +388,48 @@
    "xg_home": 3.167,
    "xg_away": 3.131,
    "proj_home": 3.36,
-   "proj_away": 2.99,
-   "p_home": 0.5618,
-   "p_away": 0.4382,
-   "p_ot": 0.2382,
-   "fair_ml_home": -128,
-   "fair_ml_away": 128,
-   "exp_total": 6.35,
+   "proj_away": 3.2,
+   "p_home": 0.527,
+   "p_away": 0.473,
+   "p_ot": 0.2361,
+   "fair_ml_home": -111,
+   "fair_ml_away": 111,
+   "exp_total": 6.56,
    "totals": {
     "4.5": {
-     "over": 0.7769,
-     "under": 0.2231
+     "over": 0.7999,
+     "under": 0.2001
     },
     "5.0": {
-     "over": 0.6008,
-     "under": 0.2231
+     "over": 0.6325,
+     "under": 0.2001
     },
     "5.5": {
-     "over": 0.6008,
-     "under": 0.3992
+     "over": 0.6325,
+     "under": 0.3675
     },
     "6.0": {
-     "over": 0.459,
-     "under": 0.3992
+     "over": 0.4928,
+     "under": 0.3675
     },
     "6.5": {
-     "over": 0.459,
-     "under": 0.541
+     "over": 0.4928,
+     "under": 0.5072
     },
     "7.0": {
-     "over": 0.2915,
-     "under": 0.541
+     "over": 0.3224,
+     "under": 0.5072
     },
     "7.5": {
-     "over": 0.2915,
-     "under": 0.7085
+     "over": 0.3224,
+     "under": 0.6776
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3552,
-    "away_+1.5": 0.6448,
-    "away_-1.5": 0.2559,
-    "home_+1.5": 0.7441
+    "home_-1.5": 0.329,
+    "away_+1.5": 0.671,
+    "away_-1.5": 0.2852,
+    "home_+1.5": 0.7148
    },
    "lock": {
     "home": "NYI",
@@ -700,38 +689,16 @@
    "home_goalie": {
     "id": 8483703,
     "name": "Sergei Murashov",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": -0.0006,
-    "options": [
-     {
-      "id": 8483703,
-      "name": "Sergei Murashov",
-      "gsax_per_xg": -0.0006
-     },
-     {
-      "id": 8481668,
-      "name": "Arturs Silovs",
-      "gsax_per_xg": -0.063
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
     "id": 8481551,
     "name": "Colten Ellis",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0116,
-    "options": [
-     {
-      "id": 8481551,
-      "name": "Colten Ellis",
-      "gsax_per_xg": 0.0116
-     },
-     {
-      "id": 8480045,
-      "name": "Ukko-Pekka Luukkonen",
-      "gsax_per_xg": 0.0233
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -878,55 +845,66 @@
      "applied": false,
      "note": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
      "date": "2026-10-13"
+    },
+    {
+     "name": "Louis Crevier",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8481806,
+     "position": "D",
+     "value": -0.1285,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-22"
     }
    ],
    "inj_adj_home": 0.067,
-   "inj_adj_away": 0.053,
-   "xg_home": 3.127,
-   "xg_away": 3.234,
-   "proj_home": 3.41,
-   "proj_away": 3.45,
-   "p_home": 0.493,
-   "p_away": 0.507,
-   "p_ot": 0.2307,
-   "fair_ml_home": 103,
-   "fair_ml_away": -103,
+   "inj_adj_away": -0.075,
+   "xg_home": 3.063,
+   "xg_away": 3.298,
+   "proj_home": 3.34,
+   "proj_away": 3.51,
+   "p_home": 0.4722,
+   "p_away": 0.5278,
+   "p_ot": 0.2302,
+   "fair_ml_home": 112,
+   "fair_ml_away": -112,
    "exp_total": 6.86,
    "totals": {
     "4.5": {
-     "over": 0.8294,
-     "under": 0.1706
+     "over": 0.8292,
+     "under": 0.1708
     },
     "5.0": {
-     "over": 0.6755,
-     "under": 0.1706
+     "over": 0.6752,
+     "under": 0.1708
     },
     "5.5": {
-     "over": 0.6755,
-     "under": 0.3245
+     "over": 0.6752,
+     "under": 0.3248
     },
     "6.0": {
-     "over": 0.5399,
-     "under": 0.3245
+     "over": 0.5395,
+     "under": 0.3248
     },
     "6.5": {
-     "over": 0.5399,
-     "under": 0.4601
+     "over": 0.5395,
+     "under": 0.4605
     },
     "7.0": {
-     "over": 0.3676,
-     "under": 0.4601
+     "over": 0.3673,
+     "under": 0.4605
     },
     "7.5": {
-     "over": 0.3676,
-     "under": 0.6324
+     "over": 0.3673,
+     "under": 0.6327
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3053,
-    "away_+1.5": 0.6947,
-    "away_-1.5": 0.3167,
-    "home_+1.5": 0.6833
+    "home_-1.5": 0.2886,
+    "away_+1.5": 0.7114,
+    "away_-1.5": 0.334,
+    "home_+1.5": 0.666
    },
    "lock": {
     "home": "PIT",
@@ -994,22 +972,34 @@
    "away_goalie": {
     "id": 8484170,
     "name": "Jacob Fowler",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.088,
-    "options": [
-     {
-      "id": 8484170,
-      "name": "Jacob Fowler",
-      "gsax_per_xg": 0.088
-     },
-     {
-      "id": 8482487,
-      "name": "Jakub Dobes",
-      "gsax_per_xg": 0.0674
-     }
-    ]
+    "options": []
    },
-   "inj_home": [],
+   "inj_home": [
+    {
+     "name": "Adam Fantilli",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8484166,
+     "position": "C",
+     "value": -0.0244,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Erik Gudbranson",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8475790,
+     "position": "D",
+     "value": -0.1723,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-22"
+    }
+   ],
    "inj_away": [
     {
      "name": "Ivan Demidov",
@@ -1032,55 +1022,66 @@
      "applied": false,
      "note": "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday.",
      "date": "2026-12-17"
+    },
+    {
+     "name": "Alexandre Texier",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8480074,
+     "position": "L",
+     "value": 0.0544,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-22"
     }
    ],
-   "inj_adj_home": 0,
-   "inj_adj_away": 0,
-   "xg_home": 2.706,
-   "xg_away": 3.309,
-   "proj_home": 2.74,
-   "proj_away": 3.31,
-   "p_home": 0.4006,
-   "p_away": 0.5994,
-   "p_ot": 0.2408,
-   "fair_ml_home": 150,
-   "fair_ml_away": -150,
+   "inj_adj_home": -0.197,
+   "inj_adj_away": 0.054,
+   "xg_home": 2.832,
+   "xg_away": 3.183,
+   "proj_home": 2.86,
+   "proj_away": 3.2,
+   "p_home": 0.4405,
+   "p_away": 0.5595,
+   "p_ot": 0.2451,
+   "fair_ml_home": 127,
+   "fair_ml_away": -127,
    "exp_total": 6.05,
    "totals": {
     "4.5": {
-     "over": 0.7391,
-     "under": 0.2609
+     "over": 0.7401,
+     "under": 0.2599
     },
     "5.0": {
-     "over": 0.5513,
-     "under": 0.2609
+     "over": 0.552,
+     "under": 0.2599
     },
     "5.5": {
-     "over": 0.5513,
-     "under": 0.4487
+     "over": 0.552,
+     "under": 0.448
     },
     "6.0": {
-     "over": 0.4081,
-     "under": 0.4487
+     "over": 0.4094,
+     "under": 0.448
     },
     "6.5": {
-     "over": 0.4081,
-     "under": 0.5919
+     "over": 0.4094,
+     "under": 0.5906
     },
     "7.0": {
-     "over": 0.2474,
-     "under": 0.5919
+     "over": 0.248,
+     "under": 0.5906
     },
     "7.5": {
-     "over": 0.2474,
-     "under": 0.7526
+     "over": 0.248,
+     "under": 0.752
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2246,
-    "away_+1.5": 0.7754,
-    "away_-1.5": 0.3829,
-    "home_+1.5": 0.6171
+    "home_-1.5": 0.2534,
+    "away_+1.5": 0.7466,
+    "away_-1.5": 0.3479,
+    "home_+1.5": 0.6521
    },
    "lock": {
     "home": "CBJ",
