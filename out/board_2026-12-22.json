@@ -1,11 +1,11 @@
 {
  "date": "2026-12-22",
- "data_through": "2026-12-20",
- "generated": "2026-12-21 20:07 MST",
- "league_xg60": 2.986,
+ "data_through": "2026-12-21",
+ "generated": "2026-12-22 06:51 MST",
+ "league_xg60": 2.988,
  "b2b_effect": {
-  "own_xg": -0.176,
-  "opp_xg": 0.22
+  "own_xg": -0.18,
+  "opp_xg": 0.214
  },
  "games": [
   {
@@ -22,12 +22,12 @@
     "id": 8476883,
     "name": "Andrei Vasilevskiy",
     "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0719,
+    "gsax_per_xg": 0.0718,
     "options": [
      {
       "id": 8476883,
       "name": "Andrei Vasilevskiy",
-      "gsax_per_xg": 0.0719
+      "gsax_per_xg": 0.0718
      },
      {
       "id": 8483710,
@@ -37,7 +37,7 @@
      {
       "id": 8481544,
       "name": "Mads Sogaard",
-      "gsax_per_xg": -0.0312
+      "gsax_per_xg": -0.0311
      }
     ]
    },
@@ -45,17 +45,17 @@
     "id": 8480981,
     "name": "Joel Hofer",
     "basis": "most starts in last 10",
-    "gsax_per_xg": 0.1107,
+    "gsax_per_xg": 0.1105,
     "options": [
      {
       "id": 8480981,
       "name": "Joel Hofer",
-      "gsax_per_xg": 0.1107
+      "gsax_per_xg": 0.1105
      },
      {
       "id": 8476412,
       "name": "Jordan Binnington",
-      "gsax_per_xg": -0.115
+      "gsax_per_xg": -0.1165
      }
     ]
    },
@@ -127,66 +127,55 @@
      "applied": false,
      "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
      "date": "2026-12-07"
-    },
-    {
-     "name": "Torey Krug",
-     "status": "Injured Reserve",
-     "playerId": 8476792,
-     "position": "D",
-     "value": 0.0022,
-     "regular": false,
-     "applied": false,
-     "note": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
-     "date": "2026-10-13"
     }
    ],
    "inj_adj_home": -0.022,
    "inj_adj_away": 0,
-   "xg_home": 3.385,
-   "xg_away": 2.548,
-   "proj_home": 3.31,
-   "proj_away": 2.62,
-   "p_home": 0.6203,
-   "p_away": 0.3797,
-   "p_ot": 0.2402,
-   "fair_ml_home": -163,
-   "fair_ml_away": 163,
-   "exp_total": 5.93,
+   "xg_home": 3.402,
+   "xg_away": 2.585,
+   "proj_home": 3.33,
+   "proj_away": 2.66,
+   "p_home": 0.615,
+   "p_away": 0.385,
+   "p_ot": 0.2397,
+   "fair_ml_home": -160,
+   "fair_ml_away": 160,
+   "exp_total": 5.99,
    "totals": {
     "4.5": {
-     "over": 0.7231,
-     "under": 0.2769
+     "over": 0.7313,
+     "under": 0.2687
     },
     "5.0": {
-     "over": 0.5314,
-     "under": 0.2769
+     "over": 0.5416,
+     "under": 0.2687
     },
     "5.5": {
-     "over": 0.5314,
-     "under": 0.4686
+     "over": 0.5416,
+     "under": 0.4584
     },
     "6.0": {
-     "over": 0.3879,
-     "under": 0.4686
+     "over": 0.3981,
+     "under": 0.4584
     },
     "6.5": {
-     "over": 0.3879,
-     "under": 0.6121
+     "over": 0.3981,
+     "under": 0.6019
     },
     "7.0": {
-     "over": 0.2308,
-     "under": 0.6121
+     "over": 0.2392,
+     "under": 0.6019
     },
     "7.5": {
-     "over": 0.2308,
-     "under": 0.7692
+     "over": 0.2392,
+     "under": 0.7608
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3997,
-    "away_+1.5": 0.6003,
-    "away_-1.5": 0.2087,
-    "home_+1.5": 0.7913
+    "home_-1.5": 0.396,
+    "away_+1.5": 0.604,
+    "away_-1.5": 0.213,
+    "home_+1.5": 0.787
    },
    "lock": {
     "home": "TBL",
@@ -248,17 +237,17 @@
     "id": 8478009,
     "name": "Ilya Sorokin",
     "basis": "most starts in last 10",
-    "gsax_per_xg": 0.1213,
+    "gsax_per_xg": 0.1211,
     "options": [
      {
       "id": 8478009,
       "name": "Ilya Sorokin",
-      "gsax_per_xg": 0.1213
+      "gsax_per_xg": 0.1211
      },
      {
       "id": 8473575,
       "name": "Semyon Varlamov",
-      "gsax_per_xg": 0.0564
+      "gsax_per_xg": 0.0562
      }
     ]
    },
@@ -276,7 +265,7 @@
      {
       "id": 8480022,
       "name": "Michael Dipietro",
-      "gsax_per_xg": 0.0768
+      "gsax_per_xg": 0.0765
      }
     ]
    },
@@ -335,17 +324,6 @@
      "applied": false,
      "note": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday.",
      "date": "2026-11-27"
-    },
-    {
-     "name": "Alexander Romanov",
-     "status": "Injured Reserve",
-     "playerId": 8481014,
-     "position": "D",
-     "value": -0.1821,
-     "regular": false,
-     "applied": false,
-     "note": "ir",
-     "date": "2026-10-19"
     }
    ],
    "inj_away": [
@@ -396,49 +374,49 @@
    ],
    "inj_adj_home": -0.038,
    "inj_adj_away": 0.076,
-   "xg_home": 3.17,
-   "xg_away": 3.133,
+   "xg_home": 3.167,
+   "xg_away": 3.131,
    "proj_home": 3.36,
-   "proj_away": 3.0,
-   "p_home": 0.5619,
-   "p_away": 0.4381,
-   "p_ot": 0.2381,
+   "proj_away": 2.99,
+   "p_home": 0.5618,
+   "p_away": 0.4382,
+   "p_ot": 0.2382,
    "fair_ml_home": -128,
    "fair_ml_away": 128,
-   "exp_total": 6.36,
+   "exp_total": 6.35,
    "totals": {
     "4.5": {
-     "over": 0.7773,
-     "under": 0.2227
+     "over": 0.7769,
+     "under": 0.2231
     },
     "5.0": {
-     "over": 0.6014,
-     "under": 0.2227
+     "over": 0.6008,
+     "under": 0.2231
     },
     "5.5": {
-     "over": 0.6014,
-     "under": 0.3986
+     "over": 0.6008,
+     "under": 0.3992
     },
     "6.0": {
-     "over": 0.4597,
-     "under": 0.3986
+     "over": 0.459,
+     "under": 0.3992
     },
     "6.5": {
-     "over": 0.4597,
-     "under": 0.5403
+     "over": 0.459,
+     "under": 0.541
     },
     "7.0": {
-     "over": 0.2921,
-     "under": 0.5403
+     "over": 0.2915,
+     "under": 0.541
     },
     "7.5": {
-     "over": 0.2921,
-     "under": 0.7079
+     "over": 0.2915,
+     "under": 0.7085
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3554,
-    "away_+1.5": 0.6446,
+    "home_-1.5": 0.3552,
+    "away_+1.5": 0.6448,
     "away_-1.5": 0.2559,
     "home_+1.5": 0.7441
    },
@@ -520,12 +498,12 @@
     "id": 8476945,
     "name": "Connor Hellebuyck",
     "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0691,
+    "gsax_per_xg": 0.069,
     "options": [
      {
       "id": 8476945,
       "name": "Connor Hellebuyck",
-      "gsax_per_xg": 0.0691
+      "gsax_per_xg": 0.069
      },
      {
       "id": 8474596,
@@ -545,17 +523,6 @@
      "applied": false,
      "note": "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic.",
      "date": "2026-12-10"
-    },
-    {
-     "name": "Oliver Bjorkstrand",
-     "status": "Injured Reserve",
-     "playerId": 8477416,
-     "position": "R",
-     "value": -0.0171,
-     "regular": false,
-     "applied": false,
-     "note": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
-     "date": "2026-11-21"
     },
     {
      "name": "Alberts Smits",
@@ -595,51 +562,51 @@
    ],
    "inj_adj_home": 0,
    "inj_adj_away": 0,
-   "xg_home": 2.706,
-   "xg_away": 3.389,
+   "xg_home": 2.707,
+   "xg_away": 3.393,
    "proj_home": 2.78,
    "proj_away": 3.54,
-   "p_home": 0.3733,
-   "p_away": 0.6267,
-   "p_ot": 0.2305,
+   "p_home": 0.3729,
+   "p_away": 0.6271,
+   "p_ot": 0.2303,
    "fair_ml_home": 168,
    "fair_ml_away": -168,
-   "exp_total": 6.31,
+   "exp_total": 6.32,
    "totals": {
     "4.5": {
-     "over": 0.7719,
-     "under": 0.2281
+     "over": 0.7725,
+     "under": 0.2275
     },
     "5.0": {
-     "over": 0.5951,
-     "under": 0.2281
+     "over": 0.5958,
+     "under": 0.2275
     },
     "5.5": {
-     "over": 0.5951,
-     "under": 0.4049
+     "over": 0.5958,
+     "under": 0.4042
     },
     "6.0": {
-     "over": 0.4519,
-     "under": 0.4049
+     "over": 0.4527,
+     "under": 0.4042
     },
     "6.5": {
-     "over": 0.4519,
-     "under": 0.5481
+     "over": 0.4527,
+     "under": 0.5473
     },
     "7.0": {
-     "over": 0.286,
-     "under": 0.5481
+     "over": 0.2867,
+     "under": 0.5473
     },
     "7.5": {
-     "over": 0.286,
-     "under": 0.714
+     "over": 0.2867,
+     "under": 0.7133
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2089,
-    "away_+1.5": 0.7911,
-    "away_-1.5": 0.4135,
-    "home_+1.5": 0.5865
+    "home_-1.5": 0.2087,
+    "away_+1.5": 0.7913,
+    "away_-1.5": 0.414,
+    "home_+1.5": 0.586
    },
    "lock": {
     "home": "NYR",
@@ -711,7 +678,7 @@
      {
       "id": 8481668,
       "name": "Arturs Silovs",
-      "gsax_per_xg": -0.0631
+      "gsax_per_xg": -0.063
      }
     ]
    },
@@ -729,7 +696,7 @@
      {
       "id": 8480045,
       "name": "Ukko-Pekka Luukkonen",
-      "gsax_per_xg": 0.0234
+      "gsax_per_xg": 0.0233
      }
     ]
    },
@@ -799,17 +766,6 @@
      "applied": true,
      "note": "ir",
      "date": "2026-12-14"
-    },
-    {
-     "name": "Ryan Graves",
-     "status": "Injured Reserve",
-     "playerId": 8477435,
-     "position": "D",
-     "value": 0.0175,
-     "regular": false,
-     "applied": false,
-     "note": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
-     "date": "2026-09-27"
     }
    ],
    "inj_away": [
@@ -867,17 +823,6 @@
      "applied": false,
      "note": "Ostlund (lower body) remains 7-10 days from returning to the lineup, Joe Yerdon of Bleacher Report reports Friday.",
      "date": "2026-12-18"
-    },
-    {
-     "name": "Matt Grzelcyk",
-     "status": "Injured Reserve",
-     "playerId": 8476891,
-     "position": "D",
-     "value": -0.0025,
-     "regular": false,
-     "applied": false,
-     "note": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
-     "date": "2026-10-13"
     }
    ],
    "inj_adj_home": -0.008,
@@ -886,40 +831,40 @@
    "xg_away": 3.197,
    "proj_home": 3.45,
    "proj_away": 3.41,
-   "p_home": 0.505,
-   "p_away": 0.495,
+   "p_home": 0.5051,
+   "p_away": 0.4949,
    "p_ot": 0.2307,
    "fair_ml_home": -102,
    "fair_ml_away": 102,
    "exp_total": 6.86,
    "totals": {
     "4.5": {
-     "over": 0.8294,
-     "under": 0.1706
+     "over": 0.8295,
+     "under": 0.1705
     },
     "5.0": {
-     "over": 0.6755,
-     "under": 0.1706
+     "over": 0.6756,
+     "under": 0.1705
     },
     "5.5": {
-     "over": 0.6755,
-     "under": 0.3245
+     "over": 0.6756,
+     "under": 0.3244
     },
     "6.0": {
-     "over": 0.5399,
-     "under": 0.3245
+     "over": 0.54,
+     "under": 0.3244
     },
     "6.5": {
-     "over": 0.5399,
-     "under": 0.4601
+     "over": 0.54,
+     "under": 0.46
     },
     "7.0": {
-     "over": 0.3676,
-     "under": 0.4601
+     "over": 0.3677,
+     "under": 0.46
     },
     "7.5": {
-     "over": 0.3676,
-     "under": 0.6324
+     "over": 0.3677,
+     "under": 0.6323
     }
    },
    "puck_line": {
@@ -988,17 +933,17 @@
     "id": 8482982,
     "name": "Jet Greaves",
     "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0342,
+    "gsax_per_xg": 0.0341,
     "options": [
      {
       "id": 8482982,
       "name": "Jet Greaves",
-      "gsax_per_xg": 0.0342
+      "gsax_per_xg": 0.0341
      },
      {
       "id": 8475660,
       "name": "Cam Talbot",
-      "gsax_per_xg": -0.0014
+      "gsax_per_xg": -0.0054
      }
     ]
    },
@@ -1006,17 +951,17 @@
     "id": 8484170,
     "name": "Jacob Fowler",
     "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0882,
+    "gsax_per_xg": 0.088,
     "options": [
      {
       "id": 8484170,
       "name": "Jacob Fowler",
-      "gsax_per_xg": 0.0882
+      "gsax_per_xg": 0.088
      },
      {
       "id": 8482487,
       "name": "Jakub Dobes",
-      "gsax_per_xg": 0.0675
+      "gsax_per_xg": 0.0674
      }
     ]
    },
@@ -1058,51 +1003,51 @@
    ],
    "inj_adj_home": 0.0,
    "inj_adj_away": 0,
-   "xg_home": 2.728,
-   "xg_away": 3.329,
-   "proj_home": 2.75,
-   "proj_away": 3.33,
-   "p_home": 0.3996,
-   "p_away": 0.6004,
-   "p_ot": 0.24,
+   "xg_home": 2.706,
+   "xg_away": 3.309,
+   "proj_home": 2.74,
+   "proj_away": 3.31,
+   "p_home": 0.4006,
+   "p_away": 0.5994,
+   "p_ot": 0.2408,
    "fair_ml_home": 150,
    "fair_ml_away": -150,
-   "exp_total": 6.08,
+   "exp_total": 6.05,
    "totals": {
     "4.5": {
-     "over": 0.7429,
-     "under": 0.2571
+     "over": 0.7391,
+     "under": 0.2609
     },
     "5.0": {
-     "over": 0.5562,
-     "under": 0.2571
+     "over": 0.5513,
+     "under": 0.2609
     },
     "5.5": {
-     "over": 0.5562,
-     "under": 0.4438
+     "over": 0.5513,
+     "under": 0.4487
     },
     "6.0": {
-     "over": 0.4129,
-     "under": 0.4438
+     "over": 0.4081,
+     "under": 0.4487
     },
     "6.5": {
-     "over": 0.4129,
-     "under": 0.5871
+     "over": 0.4081,
+     "under": 0.5919
     },
     "7.0": {
-     "over": 0.2515,
-     "under": 0.5871
+     "over": 0.2474,
+     "under": 0.5919
     },
     "7.5": {
-     "over": 0.2515,
-     "under": 0.7485
+     "over": 0.2474,
+     "under": 0.7526
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2243,
-    "away_+1.5": 0.7757,
-    "away_-1.5": 0.3844,
-    "home_+1.5": 0.6156
+    "home_-1.5": 0.2246,
+    "away_+1.5": 0.7754,
+    "away_-1.5": 0.3829,
+    "home_+1.5": 0.6171
    },
    "lock": {
     "home": "CBJ",
@@ -1174,12 +1119,12 @@
      {
       "id": 8485545,
       "name": "Michal Postava",
-      "gsax_per_xg": 0.1004
+      "gsax_per_xg": 0.1
      },
      {
       "id": 8476434,
       "name": "John Gibson",
-      "gsax_per_xg": -0.0199
+      "gsax_per_xg": -0.0198
      }
     ]
    },
@@ -1197,7 +1142,7 @@
      {
       "id": 8475683,
       "name": "Sergei Bobrovsky",
-      "gsax_per_xg": -0.0231
+      "gsax_per_xg": -0.0217
      }
     ]
    },
@@ -1238,17 +1183,6 @@
      "date": "2026-12-19"
     },
     {
-     "name": "Miles Wood",
-     "status": "Injured Reserve",
-     "playerId": 8477425,
-     "position": "L",
-     "value": -0.0671,
-     "regular": false,
-     "applied": false,
-     "note": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
-     "date": "2026-10-29"
-    },
-    {
      "name": "Marshall Rifai",
      "status": "Injured Reserve",
      "playerId": 8483546,
@@ -1258,17 +1192,6 @@
      "applied": false,
      "note": "ir",
      "date": "2026-10-23"
-    },
-    {
-     "name": "Max Domi",
-     "status": "Injured Reserve",
-     "playerId": 8477503,
-     "position": "C",
-     "value": -0.0632,
-     "regular": false,
-     "applied": false,
-     "note": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
-     "date": "2026-09-30"
     },
     {
      "name": "William Villeneuve",
@@ -1284,51 +1207,51 @@
    ],
    "inj_adj_home": 0,
    "inj_adj_away": 0,
-   "xg_home": 3.115,
-   "xg_away": 2.594,
+   "xg_home": 3.112,
+   "xg_away": 2.583,
    "proj_home": 3.23,
-   "proj_away": 2.81,
-   "p_home": 0.5739,
-   "p_away": 0.4261,
-   "p_ot": 0.2441,
-   "fair_ml_home": -135,
-   "fair_ml_away": 135,
-   "exp_total": 6.04,
+   "proj_away": 2.78,
+   "p_home": 0.5782,
+   "p_away": 0.4218,
+   "p_ot": 0.2443,
+   "fair_ml_home": -137,
+   "fair_ml_away": 137,
+   "exp_total": 6.01,
    "totals": {
     "4.5": {
-     "over": 0.7381,
-     "under": 0.2619
+     "over": 0.7342,
+     "under": 0.2658
     },
     "5.0": {
-     "over": 0.5496,
-     "under": 0.2619
+     "over": 0.5446,
+     "under": 0.2658
     },
     "5.5": {
-     "over": 0.5496,
-     "under": 0.4504
+     "over": 0.5446,
+     "under": 0.4554
     },
     "6.0": {
-     "over": 0.4069,
-     "under": 0.4504
+     "over": 0.4018,
+     "under": 0.4554
     },
     "6.5": {
-     "over": 0.4069,
-     "under": 0.5931
+     "over": 0.4018,
+     "under": 0.5982
     },
     "7.0": {
-     "over": 0.246,
-     "under": 0.5931
+     "over": 0.2418,
+     "under": 0.5982
     },
     "7.5": {
-     "over": 0.246,
-     "under": 0.754
+     "over": 0.2418,
+     "under": 0.7582
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3601,
-    "away_+1.5": 0.6399,
-    "away_-1.5": 0.2426,
-    "home_+1.5": 0.7574
+    "home_-1.5": 0.3633,
+    "away_+1.5": 0.6367,
+    "away_-1.5": 0.2391,
+    "home_+1.5": 0.7609
    },
    "lock": {
     "home": "DET",
@@ -1408,17 +1331,17 @@
     "id": 8479973,
     "name": "Stuart Skinner",
     "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0149,
+    "gsax_per_xg": 0.0148,
     "options": [
      {
       "id": 8479973,
       "name": "Stuart Skinner",
-      "gsax_per_xg": 0.0149
+      "gsax_per_xg": 0.0148
      },
      {
       "id": 8482076,
       "name": "Nico Daws",
-      "gsax_per_xg": 0.0522
+      "gsax_per_xg": 0.0521
      }
     ]
    },
@@ -1456,66 +1379,55 @@
      "applied": false,
      "note": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnip",
      "date": "2026-12-10"
-    },
-    {
-     "name": "Nick Bjugstad",
-     "status": "Injured Reserve",
-     "playerId": 8475760,
-     "position": "C",
-     "value": -0.0609,
-     "regular": false,
-     "applied": false,
-     "note": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
-     "date": "2026-10-23"
     }
    ],
    "inj_adj_home": 0.0,
    "inj_adj_away": 0,
-   "xg_home": 3.152,
-   "xg_away": 2.89,
+   "xg_home": 3.15,
+   "xg_away": 2.887,
    "proj_home": 3.43,
    "proj_away": 3.02,
-   "p_home": 0.5675,
-   "p_away": 0.4325,
+   "p_home": 0.5677,
+   "p_away": 0.4323,
    "p_ot": 0.2357,
    "fair_ml_home": -131,
    "fair_ml_away": 131,
    "exp_total": 6.45,
    "totals": {
     "4.5": {
-     "over": 0.788,
-     "under": 0.212
+     "over": 0.7876,
+     "under": 0.2124
     },
     "5.0": {
-     "over": 0.6162,
-     "under": 0.212
+     "over": 0.6156,
+     "under": 0.2124
     },
     "5.5": {
-     "over": 0.6162,
-     "under": 0.3838
+     "over": 0.6156,
+     "under": 0.3844
     },
     "6.0": {
-     "over": 0.4751,
-     "under": 0.3838
+     "over": 0.4744,
+     "under": 0.3844
     },
     "6.5": {
-     "over": 0.4751,
-     "under": 0.5249
+     "over": 0.4744,
+     "under": 0.5256
     },
     "7.0": {
-     "over": 0.3062,
-     "under": 0.5249
+     "over": 0.3056,
+     "under": 0.5256
     },
     "7.5": {
-     "over": 0.3062,
-     "under": 0.6938
+     "over": 0.3056,
+     "under": 0.6944
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3619,
-    "away_+1.5": 0.6381,
-    "away_-1.5": 0.253,
-    "home_+1.5": 0.747
+    "home_-1.5": 0.362,
+    "away_+1.5": 0.638,
+    "away_-1.5": 0.2528,
+    "home_+1.5": 0.7472
    },
    "lock": {
     "home": "NSH",
@@ -1577,17 +1489,17 @@
     "id": 8479979,
     "name": "Jake Oettinger",
     "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0581,
+    "gsax_per_xg": 0.058,
     "options": [
      {
       "id": 8479979,
       "name": "Jake Oettinger",
-      "gsax_per_xg": 0.0581
+      "gsax_per_xg": 0.058
      },
      {
       "id": 8479193,
       "name": "Casey DeSmith",
-      "gsax_per_xg": -0.018
+      "gsax_per_xg": -0.0179
      }
     ]
    },
@@ -1605,7 +1517,7 @@
      {
       "id": 8482445,
       "name": "Devin Cooley",
-      "gsax_per_xg": 0.0391
+      "gsax_per_xg": 0.039
      }
     ]
    },
@@ -1703,51 +1615,51 @@
    ],
    "inj_adj_home": 0.078,
    "inj_adj_away": 0,
-   "xg_home": 3.297,
-   "xg_away": 2.58,
+   "xg_home": 3.298,
+   "xg_away": 2.579,
    "proj_home": 3.64,
    "proj_away": 2.53,
-   "p_home": 0.6846,
-   "p_away": 0.3154,
+   "p_home": 0.6848,
+   "p_away": 0.3152,
    "p_ot": 0.2207,
    "fair_ml_home": -217,
    "fair_ml_away": 217,
    "exp_total": 6.17,
    "totals": {
     "4.5": {
-     "over": 0.7536,
-     "under": 0.2464
+     "over": 0.7537,
+     "under": 0.2463
     },
     "5.0": {
-     "over": 0.5723,
-     "under": 0.2464
+     "over": 0.5724,
+     "under": 0.2463
     },
     "5.5": {
-     "over": 0.5723,
-     "under": 0.4277
+     "over": 0.5724,
+     "under": 0.4276
     },
     "6.0": {
-     "over": 0.4267,
-     "under": 0.4277
+     "over": 0.4268,
+     "under": 0.4276
     },
     "6.5": {
-     "over": 0.4267,
-     "under": 0.5733
+     "over": 0.4268,
+     "under": 0.5732
     },
     "7.0": {
-     "over": 0.2652,
-     "under": 0.5733
+     "over": 0.2653,
+     "under": 0.5732
     },
     "7.5": {
-     "over": 0.2652,
-     "under": 0.7348
+     "over": 0.2653,
+     "under": 0.7347
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4678,
-    "away_+1.5": 0.5322,
-    "away_-1.5": 0.1689,
-    "home_+1.5": 0.8311
+    "home_-1.5": 0.468,
+    "away_+1.5": 0.532,
+    "away_-1.5": 0.1688,
+    "home_+1.5": 0.8312
    },
    "lock": {
     "home": "DAL",
@@ -1809,12 +1721,12 @@
     "id": 8482661,
     "name": "Jesper Wallstedt",
     "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0625,
+    "gsax_per_xg": 0.0624,
     "options": [
      {
       "id": 8482661,
       "name": "Jesper Wallstedt",
-      "gsax_per_xg": 0.0625
+      "gsax_per_xg": 0.0624
      },
      {
       "id": 8479406,
@@ -1827,12 +1739,12 @@
     "id": 8475311,
     "name": "Darcy Kuemper",
     "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0444,
+    "gsax_per_xg": -0.0443,
     "options": [
      {
       "id": 8475311,
       "name": "Darcy Kuemper",
-      "gsax_per_xg": -0.0444
+      "gsax_per_xg": -0.0443
      },
      {
       "id": 8476341,
@@ -1842,7 +1754,7 @@
      {
       "id": 8484857,
       "name": "Carter George",
-      "gsax_per_xg": 0.0176
+      "gsax_per_xg": 0.0175
      }
     ]
    },
@@ -1862,51 +1774,51 @@
    "inj_away": [],
    "inj_adj_home": 0,
    "inj_adj_away": 0.0,
-   "xg_home": 3.118,
-   "xg_away": 2.541,
-   "proj_home": 3.59,
+   "xg_home": 3.12,
+   "xg_away": 2.544,
+   "proj_home": 3.6,
    "proj_away": 2.5,
-   "p_home": 0.6837,
-   "p_away": 0.3163,
+   "p_home": 0.6833,
+   "p_away": 0.3167,
    "p_ot": 0.2226,
    "fair_ml_home": -216,
    "fair_ml_away": 216,
-   "exp_total": 6.09,
+   "exp_total": 6.1,
    "totals": {
     "4.5": {
-     "over": 0.7442,
-     "under": 0.2558
+     "over": 0.7449,
+     "under": 0.2551
     },
     "5.0": {
-     "over": 0.56,
-     "under": 0.2558
+     "over": 0.5609,
+     "under": 0.2551
     },
     "5.5": {
-     "over": 0.56,
-     "under": 0.44
+     "over": 0.5609,
+     "under": 0.4391
     },
     "6.0": {
-     "over": 0.4143,
-     "under": 0.44
+     "over": 0.4152,
+     "under": 0.4391
     },
     "6.5": {
-     "over": 0.4143,
-     "under": 0.5857
+     "over": 0.4152,
+     "under": 0.5848
     },
     "7.0": {
-     "over": 0.2545,
-     "under": 0.5857
+     "over": 0.2553,
+     "under": 0.5848
     },
     "7.5": {
-     "over": 0.2545,
-     "under": 0.7455
+     "over": 0.2553,
+     "under": 0.7447
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4653,
-    "away_+1.5": 0.5347,
-    "away_-1.5": 0.1687,
-    "home_+1.5": 0.8313
+    "home_-1.5": 0.4649,
+    "away_+1.5": 0.5351,
+    "away_-1.5": 0.1691,
+    "home_+1.5": 0.8309
    },
    "lock": {
     "home": "MIN",
@@ -1968,17 +1880,17 @@
     "id": 8478024,
     "name": "Ville Husso",
     "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0536,
+    "gsax_per_xg": -0.0535,
     "options": [
      {
       "id": 8478024,
       "name": "Ville Husso",
-      "gsax_per_xg": -0.0536
+      "gsax_per_xg": -0.0535
      },
      {
       "id": 8480843,
       "name": "Lukas Dostal",
-      "gsax_per_xg": -0.0788
+      "gsax_per_xg": -0.0787
      },
      {
       "id": 8476316,
@@ -1990,18 +1902,18 @@
    "away_goalie": {
     "id": 8479394,
     "name": "Carter Hart",
-    "basis": "most starts in last 10",
+    "basis": "back-to-back: rotated from yesterday's starter",
     "gsax_per_xg": -0.0151,
     "options": [
+     {
+      "id": 8478499,
+      "name": "Adin Hill",
+      "gsax_per_xg": 0.0054
+     },
      {
       "id": 8479394,
       "name": "Carter Hart",
       "gsax_per_xg": -0.0151
-     },
-     {
-      "id": 8478499,
-      "name": "Adin Hill",
-      "gsax_per_xg": -0.0082
      }
     ]
    },
@@ -2053,6 +1965,17 @@
    ],
    "inj_away": [
     {
+     "name": "Victor Olofsson",
+     "status": "Day-To-Day",
+     "playerId": 8478109,
+     "position": "L",
+     "value": 0.0429,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-22"
+    },
+    {
      "name": "Brett Howden",
      "status": "Injured Reserve",
      "playerId": 8479353,
@@ -2066,51 +1989,51 @@
    ],
    "inj_adj_home": 0.08,
    "inj_adj_away": -0.072,
-   "xg_home": 2.872,
-   "xg_away": 3.144,
-   "proj_home": 3.31,
-   "proj_away": 3.49,
-   "p_home": 0.4704,
-   "p_away": 0.5296,
-   "p_ot": 0.2313,
-   "fair_ml_home": 113,
-   "fair_ml_away": -113,
-   "exp_total": 6.8,
+   "xg_home": 2.856,
+   "xg_away": 3.173,
+   "proj_home": 3.29,
+   "proj_away": 3.52,
+   "p_home": 0.4631,
+   "p_away": 0.5369,
+   "p_ot": 0.2307,
+   "fair_ml_home": 116,
+   "fair_ml_away": -116,
+   "exp_total": 6.81,
    "totals": {
     "4.5": {
-     "over": 0.8238,
-     "under": 0.1762
+     "over": 0.8248,
+     "under": 0.1752
     },
     "5.0": {
-     "over": 0.6671,
-     "under": 0.1762
+     "over": 0.6686,
+     "under": 0.1752
     },
     "5.5": {
-     "over": 0.6671,
-     "under": 0.3329
+     "over": 0.6686,
+     "under": 0.3314
     },
     "6.0": {
-     "over": 0.5305,
-     "under": 0.3329
+     "over": 0.5322,
+     "under": 0.3314
     },
     "6.5": {
-     "over": 0.5305,
-     "under": 0.4695
+     "over": 0.5322,
+     "under": 0.4678
     },
     "7.0": {
-     "over": 0.3585,
-     "under": 0.4695
+     "over": 0.3601,
+     "under": 0.4678
     },
     "7.5": {
-     "over": 0.3585,
-     "under": 0.6415
+     "over": 0.3601,
+     "under": 0.6399
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2864,
-    "away_+1.5": 0.7136,
-    "away_-1.5": 0.3347,
-    "home_+1.5": 0.6653
+    "home_-1.5": 0.2809,
+    "away_+1.5": 0.7191,
+    "away_-1.5": 0.341,
+    "home_+1.5": 0.659
    },
    "lock": {
     "home": "ANA",
@@ -2182,12 +2105,12 @@
      {
       "id": 8483668,
       "name": "Nikke Kokko",
-      "gsax_per_xg": -0.0297
+      "gsax_per_xg": -0.0296
      },
      {
       "id": 8478916,
       "name": "Joey Daccord",
-      "gsax_per_xg": -0.0475
+      "gsax_per_xg": -0.0474
      }
     ]
    },
@@ -2195,17 +2118,17 @@
     "id": 8482137,
     "name": "Yaroslav Askarov",
     "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0547,
+    "gsax_per_xg": -0.0546,
     "options": [
      {
       "id": 8482137,
       "name": "Yaroslav Askarov",
-      "gsax_per_xg": -0.0547
+      "gsax_per_xg": -0.0546
      },
      {
       "id": 8477968,
       "name": "Alex Nedeljkovic",
-      "gsax_per_xg": -0.0192
+      "gsax_per_xg": -0.0191
      }
     ]
    },
@@ -2248,51 +2171,51 @@
    ],
    "inj_adj_home": 0,
    "inj_adj_away": 0,
-   "xg_home": 2.865,
-   "xg_away": 3.03,
-   "proj_home": 3.5,
+   "xg_home": 2.864,
+   "xg_away": 3.033,
+   "proj_home": 3.49,
    "proj_away": 3.2,
-   "p_home": 0.5492,
-   "p_away": 0.4508,
+   "p_home": 0.5484,
+   "p_away": 0.4516,
    "p_ot": 0.2323,
-   "fair_ml_home": -122,
-   "fair_ml_away": 122,
+   "fair_ml_home": -121,
+   "fair_ml_away": 121,
    "exp_total": 6.69,
    "totals": {
     "4.5": {
-     "over": 0.8132,
-     "under": 0.1868
+     "over": 0.8133,
+     "under": 0.1867
     },
     "5.0": {
-     "over": 0.6518,
-     "under": 0.1868
+     "over": 0.6519,
+     "under": 0.1867
     },
     "5.5": {
-     "over": 0.6518,
-     "under": 0.3482
+     "over": 0.6519,
+     "under": 0.3481
     },
     "6.0": {
-     "over": 0.5135,
-     "under": 0.3482
+     "over": 0.5136,
+     "under": 0.3481
     },
     "6.5": {
-     "over": 0.5135,
-     "under": 0.4865
+     "over": 0.5136,
+     "under": 0.4864
     },
     "7.0": {
-     "over": 0.3421,
-     "under": 0.4865
+     "over": 0.3422,
+     "under": 0.4864
     },
     "7.5": {
-     "over": 0.3421,
-     "under": 0.6579
+     "over": 0.3422,
+     "under": 0.6578
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3498,
-    "away_+1.5": 0.6502,
-    "away_-1.5": 0.2698,
-    "home_+1.5": 0.7302
+    "home_-1.5": 0.3491,
+    "away_+1.5": 0.6509,
+    "away_-1.5": 0.2705,
+    "home_+1.5": 0.7295
    },
    "lock": {
     "home": "SEA",
@@ -2344,227 +2267,227 @@
  "ratings": [
   {
    "team": "CAR",
-   "off": 3.631,
-   "def": 2.565,
-   "net": 1.065,
-   "finishing": -0.011
+   "off": 3.619,
+   "def": 2.604,
+   "net": 1.015,
+   "finishing": -0.0146
   },
   {
    "team": "COL",
-   "off": 3.361,
-   "def": 2.736,
-   "net": 0.625,
+   "off": 3.362,
+   "def": 2.738,
+   "net": 0.624,
    "finishing": 0.0058
   },
   {
    "team": "MIN",
-   "off": 3.223,
-   "def": 2.636,
+   "off": 3.226,
+   "def": 2.639,
    "net": 0.587,
    "finishing": 0.0017
   },
   {
    "team": "NJD",
-   "off": 3.256,
-   "def": 2.768,
+   "off": 3.259,
+   "def": 2.771,
    "net": 0.488,
    "finishing": 0.0093
   },
   {
+   "team": "VGK",
+   "off": 3.179,
+   "def": 2.763,
+   "net": 0.415,
+   "finishing": -0.0045
+  },
+  {
    "team": "OTT",
-   "off": 3.084,
-   "def": 2.694,
-   "net": 0.39,
+   "off": 3.083,
+   "def": 2.695,
+   "net": 0.389,
    "finishing": -0.0062
   },
   {
-   "team": "VGK",
-   "off": 3.143,
-   "def": 2.774,
-   "net": 0.369,
-   "finishing": -0.0039
-  },
-  {
-   "team": "UTA",
-   "off": 3.115,
-   "def": 2.815,
-   "net": 0.3,
-   "finishing": -0.0104
-  },
-  {
    "team": "TBL",
-   "off": 3.082,
-   "def": 2.804,
-   "net": 0.278,
+   "off": 3.083,
+   "def": 2.807,
+   "net": 0.276,
    "finishing": -0.0106
   },
   {
+   "team": "UTA",
+   "off": 3.098,
+   "def": 2.822,
+   "net": 0.275,
+   "finishing": -0.0142
+  },
+  {
    "team": "WSH",
-   "off": 3.237,
-   "def": 3.019,
-   "net": 0.218,
-   "finishing": 0.0037
+   "off": 3.238,
+   "def": 3.012,
+   "net": 0.226,
+   "finishing": 0.0033
   },
   {
    "team": "EDM",
-   "off": 2.962,
-   "def": 2.804,
-   "net": 0.159,
-   "finishing": 0.0338
+   "off": 2.963,
+   "def": 2.805,
+   "net": 0.158,
+   "finishing": 0.0337
   },
   {
    "team": "DAL",
-   "off": 2.929,
+   "off": 2.932,
    "def": 2.787,
-   "net": 0.142,
+   "net": 0.145,
    "finishing": -0.0006
   },
   {
    "team": "NSH",
-   "off": 3.007,
-   "def": 2.885,
-   "net": 0.123,
-   "finishing": -0.0056
+   "off": 3.009,
+   "def": 2.884,
+   "net": 0.125,
+   "finishing": -0.0055
   },
   {
    "team": "PHI",
-   "off": 2.896,
-   "def": 2.819,
-   "net": 0.077,
-   "finishing": -0.0232
+   "off": 2.885,
+   "def": 2.809,
+   "net": 0.076,
+   "finishing": -0.0217
   },
   {
    "team": "BUF",
-   "off": 3.154,
-   "def": 3.084,
+   "off": 3.156,
+   "def": 3.086,
    "net": 0.069,
    "finishing": 0.0069
   },
   {
    "team": "MTL",
    "off": 3.08,
-   "def": 3.032,
-   "net": 0.048,
-   "finishing": -0.0229
-  },
-  {
-   "team": "FLA",
-   "off": 3.019,
-   "def": 2.995,
-   "net": 0.024,
-   "finishing": -0.0079
+   "def": 3.034,
+   "net": 0.046,
+   "finishing": -0.0228
   },
   {
    "team": "LAK",
-   "off": 2.89,
-   "def": 2.881,
-   "net": 0.01,
-   "finishing": -0.0296
+   "off": 2.894,
+   "def": 2.882,
+   "net": 0.012,
+   "finishing": -0.0295
+  },
+  {
+   "team": "FLA",
+   "off": 3.044,
+   "def": 3.038,
+   "net": 0.006,
+   "finishing": -0.0063
   },
   {
    "team": "PIT",
-   "off": 3.035,
-   "def": 3.059,
-   "net": -0.025,
+   "off": 3.036,
+   "def": 3.06,
+   "net": -0.024,
    "finishing": -0.0085
+  },
+  {
+   "team": "STL",
+   "off": 2.957,
+   "def": 3.081,
+   "net": -0.124,
+   "finishing": 0.0277
   },
   {
    "team": "WPG",
    "off": 2.991,
-   "def": 3.13,
-   "net": -0.14,
+   "def": 3.129,
+   "net": -0.139,
    "finishing": -0.0179
   },
   {
-   "team": "STL",
-   "off": 2.917,
-   "def": 3.058,
-   "net": -0.141,
-   "finishing": 0.0242
-  },
-  {
    "team": "ANA",
-   "off": 2.939,
+   "off": 2.943,
    "def": 3.086,
-   "net": -0.146,
-   "finishing": 0.0184
+   "net": -0.143,
+   "finishing": 0.0183
   },
   {
    "team": "CBJ",
-   "off": 2.857,
-   "def": 3.014,
-   "net": -0.157,
-   "finishing": -0.0226
+   "off": 2.84,
+   "def": 3.003,
+   "net": -0.162,
+   "finishing": -0.0193
   },
   {
    "team": "NYR",
-   "off": 2.924,
-   "def": 3.118,
-   "net": -0.195,
+   "off": 2.925,
+   "def": 3.122,
+   "net": -0.197,
    "finishing": -0.0218
   },
   {
    "team": "DET",
-   "off": 2.796,
+   "off": 2.797,
    "def": 2.994,
-   "net": -0.199,
-   "finishing": -0.0365
+   "net": -0.198,
+   "finishing": -0.0364
   },
   {
    "team": "BOS",
-   "off": 2.965,
-   "def": 3.222,
-   "net": -0.257,
+   "off": 2.963,
+   "def": 3.221,
+   "net": -0.258,
    "finishing": 0.0164
   },
   {
    "team": "TOR",
-   "off": 2.761,
-   "def": 3.085,
-   "net": -0.324,
-   "finishing": 0.0014
+   "off": 2.756,
+   "def": 3.089,
+   "net": -0.332,
+   "finishing": -0.0045
   },
   {
    "team": "NYI",
    "off": 2.877,
-   "def": 3.211,
-   "net": -0.334,
+   "def": 3.213,
+   "net": -0.336,
    "finishing": -0.0235
   },
   {
    "team": "SJS",
-   "off": 2.83,
-   "def": 3.183,
-   "net": -0.353,
+   "off": 2.834,
+   "def": 3.182,
+   "net": -0.348,
    "finishing": -0.0143
   },
   {
    "team": "SEA",
-   "off": 2.668,
-   "def": 3.186,
+   "off": 2.67,
+   "def": 3.188,
    "net": -0.518,
-   "finishing": 0.043
+   "finishing": 0.0429
   },
   {
    "team": "CHI",
-   "off": 2.677,
-   "def": 3.273,
-   "net": -0.596,
-   "finishing": -0.0203
+   "off": 2.676,
+   "def": 3.274,
+   "net": -0.597,
+   "finishing": -0.0202
   },
   {
    "team": "CGY",
-   "off": 2.739,
-   "def": 3.392,
-   "net": -0.653,
-   "finishing": -0.0362
+   "off": 2.742,
+   "def": 3.393,
+   "net": -0.652,
+   "finishing": -0.0361
   },
   {
    "team": "VAN",
-   "off": 2.496,
-   "def": 3.429,
-   "net": -0.933,
-   "finishing": -0.0168
+   "off": 2.507,
+   "def": 3.411,
+   "net": -0.904,
+   "finishing": -0.0116
   }
  ],
  "scorecard": [
@@ -2925,7 +2848,7 @@
    "n": 3936
   }
  ],
- "goals_per_xg": 1.0174,
+ "goals_per_xg": 1.0162,
  "params": {
   "team": {
    "hl": 70,
