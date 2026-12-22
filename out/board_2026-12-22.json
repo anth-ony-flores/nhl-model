@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
  "data_through": "2026-12-21",
- "generated": "2026-12-22 16:21 MST",
+ "generated": "2026-12-22 16:31 MST",
  "league_xg60": 2.988,
  "b2b_effect": {
   "own_xg": -0.18,
@@ -987,20 +987,9 @@
    "home_goalie": {
     "id": 8482982,
     "name": "Jet Greaves",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0341,
-    "options": [
-     {
-      "id": 8482982,
-      "name": "Jet Greaves",
-      "gsax_per_xg": 0.0341
-     },
-     {
-      "id": 8475660,
-      "name": "Cam Talbot",
-      "gsax_per_xg": -0.0054
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
     "id": 8484170,
@@ -1045,7 +1034,7 @@
      "date": "2026-12-17"
     }
    ],
-   "inj_adj_home": 0.0,
+   "inj_adj_home": 0,
    "inj_adj_away": 0,
    "xg_home": 2.706,
    "xg_away": 3.309,
@@ -1269,44 +1258,55 @@
      "applied": false,
      "note": "ir-nr",
      "date": "2026-09-29"
+    },
+    {
+     "name": "Oliver Ekman-Larsson",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8475171,
+     "position": "D",
+     "value": -0.0095,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-22"
     }
    ],
    "inj_adj_home": -0.087,
-   "inj_adj_away": 0,
-   "xg_home": 3.155,
-   "xg_away": 2.539,
+   "inj_adj_away": -0.009,
+   "xg_home": 3.151,
+   "xg_away": 2.544,
    "proj_home": 3.27,
-   "proj_away": 2.73,
-   "p_home": 0.5928,
-   "p_away": 0.4072,
-   "p_ot": 0.2426,
-   "fair_ml_home": -146,
-   "fair_ml_away": 146,
-   "exp_total": 6.0,
+   "proj_away": 2.74,
+   "p_home": 0.5912,
+   "p_away": 0.4088,
+   "p_ot": 0.2428,
+   "fair_ml_home": -145,
+   "fair_ml_away": 145,
+   "exp_total": 6.01,
    "totals": {
     "4.5": {
-     "over": 0.7336,
-     "under": 0.2664
+     "over": 0.7337,
+     "under": 0.2663
     },
     "5.0": {
-     "over": 0.5441,
-     "under": 0.2664
+     "over": 0.5442,
+     "under": 0.2663
     },
     "5.5": {
-     "over": 0.5441,
-     "under": 0.4559
+     "over": 0.5442,
+     "under": 0.4558
     },
     "6.0": {
-     "over": 0.4011,
-     "under": 0.4559
+     "over": 0.4012,
+     "under": 0.4558
     },
     "6.5": {
-     "over": 0.4011,
-     "under": 0.5989
+     "over": 0.4012,
+     "under": 0.5988
     },
     "7.0": {
      "over": 0.2414,
-     "under": 0.5989
+     "under": 0.5988
     },
     "7.5": {
      "over": 0.2414,
@@ -1314,10 +1314,10 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3761,
-    "away_+1.5": 0.6239,
-    "away_-1.5": 0.2287,
-    "home_+1.5": 0.7713
+    "home_-1.5": 0.3747,
+    "away_+1.5": 0.6253,
+    "away_-1.5": 0.2298,
+    "home_+1.5": 0.7702
    },
    "lock": {
     "home": "DET",
