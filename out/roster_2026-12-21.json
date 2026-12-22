@@ -1,7 +1,7 @@
 {
  "day": "2026-12-21",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-22 02:36 UTC",
+ "fetched": "2026-12-22 02:46 UTC",
  "teams": {
   "WSH": {
    "game_id": 2026020585,
@@ -541,6 +541,13 @@
    ],
    "scratches": [
     {
+     "name": "Juuso Valimaki",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
      "name": "Nicolas Deslauriers",
      "pos": "L",
      "playerId": 8475235,
@@ -558,7 +565,6 @@
    "dressed": [
     "Shayne Gostisbehere",
     "Jalen Chatfield",
-    "Juuso Valimaki",
     "Jordan Staal",
     "K'Andre Miller",
     "Sebastian Aho",
@@ -602,6 +608,20 @@
    ],
    "scratches": [
     {
+     "name": "Dylan Coghlan",
+     "pos": "D",
+     "playerId": 8479639,
+     "regular": true,
+     "value": 0.0353
+    },
+    {
+     "name": "Kai Uchacz",
+     "pos": "C",
+     "playerId": 8485251,
+     "regular": false,
+     "value": 0.005
+    },
+    {
      "name": "Victor Olofsson",
      "pos": "L",
      "playerId": 8478109,
@@ -625,10 +645,8 @@
     "Jonas Rondbjerg",
     "Tomas Hertl",
     "Ivan Barbashev",
-    "Dylan Coghlan",
     "Mark Stone",
     "William Karlsson",
-    "Kai Uchacz",
     "Mitch Marner",
     "Adin Hill",
     "Carter Hart"
