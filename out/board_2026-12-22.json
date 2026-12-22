@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
  "data_through": "2026-12-21",
- "generated": "2026-12-22 13:00 MST",
+ "generated": "2026-12-22 15:00 MST",
  "league_xg60": 2.988,
  "b2b_effect": {
   "own_xg": -0.18,
@@ -1020,7 +1020,19 @@
      }
     ]
    },
-   "inj_home": [],
+   "inj_home": [
+    {
+     "name": "Adam Fantilli",
+     "status": "Out",
+     "playerId": 8484166,
+     "position": "C",
+     "value": -0.0244,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-22"
+    }
+   ],
    "inj_away": [
     {
      "name": "Ivan Demidov",
@@ -1045,53 +1057,53 @@
      "date": "2026-12-17"
     }
    ],
-   "inj_adj_home": 0.0,
+   "inj_adj_home": -0.024,
    "inj_adj_away": 0,
-   "xg_home": 2.706,
-   "xg_away": 3.309,
-   "proj_home": 2.74,
-   "proj_away": 3.31,
-   "p_home": 0.4006,
-   "p_away": 0.5994,
-   "p_ot": 0.2408,
-   "fair_ml_home": 150,
-   "fair_ml_away": -150,
+   "xg_home": 2.718,
+   "xg_away": 3.297,
+   "proj_home": 2.75,
+   "proj_away": 3.3,
+   "p_home": 0.4044,
+   "p_away": 0.5956,
+   "p_ot": 0.2413,
+   "fair_ml_home": 147,
+   "fair_ml_away": -147,
    "exp_total": 6.05,
    "totals": {
     "4.5": {
-     "over": 0.7391,
-     "under": 0.2609
+     "over": 0.7393,
+     "under": 0.2607
     },
     "5.0": {
-     "over": 0.5513,
-     "under": 0.2609
+     "over": 0.5514,
+     "under": 0.2607
     },
     "5.5": {
-     "over": 0.5513,
-     "under": 0.4487
+     "over": 0.5514,
+     "under": 0.4486
     },
     "6.0": {
-     "over": 0.4081,
-     "under": 0.4487
+     "over": 0.4082,
+     "under": 0.4486
     },
     "6.5": {
-     "over": 0.4081,
-     "under": 0.5919
+     "over": 0.4082,
+     "under": 0.5918
     },
     "7.0": {
-     "over": 0.2474,
-     "under": 0.5919
+     "over": 0.2475,
+     "under": 0.5918
     },
     "7.5": {
-     "over": 0.2474,
-     "under": 0.7526
+     "over": 0.2475,
+     "under": 0.7525
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2246,
-    "away_+1.5": 0.7754,
-    "away_-1.5": 0.3829,
-    "home_+1.5": 0.6171
+    "home_-1.5": 0.2273,
+    "away_+1.5": 0.7727,
+    "away_-1.5": 0.3795,
+    "home_+1.5": 0.6205
    },
    "lock": {
     "home": "CBJ",
