@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
  "data_through": "2026-12-21",
- "generated": "2026-12-22 16:42 MST",
+ "generated": "2026-12-22 16:52 MST",
  "league_xg60": 2.988,
  "b2b_effect": {
   "own_xg": -0.18,
@@ -254,20 +254,9 @@
    "away_goalie": {
     "id": 8480280,
     "name": "Jeremy Swayman",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0231,
-    "options": [
-     {
-      "id": 8480280,
-      "name": "Jeremy Swayman",
-      "gsax_per_xg": 0.0231
-     },
-     {
-      "id": 8480022,
-      "name": "Michael Dipietro",
-      "gsax_per_xg": 0.0765
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -335,6 +324,17 @@
      "applied": false,
      "note": "ir",
      "date": "2026-10-19"
+    },
+    {
+     "name": "Tony DeAngelo",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8477950,
+     "position": "D",
+     "value": -0.0296,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-22"
     }
    ],
    "inj_away": [
@@ -381,19 +381,30 @@
      "applied": false,
      "note": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal.",
      "date": "2026-12-01"
+    },
+    {
+     "name": "Ivan Ivan",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8483930,
+     "position": "C",
+     "value": -0.0113,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-22"
     }
    ],
-   "inj_adj_home": -0.038,
-   "inj_adj_away": 0.076,
-   "xg_home": 3.167,
-   "xg_away": 3.131,
-   "proj_home": 3.36,
-   "proj_away": 3.2,
-   "p_home": 0.527,
-   "p_away": 0.473,
-   "p_ot": 0.2361,
-   "fair_ml_home": -111,
-   "fair_ml_away": 111,
+   "inj_adj_home": -0.067,
+   "inj_adj_away": 0.065,
+   "xg_home": 3.176,
+   "xg_away": 3.122,
+   "proj_home": 3.37,
+   "proj_away": 3.19,
+   "p_home": 0.53,
+   "p_away": 0.47,
+   "p_ot": 0.2359,
+   "fair_ml_home": -113,
+   "fair_ml_away": 113,
    "exp_total": 6.56,
    "totals": {
     "4.5": {
@@ -409,16 +420,16 @@
      "under": 0.3675
     },
     "6.0": {
-     "over": 0.4928,
+     "over": 0.4929,
      "under": 0.3675
     },
     "6.5": {
-     "over": 0.4928,
-     "under": 0.5072
+     "over": 0.4929,
+     "under": 0.5071
     },
     "7.0": {
      "over": 0.3224,
-     "under": 0.5072
+     "under": 0.5071
     },
     "7.5": {
      "over": 0.3224,
@@ -426,10 +437,10 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.329,
-    "away_+1.5": 0.671,
-    "away_-1.5": 0.2852,
-    "home_+1.5": 0.7148
+    "home_-1.5": 0.3314,
+    "away_+1.5": 0.6686,
+    "away_-1.5": 0.283,
+    "home_+1.5": 0.717
    },
    "lock": {
     "home": "NYI",
@@ -1163,22 +1174,11 @@
     ]
    },
    "away_goalie": {
-    "id": 8476932,
-    "name": "Anthony Stolarz",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0342,
-    "options": [
-     {
-      "id": 8476932,
-      "name": "Anthony Stolarz",
-      "gsax_per_xg": 0.0342
-     },
-     {
-      "id": 8475683,
-      "name": "Sergei Bobrovsky",
-      "gsax_per_xg": -0.0217
-     }
-    ]
+    "id": 8475683,
+    "name": "Sergei Bobrovsky",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": -0.0217,
+    "options": []
    },
    "inj_home": [
     {
@@ -1276,49 +1276,49 @@
    "inj_adj_away": -0.009,
    "xg_home": 3.151,
    "xg_away": 2.544,
-   "proj_home": 3.27,
+   "proj_home": 3.44,
    "proj_away": 2.74,
-   "p_home": 0.5912,
-   "p_away": 0.4088,
-   "p_ot": 0.2428,
-   "fair_ml_home": -145,
-   "fair_ml_away": 145,
-   "exp_total": 6.01,
+   "p_home": 0.619,
+   "p_away": 0.381,
+   "p_ot": 0.2348,
+   "fair_ml_home": -162,
+   "fair_ml_away": 162,
+   "exp_total": 6.17,
    "totals": {
     "4.5": {
-     "over": 0.7337,
-     "under": 0.2663
+     "over": 0.7552,
+     "under": 0.2448
     },
     "5.0": {
-     "over": 0.5442,
-     "under": 0.2663
+     "over": 0.5726,
+     "under": 0.2448
     },
     "5.5": {
-     "over": 0.5442,
-     "under": 0.4558
+     "over": 0.5726,
+     "under": 0.4274
     },
     "6.0": {
-     "over": 0.4012,
-     "under": 0.4558
+     "over": 0.429,
+     "under": 0.4274
     },
     "6.5": {
-     "over": 0.4012,
-     "under": 0.5988
+     "over": 0.429,
+     "under": 0.571
     },
     "7.0": {
-     "over": 0.2414,
-     "under": 0.5988
+     "over": 0.2657,
+     "under": 0.571
     },
     "7.5": {
-     "over": 0.2414,
-     "under": 0.7586
+     "over": 0.2657,
+     "under": 0.7343
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3747,
-    "away_+1.5": 0.6253,
-    "away_-1.5": 0.2298,
-    "home_+1.5": 0.7702
+    "home_-1.5": 0.4035,
+    "away_+1.5": 0.5965,
+    "away_-1.5": 0.2126,
+    "home_+1.5": 0.7874
    },
    "lock": {
     "home": "DET",
