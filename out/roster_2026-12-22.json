@@ -1,7 +1,7 @@
 {
  "day": "2026-12-22",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-23 00:48 UTC",
+ "fetched": "2026-12-23 00:58 UTC",
  "teams": {
   "STL": {
    "game_id": 2026020590,
@@ -776,28 +776,145 @@
    "game_id": 2026020596,
    "opp": "NSH",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8479973,
+    "name": "Stuart Skinner"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8483711,
+     "name": "Domenic DiVincentiis",
+     "starter": false
+    },
+    {
+     "id": 8479973,
+     "name": "Stuart Skinner",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Lucas Wahlin",
+     "pos": "R",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Elias Salomonsson",
+     "pos": "D",
+     "playerId": 8483510,
+     "regular": true,
+     "value": 0.0633
+    },
+    {
+     "name": "Nico Daws",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Neal Pionk",
+    "Vladislav Namestnikov",
+    "Henry Thrun",
+    "Alex Iafallo",
+    "Gabriel Vilardi",
+    "Adam Lowry",
+    "Dawson Mercer",
+    "Haydn Fleury",
+    "Isak Ros\u00e3\u0089N",
+    "Morgan Barron",
+    "Mario Ferraro",
+    "Josh Morrissey",
+    "Cole Koepke",
+    "Dylan Samberg",
+    "Mark Scheifele",
+    "Viggo Bj\u00e3\u0096Rck",
+    "Kyle Connor",
+    "Cole Perfetti",
+    "Domenic Divincentiis",
+    "Stuart Skinner"
+   ]
   },
   "NSH": {
    "game_id": 2026020596,
    "opp": "WPG",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8477424,
+    "name": "Juuse Saros"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8481020,
+     "name": "Justus Annunen",
+     "starter": false
+    },
+    {
+     "id": 8477424,
+     "name": "Juuse Saros",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nick Perbix",
+     "pos": "D",
+     "playerId": 8480246,
+     "regular": true,
+     "value": -0.1213
+    },
+    {
+     "name": "Reid Schaefer",
+     "pos": "L",
+     "playerId": 8483513,
+     "regular": true,
+     "value": -0.046
+    },
+    {
+     "name": "Vitali Pinchuk",
+     "pos": "C",
+     "playerId": 8486189,
+     "regular": false,
+     "value": -0.025
+    }
+   ],
+   "dressed": [
+    "Adam Wilsby",
+    "Jayden Struble",
+    "Filip Forsberg",
+    "Alexander Kerfoot",
+    "Shane Wright",
+    "Jack Drury",
+    "Nils Hoglander",
+    "Mavrik Bourque",
+    "Nino Niederreiter",
+    "Nicolas Hague",
+    "Daemon Hunt",
+    "Roman Josi",
+    "Brady Skjei",
+    "Ross Colton",
+    "Jonathan Marchessault",
+    "Adam Edstrom",
+    "Ryan O'Reilly",
+    "Steven Stamkos",
+    "Justus Annunen",
+    "Juuse Saros"
+   ]
   },
   "CGY": {
    "game_id": 2026020597,
    "opp": "DAL",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8481692,
+    "name": "Dustin Wolf"
+   },
    "dressed_goalies": [
     {
      "id": 8482445,
@@ -807,7 +924,7 @@
     {
      "id": 8481692,
      "name": "Dustin Wolf",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -861,7 +978,10 @@
    "opp": "CGY",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8479979,
+    "name": "Jake Oettinger"
+   },
    "dressed_goalies": [
     {
      "id": 8479193,
@@ -871,7 +991,7 @@
     {
      "id": 8479979,
      "name": "Jake Oettinger",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -881,6 +1001,13 @@
      "playerId": 8477335,
      "regular": true,
      "value": -0.0667
+    },
+    {
+     "name": "Matthew Seminoff",
+     "pos": "R",
+     "playerId": 8483514,
+     "regular": false,
+     "value": 0.0012
     },
     {
      "name": "Dylan Hryckowian",
@@ -905,7 +1032,6 @@
     "Esa Lindell",
     "Roope Hintz",
     "Arttu Hyry",
-    "Matthew Seminoff",
     "Justin Hryckowian",
     "Wyatt Johnston",
     "Thomas Harley",
@@ -919,12 +1045,15 @@
    "opp": "MIN",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8476341,
+    "name": "Anton Forsberg"
+   },
    "dressed_goalies": [
     {
      "id": 8476341,
      "name": "Anton Forsberg",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8484857,
@@ -983,12 +1112,15 @@
    "opp": "LAK",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8482661,
+    "name": "Jesper Wallstedt"
+   },
    "dressed_goalies": [
     {
      "id": 8482661,
      "name": "Jesper Wallstedt",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8479406,
