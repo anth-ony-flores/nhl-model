@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
  "data_through": "2026-12-21",
- "generated": "2026-12-22 17:22 MST",
+ "generated": "2026-12-22 17:33 MST",
  "league_xg60": 2.988,
  "b2b_effect": {
   "own_xg": -0.18,
@@ -1649,6 +1649,17 @@
      "applied": false,
      "note": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports.",
      "date": "2026-12-07"
+    },
+    {
+     "name": "Kyle Burroughs",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8477335,
+     "position": "D",
+     "value": -0.0667,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-22"
     }
    ],
    "inj_away": [
@@ -1686,53 +1697,53 @@
      "date": "2026-11-08"
     }
    ],
-   "inj_adj_home": 0.078,
+   "inj_adj_home": 0.011,
    "inj_adj_away": 0.122,
-   "xg_home": 3.359,
-   "xg_away": 2.518,
-   "proj_home": 3.7,
-   "proj_away": 2.47,
-   "p_home": 0.7029,
-   "p_away": 0.2971,
-   "p_ot": 0.2155,
-   "fair_ml_home": -237,
-   "fair_ml_away": 237,
+   "xg_home": 3.392,
+   "xg_away": 2.485,
+   "proj_home": 3.73,
+   "proj_away": 2.44,
+   "p_home": 0.7126,
+   "p_away": 0.2874,
+   "p_ot": 0.2126,
+   "fair_ml_home": -248,
+   "fair_ml_away": 248,
    "exp_total": 6.17,
    "totals": {
     "4.5": {
-     "over": 0.7537,
-     "under": 0.2463
+     "over": 0.7536,
+     "under": 0.2464
     },
     "5.0": {
-     "over": 0.573,
-     "under": 0.2463
+     "over": 0.5732,
+     "under": 0.2464
     },
     "5.5": {
-     "over": 0.573,
-     "under": 0.427
+     "over": 0.5732,
+     "under": 0.4268
     },
     "6.0": {
-     "over": 0.4267,
-     "under": 0.427
+     "over": 0.4266,
+     "under": 0.4268
     },
     "6.5": {
-     "over": 0.4267,
-     "under": 0.5733
+     "over": 0.4266,
+     "under": 0.5734
     },
     "7.0": {
-     "over": 0.2657,
-     "under": 0.5733
+     "over": 0.2659,
+     "under": 0.5734
     },
     "7.5": {
-     "over": 0.2657,
-     "under": 0.7343
+     "over": 0.2659,
+     "under": 0.7341
     }
    },
    "puck_line": {
-    "home_-1.5": 0.487,
-    "away_+1.5": 0.513,
-    "away_-1.5": 0.1573,
-    "home_+1.5": 0.8427
+    "home_-1.5": 0.4975,
+    "away_+1.5": 0.5025,
+    "away_-1.5": 0.1512,
+    "home_+1.5": 0.8488
    },
    "lock": {
     "home": "DAL",
@@ -1809,10 +1820,10 @@
     ]
    },
    "away_goalie": {
-    "id": 8475311,
-    "name": "Darcy Kuemper",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0443,
+    "id": 8476341,
+    "name": "Anton Forsberg",
+    "basis": "projected goalie not dressed (NHL game roster); next in recent starts",
+    "gsax_per_xg": 0.0147,
     "options": [
      {
       "id": 8475311,
@@ -1842,6 +1853,17 @@
      "applied": false,
      "note": "Trenin (lower body) is expected to undergo surgery and miss the next 10-12 weeks, Michael Russo of The Athletic reports Saturday.",
      "date": "2026-12-12"
+    },
+    {
+     "name": "Matt Kiersted",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8482641,
+     "position": "D",
+     "value": -0.007,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-22"
     }
    ],
    "inj_away": [
@@ -1855,55 +1877,66 @@
      "applied": true,
      "note": "out",
      "date": "2026-12-22"
+    },
+    {
+     "name": "Cody Ceci",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8476879,
+     "position": "D",
+     "value": -0.0724,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-22"
     }
    ],
-   "inj_adj_home": 0,
-   "inj_adj_away": -0.002,
-   "xg_home": 3.119,
-   "xg_away": 2.545,
-   "proj_home": 3.6,
-   "proj_away": 2.5,
-   "p_home": 0.6829,
-   "p_away": 0.3171,
-   "p_ot": 0.2226,
-   "fair_ml_home": -215,
-   "fair_ml_away": 215,
-   "exp_total": 6.1,
+   "inj_adj_home": -0.007,
+   "inj_adj_away": -0.074,
+   "xg_home": 3.086,
+   "xg_away": 2.578,
+   "proj_home": 3.38,
+   "proj_away": 2.54,
+   "p_home": 0.6448,
+   "p_away": 0.3552,
+   "p_ot": 0.2358,
+   "fair_ml_home": -182,
+   "fair_ml_away": 182,
+   "exp_total": 5.92,
    "totals": {
     "4.5": {
-     "over": 0.7449,
-     "under": 0.2551
+     "over": 0.7213,
+     "under": 0.2787
     },
     "5.0": {
-     "over": 0.5609,
-     "under": 0.2551
+     "over": 0.5297,
+     "under": 0.2787
     },
     "5.5": {
-     "over": 0.5609,
-     "under": 0.4391
+     "over": 0.5297,
+     "under": 0.4703
     },
     "6.0": {
-     "over": 0.4152,
-     "under": 0.4391
+     "over": 0.3856,
+     "under": 0.4703
     },
     "6.5": {
-     "over": 0.4152,
-     "under": 0.5848
+     "over": 0.3856,
+     "under": 0.6144
     },
     "7.0": {
-     "over": 0.2552,
-     "under": 0.5848
+     "over": 0.2294,
+     "under": 0.6144
     },
     "7.5": {
-     "over": 0.2552,
-     "under": 0.7448
+     "over": 0.2294,
+     "under": 0.7706
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4646,
-    "away_+1.5": 0.5354,
-    "away_-1.5": 0.1693,
-    "home_+1.5": 0.8307
+    "home_-1.5": 0.4227,
+    "away_+1.5": 0.5773,
+    "away_-1.5": 0.1921,
+    "home_+1.5": 0.8079
    },
    "lock": {
     "home": "MIN",
