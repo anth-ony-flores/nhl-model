@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
  "data_through": "2026-12-21",
- "generated": "2026-12-22 19:21 MST",
+ "generated": "2026-12-22 19:31 MST",
  "league_xg60": 2.988,
  "b2b_effect": {
   "own_xg": -0.18,
@@ -2141,7 +2141,8 @@
     },
     "home_goalie": "Ville Husso",
     "away_goalie": "Carter Hart"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020599,
@@ -2177,22 +2178,11 @@
     ]
    },
    "away_goalie": {
-    "id": 8482137,
-    "name": "Yaroslav Askarov",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0546,
-    "options": [
-     {
-      "id": 8482137,
-      "name": "Yaroslav Askarov",
-      "gsax_per_xg": -0.0546
-     },
-     {
-      "id": 8477968,
-      "name": "Alex Nedeljkovic",
-      "gsax_per_xg": -0.0191
-     }
-    ]
+    "id": 8477968,
+    "name": "Alex Nedeljkovic",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": -0.0191,
+    "options": []
    },
    "inj_home": [
     {
@@ -2229,55 +2219,77 @@
      "applied": false,
      "note": "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road trip, Max Miller of NHL.com reports.",
      "date": "2026-12-14"
+    },
+    {
+     "name": "Ty Dellandrea",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8480848,
+     "position": "C",
+     "value": -0.0869,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Ivar Stenberg",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8486103,
+     "position": "L",
+     "value": 0.0652,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-22"
     }
    ],
    "inj_adj_home": 0,
-   "inj_adj_away": 0,
-   "xg_home": 2.864,
-   "xg_away": 3.033,
-   "proj_home": 3.49,
-   "proj_away": 3.2,
-   "p_home": 0.5484,
-   "p_away": 0.4516,
-   "p_ot": 0.2323,
-   "fair_ml_home": -121,
-   "fair_ml_away": 121,
-   "exp_total": 6.69,
+   "inj_adj_away": -0.022,
+   "xg_home": 2.853,
+   "xg_away": 3.044,
+   "proj_home": 3.37,
+   "proj_away": 3.21,
+   "p_home": 0.5271,
+   "p_away": 0.4729,
+   "p_ot": 0.2356,
+   "fair_ml_home": -111,
+   "fair_ml_away": 111,
+   "exp_total": 6.58,
    "totals": {
     "4.5": {
-     "over": 0.8133,
-     "under": 0.1867
+     "over": 0.8021,
+     "under": 0.1979
     },
     "5.0": {
-     "over": 0.6519,
-     "under": 0.1867
+     "over": 0.6357,
+     "under": 0.1979
     },
     "5.5": {
-     "over": 0.6519,
-     "under": 0.3481
+     "over": 0.6357,
+     "under": 0.3643
     },
     "6.0": {
-     "over": 0.5136,
-     "under": 0.3481
+     "over": 0.4963,
+     "under": 0.3643
     },
     "6.5": {
-     "over": 0.5136,
-     "under": 0.4864
+     "over": 0.4963,
+     "under": 0.5037
     },
     "7.0": {
-     "over": 0.3422,
-     "under": 0.4864
+     "over": 0.3256,
+     "under": 0.5037
     },
     "7.5": {
-     "over": 0.3422,
-     "under": 0.6578
+     "over": 0.3256,
+     "under": 0.6744
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3491,
-    "away_+1.5": 0.6509,
-    "away_-1.5": 0.2705,
-    "home_+1.5": 0.7295
+    "home_-1.5": 0.3293,
+    "away_+1.5": 0.6707,
+    "away_-1.5": 0.2855,
+    "home_+1.5": 0.7145
    },
    "lock": {
     "home": "SEA",

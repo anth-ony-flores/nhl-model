@@ -1,7 +1,7 @@
 {
  "day": "2026-12-22",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-23 02:21 UTC",
+ "fetched": "2026-12-23 02:31 UTC",
  "teams": {
   "STL": {
    "game_id": 2026020590,
@@ -1180,19 +1180,19 @@
    "home": false,
    "lineup_posted": true,
    "starter": {
-    "id": 8478499,
-    "name": "Adin Hill"
+    "id": 8479394,
+    "name": "Carter Hart"
    },
    "dressed_goalies": [
     {
      "id": 8478499,
      "name": "Adin Hill",
-     "starter": true
+     "starter": false
     },
     {
      "id": 8479394,
      "name": "Carter Hart",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -1202,6 +1202,13 @@
      "playerId": 8478397,
      "regular": true,
      "value": -0.0692
+    },
+    {
+     "name": "Kai Uchacz",
+     "pos": "C",
+     "playerId": 8485251,
+     "regular": false,
+     "value": 0.005
     },
     {
      "name": "Victor Olofsson",
@@ -1229,7 +1236,6 @@
     "Dylan Coghlan",
     "Mark Stone",
     "William Karlsson",
-    "Kai Uchacz",
     "Mitch Marner",
     "Adin Hill",
     "Carter Hart"
@@ -1297,21 +1303,132 @@
    "game_id": 2026020599,
    "opp": "SEA",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8477968,
+    "name": "Alex Nedeljkovic"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8477480,
+     "name": "Eric Comrie",
+     "starter": false
+    },
+    {
+     "id": 8477968,
+     "name": "Alex Nedeljkovic",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nolan Allan",
+     "pos": "D",
+     "playerId": 8482700,
+     "regular": false,
+     "value": -0.0755
+    },
+    {
+     "name": "Ty Dellandrea",
+     "pos": "C",
+     "playerId": 8480848,
+     "regular": true,
+     "value": -0.0869
+    },
+    {
+     "name": "Ivar Stenberg",
+     "pos": "L",
+     "playerId": 8486103,
+     "regular": true,
+     "value": 0.0652
+    }
+   ],
+   "dressed": [
+    "Will Smith",
+    "Sam Dickinson",
+    "Michael Kesselring",
+    "Dmitry Orlov",
+    "Alexander Wennberg",
+    "Barclay Goodrow",
+    "Darnell Nurse",
+    "Mason Marchment",
+    "Luca Cagnoni",
+    "Kiefer Sherwood",
+    "Cam Lund",
+    "Collin Graf",
+    "Zack Ostapchuk",
+    "Jacob Trouba",
+    "Macklin Celebrini",
+    "Tyler Toffoli",
+    "Michael Misa",
+    "Adam Gaudette",
+    "Eric Comrie",
+    "Alex Nedeljkovic"
+   ]
   },
   "SEA": {
    "game_id": 2026020599,
    "opp": "SJS",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8475831,
+     "name": "Philipp Grubauer",
+     "starter": false
+    },
+    {
+     "id": 8478916,
+     "name": "Joey Daccord",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Cale Fleury",
+     "pos": "D",
+     "playerId": 8479985,
+     "regular": false,
+     "value": 0.0562
+    },
+    {
+     "name": "Curtis Douglas",
+     "pos": "C",
+     "playerId": 8480876,
+     "regular": false,
+     "value": 0.0254
+    },
+    {
+     "name": "Ville Ottavainen",
+     "pos": "D",
+     "playerId": 8482866,
+     "regular": false,
+     "value": -0.0412
+    }
+   ],
+   "dressed": [
+    "Adam Larsson",
+    "Jordan Eberle",
+    "Chandler Stephenson",
+    "Matty Beniers",
+    "Jared Mccann",
+    "Ryan Winterton",
+    "Josh Mahura",
+    "Vince Dunn",
+    "Ryker Evans",
+    "Ryan Lindgren",
+    "Jagger Firkus",
+    "Ben Meyers",
+    "Brandon Montour",
+    "Jacob Melanson",
+    "Matthew Wood",
+    "Bobby Mcmann",
+    "Kaapo Kakko",
+    "Freddy Gaudreau",
+    "Philipp Grubauer",
+    "Joey Daccord"
+   ]
   }
  }
 }
