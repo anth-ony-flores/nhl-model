@@ -1,7 +1,7 @@
 {
  "day": "2026-12-22",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-22 19:31",
+ "fetched": "2026-12-22 19:42",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -705,8 +705,19 @@
    ]
   },
   "SJS": {
-   "missing_value": 0,
+   "missing_value": 0.0652,
    "players": [
+    {
+     "name": "Ivar Stenberg",
+     "status": "Out",
+     "playerId": 8486103,
+     "position": "L",
+     "value": 0.0652,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-23"
+    },
     {
      "name": "Igor Chernyshov",
      "status": "Injured Reserve",
@@ -960,29 +971,18 @@
    ]
   },
   "VGK": {
-   "missing_value": -0.1411,
+   "missing_value": -0.029,
    "players": [
     {
-     "name": "Rasmus Andersson",
-     "status": "Out",
-     "playerId": 8478397,
-     "position": "D",
-     "value": -0.0692,
-     "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2026-12-23"
-    },
-    {
      "name": "Victor Olofsson",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8478109,
      "position": "L",
      "value": 0.0429,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-22"
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-23"
     },
     {
      "name": "Brett Howden",
