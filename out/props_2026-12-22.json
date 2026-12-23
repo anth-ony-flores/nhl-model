@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-23T00:02:35Z",
+ "generated": "2026-12-23T00:12:48Z",
  "data_through": "2026-12-21",
  "picks_enabled": false,
  "params": {
@@ -11,24 +11,15 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 411,
-  "checked": 402,
-  "first_is_over": 402,
+  "pairs": 186,
+  "checked": 183,
+  "first_is_over": 183,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 807,
- "unmatched": [
-  {
-   "espn_id": "4996083",
-   "name": "Jason Polin",
-   "team": "BUF",
-   "market": "goal",
-   "game": "BUF@PIT",
-   "why": "no MoneyPuck skater match (no recent games?)"
-  }
- ],
- "unmatched_rate": 0.0012,
+ "lines": 366,
+ "unmatched": [],
+ "unmatched_rate": 0.0,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -64,9 +55,9 @@
    "away_name": "Blues",
    "home_name": "Lightning",
    "start_utc": "2026-12-23T00:00:00Z",
-   "state": "pre",
-   "detail": "12/22 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "18:12 - 1st",
+   "frozen": true,
    "goal_factor": {
     "STL": 0.877,
     "TBL": 1.098
@@ -2683,9 +2674,9 @@
    "away_name": "Bruins",
    "home_name": "Islanders",
    "start_utc": "2026-12-23T00:00:00Z",
-   "state": "pre",
-   "detail": "12/22 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "18:12 - 1st",
+   "frozen": true,
    "goal_factor": {
     "BOS": 1.071,
     "NYI": 1.11
@@ -5220,9 +5211,9 @@
    "away_name": "Devils",
    "home_name": "Rangers",
    "start_utc": "2026-12-23T00:00:00Z",
-   "state": "pre",
-   "detail": "12/22 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "17:44 - 1st",
+   "frozen": true,
    "goal_factor": {
     "NJD": 1.037,
     "NYR": 0.928
@@ -7664,9 +7655,9 @@
    "away_name": "Sabres",
    "home_name": "Penguins",
    "start_utc": "2026-12-23T00:00:00Z",
-   "state": "pre",
-   "detail": "12/22 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "17:37 - 1st",
+   "frozen": true,
    "goal_factor": {
     "BUF": 1.043,
     "PIT": 1.012
@@ -9869,9 +9860,9 @@
    "away_name": "Canadiens",
    "home_name": "Blue Jackets",
    "start_utc": "2026-12-23T00:00:00Z",
-   "state": "pre",
-   "detail": "12/22 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "17:34 - 1st",
+   "frozen": true,
    "goal_factor": {
     "MTL": 1.05,
     "CBJ": 1.01
@@ -11909,9 +11900,9 @@
    "away_name": "Maple Leafs",
    "home_name": "Red Wings",
    "start_utc": "2026-12-23T00:00:00Z",
-   "state": "pre",
-   "detail": "12/22 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "18:11 - 1st",
+   "frozen": true,
    "goal_factor": {
     "TOR": 0.936,
     "DET": 1.117
@@ -19610,9 +19601,9 @@
       "opp": "LAK",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "+145",
+      "over": "+150",
       "over_open": "+175",
-      "under": "-195",
+      "under": "-200",
       "under_open": "-240",
       "updated": "2026-12-22T14:47Z",
       "player_id": 8480800,
@@ -19627,11 +19618,11 @@
        "2.5": 0.0968,
        "3.5": 0.0247
       },
-      "mkt_over": 0.3818,
-      "edge_over": -0.0859,
-      "edge_under": 0.0859,
+      "mkt_over": 0.375,
+      "edge_over": -0.0792,
+      "edge_under": 0.0792,
       "lean": "Under",
-      "edge": 0.0859,
+      "edge": 0.0792,
       "strong": true
      },
      {
