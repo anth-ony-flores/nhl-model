@@ -1,7 +1,7 @@
 {
  "day": "2026-12-26",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-26 16:43",
+ "fetched": "2026-12-26 16:53",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -667,8 +667,19 @@
    ]
   },
   "PIT": {
-   "missing_value": 0.0335,
+   "missing_value": 0.0665,
    "players": [
+    {
+     "name": "Evgeni Malkin",
+     "status": "Out",
+     "playerId": 8471215,
+     "position": "C",
+     "value": 0.033,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-26"
+    },
     {
      "name": "Samuel Girard",
      "status": "Injured Reserve",
@@ -679,17 +690,6 @@
      "applied": true,
      "note": "ir",
      "date": "2026-12-26"
-    },
-    {
-     "name": "Evgeni Malkin",
-     "status": "Day-To-Day",
-     "playerId": 8471215,
-     "position": "C",
-     "value": 0.033,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
     },
     {
      "name": "Rickard Rakell",

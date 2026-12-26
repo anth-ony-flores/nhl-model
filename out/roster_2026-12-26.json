@@ -1,7 +1,7 @@
 {
  "day": "2026-12-26",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-26 23:43 UTC",
+ "fetched": "2026-12-26 23:53 UTC",
  "teams": {
   "TBL": {
    "game_id": 2026020601,
@@ -261,11 +261,68 @@
    "game_id": 2026020603,
    "opp": "BUF",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8476945,
+    "name": "Connor Hellebuyck"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8474596,
+     "name": "Jake Allen",
+     "starter": false
+    },
+    {
+     "id": 8476945,
+     "name": "Connor Hellebuyck",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Cody Glass",
+     "pos": "C",
+     "playerId": 8479996,
+     "regular": true,
+     "value": -0.0253
+    },
+    {
+     "name": "Topias Vilen",
+     "pos": "D",
+     "playerId": 8482873,
+     "regular": false,
+     "value": 0.0246
+    },
+    {
+     "name": "Ben Steeves",
+     "pos": "L",
+     "playerId": 8484834,
+     "regular": false,
+     "value": -0.0099
+    }
+   ],
+   "dressed": [
+    "Brenden Dillon",
+    "Dougie Hamilton",
+    "Stefan Noesen",
+    "Nico Hischier",
+    "Connor Brown",
+    "Evan Rodrigues",
+    "Timo Meier",
+    "Anthony Mantha",
+    "Luke Hughes",
+    "Declan Chisholm",
+    "Anton Silaev",
+    "Jesper Bratt",
+    "Jesper Boqvist",
+    "Jonas Siegenthaler",
+    "Luke Evangelista",
+    "Arseny Gritsyuk",
+    "Jack Hughes",
+    "Amadeus Lombardi",
+    "Jake Allen",
+    "Connor Hellebuyck"
+   ]
   },
   "BUF": {
    "game_id": 2026020603,
@@ -288,7 +345,29 @@
      "starter": true
     }
    ],
-   "scratches": [],
+   "scratches": [
+    {
+     "name": "Jiri Kulich",
+     "pos": "C",
+     "playerId": 8483468,
+     "regular": true,
+     "value": 0.0484
+    },
+    {
+     "name": "Louis Crevier",
+     "pos": "D",
+     "playerId": 8481806,
+     "regular": true,
+     "value": -0.1285
+    },
+    {
+     "name": "Ukko-Pekka Luukkonen",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
    "dressed": [
     "Braden Schneider",
     "Zach Benson",
@@ -339,6 +418,13 @@
      "value": -0.009
     },
     {
+     "name": "Dakota Mermis",
+     "pos": "D",
+     "playerId": 8477541,
+     "regular": true,
+     "value": 0.054
+    },
+    {
      "name": "Ben Danford",
      "pos": "D",
      "playerId": 8484805,
@@ -354,7 +440,6 @@
     "Brandon Duhaime",
     "Troy Stecher",
     "Auston Matthews",
-    "Dakota Mermis",
     "Darren Raddysh",
     "Morgan Rielly",
     "Easton Cowan",
@@ -431,33 +516,150 @@
    "game_id": 2026020606,
    "opp": "CAR",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8481668,
+    "name": "Arturs Silovs"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8483703,
+     "name": "Sergei Murashov",
+     "starter": false
+    },
+    {
+     "id": 8481668,
+     "name": "Arturs Silovs",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "David Gustafsson",
+     "pos": "C",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Chase Pietila",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Evgeni Malkin",
+     "pos": "C",
+     "playerId": 8471215,
+     "regular": true,
+     "value": 0.033
+    }
+   ],
+   "dressed": [
+    "Rutger Mcgroarty",
+    "Kaedan Korczak",
+    "Nick Robertson",
+    "Bryan Rust",
+    "Tommy Novak",
+    "Connor Dewar",
+    "Hendrix Lapierre",
+    "Bill Zonnon",
+    "Spencer Stastney",
+    "Elmer Soderblom",
+    "Ville Koivunen",
+    "Kris Letang",
+    "Erik Karlsson",
+    "Declan Carlile",
+    "Nick Blankenburg",
+    "Ben Kindel",
+    "Atley Calvert",
+    "Sidney Crosby",
+    "Sergei Murashov",
+    "Arturs Silovs"
+   ]
   },
   "CAR": {
    "game_id": 2026020606,
    "opp": "PIT",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8481611,
+    "name": "Pyotr Kochetkov"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8483548,
+     "name": "Brandon Bussi",
+     "starter": false
+    },
+    {
+     "id": 8481611,
+     "name": "Pyotr Kochetkov",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Juuso Valimaki",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Nicolas Deslauriers",
+     "pos": "L",
+     "playerId": 8475235,
+     "regular": true,
+     "value": -0.0503
+    },
+    {
+     "name": "Jesperi Kotkaniemi",
+     "pos": "C",
+     "playerId": 8480829,
+     "regular": false,
+     "value": -0.0714
+    }
+   ],
+   "dressed": [
+    "Shayne Gostisbehere",
+    "Jalen Chatfield",
+    "Jordan Staal",
+    "K'Andre Miller",
+    "Sebastian Aho",
+    "Alexander Nikishin",
+    "Logan Stankoven",
+    "Seth Jarvis",
+    "Sean Walker",
+    "Nikolaj Ehlers",
+    "William Carrier",
+    "Andrei Svechnikov",
+    "Jordan Martinook",
+    "Eric Robinson",
+    "Jackson Blake",
+    "Taylor Hall",
+    "Jaccob Slavin",
+    "Mark Jankowski",
+    "Brandon Bussi",
+    "Pyotr Kochetkov"
+   ]
   },
   "DET": {
    "game_id": 2026020607,
    "opp": "NSH",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8485545,
+    "name": "Michal Postava"
+   },
    "dressed_goalies": [
     {
      "id": 8485545,
      "name": "Michal Postava",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8476434,
@@ -516,7 +718,10 @@
    "opp": "DET",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8477424,
+    "name": "Juuse Saros"
+   },
    "dressed_goalies": [
     {
      "id": 8481020,
@@ -526,7 +731,7 @@
     {
      "id": 8477424,
      "name": "Juuse Saros",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -536,6 +741,13 @@
      "playerId": 8480246,
      "regular": true,
      "value": -0.1213
+    },
+    {
+     "name": "Reid Schaefer",
+     "pos": "L",
+     "playerId": 8483513,
+     "regular": true,
+     "value": -0.046
     },
     {
      "name": "Vitali Pinchuk",
@@ -556,7 +768,6 @@
     "Mavrik Bourque",
     "Nino Niederreiter",
     "Nicolas Hague",
-    "Reid Schaefer",
     "Daemon Hunt",
     "Roman Josi",
     "Brady Skjei",
