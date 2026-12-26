@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
  "data_through": "2026-12-22",
- "generated": "2026-12-26 16:33 MST",
+ "generated": "2026-12-26 16:43 MST",
  "league_xg60": 2.989,
  "b2b_effect": {
   "own_xg": -0.193,
@@ -221,20 +221,9 @@
    "home_goalie": {
     "id": 8480022,
     "name": "Michael Dipietro",
-    "basis": "projected goalie not dressed (NHL game roster); next in recent starts",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0763,
-    "options": [
-     {
-      "id": 8480280,
-      "name": "Jeremy Swayman",
-      "gsax_per_xg": 0.0072
-     },
-     {
-      "id": 8480022,
-      "name": "Michael Dipietro",
-      "gsax_per_xg": 0.0763
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
     "id": 8473575,
@@ -287,6 +276,17 @@
      "applied": false,
      "note": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal.",
      "date": "2026-12-01"
+    },
+    {
+     "name": "Sean Kuraly",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8476374,
+     "position": "C",
+     "value": 0.0181,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-26"
     }
    ],
    "inj_away": [
@@ -357,17 +357,17 @@
      "date": "2026-10-19"
     }
    ],
-   "inj_adj_home": -0.088,
+   "inj_adj_home": -0.07,
    "inj_adj_away": -0.038,
-   "xg_home": 3.154,
-   "xg_away": 2.992,
+   "xg_home": 3.145,
+   "xg_away": 3.001,
    "proj_home": 3.35,
-   "proj_away": 2.92,
-   "p_home": 0.5744,
-   "p_away": 0.4256,
-   "p_ot": 0.2388,
-   "fair_ml_home": -135,
-   "fair_ml_away": 135,
+   "proj_away": 2.93,
+   "p_home": 0.5715,
+   "p_away": 0.4285,
+   "p_ot": 0.2391,
+   "fair_ml_home": -133,
+   "fair_ml_away": 133,
    "exp_total": 6.27,
    "totals": {
     "4.5": {
@@ -383,27 +383,27 @@
      "under": 0.4122
     },
     "6.0": {
-     "over": 0.4455,
+     "over": 0.4454,
      "under": 0.4122
     },
     "6.5": {
-     "over": 0.4455,
-     "under": 0.5545
+     "over": 0.4454,
+     "under": 0.5546
     },
     "7.0": {
-     "over": 0.2795,
-     "under": 0.5545
+     "over": 0.2794,
+     "under": 0.5546
     },
     "7.5": {
-     "over": 0.2795,
-     "under": 0.7205
+     "over": 0.2794,
+     "under": 0.7206
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3648,
-    "away_+1.5": 0.6352,
-    "away_-1.5": 0.2455,
-    "home_+1.5": 0.7545
+    "home_-1.5": 0.3622,
+    "away_+1.5": 0.6378,
+    "away_-1.5": 0.2476,
+    "home_+1.5": 0.7524
    },
    "lock": {
     "home": "BOS",
@@ -462,22 +462,11 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8480045,
-    "name": "Ukko-Pekka Luukkonen",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0233,
-    "options": [
-     {
-      "id": 8480045,
-      "name": "Ukko-Pekka Luukkonen",
-      "gsax_per_xg": 0.0233
-     },
-     {
-      "id": 8481551,
-      "name": "Colten Ellis",
-      "gsax_per_xg": 0.0197
-     }
-    ]
+    "id": 8481551,
+    "name": "Colten Ellis",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0197,
+    "options": []
    },
    "away_goalie": {
     "id": 8476945,
@@ -594,48 +583,48 @@
    "xg_home": 2.908,
    "xg_away": 3.398,
    "proj_home": 3.08,
-   "proj_away": 3.53,
-   "p_home": 0.4249,
-   "p_away": 0.5751,
-   "p_ot": 0.2318,
-   "fair_ml_home": 135,
-   "fair_ml_away": -135,
-   "exp_total": 6.61,
+   "proj_away": 3.54,
+   "p_home": 0.4231,
+   "p_away": 0.5769,
+   "p_ot": 0.2313,
+   "fair_ml_home": 136,
+   "fair_ml_away": -136,
+   "exp_total": 6.62,
    "totals": {
     "4.5": {
-     "over": 0.8046,
-     "under": 0.1954
+     "over": 0.8058,
+     "under": 0.1942
     },
     "5.0": {
-     "over": 0.6397,
-     "under": 0.1954
+     "over": 0.6414,
+     "under": 0.1942
     },
     "5.5": {
-     "over": 0.6397,
-     "under": 0.3603
+     "over": 0.6414,
+     "under": 0.3586
     },
     "6.0": {
-     "over": 0.5001,
-     "under": 0.3603
+     "over": 0.5019,
+     "under": 0.3586
     },
     "6.5": {
-     "over": 0.5001,
-     "under": 0.4999
+     "over": 0.5019,
+     "under": 0.4981
     },
     "7.0": {
-     "over": 0.3295,
-     "under": 0.4999
+     "over": 0.3313,
+     "under": 0.4981
     },
     "7.5": {
-     "over": 0.3295,
-     "under": 0.6705
+     "over": 0.3313,
+     "under": 0.6687
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2493,
-    "away_+1.5": 0.7507,
-    "away_-1.5": 0.3712,
-    "home_+1.5": 0.6288
+    "home_-1.5": 0.2481,
+    "away_+1.5": 0.7519,
+    "away_-1.5": 0.3731,
+    "home_+1.5": 0.6269
    },
    "lock": {
     "home": "BUF",
@@ -751,6 +740,17 @@
      "applied": false,
      "note": "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday.",
      "date": "2026-12-17"
+    },
+    {
+     "name": "Owen Beck",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8483424,
+     "position": "C",
+     "value": 0.0184,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-26"
     }
    ],
    "inj_away": [
@@ -797,55 +797,66 @@
      "applied": false,
      "note": "ir-nr",
      "date": "2026-09-29"
+    },
+    {
+     "name": "Ben Danford",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8484805,
+     "position": "D",
+     "value": -0.0206,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-26"
     }
    ],
-   "inj_adj_home": 0,
-   "inj_adj_away": 0,
-   "xg_home": 3.224,
-   "xg_away": 2.78,
-   "proj_home": 3.55,
-   "proj_away": 2.76,
-   "p_home": 0.6327,
-   "p_away": 0.3673,
-   "p_ot": 0.2296,
-   "fair_ml_home": -172,
-   "fair_ml_away": 172,
-   "exp_total": 6.31,
+   "inj_adj_home": 0.018,
+   "inj_adj_away": -0.021,
+   "xg_home": 3.205,
+   "xg_away": 2.8,
+   "proj_home": 3.53,
+   "proj_away": 2.77,
+   "p_home": 0.6266,
+   "p_away": 0.3734,
+   "p_ot": 0.2307,
+   "fair_ml_home": -168,
+   "fair_ml_away": 168,
+   "exp_total": 6.3,
    "totals": {
     "4.5": {
-     "over": 0.7709,
-     "under": 0.2291
+     "over": 0.7708,
+     "under": 0.2292
     },
     "5.0": {
-     "over": 0.5938,
-     "under": 0.2291
+     "over": 0.5936,
+     "under": 0.2292
     },
     "5.5": {
-     "over": 0.5938,
-     "under": 0.4062
+     "over": 0.5936,
+     "under": 0.4064
     },
     "6.0": {
-     "over": 0.4504,
-     "under": 0.4062
+     "over": 0.4503,
+     "under": 0.4064
     },
     "6.5": {
-     "over": 0.4504,
-     "under": 0.5496
+     "over": 0.4503,
+     "under": 0.5497
     },
     "7.0": {
-     "over": 0.2848,
-     "under": 0.5496
+     "over": 0.2846,
+     "under": 0.5497
     },
     "7.5": {
-     "over": 0.2848,
-     "under": 0.7152
+     "over": 0.2846,
+     "under": 0.7154
     }
    },
    "puck_line": {
-    "home_-1.5": 0.419,
-    "away_+1.5": 0.581,
-    "away_-1.5": 0.2047,
-    "home_+1.5": 0.7953
+    "home_-1.5": 0.4132,
+    "away_+1.5": 0.5868,
+    "away_-1.5": 0.2089,
+    "home_+1.5": 0.7911
    },
    "lock": {
     "home": "MTL",
@@ -1153,10 +1164,10 @@
     ]
    },
    "away_goalie": {
-    "id": 8480193,
-    "name": "Daniil Tarasov",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0039,
+    "id": 8485545,
+    "name": "Michal Postava",
+    "basis": "projected goalie not dressed (NHL game roster); next in recent starts",
+    "gsax_per_xg": 0.0884,
     "options": [
      {
       "id": 8480193,
@@ -1175,7 +1186,19 @@
      }
     ]
    },
-   "inj_home": [],
+   "inj_home": [
+    {
+     "name": "Nick Perbix",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8480246,
+     "position": "D",
+     "value": -0.1213,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-26"
+    }
+   ],
    "inj_away": [
     {
      "name": "Mason Appleton",
@@ -1187,55 +1210,77 @@
      "applied": false,
      "note": "Appleton (undisclosed) was placed on injured reserve Friday.",
      "date": "2026-12-05"
+    },
+    {
+     "name": "Ben Chiarot",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8475279,
+     "position": "D",
+     "value": -0.0872,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-26"
+    },
+    {
+     "name": "Viktor Arvidsson",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8478042,
+     "position": "L",
+     "value": -0.0302,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-26"
     }
    ],
-   "inj_adj_home": 0.0,
-   "inj_adj_away": 0,
-   "xg_home": 3.028,
-   "xg_away": 2.829,
-   "proj_home": 3.34,
+   "inj_adj_home": -0.121,
+   "inj_adj_away": -0.117,
+   "xg_home": 3.03,
+   "xg_away": 2.827,
+   "proj_home": 3.06,
    "proj_away": 2.87,
-   "p_home": 0.5813,
-   "p_away": 0.4187,
-   "p_ot": 0.2393,
-   "fair_ml_home": -139,
-   "fair_ml_away": 139,
-   "exp_total": 6.21,
+   "p_home": 0.5343,
+   "p_away": 0.4657,
+   "p_ot": 0.2497,
+   "fair_ml_home": -115,
+   "fair_ml_away": 115,
+   "exp_total": 5.93,
    "totals": {
     "4.5": {
-     "over": 0.7601,
-     "under": 0.2399
+     "over": 0.7241,
+     "under": 0.2759
     },
     "5.0": {
-     "over": 0.5784,
-     "under": 0.2399
+     "over": 0.5314,
+     "under": 0.2759
     },
     "5.5": {
-     "over": 0.5784,
-     "under": 0.4216
+     "over": 0.5314,
+     "under": 0.4686
     },
     "6.0": {
-     "over": 0.4357,
-     "under": 0.4216
+     "over": 0.3894,
+     "under": 0.4686
     },
     "6.5": {
-     "over": 0.4357,
-     "under": 0.5643
+     "over": 0.3894,
+     "under": 0.6106
     },
     "7.0": {
-     "over": 0.2709,
-     "under": 0.5643
+     "over": 0.2311,
+     "under": 0.6106
     },
     "7.5": {
-     "over": 0.2709,
-     "under": 0.7291
+     "over": 0.2311,
+     "under": 0.7689
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3698,
-    "away_+1.5": 0.6302,
-    "away_-1.5": 0.2397,
-    "home_+1.5": 0.7603
+    "home_-1.5": 0.3245,
+    "away_+1.5": 0.6755,
+    "away_-1.5": 0.2703,
+    "home_+1.5": 0.7297
    },
    "lock": {
     "home": "NSH",
