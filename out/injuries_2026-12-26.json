@@ -1,7 +1,7 @@
 {
  "day": "2026-12-26",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-26 11:17",
+ "fetched": "2026-12-26 14:00",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -152,18 +152,18 @@
    ]
   },
   "CGY": {
-   "missing_value": 0,
+   "missing_value": 0.1211,
    "players": [
     {
      "name": "Zayne Parekh",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8484768,
      "position": "D",
      "value": 0.1211,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
+     "applied": true,
+     "note": "Parekh (upper body) won't play against Vancouver on Saturday, Pat Steinberg of QR Calgary 770 AM reports.",
+     "date": "2026-12-26"
     },
     {
      "name": "Brennan Othmann",
@@ -192,17 +192,6 @@
   "CHI": {
    "missing_value": 0,
    "players": [
-    {
-     "name": "Patrick Kane",
-     "status": "Injured Reserve",
-     "playerId": 8474141,
-     "position": "R",
-     "value": 0.0241,
-     "regular": false,
-     "applied": false,
-     "note": "Kane (lower body) is doubtful for Sunday's matchup against Ottawa, per Ben Pope of the Chicago Sun-Times.",
-     "date": "2026-12-19"
-    },
     {
      "name": "Bowen Byram",
      "status": "Injured Reserve",
@@ -255,18 +244,18 @@
    ]
   },
   "CBJ": {
-   "missing_value": 0,
+   "missing_value": -0.0236,
    "players": [
     {
      "name": "Adam Fantilli",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8484166,
      "position": "C",
      "value": -0.0236,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-26"
     },
     {
      "name": "Dmitri Voronkov",
@@ -430,22 +419,6 @@
      "applied": false,
      "note": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
      "date": "2026-11-19"
-    }
-   ]
-  },
-  "LAK": {
-   "missing_value": 0,
-   "players": [
-    {
-     "name": "Kevin Fiala",
-     "status": "Day-To-Day",
-     "playerId": 8477942,
-     "position": "L",
-     "value": -0.0019,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
     }
    ]
   },
@@ -798,29 +771,18 @@
    ]
   },
   "SJS": {
-   "missing_value": 0,
+   "missing_value": -0.0232,
    "players": [
     {
-     "name": "Ivar Stenberg",
-     "status": "Day-To-Day",
-     "playerId": 8486103,
-     "position": "L",
-     "value": 0.0652,
-     "regular": true,
-     "applied": false,
-     "note": "Stenberg (lower body) is not expected to miss much more time, Sheng Peng of San Jose Hockey Now reports Wednesday.",
-     "date": "2026-12-23"
-    },
-    {
      "name": "Michael Misa",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8485402,
      "position": "C",
      "value": -0.0232,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-26"
     },
     {
      "name": "Igor Chernyshov",
@@ -952,17 +914,6 @@
   "TOR": {
    "missing_value": 0,
    "players": [
-    {
-     "name": "Chris Tanev",
-     "status": "Injured Reserve",
-     "playerId": 8475690,
-     "position": "D",
-     "value": -0.027,
-     "regular": false,
-     "applied": false,
-     "note": "Tanev (lower body) is day-to-day, according to Mark Masters of TSN on Saturday.",
-     "date": "2026-12-19"
-    },
     {
      "name": "Miles Wood",
      "status": "Injured Reserve",
@@ -1207,17 +1158,6 @@
      "applied": true,
      "note": "ir",
      "date": "2026-12-25"
-    },
-    {
-     "name": "Elias Salomonsson",
-     "status": "Day-To-Day",
-     "playerId": 8483510,
-     "position": "D",
-     "value": 0.0633,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
     },
     {
      "name": "Dylan DeMelo",
