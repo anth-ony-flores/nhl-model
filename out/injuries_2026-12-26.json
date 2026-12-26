@@ -1,7 +1,7 @@
 {
  "day": "2026-12-26",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-26 06:50",
+ "fetched": "2026-12-26 11:17",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -43,18 +43,18 @@
    ]
   },
   "BOS": {
-   "missing_value": 0,
+   "missing_value": -0.0881,
    "players": [
     {
      "name": "Will Borgen",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8478840,
      "position": "D",
      "value": -0.0881,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
+     "applied": true,
+     "note": "Borgen (undisclosed) won't play Saturday against the Islanders or Sunday against the Devils, according to Russ Macias of The Hockey News.",
+     "date": "2026-12-26"
     },
     {
      "name": "Hampus Lindholm",
@@ -92,18 +92,18 @@
    ]
   },
   "BUF": {
-   "missing_value": 0.0056,
+   "missing_value": 0.054,
    "players": [
     {
      "name": "Jiri Kulich",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8483468,
      "position": "C",
      "value": 0.0484,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
+     "applied": true,
+     "note": "Kulich (lower body) won't play against New Jersey on Saturday, per Rachel Lenzi of The Buffalo News.",
+     "date": "2026-12-26"
     },
     {
      "name": "Jason Zucker",
@@ -282,19 +282,8 @@
    ]
   },
   "DAL": {
-   "missing_value": 0.0775,
+   "missing_value": 0.1987,
    "players": [
-    {
-     "name": "Jason Robertson",
-     "status": "Day-To-Day",
-     "playerId": 8480027,
-     "position": "L",
-     "value": 0.1212,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
-    },
     {
      "name": "Tyler Seguin",
      "status": "Injured Reserve",
@@ -303,8 +292,8 @@
      "value": -0.043,
      "regular": true,
      "applied": true,
-     "note": "Seguin (lower body) is expected to miss several weeks, Stars radio analyst Bruce LeVine reports Tuesday.",
-     "date": "2026-12-22"
+     "note": "Seguin (lower body) might be able to return in 10-14 days, per Stars radio analyst Bruce LeVine on Saturday.",
+     "date": "2026-12-26"
     },
     {
      "name": "Mikko Rantanen",
@@ -314,8 +303,19 @@
      "value": 0.1205,
      "regular": true,
      "applied": true,
-     "note": "ir",
-     "date": "2026-12-20"
+     "note": "Rantanen (hand) had surgery and will miss the next 4-6 weeks, per Stars radio analyst Bruce LeVine on Saturday.",
+     "date": "2026-12-26"
+    },
+    {
+     "name": "Jason Robertson",
+     "status": "Out",
+     "playerId": 8480027,
+     "position": "L",
+     "value": 0.1212,
+     "regular": true,
+     "applied": true,
+     "note": "Robertson (lower body) is expected to miss at least the next few weeks, Stars radio analyst Bruce LeVine reports Saturday.",
+     "date": "2026-12-26"
     },
     {
      "name": "Radek Faksa",
@@ -470,14 +470,14 @@
    "players": [
     {
      "name": "Ivan Demidov",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8484984,
      "position": "R",
      "value": -0.0005,
      "regular": false,
      "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
+     "note": "out",
+     "date": "2026-12-26"
     },
     {
      "name": "Kaiden Guhle",
@@ -493,8 +493,19 @@
    ]
   },
   "NJD": {
-   "missing_value": 0,
+   "missing_value": -0.0253,
    "players": [
+    {
+     "name": "Cody Glass",
+     "status": "Out",
+     "playerId": 8479996,
+     "position": "C",
+     "value": -0.0253,
+     "regular": true,
+     "applied": true,
+     "note": "Glass (upper body) won't play against Buffalo on Saturday and is unlikely to return against Boston on Sunday, per Amanda Stein of the Devils' official site.",
+     "date": "2026-12-26"
+    },
     {
      "name": "Brett Pesce",
      "status": "Injured Reserve",
@@ -694,25 +705,25 @@
    ]
   },
   "PIT": {
-   "missing_value": -0.0078,
+   "missing_value": 0.0335,
    "players": [
+    {
+     "name": "Samuel Girard",
+     "status": "Injured Reserve",
+     "playerId": 8479398,
+     "position": "D",
+     "value": 0.0413,
+     "regular": true,
+     "applied": true,
+     "note": "ir",
+     "date": "2026-12-26"
+    },
     {
      "name": "Evgeni Malkin",
      "status": "Day-To-Day",
      "playerId": 8471215,
      "position": "C",
      "value": 0.033,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
-    },
-    {
-     "name": "Samuel Girard",
-     "status": "Day-To-Day",
-     "playerId": 8479398,
-     "position": "D",
-     "value": 0.0413,
      "regular": true,
      "applied": false,
      "note": "day-to-day",
@@ -892,17 +903,6 @@
   "TBL": {
    "missing_value": -0.0222,
    "players": [
-    {
-     "name": "Brandon Hagel",
-     "status": "Injured Reserve",
-     "playerId": 8479542,
-     "position": "L",
-     "value": 0.2187,
-     "regular": false,
-     "applied": false,
-     "note": "Hagel (lower body) is hoping to play against the Panthers on Saturday, Erik Erlendsson of LightningInsider.com reports.",
-     "date": "2026-12-22"
-    },
     {
      "name": "Yanni Gourde",
      "status": "Out",
@@ -1149,6 +1149,17 @@
    "missing_value": 0.0361,
    "players": [
     {
+     "name": "Jordan Kyrou",
+     "status": "Out",
+     "playerId": 8479385,
+     "position": "R",
+     "value": 0.0882,
+     "regular": false,
+     "applied": false,
+     "note": "out",
+     "date": "2026-12-26"
+    },
+    {
      "name": "Boone Jenner",
      "status": "Injured Reserve",
      "playerId": 8476432,
@@ -1173,8 +1184,19 @@
    ]
   },
   "WPG": {
-   "missing_value": -0.0015,
+   "missing_value": -0.0716,
    "players": [
+    {
+     "name": "Cole Koepke",
+     "status": "Out",
+     "playerId": 8481043,
+     "position": "L",
+     "value": -0.0701,
+     "regular": true,
+     "applied": true,
+     "note": "Koepke (illness) is expected to miss Saturday's game against Minnesota, per Mitchell Clinton of the Jets' official site.",
+     "date": "2026-12-26"
+    },
     {
      "name": "Gabriel Vilardi",
      "status": "Injured Reserve",

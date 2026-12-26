@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
  "data_through": "2026-12-22",
- "generated": "2026-12-26 06:50 MST",
+ "generated": "2026-12-26 11:17 MST",
  "league_xg60": 2.989,
  "b2b_effect": {
   "own_xg": -0.193,
@@ -73,17 +73,6 @@
     }
    ],
    "inj_away": [
-    {
-     "name": "Brandon Hagel",
-     "status": "Injured Reserve",
-     "playerId": 8479542,
-     "position": "L",
-     "value": 0.2187,
-     "regular": false,
-     "applied": false,
-     "note": "Hagel (lower body) is hoping to play against the Panthers on Saturday, Erik Erlendsson of LightningInsider.com reports.",
-     "date": "2026-12-22"
-    },
     {
      "name": "Yanni Gourde",
      "status": "Out",
@@ -272,14 +261,14 @@
    "inj_home": [
     {
      "name": "Will Borgen",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8478840,
      "position": "D",
      "value": -0.0881,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
+     "applied": true,
+     "note": "Borgen (undisclosed) won't play Saturday against the Islanders or Sunday against the Devils, according to Russ Macias of The Hockey News.",
+     "date": "2026-12-26"
     },
     {
      "name": "Hampus Lindholm",
@@ -383,53 +372,53 @@
      "date": "2026-10-19"
     }
    ],
-   "inj_adj_home": 0,
+   "inj_adj_home": -0.088,
    "inj_adj_away": -0.038,
-   "xg_home": 3.11,
-   "xg_away": 3.036,
-   "proj_home": 3.11,
-   "proj_away": 3.16,
-   "p_home": 0.4909,
-   "p_away": 0.5091,
-   "p_ot": 0.2426,
-   "fair_ml_home": 104,
-   "fair_ml_away": -104,
+   "xg_home": 3.154,
+   "xg_away": 2.992,
+   "proj_home": 3.15,
+   "proj_away": 3.12,
+   "p_home": 0.505,
+   "p_away": 0.495,
+   "p_ot": 0.2427,
+   "fair_ml_home": -102,
+   "fair_ml_away": 102,
    "exp_total": 6.27,
    "totals": {
     "4.5": {
-     "over": 0.7672,
-     "under": 0.2328
+     "over": 0.767,
+     "under": 0.233
     },
     "5.0": {
-     "over": 0.5874,
-     "under": 0.2328
+     "over": 0.5872,
+     "under": 0.233
     },
     "5.5": {
-     "over": 0.5874,
-     "under": 0.4126
+     "over": 0.5872,
+     "under": 0.4128
     },
     "6.0": {
-     "over": 0.4456,
-     "under": 0.4126
+     "over": 0.4453,
+     "under": 0.4128
     },
     "6.5": {
-     "over": 0.4456,
-     "under": 0.5544
+     "over": 0.4453,
+     "under": 0.5547
     },
     "7.0": {
-     "over": 0.2792,
-     "under": 0.5544
+     "over": 0.279,
+     "under": 0.5547
     },
     "7.5": {
-     "over": 0.2792,
-     "under": 0.7208
+     "over": 0.279,
+     "under": 0.721
     }
    },
    "puck_line": {
-    "home_-1.5": 0.295,
-    "away_+1.5": 0.705,
-    "away_-1.5": 0.3097,
-    "home_+1.5": 0.6903
+    "home_-1.5": 0.3063,
+    "away_+1.5": 0.6937,
+    "away_-1.5": 0.2983,
+    "home_+1.5": 0.7017
    },
    "lock": {
     "home": "BOS",
@@ -526,14 +515,14 @@
    "inj_home": [
     {
      "name": "Jiri Kulich",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8483468,
      "position": "C",
      "value": 0.0484,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
+     "applied": true,
+     "note": "Kulich (lower body) won't play against New Jersey on Saturday, per Rachel Lenzi of The Buffalo News.",
+     "date": "2026-12-26"
     },
     {
      "name": "Jason Zucker",
@@ -582,6 +571,17 @@
    ],
    "inj_away": [
     {
+     "name": "Cody Glass",
+     "status": "Out",
+     "playerId": 8479996,
+     "position": "C",
+     "value": -0.0253,
+     "regular": true,
+     "applied": true,
+     "note": "Glass (upper body) won't play against Buffalo on Saturday and is unlikely to return against Boston on Sunday, per Amanda Stein of the Devils' official site.",
+     "date": "2026-12-26"
+    },
+    {
      "name": "Brett Pesce",
      "status": "Injured Reserve",
      "playerId": 8477488,
@@ -604,53 +604,53 @@
      "date": "2026-12-04"
     }
    ],
-   "inj_adj_home": 0.006,
-   "inj_adj_away": 0,
-   "xg_home": 2.945,
-   "xg_away": 3.362,
-   "proj_home": 3.11,
-   "proj_away": 3.5,
-   "p_home": 0.4366,
-   "p_away": 0.5634,
-   "p_ot": 0.2328,
-   "fair_ml_home": 129,
-   "fair_ml_away": -129,
+   "inj_adj_home": 0.054,
+   "inj_adj_away": -0.025,
+   "xg_home": 2.908,
+   "xg_away": 3.398,
+   "proj_home": 3.08,
+   "proj_away": 3.53,
+   "p_home": 0.4249,
+   "p_away": 0.5751,
+   "p_ot": 0.2318,
+   "fair_ml_home": 135,
+   "fair_ml_away": -135,
    "exp_total": 6.61,
    "totals": {
     "4.5": {
-     "over": 0.8049,
-     "under": 0.1951
+     "over": 0.8046,
+     "under": 0.1954
     },
     "5.0": {
-     "over": 0.6399,
-     "under": 0.1951
+     "over": 0.6397,
+     "under": 0.1954
     },
     "5.5": {
-     "over": 0.6399,
-     "under": 0.3601
+     "over": 0.6397,
+     "under": 0.3603
     },
     "6.0": {
-     "over": 0.5004,
-     "under": 0.3601
+     "over": 0.5001,
+     "under": 0.3603
     },
     "6.5": {
-     "over": 0.5004,
-     "under": 0.4996
+     "over": 0.5001,
+     "under": 0.4999
     },
     "7.0": {
-     "over": 0.3297,
-     "under": 0.4996
+     "over": 0.3295,
+     "under": 0.4999
     },
     "7.5": {
-     "over": 0.3297,
-     "under": 0.6703
+     "over": 0.3295,
+     "under": 0.6705
     }
    },
    "puck_line": {
-    "home_-1.5": 0.258,
-    "away_+1.5": 0.742,
-    "away_-1.5": 0.3609,
-    "home_+1.5": 0.6391
+    "home_-1.5": 0.2493,
+    "away_+1.5": 0.7507,
+    "away_-1.5": 0.3712,
+    "home_+1.5": 0.6288
    },
    "lock": {
     "home": "BUF",
@@ -747,14 +747,14 @@
    "inj_home": [
     {
      "name": "Ivan Demidov",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8484984,
      "position": "R",
      "value": -0.0005,
      "regular": false,
      "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
+     "note": "out",
+     "date": "2026-12-26"
     },
     {
      "name": "Kaiden Guhle",
@@ -968,22 +968,22 @@
    "inj_home": [],
    "inj_away": [
     {
+     "name": "Samuel Girard",
+     "status": "Injured Reserve",
+     "playerId": 8479398,
+     "position": "D",
+     "value": 0.0413,
+     "regular": true,
+     "applied": true,
+     "note": "ir",
+     "date": "2026-12-26"
+    },
+    {
      "name": "Evgeni Malkin",
      "status": "Day-To-Day",
      "playerId": 8471215,
      "position": "C",
      "value": 0.033,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
-    },
-    {
-     "name": "Samuel Girard",
-     "status": "Day-To-Day",
-     "playerId": 8479398,
-     "position": "D",
-     "value": 0.0413,
      "regular": true,
      "applied": false,
      "note": "day-to-day",
@@ -1057,16 +1057,16 @@
     }
    ],
    "inj_adj_home": 0.0,
-   "inj_adj_away": -0.008,
-   "xg_home": 3.675,
-   "xg_away": 2.678,
-   "proj_home": 4.19,
-   "proj_away": 2.65,
-   "p_home": 0.7355,
-   "p_away": 0.2645,
-   "p_ot": 0.1928,
-   "fair_ml_home": -278,
-   "fair_ml_away": 278,
+   "inj_adj_away": 0.034,
+   "xg_home": 3.696,
+   "xg_away": 2.657,
+   "proj_home": 4.21,
+   "proj_away": 2.63,
+   "p_home": 0.7411,
+   "p_away": 0.2589,
+   "p_ot": 0.1909,
+   "fair_ml_home": -286,
+   "fair_ml_away": 286,
    "exp_total": 6.84,
    "totals": {
     "4.5": {
@@ -1074,35 +1074,35 @@
      "under": 0.1731
     },
     "5.0": {
-     "over": 0.6756,
+     "over": 0.6758,
      "under": 0.1731
     },
     "5.5": {
-     "over": 0.6756,
-     "under": 0.3244
+     "over": 0.6758,
+     "under": 0.3242
     },
     "6.0": {
      "over": 0.5351,
-     "under": 0.3244
+     "under": 0.3242
     },
     "6.5": {
      "over": 0.5351,
      "under": 0.4649
     },
     "7.0": {
-     "over": 0.367,
+     "over": 0.3672,
      "under": 0.4649
     },
     "7.5": {
-     "over": 0.367,
-     "under": 0.633
+     "over": 0.3672,
+     "under": 0.6328
     }
    },
    "puck_line": {
-    "home_-1.5": 0.5363,
-    "away_+1.5": 0.4637,
-    "away_-1.5": 0.1422,
-    "home_+1.5": 0.8578
+    "home_-1.5": 0.5426,
+    "away_+1.5": 0.4574,
+    "away_-1.5": 0.1388,
+    "home_+1.5": 0.8612
    },
    "lock": {
     "home": "CAR",
@@ -1381,6 +1381,17 @@
    ],
    "inj_away": [
     {
+     "name": "Cole Koepke",
+     "status": "Out",
+     "playerId": 8481043,
+     "position": "L",
+     "value": -0.0701,
+     "regular": true,
+     "applied": true,
+     "note": "Koepke (illness) is expected to miss Saturday's game against Minnesota, per Mitchell Clinton of the Jets' official site.",
+     "date": "2026-12-26"
+    },
+    {
      "name": "Gabriel Vilardi",
      "status": "Injured Reserve",
      "playerId": 8480014,
@@ -1426,52 +1437,52 @@
     }
    ],
    "inj_adj_home": 0,
-   "inj_adj_away": -0.002,
-   "xg_home": 3.381,
-   "xg_away": 2.692,
-   "proj_home": 3.63,
-   "proj_away": 2.7,
-   "p_home": 0.6545,
-   "p_away": 0.3455,
-   "p_ot": 0.2246,
-   "fair_ml_home": -189,
-   "fair_ml_away": 189,
+   "inj_adj_away": -0.072,
+   "xg_home": 3.346,
+   "xg_away": 2.727,
+   "proj_home": 3.6,
+   "proj_away": 2.73,
+   "p_home": 0.6437,
+   "p_away": 0.3563,
+   "p_ot": 0.2269,
+   "fair_ml_home": -181,
+   "fair_ml_away": 181,
    "exp_total": 6.33,
    "totals": {
     "4.5": {
-     "over": 0.7738,
-     "under": 0.2262
+     "over": 0.7739,
+     "under": 0.2261
     },
     "5.0": {
-     "over": 0.5982,
-     "under": 0.2262
+     "over": 0.5981,
+     "under": 0.2261
     },
     "5.5": {
-     "over": 0.5982,
-     "under": 0.4018
+     "over": 0.5981,
+     "under": 0.4019
     },
     "6.0": {
-     "over": 0.4544,
-     "under": 0.4018
+     "over": 0.4546,
+     "under": 0.4019
     },
     "6.5": {
-     "over": 0.4544,
-     "under": 0.5456
+     "over": 0.4546,
+     "under": 0.5454
     },
     "7.0": {
-     "over": 0.2889,
-     "under": 0.5456
+     "over": 0.2888,
+     "under": 0.5454
     },
     "7.5": {
-     "over": 0.2889,
-     "under": 0.7111
+     "over": 0.2888,
+     "under": 0.7112
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4407,
-    "away_+1.5": 0.5593,
-    "away_-1.5": 0.1903,
-    "home_+1.5": 0.8097
+    "home_-1.5": 0.4302,
+    "away_+1.5": 0.5698,
+    "away_-1.5": 0.1975,
+    "home_+1.5": 0.8025
    },
    "lock": {
     "home": "MIN",
@@ -1561,6 +1572,17 @@
     ]
    },
    "inj_home": [
+    {
+     "name": "Jordan Kyrou",
+     "status": "Out",
+     "playerId": 8479385,
+     "position": "R",
+     "value": 0.0882,
+     "regular": false,
+     "applied": false,
+     "note": "out",
+     "date": "2026-12-26"
+    },
     {
      "name": "Boone Jenner",
      "status": "Injured Reserve",
