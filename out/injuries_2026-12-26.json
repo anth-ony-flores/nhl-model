@@ -1,7 +1,7 @@
 {
  "day": "2026-12-26",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-26 15:42",
+ "fetched": "2026-12-26 15:52",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -244,8 +244,19 @@
    ]
   },
   "CBJ": {
-   "missing_value": -0.0236,
+   "missing_value": 0.0102,
    "players": [
+    {
+     "name": "Dmitri Voronkov",
+     "status": "Out",
+     "playerId": 8481716,
+     "position": "L",
+     "value": 0.0338,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-26"
+    },
     {
      "name": "Adam Fantilli",
      "status": "Out",
@@ -256,17 +267,6 @@
      "applied": true,
      "note": "out",
      "date": "2026-12-26"
-    },
-    {
-     "name": "Dmitri Voronkov",
-     "status": "Day-To-Day",
-     "playerId": 8481716,
-     "position": "L",
-     "value": 0.0338,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
     }
    ]
   },
