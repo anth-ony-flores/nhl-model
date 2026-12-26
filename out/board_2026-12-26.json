@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
  "data_through": "2026-12-22",
- "generated": "2026-12-26 16:23 MST",
+ "generated": "2026-12-26 16:33 MST",
  "league_xg60": 2.989,
  "b2b_effect": {
   "own_xg": -0.193,
@@ -219,10 +219,10 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8480280,
-    "name": "Jeremy Swayman",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0072,
+    "id": 8480022,
+    "name": "Michael Dipietro",
+    "basis": "projected goalie not dressed (NHL game roster); next in recent starts",
+    "gsax_per_xg": 0.0763,
     "options": [
      {
       "id": 8480280,
@@ -237,22 +237,11 @@
     ]
    },
    "away_goalie": {
-    "id": 8478009,
-    "name": "Ilya Sorokin",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.121,
-    "options": [
-     {
-      "id": 8478009,
-      "name": "Ilya Sorokin",
-      "gsax_per_xg": 0.121
-     },
-     {
-      "id": 8473575,
-      "name": "Semyon Varlamov",
-      "gsax_per_xg": 0.0579
-     }
-    ]
+    "id": 8473575,
+    "name": "Semyon Varlamov",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0579,
+    "options": []
    },
    "inj_home": [
     {
@@ -372,49 +361,49 @@
    "inj_adj_away": -0.038,
    "xg_home": 3.154,
    "xg_away": 2.992,
-   "proj_home": 3.15,
-   "proj_away": 3.12,
-   "p_home": 0.505,
-   "p_away": 0.495,
-   "p_ot": 0.2427,
-   "fair_ml_home": -102,
-   "fair_ml_away": 102,
+   "proj_home": 3.35,
+   "proj_away": 2.92,
+   "p_home": 0.5744,
+   "p_away": 0.4256,
+   "p_ot": 0.2388,
+   "fair_ml_home": -135,
+   "fair_ml_away": 135,
    "exp_total": 6.27,
    "totals": {
     "4.5": {
-     "over": 0.767,
-     "under": 0.233
+     "over": 0.7672,
+     "under": 0.2328
     },
     "5.0": {
-     "over": 0.5872,
-     "under": 0.233
+     "over": 0.5878,
+     "under": 0.2328
     },
     "5.5": {
-     "over": 0.5872,
-     "under": 0.4128
+     "over": 0.5878,
+     "under": 0.4122
     },
     "6.0": {
-     "over": 0.4453,
-     "under": 0.4128
+     "over": 0.4455,
+     "under": 0.4122
     },
     "6.5": {
-     "over": 0.4453,
-     "under": 0.5547
+     "over": 0.4455,
+     "under": 0.5545
     },
     "7.0": {
-     "over": 0.279,
-     "under": 0.5547
+     "over": 0.2795,
+     "under": 0.5545
     },
     "7.5": {
-     "over": 0.279,
-     "under": 0.721
+     "over": 0.2795,
+     "under": 0.7205
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3063,
-    "away_+1.5": 0.6937,
-    "away_-1.5": 0.2983,
-    "home_+1.5": 0.7017
+    "home_-1.5": 0.3648,
+    "away_+1.5": 0.6352,
+    "away_-1.5": 0.2455,
+    "home_+1.5": 0.7545
    },
    "lock": {
     "home": "BOS",

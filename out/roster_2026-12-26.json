@@ -1,7 +1,7 @@
 {
  "day": "2026-12-26",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-26 23:23 UTC",
+ "fetched": "2026-12-26 23:33 UTC",
  "teams": {
   "TBL": {
    "game_id": 2026020601,
@@ -127,21 +127,120 @@
    "game_id": 2026020602,
    "opp": "BOS",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8473575,
+    "name": "Semyon Varlamov"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8473575,
+     "name": "Semyon Varlamov",
+     "starter": true
+    },
+    {
+     "id": 8486136,
+     "name": "Joshua Kotai",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Pierre Engvall",
+     "pos": "L",
+     "playerId": 8478115,
+     "regular": false,
+     "value": 0.0284
+    },
+    {
+     "name": "Mitchell Chaffee",
+     "pos": "R",
+     "playerId": 8482070,
+     "regular": true,
+     "value": -0.0533
+    },
+    {
+     "name": "Ilya Sorokin",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Adam Pelech",
+    "Matthew Kessel",
+    "Logan Stanley",
+    "Brayden Schenn",
+    "Quinn Finley",
+    "Mathew Barzal",
+    "Scott Mayfield",
+    "Kyle Maclean",
+    "Victor Eklund",
+    "Jean-Gabriel Pageau",
+    "Matthew Schaefer",
+    "Emil Heineman",
+    "Casey Cizikas",
+    "Matias Maccelli",
+    "Ben Hutton",
+    "Tony Deangelo",
+    "Ondrej Palat",
+    "Simon Holmstrom",
+    "Semyon Varlamov",
+    "Joshua Kotai"
+   ]
   },
   "BOS": {
    "game_id": 2026020602,
    "opp": "NYI",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8480022,
+     "name": "Michael DiPietro",
+     "starter": false
+    },
+    {
+     "id": 8485538,
+     "name": "Simon Zajicek",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Jeremy Swayman",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Mason Lohrei",
+    "Jj Peterka",
+    "Casey Mittelstadt",
+    "Pavel Zacha",
+    "Henri Jokiharju",
+    "Morgan Geekie",
+    "Frederic Brunet",
+    "Jordan Harris",
+    "James Hagens",
+    "Jonathan Aspirot",
+    "Mark Kastelic",
+    "Ivan Ivan",
+    "Matthew Poitras",
+    "Sean Kuraly",
+    "Charlie Mcavoy",
+    "Connor Clifton",
+    "Tanner Jeannot",
+    "David Pastrnak",
+    "Marat Khusnutdinov",
+    "Fraser Minten",
+    "Michael Dipietro",
+    "Simon Zajicek"
+   ]
   },
   "NJD": {
    "game_id": 2026020603,
