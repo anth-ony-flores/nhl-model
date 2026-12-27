@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-27T19:21:34Z",
+ "generated": "2026-12-27T19:31:17Z",
  "data_through": "2026-12-26",
  "picks_enabled": false,
  "params": {
@@ -11,9 +11,9 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 250,
-  "checked": 240,
-  "first_is_over": 239,
+  "pairs": 252,
+  "checked": 242,
+  "first_is_over": 241,
   "mismatch": 1,
   "mismatches": [
    {
@@ -26,7 +26,7 @@
    }
   ]
  },
- "lines": 501,
+ "lines": 503,
  "unmatched": [
   {
    "espn_id": "5275580",
@@ -5578,9 +5578,9 @@
       "opp": "EDM",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+160",
+      "over": "+155",
       "over_open": "+155",
-      "under": "-220",
+      "under": "-210",
       "under_open": "-210",
       "updated": "2026-12-27T22:10Z",
       "player_id": 8477497,
@@ -5595,11 +5595,11 @@
        "2.5": 0.0085,
        "3.5": 0.0009
       },
-      "mkt_over": 0.3587,
-      "edge_over": -0.0221,
-      "edge_under": 0.0221,
+      "mkt_over": 0.3666,
+      "edge_over": -0.03,
+      "edge_under": 0.03,
       "lean": "Under",
-      "edge": 0.0221,
+      "edge": 0.03,
       "strong": false
      },
      {
@@ -7705,6 +7705,37 @@
       "strong": true
      },
      {
+      "espn_id": "5833",
+      "player": "Chris Kreider",
+      "team": "MTL",
+      "opp": "DAL",
+      "line": 0.5,
+      "open_line": 0.5,
+      "over": "+120",
+      "over_open": "+120",
+      "under": "-165",
+      "under_open": "-165",
+      "updated": "2026-12-27T22:14Z",
+      "player_id": 8475184,
+      "pos": "F",
+      "proj_toi": 15.5,
+      "games_weight": 43.2,
+      "mean": 0.542,
+      "p_over": 0.4184,
+      "curve": {
+       "0.5": 0.4184,
+       "1.5": 0.1032,
+       "2.5": 0.0178,
+       "3.5": 0.0023
+      },
+      "mkt_over": 0.422,
+      "edge_over": -0.0036,
+      "edge_under": 0.0036,
+      "lean": "Under",
+      "edge": 0.0036,
+      "strong": false
+     },
+     {
       "espn_id": "4565237",
       "player": "Alex Newhook",
       "team": "MTL",
@@ -7733,6 +7764,37 @@
       "edge_under": 0.0173,
       "lean": "Under",
       "edge": 0.0173,
+      "strong": false
+     },
+     {
+      "espn_id": "2976851",
+      "player": "Mike Matheson",
+      "team": "MTL",
+      "opp": "DAL",
+      "line": 0.5,
+      "open_line": 0.5,
+      "over": "+215",
+      "over_open": "+215",
+      "under": "-295",
+      "under_open": "-295",
+      "updated": "2026-12-27T22:14Z",
+      "player_id": 8476875,
+      "pos": "D",
+      "proj_toi": 23.92,
+      "games_weight": 42.1,
+      "mean": 0.392,
+      "p_over": 0.3241,
+      "curve": {
+       "0.5": 0.3241,
+       "1.5": 0.0593,
+       "2.5": 0.0075,
+       "3.5": 0.0007
+      },
+      "mkt_over": 0.2983,
+      "edge_over": 0.0258,
+      "edge_under": -0.0258,
+      "lean": "Over",
+      "edge": 0.0258,
       "strong": false
      },
      {
