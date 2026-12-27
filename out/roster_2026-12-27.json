@@ -1,7 +1,7 @@
 {
  "day": "2026-12-27",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-27 23:33 UTC",
+ "fetched": "2026-12-27 23:43 UTC",
  "teams": {
   "PHI": {
    "game_id": 2026020612,
@@ -425,6 +425,13 @@
    ],
    "scratches": [
     {
+     "name": "Kyle Capobianco",
+     "pos": "D",
+     "playerId": 8478476,
+     "regular": true,
+     "value": -0.0085
+    },
+    {
      "name": "Kyle Burroughs",
      "pos": "D",
      "playerId": 8477335,
@@ -448,7 +455,6 @@
     "Colin Blackwell",
     "David Perron",
     "Sam Steel",
-    "Kyle Capobianco",
     "Joel Kiviranta",
     "Esa Lindell",
     "Roope Hintz",
@@ -528,19 +534,33 @@
    "starter": null,
    "dressed_goalies": [
     {
-     "id": 8480280,
-     "name": "Jeremy Swayman",
+     "id": 8480022,
+     "name": "Michael DiPietro",
      "starter": false
     },
     {
-     "id": 8480022,
-     "name": "Michael DiPietro",
+     "id": 8485538,
+     "name": "Simon Zajicek",
      "starter": false
     }
    ],
    "scratches": [
     {
-     "name": "Simon Zajicek",
+     "name": "Jordan Harris",
+     "pos": "D",
+     "playerId": 8480887,
+     "regular": false,
+     "value": 0.0149
+    },
+    {
+     "name": "Sean Kuraly",
+     "pos": "C",
+     "playerId": 8476374,
+     "regular": true,
+     "value": 0.0181
+    },
+    {
+     "name": "Jeremy Swayman",
      "pos": "G",
      "playerId": null,
      "regular": false,
@@ -555,21 +575,19 @@
     "Henri Jokiharju",
     "Morgan Geekie",
     "Frederic Brunet",
-    "Jordan Harris",
     "James Hagens",
     "Jonathan Aspirot",
     "Mark Kastelic",
     "Ivan Ivan",
     "Matthew Poitras",
-    "Sean Kuraly",
     "Charlie Mcavoy",
     "Connor Clifton",
     "Tanner Jeannot",
     "David Pastrnak",
     "Marat Khusnutdinov",
     "Fraser Minten",
-    "Jeremy Swayman",
-    "Michael Dipietro"
+    "Michael Dipietro",
+    "Simon Zajicek"
    ]
   },
   "NJD": {
@@ -640,11 +658,58 @@
    "game_id": 2026020617,
    "opp": "NYI",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8481035,
+     "name": "Samuel Ersson",
+     "starter": false
+    },
+    {
+     "id": 8476999,
+     "name": "Linus Ullmark",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Carter Yakemchuk",
+     "pos": "D",
+     "playerId": 8484759,
+     "regular": false,
+     "value": -0.1106
+    },
+    {
+     "name": "Hayden Hodgson",
+     "pos": "R",
+     "playerId": 8478173,
+     "regular": true,
+     "value": -0.0385
+    }
+   ],
+   "dressed": [
+    "Artem Zub",
+    "Jordan Spence",
+    "Shane Pinto",
+    "Tim St\u00e3\u009cTzle",
+    "Drake Batherson",
+    "Fabian Zetterlund",
+    "Nick Cousins",
+    "Michael Amadio",
+    "Dylan Cozens",
+    "Claude Giroux",
+    "Nikolas Matinpalo",
+    "Stephen Halliday",
+    "Tyler Kleven",
+    "Philip Tomasino",
+    "Ridly Greig",
+    "Thomas Chabot",
+    "Jake Sanderson",
+    "Andre Burakovsky",
+    "Samuel Ersson",
+    "Linus Ullmark"
+   ]
   },
   "NYI": {
    "game_id": 2026020617,
@@ -667,7 +732,29 @@
      "starter": false
     }
    ],
-   "scratches": [],
+   "scratches": [
+    {
+     "name": "Mitchell Chaffee",
+     "pos": "R",
+     "playerId": 8482070,
+     "regular": true,
+     "value": -0.0533
+    },
+    {
+     "name": "Tony DeAngelo",
+     "pos": "D",
+     "playerId": 8477950,
+     "regular": true,
+     "value": -0.0311
+    },
+    {
+     "name": "Ilya Sorokin",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
    "dressed": [
     "Adam Pelech",
     "Matthew Kessel",
