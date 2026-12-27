@@ -1,7 +1,7 @@
 {
  "day": "2026-12-27",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-27 12:11",
+ "fetched": "2026-12-27 12:21",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -437,6 +437,17 @@
    "missing_value": -0.0595,
    "players": [
     {
+     "name": "Marcus Foligno",
+     "status": "Day-To-Day",
+     "playerId": 8475220,
+     "position": "L",
+     "value": 0.0719,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-27"
+    },
+    {
      "name": "Zach Bogosian",
      "status": "Out",
      "playerId": 8474567,
@@ -444,7 +455,7 @@
      "value": -0.0595,
      "regular": true,
      "applied": true,
-     "note": "out",
+     "note": "Bogosian (lower body) won't play against Vegas on Monday, Joe Smith of The Athletic reports.",
      "date": "2026-12-27"
     },
     {
@@ -847,18 +858,18 @@
    ]
   },
   "SEA": {
-   "missing_value": 0,
+   "missing_value": 0.0605,
    "players": [
     {
      "name": "Ryker Evans",
-     "status": "Day-To-Day",
+     "status": "Injured Reserve",
      "playerId": 8482858,
      "position": "D",
      "value": 0.0605,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-23"
+     "applied": true,
+     "note": "ir",
+     "date": "2026-12-27"
     },
     {
      "name": "Mackie Samoskevich",
