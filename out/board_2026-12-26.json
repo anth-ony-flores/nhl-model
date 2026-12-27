@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
  "data_through": "2026-12-22",
- "generated": "2026-12-26 19:31 MST",
+ "generated": "2026-12-26 19:41 MST",
  "league_xg60": 2.989,
  "b2b_effect": {
   "own_xg": -0.193,
@@ -1882,55 +1882,66 @@
      "applied": false,
      "note": "ir-nr",
      "date": "2026-09-29"
+    },
+    {
+     "name": "Cole Reinhardt",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8481133,
+     "position": "L",
+     "value": -0.0686,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-26"
     }
    ],
    "inj_adj_home": 0.121,
-   "inj_adj_away": 0,
-   "xg_home": 3.1,
-   "xg_away": 3.01,
-   "proj_home": 3.55,
-   "proj_away": 3.05,
-   "p_home": 0.5815,
-   "p_away": 0.4185,
-   "p_ot": 0.2312,
-   "fair_ml_home": -139,
-   "fair_ml_away": 139,
+   "inj_adj_away": -0.069,
+   "xg_home": 3.065,
+   "xg_away": 3.044,
+   "proj_home": 3.51,
+   "proj_away": 3.09,
+   "p_home": 0.5703,
+   "p_away": 0.4297,
+   "p_ot": 0.2324,
+   "fair_ml_home": -133,
+   "fair_ml_away": 133,
    "exp_total": 6.6,
    "totals": {
     "4.5": {
-     "over": 0.8041,
-     "under": 0.1959
+     "over": 0.8038,
+     "under": 0.1962
     },
     "5.0": {
-     "over": 0.639,
-     "under": 0.1959
+     "over": 0.6385,
+     "under": 0.1962
     },
     "5.5": {
-     "over": 0.639,
-     "under": 0.361
+     "over": 0.6385,
+     "under": 0.3615
     },
     "6.0": {
-     "over": 0.4993,
-     "under": 0.361
+     "over": 0.4989,
+     "under": 0.3615
     },
     "6.5": {
-     "over": 0.4993,
-     "under": 0.5007
+     "over": 0.4989,
+     "under": 0.5011
     },
     "7.0": {
-     "over": 0.3288,
-     "under": 0.5007
+     "over": 0.3283,
+     "under": 0.5011
     },
     "7.5": {
-     "over": 0.3288,
-     "under": 0.6712
+     "over": 0.3283,
+     "under": 0.6717
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3768,
-    "away_+1.5": 0.6232,
-    "away_-1.5": 0.2445,
-    "home_+1.5": 0.7555
+    "home_-1.5": 0.3668,
+    "away_+1.5": 0.6332,
+    "away_-1.5": 0.2527,
+    "home_+1.5": 0.7473
    },
    "lock": {
     "home": "CGY",
@@ -1989,27 +2000,11 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8475311,
-    "name": "Darcy Kuemper",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0443,
-    "options": [
-     {
-      "id": 8475311,
-      "name": "Darcy Kuemper",
-      "gsax_per_xg": -0.0443
-     },
-     {
-      "id": 8476341,
-      "name": "Anton Forsberg",
-      "gsax_per_xg": 0.0218
-     },
-     {
-      "id": 8484857,
-      "name": "Carter George",
-      "gsax_per_xg": 0.0174
-     }
-    ]
+    "id": 8476341,
+    "name": "Anton Forsberg",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0218,
+    "options": []
    },
    "away_goalie": {
     "id": 8478872,
@@ -2041,55 +2036,66 @@
      "applied": false,
      "note": "ir",
      "date": "2026-09-28"
+    },
+    {
+     "name": "Zac Jones",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8481708,
+     "position": "D",
+     "value": 0.0023,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-26"
     }
    ],
-   "inj_adj_home": 0.0,
-   "inj_adj_away": 0,
-   "xg_home": 2.725,
-   "xg_away": 3.003,
+   "inj_adj_home": 0,
+   "inj_adj_away": 0.002,
+   "xg_home": 2.726,
+   "xg_away": 3.002,
    "proj_home": 3.03,
-   "proj_away": 3.28,
-   "p_home": 0.4567,
-   "p_away": 0.5433,
-   "p_ot": 0.2405,
-   "fair_ml_home": 119,
-   "fair_ml_away": -119,
-   "exp_total": 6.31,
+   "proj_away": 3.09,
+   "p_home": 0.4896,
+   "p_away": 0.5104,
+   "p_ot": 0.2459,
+   "fair_ml_home": 104,
+   "fair_ml_away": -104,
+   "exp_total": 6.12,
    "totals": {
     "4.5": {
-     "over": 0.7723,
-     "under": 0.2277
+     "over": 0.7491,
+     "under": 0.2509
     },
     "5.0": {
-     "over": 0.5944,
-     "under": 0.2277
+     "over": 0.5634,
+     "under": 0.2509
     },
     "5.5": {
-     "over": 0.5944,
-     "under": 0.4056
+     "over": 0.5634,
+     "under": 0.4366
     },
     "6.0": {
-     "over": 0.4526,
-     "under": 0.4056
+     "over": 0.4211,
+     "under": 0.4366
     },
     "6.5": {
-     "over": 0.4526,
-     "under": 0.5474
+     "over": 0.4211,
+     "under": 0.5789
     },
     "7.0": {
-     "over": 0.2856,
-     "under": 0.5474
+     "over": 0.2578,
+     "under": 0.5789
     },
     "7.5": {
-     "over": 0.2856,
-     "under": 0.7144
+     "over": 0.2578,
+     "under": 0.7422
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2693,
-    "away_+1.5": 0.7307,
-    "away_-1.5": 0.3386,
-    "home_+1.5": 0.6614
+    "home_-1.5": 0.2917,
+    "away_+1.5": 0.7083,
+    "away_-1.5": 0.3083,
+    "home_+1.5": 0.6917
    },
    "lock": {
     "home": "LAK",
