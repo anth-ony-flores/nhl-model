@@ -1,7 +1,7 @@
 {
  "day": "2026-12-27",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-27 21:51 UTC",
+ "fetched": "2026-12-27 22:02 UTC",
  "teams": {
   "PHI": {
    "game_id": 2026020612,
@@ -141,21 +141,135 @@
    "game_id": 2026020614,
    "opp": "STL",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8476914,
+    "name": "Joonas Korpisalo"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482193,
+     "name": "Dylan Garand",
+     "starter": false
+    },
+    {
+     "id": 8476914,
+     "name": "Joonas Korpisalo",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Taylor Raddysh",
+     "pos": "R",
+     "playerId": 8479390,
+     "regular": true,
+     "value": -0.0016
+    },
+    {
+     "name": "Marc Del Gaizo",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Max Sasson",
+     "pos": "C",
+     "playerId": 8484136,
+     "regular": true,
+     "value": 0.064
+    }
+   ],
+   "dressed": [
+    "Sean Durzi",
+    "J.T. Miller",
+    "Alexis Lafreni\u00e3\u0088Re",
+    "Pavel Dorofeyev",
+    "Adam Fox",
+    "Tye Kartye",
+    "Marcus Pettersson",
+    "Matthew Robertson",
+    "Noah Laba",
+    "Vladislav Gavrikov",
+    "Jaroslav Chmelar",
+    "Will Cuylle",
+    "Scott Morrow",
+    "Ryan Mcleod",
+    "Matt Rempe",
+    "Vladimir Tarasenko",
+    "Mika Zibanejad",
+    "Gabe Perreault",
+    "Dylan Garand",
+    "Joonas Korpisalo"
+   ]
   },
   "STL": {
    "game_id": 2026020614,
    "opp": "NYR",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8480981,
+    "name": "Joel Hofer"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480981,
+     "name": "Joel Hofer",
+     "starter": true
+    },
+    {
+     "id": 8476412,
+     "name": "Jordan Binnington",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nathan Walker",
+     "pos": "L",
+     "playerId": 8477573,
+     "regular": false,
+     "value": -0.0423
+    },
+    {
+     "name": "Otto Stenberg",
+     "pos": "C",
+     "playerId": 8484230,
+     "regular": true,
+     "value": -0.0075
+    },
+    {
+     "name": "Tyler Tucker",
+     "pos": "D",
+     "playerId": 8481006,
+     "regular": false,
+     "value": 0.0615
+    }
+   ],
+   "dressed": [
+    "Philip Broberg",
+    "Alexey Toropchenko",
+    "Cam Fowler",
+    "Robert Thomas",
+    "Jimmy Snuggerud",
+    "Pius Suter",
+    "Logan Mailloux",
+    "Brandon Carlo",
+    "Jonatan Berggren",
+    "Aleksanteri Kaskimaki",
+    "Ross Johnston",
+    "Colton Parayko",
+    "Jake Neighbours",
+    "Justin Barron",
+    "Connor Mcmichael",
+    "Dylan Holloway",
+    "Mason Mctavish",
+    "Pavel Buchnevich",
+    "Joel Hofer",
+    "Jordan Binnington"
+   ]
   },
   "EDM": {
    "game_id": 2026020613,
