@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated": "2026-12-27T00:04:00Z",
+ "generated": "2026-12-27T00:08:54Z",
  "data_through": "2026-12-22",
  "picks_enabled": false,
  "params": {
@@ -11,9 +11,9 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 384,
-  "checked": 377,
-  "first_is_over": 376,
+  "pairs": 232,
+  "checked": 228,
+  "first_is_over": 227,
   "mismatch": 1,
   "mismatches": [
    {
@@ -26,7 +26,7 @@
    }
   ]
  },
- "lines": 744,
+ "lines": 448,
  "unmatched": [
   {
    "espn_id": "4063460",
@@ -37,7 +37,7 @@
    "why": "no MoneyPuck skater match (no recent games?)"
   }
  ],
- "unmatched_rate": 0.0013,
+ "unmatched_rate": 0.0022,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -74,7 +74,7 @@
    "home_name": "Panthers",
    "start_utc": "2026-12-26T23:00:00Z",
    "state": "in",
-   "detail": "20:00 - 2nd",
+   "detail": "18:19 - 2nd",
    "frozen": true,
    "goal_factor": {
     "TBL": 1.009,
@@ -2470,9 +2470,9 @@
    "away_name": "Islanders",
    "home_name": "Bruins",
    "start_utc": "2026-12-27T00:00:00Z",
-   "state": "pre",
-   "detail": "12/26 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "20:00 - 1st",
+   "frozen": true,
    "goal_factor": {
     "NYI": 1.061,
     "BOS": 1.085
@@ -4688,9 +4688,9 @@
    "away_name": "Devils",
    "home_name": "Sabres",
    "start_utc": "2026-12-27T00:00:00Z",
-   "state": "pre",
-   "detail": "12/26 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "19:40 - 1st",
+   "frozen": true,
    "goal_factor": {
     "NJD": 1.022,
     "BUF": 0.945
@@ -7441,9 +7441,9 @@
       "opp": "TOR",
       "line": 2.5,
       "open_line": 3.5,
-      "over": "-175",
+      "over": "-170",
       "over_open": "+115",
-      "under": "+130",
+      "under": "+125",
       "under_open": "-155",
       "updated": "2026-12-26T19:15Z",
       "player_id": 8481540,
@@ -7462,12 +7462,12 @@
        "6.5": 0.0394,
        "7.5": 0.0156
       },
-      "mkt_over": 0.5941,
-      "edge_over": -0.0338,
-      "edge_under": 0.0338,
+      "mkt_over": 0.5862,
+      "edge_over": -0.0259,
+      "edge_under": 0.0259,
       "lean": "Under",
-      "edge": 0.0338,
-      "strong": true
+      "edge": 0.0259,
+      "strong": false
      },
      {
       "espn_id": "4233594",
@@ -7645,9 +7645,9 @@
       "opp": "MTL",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+105",
+      "over": "+100",
       "over_open": "+125",
-      "under": "-145",
+      "under": "-140",
       "under_open": "-165",
       "updated": "2026-12-25T11:42Z",
       "player_id": 8475166,
@@ -7662,11 +7662,11 @@
        "2.5": 0.0458,
        "3.5": 0.0086
       },
-      "mkt_over": 0.4518,
-      "edge_over": 0.0936,
-      "edge_under": -0.0936,
+      "mkt_over": 0.4615,
+      "edge_over": 0.0839,
+      "edge_under": -0.0839,
       "lean": "Over",
-      "edge": 0.0936,
+      "edge": 0.0839,
       "strong": true
      },
      {
@@ -9276,9 +9276,9 @@
    "away_name": "Penguins",
    "home_name": "Hurricanes",
    "start_utc": "2026-12-27T00:00:00Z",
-   "state": "pre",
-   "detail": "12/26 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "20:00 - 1st",
+   "frozen": true,
    "goal_factor": {
     "PIT": 0.858,
     "CAR": 1.022
@@ -11700,9 +11700,9 @@
    "away_name": "Red Wings",
    "home_name": "Predators",
    "start_utc": "2026-12-27T00:00:00Z",
-   "state": "pre",
-   "detail": "12/26 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "20:00 - 1st",
+   "frozen": true,
    "goal_factor": {
     "DET": 0.964,
     "NSH": 1.007
