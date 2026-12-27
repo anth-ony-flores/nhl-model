@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-27T23:03:11Z",
+ "generated": "2026-12-27T23:13:23Z",
  "data_through": "2026-12-26",
  "picks_enabled": false,
  "params": {
@@ -11,22 +11,13 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 191,
-  "checked": 185,
-  "first_is_over": 184,
-  "mismatch": 1,
-  "mismatches": [
-   {
-    "market": "saves",
-    "espn_id": "4894487",
-    "line": 23.5,
-    "first": "-110",
-    "second": "-120",
-    "milestone": "-115"
-   }
-  ]
+  "pairs": 153,
+  "checked": 148,
+  "first_is_over": 148,
+  "mismatch": 0,
+  "mismatches": []
  },
- "lines": 371,
+ "lines": 297,
  "unmatched": [
   {
    "espn_id": "5275580",
@@ -37,7 +28,7 @@
    "why": "no MoneyPuck skater match (no recent games?)"
   }
  ],
- "unmatched_rate": 0.0027,
+ "unmatched_rate": 0.0034,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -2238,7 +2229,7 @@
    "home_name": "Blues",
    "start_utc": "2026-12-27T22:00:00Z",
    "state": "in",
-   "detail": "18:38 - 2nd",
+   "detail": "14:44 - 2nd",
    "frozen": true,
    "goal_factor": {
     "NYR": 1.035,
@@ -4607,9 +4598,9 @@
    "away_name": "Oilers",
    "home_name": "Blue Jackets",
    "start_utc": "2026-12-27T23:00:00Z",
-   "state": "pre",
-   "detail": "12/27 - 6:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "17:22 - 1st",
+   "frozen": true,
    "goal_factor": {
     "EDM": 1.091,
     "CBJ": 0.855
