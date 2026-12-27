@@ -1,7 +1,7 @@
 {
  "day": "2026-12-27",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-27 14:31",
+ "fetched": "2026-12-27 14:41",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -228,8 +228,19 @@
    ]
   },
   "COL": {
-   "missing_value": 0,
+   "missing_value": -0.0122,
    "players": [
+    {
+     "name": "Logan O'Connor",
+     "status": "Out",
+     "playerId": 8481186,
+     "position": "R",
+     "value": -0.0122,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-27"
+    },
     {
      "name": "Josh Manson",
      "status": "Injured Reserve",
@@ -239,17 +250,6 @@
      "regular": false,
      "applied": false,
      "note": "Manson (ankle) is day-to-day, per Evan Rawal of the Denver Gazette on Saturday.",
-     "date": "2026-12-26"
-    },
-    {
-     "name": "Logan O'Connor",
-     "status": "Day-To-Day",
-     "playerId": 8481186,
-     "position": "R",
-     "value": -0.0122,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
      "date": "2026-12-26"
     }
    ]
