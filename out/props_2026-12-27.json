@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-27T20:01:54Z",
+ "generated": "2026-12-27T20:12:06Z",
  "data_through": "2026-12-26",
  "picks_enabled": false,
  "params": {
@@ -11,9 +11,9 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 258,
-  "checked": 249,
-  "first_is_over": 248,
+  "pairs": 226,
+  "checked": 218,
+  "first_is_over": 217,
   "mismatch": 1,
   "mismatches": [
    {
@@ -26,7 +26,7 @@
    }
   ]
  },
- "lines": 510,
+ "lines": 442,
  "unmatched": [
   {
    "espn_id": "4697654",
@@ -45,7 +45,7 @@
    "why": "no MoneyPuck skater match (no recent games?)"
   }
  ],
- "unmatched_rate": 0.0039,
+ "unmatched_rate": 0.0045,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -81,9 +81,9 @@
    "away_name": "Flyers",
    "home_name": "Blackhawks",
    "start_utc": "2026-12-27T20:00:00Z",
-   "state": "pre",
-   "detail": "12/27 - 3:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "19:11 - 1st",
+   "frozen": true,
    "goal_factor": {
     "PHI": 1.08,
     "CHI": 0.945
@@ -2263,9 +2263,9 @@
       "opp": "STL",
       "line": 2.5,
       "open_line": 2.5,
-      "over": "+110",
+      "over": "+115",
       "over_open": "+120",
-      "under": "-145",
+      "under": "-155",
       "under_open": "-165",
       "updated": "2026-12-27T12:26Z",
       "player_id": 8481604,
@@ -2284,11 +2284,11 @@
        "6.5": 0.0366,
        "7.5": 0.0143
       },
-      "mkt_over": 0.4459,
-      "edge_over": 0.1035,
-      "edge_under": -0.1035,
+      "mkt_over": 0.4335,
+      "edge_over": 0.1158,
+      "edge_under": -0.1158,
       "lean": "Over",
-      "edge": 0.1035,
+      "edge": 0.1158,
       "strong": true
      },
      {
@@ -2403,9 +2403,9 @@
       "opp": "STL",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "-160",
+      "over": "-180",
       "over_open": "-170",
-      "under": "+115",
+      "under": "+130",
       "under_open": "+125",
       "updated": "2026-12-27T12:25Z",
       "player_id": 8476468,
@@ -2424,11 +2424,11 @@
        "6.5": 0.0104,
        "7.5": 0.0032
       },
-      "mkt_over": 0.5695,
-      "edge_over": 0.0698,
-      "edge_under": -0.0698,
+      "mkt_over": 0.5965,
+      "edge_over": 0.0428,
+      "edge_under": -0.0428,
       "lean": "Over",
-      "edge": 0.0698,
+      "edge": 0.0428,
       "strong": true
      },
      {
@@ -2646,19 +2646,19 @@
       "player": "Mason McTavish",
       "team": "STL",
       "opp": "NYR",
-      "line": 2.5,
+      "line": 1.5,
       "open_line": 2.5,
-      "over": "+145",
+      "over": "-195",
       "over_open": "+140",
-      "under": "-195",
+      "under": "+145",
       "under_open": "-195",
-      "updated": "2026-12-27T21:31Z",
+      "updated": "2026-12-27T22:45Z",
       "player_id": 8482745,
       "pos": "F",
       "proj_toi": 15.26,
       "games_weight": 47.2,
       "mean": 2.069,
-      "p_over": 0.3413,
+      "p_over": 0.603,
       "curve": {
        "0.5": 0.8648,
        "1.5": 0.603,
@@ -2669,12 +2669,12 @@
        "6.5": 0.0074,
        "7.5": 0.0021
       },
-      "mkt_over": 0.3818,
-      "edge_over": -0.0405,
-      "edge_under": 0.0405,
+      "mkt_over": 0.6182,
+      "edge_over": -0.0152,
+      "edge_under": 0.0152,
       "lean": "Under",
-      "edge": 0.0405,
-      "strong": true
+      "edge": 0.0152,
+      "strong": false
      },
      {
       "espn_id": "4565229",
