@@ -1,7 +1,7 @@
 {
  "day": "2026-12-27",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-27 23:23 UTC",
+ "fetched": "2026-12-27 23:33 UTC",
  "teams": {
   "PHI": {
    "game_id": 2026020612,
@@ -409,41 +409,232 @@
    "game_id": 2026020615,
    "opp": "MTL",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8479979,
+     "name": "Jake Oettinger",
+     "starter": false
+    },
+    {
+     "id": 8477990,
+     "name": "Brandon Halverson",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Kyle Burroughs",
+     "pos": "D",
+     "playerId": 8477335,
+     "regular": true,
+     "value": -0.0665
+    },
+    {
+     "name": "Casey Desmith",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Miro Heiskanen",
+    "Nils Lundkvist",
+    "Lian Bichsel",
+    "Oskar B\u00e3\u0084Ck",
+    "Jamie Benn",
+    "Colin Blackwell",
+    "David Perron",
+    "Sam Steel",
+    "Kyle Capobianco",
+    "Joel Kiviranta",
+    "Esa Lindell",
+    "Roope Hintz",
+    "Arttu Hyry",
+    "Matthew Seminoff",
+    "Dylan Hryckowian",
+    "Justin Hryckowian",
+    "Wyatt Johnston",
+    "Thomas Harley",
+    "Tyler Myers",
+    "Jake Oettinger",
+    "Brandon Halverson"
+   ]
   },
   "MTL": {
    "game_id": 2026020615,
    "opp": "DAL",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8484170,
+     "name": "Jacob Fowler",
+     "starter": false
+    },
+    {
+     "id": 8482487,
+     "name": "Jakub Dobes",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Juraj Slafkovsk\u00e3\u009d",
+     "pos": "L",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Ivan Demidov",
+     "pos": "R",
+     "playerId": 8484984,
+     "regular": false,
+     "value": -0.0005
+    }
+   ],
+   "dressed": [
+    "Mike Matheson",
+    "Cole Caufield",
+    "Nick Suzuki",
+    "Alex Newhook",
+    "Josh Anderson",
+    "Chris Kreider",
+    "Phillip Danault",
+    "Brett Berard",
+    "Alexandre Carrier",
+    "Lane Hutson",
+    "Noah Dobson",
+    "Owen Beck",
+    "David Reinbacher",
+    "Jake Evans",
+    "Arber Xhekaj",
+    "Zachary Bolduc",
+    "Alexandre Texier",
+    "Oliver Kapanen",
+    "Jacob Fowler",
+    "Jakub Dobes"
+   ]
   },
   "BOS": {
    "game_id": 2026020616,
    "opp": "NJD",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8480280,
+     "name": "Jeremy Swayman",
+     "starter": false
+    },
+    {
+     "id": 8480022,
+     "name": "Michael DiPietro",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Simon Zajicek",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Mason Lohrei",
+    "Jj Peterka",
+    "Casey Mittelstadt",
+    "Pavel Zacha",
+    "Henri Jokiharju",
+    "Morgan Geekie",
+    "Frederic Brunet",
+    "Jordan Harris",
+    "James Hagens",
+    "Jonathan Aspirot",
+    "Mark Kastelic",
+    "Ivan Ivan",
+    "Matthew Poitras",
+    "Sean Kuraly",
+    "Charlie Mcavoy",
+    "Connor Clifton",
+    "Tanner Jeannot",
+    "David Pastrnak",
+    "Marat Khusnutdinov",
+    "Fraser Minten",
+    "Jeremy Swayman",
+    "Michael Dipietro"
+   ]
   },
   "NJD": {
    "game_id": 2026020616,
    "opp": "BOS",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8474596,
+     "name": "Jake Allen",
+     "starter": false
+    },
+    {
+     "id": 8476945,
+     "name": "Connor Hellebuyck",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Cody Glass",
+     "pos": "C",
+     "playerId": 8479996,
+     "regular": false,
+     "value": -0.0253
+    },
+    {
+     "name": "Topias Vilen",
+     "pos": "D",
+     "playerId": 8482873,
+     "regular": false,
+     "value": 0.0246
+    },
+    {
+     "name": "Ben Steeves",
+     "pos": "L",
+     "playerId": 8484834,
+     "regular": false,
+     "value": -0.0099
+    }
+   ],
+   "dressed": [
+    "Brenden Dillon",
+    "Dougie Hamilton",
+    "Stefan Noesen",
+    "Nico Hischier",
+    "Connor Brown",
+    "Evan Rodrigues",
+    "Timo Meier",
+    "Anthony Mantha",
+    "Luke Hughes",
+    "Declan Chisholm",
+    "Anton Silaev",
+    "Jesper Bratt",
+    "Jesper Boqvist",
+    "Jonas Siegenthaler",
+    "Luke Evangelista",
+    "Arseny Gritsyuk",
+    "Jack Hughes",
+    "Amadeus Lombardi",
+    "Jake Allen",
+    "Connor Hellebuyck"
+   ]
   },
   "OTT": {
    "game_id": 2026020617,
@@ -459,11 +650,46 @@
    "game_id": 2026020617,
    "opp": "OTT",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
+   "lineup_posted": true,
+   "starter": {
+    "id": 8473575,
+    "name": "Semyon Varlamov"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8473575,
+     "name": "Semyon Varlamov",
+     "starter": true
+    },
+    {
+     "id": 8486136,
+     "name": "Joshua Kotai",
+     "starter": false
+    }
+   ],
    "scratches": [],
-   "dressed": []
+   "dressed": [
+    "Adam Pelech",
+    "Matthew Kessel",
+    "Logan Stanley",
+    "Brayden Schenn",
+    "Quinn Finley",
+    "Mathew Barzal",
+    "Pierre Engvall",
+    "Scott Mayfield",
+    "Kyle Maclean",
+    "Victor Eklund",
+    "Jean-Gabriel Pageau",
+    "Matthew Schaefer",
+    "Emil Heineman",
+    "Casey Cizikas",
+    "Matias Maccelli",
+    "Ben Hutton",
+    "Ondrej Palat",
+    "Simon Holmstrom",
+    "Semyon Varlamov",
+    "Joshua Kotai"
+   ]
   },
   "COL": {
    "game_id": 2026020618,

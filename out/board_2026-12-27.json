@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
  "data_through": "2026-12-26",
- "generated": "2026-12-27 16:23 MST",
+ "generated": "2026-12-27 16:33 MST",
  "league_xg60": 2.991,
  "b2b_effect": {
   "own_xg": -0.197,
@@ -679,7 +679,7 @@
      "value": -0.0024,
      "regular": true,
      "applied": true,
-     "note": "Larkin (lower body) was placed on injured reserve Sunday, per the NHL media site.",
+     "note": "Larkin (lower body) will be sidelined for approximately 4-6 weeks, the Canadiens announced Sunday.",
      "date": "2026-12-27"
     },
     {
@@ -760,55 +760,66 @@
      "applied": false,
      "note": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports.",
      "date": "2026-12-07"
+    },
+    {
+     "name": "Kyle Burroughs",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8477335,
+     "position": "D",
+     "value": -0.0665,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-27"
     }
    ],
    "inj_adj_home": -0.002,
-   "inj_adj_away": 0.199,
-   "xg_home": 2.748,
-   "xg_away": 3.176,
-   "proj_home": 2.85,
-   "proj_away": 3.13,
-   "p_home": 0.4507,
-   "p_away": 0.5493,
-   "p_ot": 0.2477,
-   "fair_ml_home": 122,
-   "fair_ml_away": -122,
-   "exp_total": 5.98,
+   "inj_adj_away": 0.132,
+   "xg_home": 2.714,
+   "xg_away": 3.209,
+   "proj_home": 2.82,
+   "proj_away": 3.16,
+   "p_home": 0.44,
+   "p_away": 0.56,
+   "p_ot": 0.2469,
+   "fair_ml_home": 127,
+   "fair_ml_away": -127,
+   "exp_total": 5.97,
    "totals": {
     "4.5": {
-     "over": 0.7302,
-     "under": 0.2698
+     "over": 0.7298,
+     "under": 0.2702
     },
     "5.0": {
-     "over": 0.5392,
-     "under": 0.2698
+     "over": 0.5388,
+     "under": 0.2702
     },
     "5.5": {
-     "over": 0.5392,
-     "under": 0.4608
+     "over": 0.5388,
+     "under": 0.4612
     },
     "6.0": {
-     "over": 0.3969,
-     "under": 0.4608
+     "over": 0.3964,
+     "under": 0.4612
     },
     "6.5": {
-     "over": 0.3969,
-     "under": 0.6031
+     "over": 0.3964,
+     "under": 0.6036
     },
     "7.0": {
-     "over": 0.2374,
-     "under": 0.6031
+     "over": 0.2371,
+     "under": 0.6036
     },
     "7.5": {
-     "over": 0.2374,
-     "under": 0.7626
+     "over": 0.2371,
+     "under": 0.7629
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2598,
-    "away_+1.5": 0.7402,
-    "away_-1.5": 0.3377,
-    "home_+1.5": 0.6623
+    "home_-1.5": 0.2518,
+    "away_+1.5": 0.7482,
+    "away_-1.5": 0.3469,
+    "home_+1.5": 0.6531
    },
    "lock": {
     "home": "MTL",
@@ -1088,22 +1099,11 @@
    "home_b2b": true,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8478009,
-    "name": "Ilya Sorokin",
-    "basis": "back-to-back: rotated from yesterday's starter",
-    "gsax_per_xg": 0.1208,
-    "options": [
-     {
-      "id": 8473575,
-      "name": "Semyon Varlamov",
-      "gsax_per_xg": 0.0437
-     },
-     {
-      "id": 8478009,
-      "name": "Ilya Sorokin",
-      "gsax_per_xg": 0.1208
-     }
-    ]
+    "id": 8473575,
+    "name": "Semyon Varlamov",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0437,
+    "options": []
    },
    "away_goalie": {
     "id": 8476999,
@@ -1220,48 +1220,48 @@
    "xg_home": 2.363,
    "xg_away": 3.486,
    "proj_home": 2.44,
-   "proj_away": 3.23,
-   "p_home": 0.3601,
-   "p_away": 0.6399,
-   "p_ot": 0.2426,
-   "fair_ml_home": 178,
-   "fair_ml_away": -178,
-   "exp_total": 5.68,
+   "proj_away": 3.49,
+   "p_home": 0.3203,
+   "p_away": 0.6797,
+   "p_ot": 0.2273,
+   "fair_ml_home": 212,
+   "fair_ml_away": -212,
+   "exp_total": 5.93,
    "totals": {
     "4.5": {
-     "over": 0.6874,
-     "under": 0.3126
+     "over": 0.7226,
+     "under": 0.2774
     },
     "5.0": {
-     "over": 0.4882,
-     "under": 0.3126
+     "over": 0.5324,
+     "under": 0.2774
     },
     "5.5": {
-     "over": 0.4882,
-     "under": 0.5118
+     "over": 0.5324,
+     "under": 0.4676
     },
     "6.0": {
-     "over": 0.3461,
-     "under": 0.5118
+     "over": 0.3871,
+     "under": 0.4676
     },
     "6.5": {
-     "over": 0.3461,
-     "under": 0.6539
+     "over": 0.3871,
+     "under": 0.6129
     },
     "7.0": {
-     "over": 0.1975,
-     "under": 0.6539
+     "over": 0.2314,
+     "under": 0.6129
     },
     "7.5": {
-     "over": 0.1975,
-     "under": 0.8025
+     "over": 0.2314,
+     "under": 0.7686
     }
    },
    "puck_line": {
-    "home_-1.5": 0.1924,
-    "away_+1.5": 0.8076,
-    "away_-1.5": 0.4126,
-    "home_+1.5": 0.5874
+    "home_-1.5": 0.1696,
+    "away_+1.5": 0.8304,
+    "away_-1.5": 0.4575,
+    "home_+1.5": 0.5425
    },
    "lock": {
     "home": "NYI",
