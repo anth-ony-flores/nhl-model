@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
  "data_through": "2026-12-26",
- "generated": "2026-12-27 15:22 MST",
+ "generated": "2026-12-27 15:32 MST",
  "league_xg60": 2.991,
  "b2b_effect": {
   "own_xg": -0.197,
@@ -455,20 +455,9 @@
    "away_goalie": {
     "id": 8482221,
     "name": "Devon Levi",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0638,
-    "options": [
-     {
-      "id": 8482221,
-      "name": "Devon Levi",
-      "gsax_per_xg": 0.0638
-     },
-     {
-      "id": 8477465,
-      "name": "Tristan Jarry",
-      "gsax_per_xg": 0.0085
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -497,12 +486,12 @@
    "inj_away": [
     {
      "name": "Shakir Mukhamadullin",
-     "status": "Day-To-Day",
+     "status": "Day-To-Day (scratched per NHL game roster)",
      "playerId": 8482166,
      "position": "D",
      "value": -0.1052,
      "regular": true,
-     "applied": false,
+     "applied": true,
      "note": "day-to-day",
      "date": "2026-12-21"
     },
@@ -541,52 +530,52 @@
     }
    ],
    "inj_adj_home": 0.01,
-   "inj_adj_away": -0.041,
-   "xg_home": 2.44,
-   "xg_away": 3.216,
-   "proj_home": 2.55,
-   "proj_away": 3.52,
-   "p_home": 0.3359,
-   "p_away": 0.6641,
-   "p_ot": 0.228,
-   "fair_ml_home": 198,
-   "fair_ml_away": -198,
+   "inj_adj_away": -0.146,
+   "xg_home": 2.387,
+   "xg_away": 3.269,
+   "proj_home": 2.49,
+   "proj_away": 3.57,
+   "p_home": 0.3193,
+   "p_away": 0.6807,
+   "p_ot": 0.2239,
+   "fair_ml_home": 213,
+   "fair_ml_away": -213,
    "exp_total": 6.07,
    "totals": {
     "4.5": {
-     "over": 0.7413,
-     "under": 0.2587
+     "over": 0.7409,
+     "under": 0.2591
     },
     "5.0": {
-     "over": 0.5557,
-     "under": 0.2587
+     "over": 0.5556,
+     "under": 0.2591
     },
     "5.5": {
-     "over": 0.5557,
-     "under": 0.4443
+     "over": 0.5556,
+     "under": 0.4444
     },
     "6.0": {
-     "over": 0.4107,
-     "under": 0.4443
+     "over": 0.41,
+     "under": 0.4444
     },
     "6.5": {
-     "over": 0.4107,
-     "under": 0.5893
+     "over": 0.41,
+     "under": 0.59
     },
     "7.0": {
-     "over": 0.2509,
-     "under": 0.5893
+     "over": 0.2507,
+     "under": 0.59
     },
     "7.5": {
-     "over": 0.2509,
-     "under": 0.7491
+     "over": 0.2507,
+     "under": 0.7493
     }
    },
    "puck_line": {
-    "home_-1.5": 0.1812,
-    "away_+1.5": 0.8188,
-    "away_-1.5": 0.4449,
-    "home_+1.5": 0.5551
+    "home_-1.5": 0.1704,
+    "away_+1.5": 0.8296,
+    "away_-1.5": 0.4616,
+    "home_+1.5": 0.5384
    },
    "lock": {
     "home": "CBJ",
