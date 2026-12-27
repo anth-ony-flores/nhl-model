@@ -1,7 +1,7 @@
 {
  "day": "2026-12-26",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-27 00:49 UTC",
+ "fetched": "2026-12-27 01:00 UTC",
  "teams": {
   "TBL": {
    "game_id": 2026020601,
@@ -911,7 +911,10 @@
    "opp": "WSH",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8482982,
+    "name": "Jet Greaves"
+   },
    "dressed_goalies": [
     {
      "id": 8475660,
@@ -921,7 +924,7 @@
     {
      "id": 8482982,
      "name": "Jet Greaves",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -975,12 +978,15 @@
    "opp": "CBJ",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8480313,
+    "name": "Logan Thompson"
+   },
    "dressed_goalies": [
     {
      "id": 8480313,
      "name": "Logan Thompson",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8479292,
