@@ -1,7 +1,7 @@
 {
  "day": "2026-12-26",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-27 02:52 UTC",
+ "fetched": "2026-12-27 03:02 UTC",
  "teams": {
   "TBL": {
    "game_id": 2026020601,
@@ -1038,12 +1038,15 @@
    "opp": "CGY",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8482447,
+    "name": "Leevi Meril\u00e4inen"
+   },
    "dressed_goalies": [
     {
      "id": 8482447,
      "name": "Leevi Meril\u00e4inen",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8480947,
@@ -1065,6 +1068,13 @@
      "playerId": 8480012,
      "regular": false,
      "value": 0.0134
+    },
+    {
+     "name": "Cameron Crotty",
+     "pos": "D",
+     "playerId": 8480075,
+     "regular": false,
+     "value": 0.0706
     }
    ],
    "dressed": [
@@ -1081,7 +1091,6 @@
     "Elias Pettersson",
     "Ty Mueller",
     "Paul Cotter",
-    "Cameron Crotty",
     "Kirill Kudryavtsev",
     "Jacob Quillan",
     "Jonathan Lekkerimaki",
@@ -1096,7 +1105,10 @@
    "opp": "VAN",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8481692,
+    "name": "Dustin Wolf"
+   },
    "dressed_goalies": [
     {
      "id": 8482445,
@@ -1106,7 +1118,7 @@
     {
      "id": 8481692,
      "name": "Dustin Wolf",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
