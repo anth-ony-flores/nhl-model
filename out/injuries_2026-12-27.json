@@ -1,7 +1,7 @@
 {
  "day": "2026-12-27",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-27 11:20",
+ "fetched": "2026-12-27 11:30",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -92,25 +92,25 @@
    ]
   },
   "BUF": {
-   "missing_value": 0.0056,
+   "missing_value": -0.0515,
    "players": [
+    {
+     "name": "Josh Norris",
+     "status": "Out",
+     "playerId": 8480064,
+     "position": "C",
+     "value": -0.0571,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-27"
+    },
     {
      "name": "Jiri Kulich",
      "status": "Day-To-Day",
      "playerId": 8483468,
      "position": "C",
      "value": 0.0484,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-27"
-    },
-    {
-     "name": "Josh Norris",
-     "status": "Day-To-Day",
-     "playerId": 8480064,
-     "position": "C",
-     "value": -0.0571,
      "regular": true,
      "applied": false,
      "note": "day-to-day",
