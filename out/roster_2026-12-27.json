@@ -1,7 +1,7 @@
 {
  "day": "2026-12-27",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-27 23:43 UTC",
+ "fetched": "2026-12-27 23:54 UTC",
  "teams": {
   "PHI": {
    "game_id": 2026020612,
@@ -410,12 +410,15 @@
    "opp": "MTL",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8479979,
+    "name": "Jake Oettinger"
+   },
    "dressed_goalies": [
     {
      "id": 8479979,
      "name": "Jake Oettinger",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8477990,
@@ -425,18 +428,18 @@
    ],
    "scratches": [
     {
-     "name": "Kyle Capobianco",
-     "pos": "D",
-     "playerId": 8478476,
-     "regular": true,
-     "value": -0.0085
-    },
-    {
      "name": "Kyle Burroughs",
      "pos": "D",
      "playerId": 8477335,
      "regular": true,
      "value": -0.0665
+    },
+    {
+     "name": "Matthew Seminoff",
+     "pos": "R",
+     "playerId": 8483514,
+     "regular": false,
+     "value": 0.0012
     },
     {
      "name": "Casey Desmith",
@@ -455,11 +458,11 @@
     "Colin Blackwell",
     "David Perron",
     "Sam Steel",
+    "Kyle Capobianco",
     "Joel Kiviranta",
     "Esa Lindell",
     "Roope Hintz",
     "Arttu Hyry",
-    "Matthew Seminoff",
     "Dylan Hryckowian",
     "Justin Hryckowian",
     "Wyatt Johnston",
@@ -531,12 +534,15 @@
    "opp": "NJD",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8480022,
+    "name": "Michael DiPietro"
+   },
    "dressed_goalies": [
     {
      "id": 8480022,
      "name": "Michael DiPietro",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8485538,
@@ -595,12 +601,15 @@
    "opp": "BOS",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8474596,
+    "name": "Jake Allen"
+   },
    "dressed_goalies": [
     {
      "id": 8474596,
      "name": "Jake Allen",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8476945,
@@ -659,7 +668,10 @@
    "opp": "NYI",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8476999,
+    "name": "Linus Ullmark"
+   },
    "dressed_goalies": [
     {
      "id": 8481035,
@@ -669,7 +681,7 @@
     {
      "id": 8476999,
      "name": "Linus Ullmark",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
