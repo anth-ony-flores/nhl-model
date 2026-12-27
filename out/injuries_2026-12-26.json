@@ -1,7 +1,7 @@
 {
  "day": "2026-12-26",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-26 16:53",
+ "fetched": "2026-12-26 17:03",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -331,8 +331,19 @@
    ]
   },
   "DET": {
-   "missing_value": 0,
+   "missing_value": -0.0302,
    "players": [
+    {
+     "name": "Viktor Arvidsson",
+     "status": "Out",
+     "playerId": 8478042,
+     "position": "L",
+     "value": -0.0302,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-26"
+    },
     {
      "name": "Mason Appleton",
      "status": "Injured Reserve",

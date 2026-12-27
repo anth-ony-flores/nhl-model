@@ -1,7 +1,7 @@
 {
  "day": "2026-12-26",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-26 23:53 UTC",
+ "fetched": "2026-12-27 00:03 UTC",
  "teams": {
   "TBL": {
    "game_id": 2026020601,
@@ -396,12 +396,15 @@
    "opp": "MTL",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8476932,
+    "name": "Anthony Stolarz"
+   },
    "dressed_goalies": [
     {
      "id": 8476932,
      "name": "Anthony Stolarz",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8475683,
@@ -460,7 +463,10 @@
    "opp": "TOR",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8482487,
+    "name": "Jakub Dobes"
+   },
    "dressed_goalies": [
     {
      "id": 8484170,
@@ -470,7 +476,7 @@
     {
      "id": 8482487,
      "name": "Jakub Dobes",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -784,21 +790,121 @@
    "game_id": 2026020608,
    "opp": "MIN",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8479973,
+    "name": "Stuart Skinner"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8483711,
+     "name": "Domenic DiVincentiis",
+     "starter": false
+    },
+    {
+     "id": 8479973,
+     "name": "Stuart Skinner",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Haydn Fleury",
+     "pos": "D",
+     "playerId": 8477938,
+     "regular": false,
+     "value": -0.1238
+    },
+    {
+     "name": "Cole Koepke",
+     "pos": "L",
+     "playerId": 8481043,
+     "regular": true,
+     "value": -0.0701
+    }
+   ],
+   "dressed": [
+    "Neal Pionk",
+    "Vladislav Namestnikov",
+    "Henry Thrun",
+    "Alex Iafallo",
+    "Adam Lowry",
+    "Dawson Mercer",
+    "Isak Ros\u00e3\u0089N",
+    "Morgan Barron",
+    "Mario Ferraro",
+    "Josh Morrissey",
+    "Dylan Samberg",
+    "Mark Scheifele",
+    "Elias Salomonsson",
+    "Viggo Bj\u00e3\u0096Rck",
+    "Noah Gregor",
+    "Tyrel Bauer",
+    "Kyle Connor",
+    "Cole Perfetti",
+    "Domenic Divincentiis",
+    "Stuart Skinner"
+   ]
   },
   "MIN": {
    "game_id": 2026020608,
    "opp": "WPG",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482661,
+    "name": "Jesper Wallstedt"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482661,
+     "name": "Jesper Wallstedt",
+     "starter": true
+    },
+    {
+     "id": 8479406,
+     "name": "Filip Gustavsson",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Matt Kiersted",
+     "pos": "D",
+     "playerId": 8482641,
+     "regular": true,
+     "value": -0.007
+    },
+    {
+     "name": "David Spacek",
+     "pos": "D",
+     "playerId": 8483766,
+     "regular": false,
+     "value": 0.0029
+    }
+   ],
+   "dressed": [
+    "Olli Maatta",
+    "Brock Faber",
+    "Bobby Brink",
+    "Matt Boldy",
+    "Joel Eriksson Ek",
+    "Marcus Foligno",
+    "Blake Coleman",
+    "Danila Yurov",
+    "Zach Bogosian",
+    "Jonas Brodin",
+    "Ryan Hartman",
+    "Quinn Hughes",
+    "Jared Spurgeon",
+    "Michael Mccarron",
+    "Maxim Shabanov",
+    "Nick Foligno",
+    "Nico Sturm",
+    "Kirill Kaprizov",
+    "Jesper Wallstedt",
+    "Filip Gustavsson"
+   ]
   },
   "CBJ": {
    "game_id": 2026020605,
