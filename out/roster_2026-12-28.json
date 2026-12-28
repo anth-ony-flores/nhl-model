@@ -1,7 +1,7 @@
 {
  "day": "2026-12-28",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-28 23:42 UTC",
+ "fetched": "2026-12-28 23:52 UTC",
  "teams": {
   "VGK": {
    "game_id": 2026020619,
@@ -141,21 +141,135 @@
    "game_id": 2026020620,
    "opp": "BUF",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8485545,
+    "name": "Michal Postava"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8485545,
+     "name": "Michal Postava",
+     "starter": true
+    },
+    {
+     "id": 8480193,
+     "name": "Daniil Tarasov",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Viktor Arvidsson",
+     "pos": "L",
+     "playerId": 8478042,
+     "regular": true,
+     "value": -0.0302
+    },
+    {
+     "name": "William Wallinder",
+     "pos": "D",
+     "playerId": 8482171,
+     "regular": true,
+     "value": 0.0176
+    },
+    {
+     "name": "John Gibson",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Ben Chiarot",
+    "Kirby Dach",
+    "Andrew Copp",
+    "Albert Johansson",
+    "Lucas Raymond",
+    "Michael Rasmussen",
+    "Michael Brandsegg-Nyg\u00e3 Rd",
+    "Nate Danielson",
+    "Carter Mazur",
+    "J.T. Compher",
+    "Anton Johansson",
+    "Moritz Seider",
+    "Keegan Kolesar",
+    "Emmitt Finnie",
+    "Justin Faulk",
+    "Simon Edvinsson",
+    "Marco Kasper",
+    "Alex Debrincat",
+    "Michal Postava",
+    "Daniil Tarasov"
+   ]
   },
   "BUF": {
    "game_id": 2026020620,
    "opp": "DET",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8481551,
+    "name": "Colten Ellis"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8479312,
+     "name": "Alex Lyon",
+     "starter": false
+    },
+    {
+     "id": 8481551,
+     "name": "Colten Ellis",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Josh Norris",
+     "pos": "C",
+     "playerId": 8480064,
+     "regular": true,
+     "value": -0.0571
+    },
+    {
+     "name": "Louis Crevier",
+     "pos": "D",
+     "playerId": 8481806,
+     "regular": true,
+     "value": -0.1285
+    },
+    {
+     "name": "Ukko-Pekka Luukkonen",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Braden Schneider",
+    "Zach Benson",
+    "Olen Zellweger",
+    "Sam Carrick",
+    "Justin Danforth",
+    "Peyton Krebs",
+    "Jiri Kulich",
+    "Conor Timmins",
+    "Jack Quinn",
+    "Owen Power",
+    "Rasmus Dahlin",
+    "Beck Malenstyn",
+    "Jason Polin",
+    "Tyson Kozak",
+    "Tage Thompson",
+    "Zach Metsa",
+    "Josh Doan",
+    "Konsta Helenius",
+    "Alex Lyon",
+    "Colten Ellis"
+   ]
   },
   "NSH": {
    "game_id": 2026020621,
