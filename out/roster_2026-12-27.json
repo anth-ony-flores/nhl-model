@@ -1,7 +1,7 @@
 {
  "day": "2026-12-27",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-27 23:54 UTC",
+ "fetched": "2026-12-28 00:04 UTC",
  "teams": {
   "PHI": {
    "game_id": 2026020612,
@@ -477,12 +477,15 @@
    "opp": "DAL",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8484170,
+    "name": "Jacob Fowler"
+   },
    "dressed_goalies": [
     {
      "id": 8484170,
      "name": "Jacob Fowler",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8482487,
