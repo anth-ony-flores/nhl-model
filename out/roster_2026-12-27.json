@@ -1,7 +1,7 @@
 {
  "day": "2026-12-27",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-28 00:40 UTC",
+ "fetched": "2026-12-28 00:50 UTC",
  "teams": {
   "PHI": {
    "game_id": 2026020612,
@@ -798,7 +798,10 @@
    "opp": "ANA",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8475809,
+    "name": "Scott Wedgewood"
+   },
    "dressed_goalies": [
     {
      "id": 8484996,
@@ -808,7 +811,7 @@
     {
      "id": 8475809,
      "name": "Scott Wedgewood",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
