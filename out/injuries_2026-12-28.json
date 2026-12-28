@@ -1,7 +1,7 @@
 {
  "day": "2026-12-28",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-28 06:50",
+ "fetched": "2026-12-28 10:00",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -103,17 +103,6 @@
      "regular": true,
      "applied": true,
      "note": "out",
-     "date": "2026-12-27"
-    },
-    {
-     "name": "Jiri Kulich",
-     "status": "Day-To-Day",
-     "playerId": 8483468,
-     "position": "C",
-     "value": 0.0484,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
      "date": "2026-12-27"
     },
     {
@@ -255,18 +244,18 @@
    ]
   },
   "CBJ": {
-   "missing_value": -0.0236,
+   "missing_value": 0,
    "players": [
     {
      "name": "Adam Fantilli",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8484166,
      "position": "C",
      "value": -0.0236,
      "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2026-12-27"
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-28"
     },
     {
      "name": "Dmitri Voronkov",
@@ -369,18 +358,18 @@
    ]
   },
   "EDM": {
-   "missing_value": -0.1462,
+   "missing_value": -0.041,
    "players": [
     {
      "name": "Shakir Mukhamadullin",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8482166,
      "position": "D",
      "value": -0.1052,
      "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2026-12-27"
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-28"
     },
     {
      "name": "Trent Frederic",
@@ -545,6 +534,17 @@
    "missing_value": 0,
    "players": [
     {
+     "name": "Cody Glass",
+     "status": "Day-To-Day",
+     "playerId": 8479996,
+     "position": "C",
+     "value": -0.0253,
+     "regular": false,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-28"
+    },
+    {
      "name": "Brett Pesce",
      "status": "Injured Reserve",
      "playerId": 8477488,
@@ -554,17 +554,6 @@
      "applied": false,
      "note": "Pesce (throat) underwent successful surgery and is expected to miss the next four weeks, New Jersey announced Sunday.",
      "date": "2026-12-27"
-    },
-    {
-     "name": "Cody Glass",
-     "status": "Out",
-     "playerId": 8479996,
-     "position": "C",
-     "value": -0.0253,
-     "regular": false,
-     "applied": false,
-     "note": "Glass (upper body) won't play against Buffalo on Saturday and is unlikely to return against Boston on Sunday, per Amanda Stein of the Devils' official site.",
-     "date": "2026-12-26"
     },
     {
      "name": "Johnathan Kovacevic",
@@ -939,8 +928,30 @@
    ]
   },
   "TBL": {
-   "missing_value": -0.0222,
+   "missing_value": -0.0175,
    "players": [
+    {
+     "name": "Sam O'Reilly",
+     "status": "Out",
+     "playerId": 8484770,
+     "position": "R",
+     "value": 0.0047,
+     "regular": true,
+     "applied": true,
+     "note": "O'Reilly (upper body) is considered week-to-week, Benjamin Pierce of the Lightning's official site reports Monday.",
+     "date": "2026-12-28"
+    },
+    {
+     "name": "Brandon Hagel",
+     "status": "Out",
+     "playerId": 8479542,
+     "position": "L",
+     "value": 0.2142,
+     "regular": false,
+     "applied": false,
+     "note": "Hagel (lower body) is set to miss Monday's game against Carolina.",
+     "date": "2026-12-28"
+    },
     {
      "name": "Yanni Gourde",
      "status": "Out",
@@ -1198,15 +1209,26 @@
    "missing_value": 0.0361,
    "players": [
     {
-     "name": "Jordan Kyrou",
+     "name": "Matt Roy",
      "status": "Day-To-Day",
+     "playerId": 8478911,
+     "position": "D",
+     "value": -0.0615,
+     "regular": true,
+     "applied": false,
+     "note": "Roy (undisclosed) will be a game-time decision against Edmonton on Monday, according to Sammi Silber of The District Standard.",
+     "date": "2026-12-28"
+    },
+    {
+     "name": "Jordan Kyrou",
+     "status": "Out",
      "playerId": 8479385,
      "position": "R",
      "value": 0.0882,
      "regular": false,
      "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-27"
+     "note": "Kyrou (upper body) will miss Monday's game against Edmonton, per Sammi Silber of The District Standard.",
+     "date": "2026-12-28"
     },
     {
      "name": "Boone Jenner",
@@ -1236,6 +1258,17 @@
    "missing_value": -0.0015,
    "players": [
     {
+     "name": "Vladislav Namestnikov",
+     "status": "Day-To-Day",
+     "playerId": 8476480,
+     "position": "C",
+     "value": -0.0236,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-28"
+    },
+    {
      "name": "Gabriel Vilardi",
      "status": "Injured Reserve",
      "playerId": 8480014,
@@ -1245,17 +1278,6 @@
      "applied": true,
      "note": "ir",
      "date": "2026-12-25"
-    },
-    {
-     "name": "Dylan DeMelo",
-     "status": "Injured Reserve",
-     "playerId": 8476331,
-     "position": "D",
-     "value": 0.0578,
-     "regular": false,
-     "applied": false,
-     "note": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnip",
-     "date": "2026-12-10"
     },
     {
      "name": "Nick Bjugstad",

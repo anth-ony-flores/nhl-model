@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
  "data_through": "2026-12-27",
- "generated": "2026-12-28 06:50 MST",
+ "generated": "2026-12-28 10:00 MST",
  "league_xg60": 2.99,
  "b2b_effect": {
   "own_xg": -0.192,
@@ -279,17 +279,6 @@
      "regular": true,
      "applied": true,
      "note": "out",
-     "date": "2026-12-27"
-    },
-    {
-     "name": "Jiri Kulich",
-     "status": "Day-To-Day",
-     "playerId": 8483468,
-     "position": "C",
-     "value": 0.0484,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
      "date": "2026-12-27"
     },
     {
@@ -664,15 +653,26 @@
    },
    "inj_home": [
     {
-     "name": "Jordan Kyrou",
+     "name": "Matt Roy",
      "status": "Day-To-Day",
+     "playerId": 8478911,
+     "position": "D",
+     "value": -0.0615,
+     "regular": true,
+     "applied": false,
+     "note": "Roy (undisclosed) will be a game-time decision against Edmonton on Monday, according to Sammi Silber of The District Standard.",
+     "date": "2026-12-28"
+    },
+    {
+     "name": "Jordan Kyrou",
+     "status": "Out",
      "playerId": 8479385,
      "position": "R",
      "value": 0.0882,
      "regular": false,
      "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-27"
+     "note": "Kyrou (upper body) will miss Monday's game against Edmonton, per Sammi Silber of The District Standard.",
+     "date": "2026-12-28"
     },
     {
      "name": "Boone Jenner",
@@ -700,14 +700,14 @@
    "inj_away": [
     {
      "name": "Shakir Mukhamadullin",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8482166,
      "position": "D",
      "value": -0.1052,
      "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2026-12-27"
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-28"
     },
     {
      "name": "Trent Frederic",
@@ -744,16 +744,16 @@
     }
    ],
    "inj_adj_home": 0.036,
-   "inj_adj_away": -0.146,
-   "xg_home": 3.194,
-   "xg_away": 2.908,
-   "proj_home": 3.53,
-   "proj_away": 3.03,
-   "p_home": 0.5825,
-   "p_away": 0.4175,
-   "p_ot": 0.2317,
-   "fair_ml_home": -140,
-   "fair_ml_away": 140,
+   "inj_adj_away": -0.041,
+   "xg_home": 3.247,
+   "xg_away": 2.855,
+   "proj_home": 3.59,
+   "proj_away": 2.98,
+   "p_home": 0.5995,
+   "p_away": 0.4005,
+   "p_ot": 0.2296,
+   "fair_ml_home": -150,
+   "fair_ml_away": 150,
    "exp_total": 6.57,
    "totals": {
     "4.5": {
@@ -761,35 +761,35 @@
      "under": 0.1996
     },
     "5.0": {
-     "over": 0.6337,
+     "over": 0.634,
      "under": 0.1996
     },
     "5.5": {
-     "over": 0.6337,
-     "under": 0.3663
+     "over": 0.634,
+     "under": 0.366
     },
     "6.0": {
-     "over": 0.4936,
-     "under": 0.3663
+     "over": 0.4935,
+     "under": 0.366
     },
     "6.5": {
-     "over": 0.4936,
-     "under": 0.5064
+     "over": 0.4935,
+     "under": 0.5065
     },
     "7.0": {
-     "over": 0.3235,
-     "under": 0.5064
+     "over": 0.3237,
+     "under": 0.5065
     },
     "7.5": {
-     "over": 0.3235,
-     "under": 0.6765
+     "over": 0.3237,
+     "under": 0.6763
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3772,
-    "away_+1.5": 0.6228,
-    "away_-1.5": 0.2433,
-    "home_+1.5": 0.7567
+    "home_-1.5": 0.3927,
+    "away_+1.5": 0.6073,
+    "away_-1.5": 0.231,
+    "home_+1.5": 0.769
    },
    "lock": {
     "home": "WSH",
@@ -891,6 +891,28 @@
    "inj_home": [],
    "inj_away": [
     {
+     "name": "Sam O'Reilly",
+     "status": "Out",
+     "playerId": 8484770,
+     "position": "R",
+     "value": 0.0047,
+     "regular": true,
+     "applied": true,
+     "note": "O'Reilly (upper body) is considered week-to-week, Benjamin Pierce of the Lightning's official site reports Monday.",
+     "date": "2026-12-28"
+    },
+    {
+     "name": "Brandon Hagel",
+     "status": "Out",
+     "playerId": 8479542,
+     "position": "L",
+     "value": 0.2142,
+     "regular": false,
+     "applied": false,
+     "note": "Hagel (lower body) is set to miss Monday's game against Carolina.",
+     "date": "2026-12-28"
+    },
+    {
      "name": "Yanni Gourde",
      "status": "Out",
      "playerId": 8476826,
@@ -936,14 +958,14 @@
     }
    ],
    "inj_adj_home": 0.0,
-   "inj_adj_away": -0.022,
-   "xg_home": 3.504,
-   "xg_away": 2.643,
+   "inj_adj_away": -0.018,
+   "xg_home": 3.507,
+   "xg_away": 2.64,
    "proj_home": 3.51,
    "proj_away": 2.6,
-   "p_home": 0.6538,
-   "p_away": 0.3462,
-   "p_ot": 0.2296,
+   "p_home": 0.6545,
+   "p_away": 0.3455,
+   "p_ot": 0.2294,
    "fair_ml_home": -189,
    "fair_ml_away": 189,
    "exp_total": 6.11,
@@ -978,10 +1000,10 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4355,
-    "away_+1.5": 0.5645,
-    "away_-1.5": 0.1883,
-    "home_+1.5": 0.8117
+    "home_-1.5": 0.4361,
+    "away_+1.5": 0.5639,
+    "away_-1.5": 0.1879,
+    "home_+1.5": 0.8121
    },
    "lock": {
     "home": "CAR",
@@ -1077,6 +1099,17 @@
    },
    "inj_home": [
     {
+     "name": "Vladislav Namestnikov",
+     "status": "Day-To-Day",
+     "playerId": 8476480,
+     "position": "C",
+     "value": -0.0236,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-28"
+    },
+    {
      "name": "Gabriel Vilardi",
      "status": "Injured Reserve",
      "playerId": 8480014,
@@ -1086,17 +1119,6 @@
      "applied": true,
      "note": "ir",
      "date": "2026-12-25"
-    },
-    {
-     "name": "Dylan DeMelo",
-     "status": "Injured Reserve",
-     "playerId": 8476331,
-     "position": "D",
-     "value": 0.0578,
-     "regular": false,
-     "applied": false,
-     "note": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnip",
-     "date": "2026-12-10"
     },
     {
      "name": "Nick Bjugstad",
