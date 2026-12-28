@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-28T00:14:30Z",
+ "generated": "2026-12-28T00:19:44Z",
  "data_through": "2026-12-26",
  "picks_enabled": false,
  "params": {
@@ -2220,7 +2220,7 @@
    "home_name": "Blues",
    "start_utc": "2026-12-27T22:00:00Z",
    "state": "in",
-   "detail": "14:53 - 3rd",
+   "detail": "12:08 - 3rd",
    "frozen": true,
    "goal_factor": {
     "NYR": 1.035,
@@ -4590,7 +4590,7 @@
    "home_name": "Blue Jackets",
    "start_utc": "2026-12-27T23:00:00Z",
    "state": "in",
-   "detail": "9:37 - 2nd",
+   "detail": "6:54 - 2nd",
    "frozen": true,
    "goal_factor": {
     "EDM": 1.091,
@@ -6944,7 +6944,7 @@
    "home_name": "Canadiens",
    "start_utc": "2026-12-28T00:00:00Z",
    "state": "in",
-   "detail": "15:45 - 1st",
+   "detail": "13:53 - 1st",
    "frozen": true,
    "goal_factor": {
     "DAL": 1.062,
@@ -7632,7 +7632,7 @@
    "home_name": "Devils",
    "start_utc": "2026-12-28T00:00:00Z",
    "state": "in",
-   "detail": "16:12 - 1st",
+   "detail": "12:46 - 1st",
    "frozen": true,
    "goal_factor": {
     "BOS": 0.966,
@@ -9963,7 +9963,7 @@
    "home_name": "Islanders",
    "start_utc": "2026-12-28T00:00:00Z",
    "state": "in",
-   "detail": "17:44 - 1st",
+   "detail": "13:59 - 1st",
    "frozen": true,
    "goal_factor": {
     "OTT": 1.14,
@@ -12472,19 +12472,19 @@
       "player": "Brock Nelson",
       "team": "COL",
       "opp": "ANA",
-      "line": 2.5,
+      "line": 1.5,
       "open_line": 1.5,
-      "over": "+140",
+      "over": "-190",
       "over_open": "-185",
-      "under": "-190",
+      "under": "+140",
       "under_open": "+135",
-      "updated": "2026-12-28T01:53Z",
+      "updated": "2026-12-28T01:59Z",
       "player_id": 8475754,
       "pos": "F",
       "proj_toi": 19.29,
       "games_weight": 46.9,
       "mean": 2.103,
-      "p_over": 0.3501,
+      "p_over": 0.6115,
       "curve": {
        "0.5": 0.869,
        "1.5": 0.6115,
@@ -12495,12 +12495,12 @@
        "6.5": 0.008,
        "7.5": 0.0023
       },
-      "mkt_over": 0.3887,
-      "edge_over": -0.0386,
-      "edge_under": 0.0386,
-      "lean": "Under",
-      "edge": 0.0386,
-      "strong": true
+      "mkt_over": 0.6113,
+      "edge_over": 0.0003,
+      "edge_under": -0.0003,
+      "lean": null,
+      "edge": null,
+      "strong": false
      },
      {
       "espn_id": "5136616",
@@ -14811,9 +14811,9 @@
       "opp": "COL",
       "line": 26.5,
       "open_line": 25.5,
-      "over": "-120",
+      "over": "-110",
       "over_open": "-125",
-      "under": "-115",
+      "under": "-125",
       "under_open": "-105",
       "updated": "2026-12-28T01:40Z",
       "player_id": 8478024,
@@ -14854,11 +14854,11 @@
        "40.5": 0.0103,
        "41.5": 0.007
       },
-      "mkt_over": 0.5049,
-      "edge_over": -0.0862,
-      "edge_under": 0.0862,
+      "mkt_over": 0.4853,
+      "edge_over": -0.0666,
+      "edge_under": 0.0666,
       "lean": "Under",
-      "edge": 0.0862,
+      "edge": 0.0666,
       "strong": true
      }
     ]
