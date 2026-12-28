@@ -1,7 +1,7 @@
 {
  "day": "2026-12-28",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-28 11:52",
+ "fetched": "2026-12-28 12:02",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -447,6 +447,17 @@
   "LAK": {
    "missing_value": -0.0354,
    "players": [
+    {
+     "name": "Erik Haula",
+     "status": "Day-To-Day",
+     "playerId": 8475287,
+     "position": "L",
+     "value": -0.052,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-28"
+    },
     {
      "name": "Mikey Anderson",
      "status": "Injured Reserve",
@@ -1168,29 +1179,29 @@
    ]
   },
   "VGK": {
-   "missing_value": -0.0719,
+   "missing_value": -0.0982,
    "players": [
     {
      "name": "Rasmus Andersson",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8478397,
      "position": "D",
      "value": -0.0692,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-27"
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-28"
     },
     {
      "name": "Victor Olofsson",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8478109,
      "position": "L",
      "value": 0.0429,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-27"
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-28"
     },
     {
      "name": "Brett Howden",
