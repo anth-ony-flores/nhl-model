@@ -1,27 +1,129 @@
 {
  "day": "2026-12-28",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-28 18:31 UTC",
+ "fetched": "2026-12-28 18:41 UTC",
  "teams": {
   "VGK": {
    "game_id": 2026020619,
    "opp": "MIN",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8478499,
+     "name": "Adin Hill",
+     "starter": false
+    },
+    {
+     "id": 8479394,
+     "name": "Carter Hart",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Rasmus Andersson",
+     "pos": "D",
+     "playerId": 8478397,
+     "regular": true,
+     "value": -0.0692
+    },
+    {
+     "name": "Victor Olofsson",
+     "pos": "L",
+     "playerId": 8478109,
+     "regular": true,
+     "value": 0.0429
+    }
+   ],
+   "dressed": [
+    "Brayden Mcnabb",
+    "Jeremy Lauzon",
+    "Jack Eichel",
+    "Noah Hanifin",
+    "Marc Gatcomb",
+    "Trevor Connelly",
+    "Nic Dowd",
+    "Shea Theodore",
+    "Parker Wotherspoon",
+    "Raphael Lavoie",
+    "Braeden Bowman",
+    "Jonas Rondbjerg",
+    "Tomas Hertl",
+    "Ivan Barbashev",
+    "Dylan Coghlan",
+    "Mark Stone",
+    "William Karlsson",
+    "Viliam Kmec",
+    "Mitch Marner",
+    "Adin Hill",
+    "Carter Hart"
+   ]
   },
   "MIN": {
    "game_id": 2026020619,
    "opp": "VGK",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8482661,
+     "name": "Jesper Wallstedt",
+     "starter": false
+    },
+    {
+     "id": 8479406,
+     "name": "Filip Gustavsson",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Zach Bogosian",
+     "pos": "D",
+     "playerId": 8474567,
+     "regular": true,
+     "value": -0.0595
+    },
+    {
+     "name": "Nico Sturm",
+     "pos": "C",
+     "playerId": 8481477,
+     "regular": true,
+     "value": -0.0245
+    },
+    {
+     "name": "David Spacek",
+     "pos": "D",
+     "playerId": 8483766,
+     "regular": false,
+     "value": 0.0029
+    }
+   ],
+   "dressed": [
+    "Olli Maatta",
+    "Brock Faber",
+    "Bobby Brink",
+    "Matt Boldy",
+    "Joel Eriksson Ek",
+    "Marcus Foligno",
+    "Blake Coleman",
+    "Danila Yurov",
+    "Jonas Brodin",
+    "Matt Kiersted",
+    "Ryan Hartman",
+    "Quinn Hughes",
+    "Jared Spurgeon",
+    "Michael Mccarron",
+    "Maxim Shabanov",
+    "Rieger Lorenz",
+    "Nick Foligno",
+    "Kirill Kaprizov",
+    "Jesper Wallstedt",
+    "Filip Gustavsson"
+   ]
   },
   "DET": {
    "game_id": 2026020620,

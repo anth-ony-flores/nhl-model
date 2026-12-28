@@ -1,7 +1,7 @@
 {
  "day": "2026-12-28",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-28 11:31",
+ "fetched": "2026-12-28 11:41",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -836,8 +836,19 @@
    ]
   },
   "SJS": {
-   "missing_value": 0,
+   "missing_value": -0.0522,
    "players": [
+    {
+     "name": "Zack Ostapchuk",
+     "status": "Out",
+     "playerId": 8482859,
+     "position": "C",
+     "value": -0.0522,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-28"
+    },
     {
      "name": "Michael Misa",
      "status": "Day-To-Day",
