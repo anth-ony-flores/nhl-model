@@ -1,7 +1,7 @@
 {
  "day": "2026-12-27",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-28 00:50 UTC",
+ "fetched": "2026-12-28 01:00 UTC",
  "teams": {
   "PHI": {
    "game_id": 2026020612,
@@ -865,7 +865,10 @@
    "opp": "COL",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8478024,
+    "name": "Ville Husso"
+   },
    "dressed_goalies": [
     {
      "id": 8480843,
@@ -875,7 +878,7 @@
     {
      "id": 8478024,
      "name": "Ville Husso",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -885,6 +888,13 @@
      "playerId": 8478873,
      "regular": false,
      "value": 0.0301
+    },
+    {
+     "name": "Tyson Hinds",
+     "pos": "D",
+     "playerId": 8482731,
+     "regular": false,
+     "value": 0.1646
     },
     {
      "name": "Frank Vatrano",
@@ -908,7 +918,6 @@
     "Beckett Sennecke",
     "Nico Myatovic",
     "Stian Solberg",
-    "Tyson Hinds",
     "Cutter Gauthier",
     "Mikael Granlund",
     "Tristan Luneau",
