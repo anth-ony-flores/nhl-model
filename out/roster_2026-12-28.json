@@ -1,7 +1,7 @@
 {
  "day": "2026-12-28",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-28 23:29 UTC",
+ "fetched": "2026-12-28 23:31 UTC",
  "teams": {
   "VGK": {
    "game_id": 2026020619,
@@ -161,11 +161,46 @@
    "game_id": 2026020621,
    "opp": "FLA",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
+   "lineup_posted": true,
+   "starter": {
+    "id": 8481020,
+    "name": "Justus Annunen"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8481020,
+     "name": "Justus Annunen",
+     "starter": true
+    },
+    {
+     "id": 8477424,
+     "name": "Juuse Saros",
+     "starter": false
+    }
+   ],
    "scratches": [],
-   "dressed": []
+   "dressed": [
+    "Adam Wilsby",
+    "Jayden Struble",
+    "Filip Forsberg",
+    "Alexander Kerfoot",
+    "Shane Wright",
+    "Jack Drury",
+    "Nils Hoglander",
+    "Nino Niederreiter",
+    "Nicolas Hague",
+    "Reid Schaefer",
+    "Daemon Hunt",
+    "Roman Josi",
+    "Brady Skjei",
+    "Ross Colton",
+    "Jonathan Marchessault",
+    "Adam Edstrom",
+    "Ryan O'Reilly",
+    "Steven Stamkos",
+    "Justus Annunen",
+    "Juuse Saros"
+   ]
   },
   "FLA": {
    "game_id": 2026020621,
@@ -201,21 +236,123 @@
    "game_id": 2026020623,
    "opp": "CAR",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8483710,
+     "name": "Dennis Hildeby",
+     "starter": false
+    },
+    {
+     "id": 8476883,
+     "name": "Andrei Vasilevskiy",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Sam O'Reilly",
+     "pos": "R",
+     "playerId": 8484770,
+     "regular": true,
+     "value": 0.0047
+    },
+    {
+     "name": "Yanni Gourde",
+     "pos": "C",
+     "playerId": 8476826,
+     "regular": true,
+     "value": -0.0222
+    },
+    {
+     "name": "Brandon Hagel",
+     "pos": "L",
+     "playerId": 8479542,
+     "regular": false,
+     "value": 0.2142
+    }
+   ],
+   "dressed": [
+    "Lucas Mercuri",
+    "Dominic James",
+    "Brayden Point",
+    "Max Crozier",
+    "Jeff Viel",
+    "Ryan Mcdonagh",
+    "Zemgus Girgensons",
+    "Scott Sabourin",
+    "Charle-Edouard D'Astous",
+    "Jake Guentzel",
+    "Anthony Cirelli",
+    "John Carlson",
+    "Victor Hedman",
+    "Erik Cernak",
+    "Nikita Kucherov",
+    "J.J. Moser",
+    "Gage Goncalves",
+    "Ilya Mikheyev",
+    "Dennis Hildeby",
+    "Andrei Vasilevskiy"
+   ]
   },
   "CAR": {
    "game_id": 2026020623,
    "opp": "TBL",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8483548,
+     "name": "Brandon Bussi",
+     "starter": false
+    },
+    {
+     "id": 8481611,
+     "name": "Pyotr Kochetkov",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nicolas Deslauriers",
+     "pos": "L",
+     "playerId": 8475235,
+     "regular": false,
+     "value": -0.0503
+    },
+    {
+     "name": "Jesperi Kotkaniemi",
+     "pos": "C",
+     "playerId": 8480829,
+     "regular": false,
+     "value": -0.0714
+    }
+   ],
+   "dressed": [
+    "Shayne Gostisbehere",
+    "Jalen Chatfield",
+    "Juuso Valimaki",
+    "Jordan Staal",
+    "K'Andre Miller",
+    "Sebastian Aho",
+    "Alexander Nikishin",
+    "Logan Stankoven",
+    "Seth Jarvis",
+    "Sean Walker",
+    "Nikolaj Ehlers",
+    "William Carrier",
+    "Andrei Svechnikov",
+    "Jordan Martinook",
+    "Eric Robinson",
+    "Jackson Blake",
+    "Taylor Hall",
+    "Jaccob Slavin",
+    "Mark Jankowski",
+    "Brandon Bussi",
+    "Pyotr Kochetkov"
+   ]
   },
   "SJS": {
    "game_id": 2026020624,
