@@ -1,7 +1,7 @@
 {
  "day": "2026-12-28",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-28 11:01",
+ "fetched": "2026-12-28 11:11",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -192,6 +192,28 @@
   "CHI": {
    "missing_value": 0,
    "players": [
+    {
+     "name": "Patrick Kane",
+     "status": "Day-To-Day",
+     "playerId": 8474141,
+     "position": "R",
+     "value": 0.0271,
+     "regular": false,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-28"
+    },
+    {
+     "name": "Teuvo Teravainen",
+     "status": "Day-To-Day",
+     "playerId": 8476882,
+     "position": "C",
+     "value": 0.0033,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-28"
+    },
     {
      "name": "Bowen Byram",
      "status": "Injured Reserve",
@@ -442,6 +464,17 @@
    "missing_value": -0.0595,
    "players": [
     {
+     "name": "Zach Bogosian",
+     "status": "Out",
+     "playerId": 8474567,
+     "position": "D",
+     "value": -0.0595,
+     "regular": true,
+     "applied": true,
+     "note": "Bogosian (lower body) won't play this week, Dylan Loucks of The Hockey News reports Monday.",
+     "date": "2026-12-28"
+    },
+    {
      "name": "Marcus Foligno",
      "status": "Day-To-Day",
      "playerId": 8475220,
@@ -450,17 +483,6 @@
      "regular": true,
      "applied": false,
      "note": "Foligno (undisclosed) is considered questionable for Monday's home clash against the Golden Knights, per Joe Smith of The Athletic.",
-     "date": "2026-12-27"
-    },
-    {
-     "name": "Zach Bogosian",
-     "status": "Out",
-     "playerId": 8474567,
-     "position": "D",
-     "value": -0.0595,
-     "regular": true,
-     "applied": true,
-     "note": "Bogosian (lower body) won't play against Vegas on Monday, Joe Smith of The Athletic reports.",
      "date": "2026-12-27"
     },
     {
