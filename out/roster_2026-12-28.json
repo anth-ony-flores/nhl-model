@@ -1,14 +1,17 @@
 {
  "day": "2026-12-28",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-28 18:41 UTC",
+ "fetched": "2026-12-28 18:52 UTC",
  "teams": {
   "VGK": {
    "game_id": 2026020619,
    "opp": "MIN",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8479394,
+    "name": "Carter Hart"
+   },
    "dressed_goalies": [
     {
      "id": 8478499,
@@ -18,7 +21,7 @@
     {
      "id": 8479394,
      "name": "Carter Hart",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -28,6 +31,13 @@
      "playerId": 8478397,
      "regular": true,
      "value": -0.0692
+    },
+    {
+     "name": "Viliam Kmec",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
     },
     {
      "name": "Victor Olofsson",
@@ -55,7 +65,6 @@
     "Dylan Coghlan",
     "Mark Stone",
     "William Karlsson",
-    "Viliam Kmec",
     "Mitch Marner",
     "Adin Hill",
     "Carter Hart"
@@ -66,7 +75,10 @@
    "opp": "VGK",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8479406,
+    "name": "Filip Gustavsson"
+   },
    "dressed_goalies": [
     {
      "id": 8482661,
@@ -76,7 +88,7 @@
     {
      "id": 8479406,
      "name": "Filip Gustavsson",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
