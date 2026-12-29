@@ -1,7 +1,7 @@
 {
  "day": "2026-12-28",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-29 02:01 UTC",
+ "fetched": "2026-12-29 02:08 UTC",
  "teams": {
   "VGK": {
    "game_id": 2026020619,
@@ -814,11 +814,48 @@
    "game_id": 2026020625,
    "opp": "LAK",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
+   "lineup_posted": true,
+   "starter": {
+    "id": 8480947,
+    "name": "Kevin Lankinen"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482447,
+     "name": "Leevi Meril\u00e4inen",
+     "starter": false
+    },
+    {
+     "id": 8480947,
+     "name": "Kevin Lankinen",
+     "starter": true
+    }
+   ],
    "scratches": [],
-   "dressed": []
+   "dressed": [
+    "Luke Schenn",
+    "Jamie Oleksiak",
+    "Tom Willander",
+    "Brock Boeser",
+    "Brendan Gallagher",
+    "Filip Hronek",
+    "Drew O'Connor",
+    "Chase Wouters",
+    "Marco Rossi",
+    "Elias Pettersson",
+    "Ty Mueller",
+    "Akil Thomas",
+    "Paul Cotter",
+    "Cameron Crotty",
+    "Kirill Kudryavtsev",
+    "Jacob Quillan",
+    "Trey Fix-Wolansky",
+    "Jonathan Lekkerimaki",
+    "Liam Ohgren",
+    "Linus Karlsson",
+    "Leevi Merilainen",
+    "Kevin Lankinen"
+   ]
   }
  }
 }
