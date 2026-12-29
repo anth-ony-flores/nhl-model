@@ -1,7 +1,7 @@
 {
  "day": "2026-12-29",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-28 20:16",
+ "fetched": "2026-12-29 06:50",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -95,6 +95,17 @@
    "missing_value": -0.0515,
    "players": [
     {
+     "name": "Josh Norris",
+     "status": "Out",
+     "playerId": 8480064,
+     "position": "C",
+     "value": -0.0571,
+     "regular": true,
+     "applied": true,
+     "note": "Head coach Lindy Ruff said after Monday's 6-2 loss to Detroit that Norris (leg) will be out for at least a month, Matthew Fairburn of The Athletic reports.",
+     "date": "2026-12-29"
+    },
+    {
      "name": "Mattias Samuelsson",
      "status": "Injured Reserve",
      "playerId": 8480807,
@@ -104,17 +115,6 @@
      "applied": false,
      "note": "Samuelsson (lower body) won't play against Detroit on Monday, but he is getting close to returning, per Justin Alpert and Jourdon LaBarber of the Sabres' official site.",
      "date": "2026-12-28"
-    },
-    {
-     "name": "Josh Norris",
-     "status": "Out",
-     "playerId": 8480064,
-     "position": "C",
-     "value": -0.0571,
-     "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2026-12-27"
     },
     {
      "name": "Jason Zucker",
@@ -515,14 +515,14 @@
    ]
   },
   "NSH": {
-   "missing_value": 0.0464,
+   "missing_value": 0.0385,
    "players": [
     {
      "name": "Ross Colton",
      "status": "Out",
      "playerId": 8479525,
      "position": "C",
-     "value": 0.0464,
+     "value": 0.0385,
      "regular": true,
      "applied": true,
      "note": "out",
@@ -906,17 +906,17 @@
    ]
   },
   "TBL": {
-   "missing_value": 0.0568,
+   "missing_value": 0.0515,
    "players": [
     {
      "name": "Charle-Edouard D'Astous",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8480426,
      "position": "D",
-     "value": -0.0166,
+     "value": -0.0068,
      "regular": true,
-     "applied": false,
-     "note": "D'Astous (undisclosed) will not finish Monday's game versus the Hurricanes.",
+     "applied": true,
+     "note": "out",
      "date": "2026-12-29"
     },
     {
@@ -924,10 +924,10 @@
      "status": "Out",
      "playerId": 8477404,
      "position": "C",
-     "value": 0.0743,
+     "value": 0.0758,
      "regular": true,
      "applied": true,
-     "note": "out",
+     "note": "Head coach Jon Cooper said after Monday's 6-2 loss to the Hurricanes that he does not think Guentzel (head) will be available for Tuesday's home matchup versus Nashville, Gabby Shirley of the Lightnin",
      "date": "2026-12-29"
     },
     {
@@ -1168,7 +1168,7 @@
    ]
   },
   "VGK": {
-   "missing_value": -0.0982,
+   "missing_value": -0.0692,
    "players": [
     {
      "name": "Rasmus Andersson",
@@ -1187,8 +1187,8 @@
      "playerId": 8478109,
      "position": "L",
      "value": 0.0429,
-     "regular": true,
-     "applied": true,
+     "regular": false,
+     "applied": false,
      "note": "out",
      "date": "2026-12-28"
     },
@@ -1198,8 +1198,8 @@
      "playerId": 8479353,
      "position": "C",
      "value": -0.0719,
-     "regular": true,
-     "applied": true,
+     "regular": false,
+     "applied": false,
      "note": "ir",
      "date": "2026-12-15"
     }
