@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
  "data_through": "2026-12-28",
- "generated": "2026-12-29 06:50 MST",
+ "generated": "2026-12-29 13:56 MST",
  "league_xg60": 2.989,
  "b2b_effect": {
   "own_xg": -0.197,
@@ -56,6 +56,17 @@
    },
    "inj_home": [
     {
+     "name": "Ivan Demidov",
+     "status": "Out",
+     "playerId": 8484984,
+     "position": "R",
+     "value": -0.0005,
+     "regular": false,
+     "applied": false,
+     "note": "Demidov (ankle) underwent successful surgery and is expected to miss at least four weeks, Eric Engels of Sportsnet reports Tuesday.",
+     "date": "2026-12-29"
+    },
+    {
      "name": "Dylan Larkin",
      "status": "Injured Reserve",
      "playerId": 8477946,
@@ -64,17 +75,6 @@
      "regular": true,
      "applied": true,
      "note": "Larkin (lower body) will be sidelined for approximately 4-6 weeks, the Canadiens announced Sunday.",
-     "date": "2026-12-27"
-    },
-    {
-     "name": "Ivan Demidov",
-     "status": "Out",
-     "playerId": 8484984,
-     "position": "R",
-     "value": -0.0005,
-     "regular": false,
-     "applied": false,
-     "note": "out",
      "date": "2026-12-27"
     },
     {
@@ -90,17 +90,6 @@
     }
    ],
    "inj_away": [
-    {
-     "name": "Adam Fantilli",
-     "status": "Day-To-Day",
-     "playerId": 8484166,
-     "position": "C",
-     "value": -0.0236,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-28"
-    },
     {
      "name": "Dmitri Voronkov",
      "status": "Out",
@@ -492,6 +481,17 @@
      "date": "2026-12-29"
     },
     {
+     "name": "Brandon Hagel",
+     "status": "Day-To-Day",
+     "playerId": 8479542,
+     "position": "L",
+     "value": 0.2142,
+     "regular": false,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-29"
+    },
+    {
      "name": "Jake Guentzel",
      "status": "Out",
      "playerId": 8477404,
@@ -511,17 +511,6 @@
      "regular": true,
      "applied": true,
      "note": "O'Reilly (upper body) is considered week-to-week, Benjamin Pierce of the Lightning's official site reports Monday.",
-     "date": "2026-12-28"
-    },
-    {
-     "name": "Brandon Hagel",
-     "status": "Out",
-     "playerId": 8479542,
-     "position": "L",
-     "value": 0.2142,
-     "regular": false,
-     "applied": false,
-     "note": "Hagel (lower body) is set to miss Monday's game against Carolina.",
      "date": "2026-12-28"
     },
     {
@@ -571,28 +560,39 @@
    ],
    "inj_away": [
     {
+     "name": "Mavrik Bourque",
+     "status": "Injured Reserve",
+     "playerId": 8482145,
+     "position": "C",
+     "value": 0.0046,
+     "regular": true,
+     "applied": true,
+     "note": "ir",
+     "date": "2026-12-29"
+    },
+    {
      "name": "Ross Colton",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8479525,
      "position": "C",
      "value": 0.0385,
      "regular": true,
-     "applied": true,
-     "note": "out",
+     "applied": false,
+     "note": "day-to-day",
      "date": "2026-12-29"
     }
    ],
    "inj_adj_home": 0.051,
-   "inj_adj_away": 0.038,
-   "xg_home": 3.004,
-   "xg_away": 3.02,
-   "proj_home": 3.22,
-   "proj_away": 3.13,
-   "p_home": 0.5154,
-   "p_away": 0.4846,
-   "p_ot": 0.2409,
-   "fair_ml_home": -106,
-   "fair_ml_away": 106,
+   "inj_adj_away": 0.005,
+   "xg_home": 2.987,
+   "xg_away": 3.037,
+   "proj_home": 3.2,
+   "proj_away": 3.14,
+   "p_home": 0.5098,
+   "p_away": 0.4902,
+   "p_ot": 0.241,
+   "fair_ml_home": -104,
+   "fair_ml_away": 104,
    "exp_total": 6.35,
    "totals": {
     "4.5": {
@@ -600,35 +600,35 @@
      "under": 0.2238
     },
     "5.0": {
-     "over": 0.5996,
+     "over": 0.5995,
      "under": 0.2238
     },
     "5.5": {
-     "over": 0.5996,
-     "under": 0.4004
+     "over": 0.5995,
+     "under": 0.4005
     },
     "6.0": {
-     "over": 0.4582,
-     "under": 0.4004
+     "over": 0.4581,
+     "under": 0.4005
     },
     "6.5": {
-     "over": 0.4582,
-     "under": 0.5418
+     "over": 0.4581,
+     "under": 0.5419
     },
     "7.0": {
-     "over": 0.2905,
-     "under": 0.5418
+     "over": 0.2904,
+     "under": 0.5419
     },
     "7.5": {
-     "over": 0.2905,
-     "under": 0.7095
+     "over": 0.2904,
+     "under": 0.7096
     }
    },
    "puck_line": {
-    "home_-1.5": 0.316,
-    "away_+1.5": 0.684,
-    "away_-1.5": 0.2913,
-    "home_+1.5": 0.7087
+    "home_-1.5": 0.3114,
+    "away_+1.5": 0.6886,
+    "away_-1.5": 0.2957,
+    "home_+1.5": 0.7043
    },
    "lock": {
     "home": "TBL",
@@ -765,14 +765,14 @@
    "inj_away": [
     {
      "name": "Viktor Arvidsson",
-     "status": "Out",
+     "status": "Injured Reserve",
      "playerId": 8478042,
      "position": "L",
      "value": -0.0302,
      "regular": true,
      "applied": true,
-     "note": "out",
-     "date": "2026-12-28"
+     "note": "ir",
+     "date": "2026-12-29"
     },
     {
      "name": "Mason Appleton",
@@ -983,17 +983,6 @@
      "date": "2026-12-16"
     },
     {
-     "name": "Trevor van Riemsdyk",
-     "status": "Injured Reserve",
-     "playerId": 8477845,
-     "position": "D",
-     "value": 0.0248,
-     "regular": false,
-     "applied": false,
-     "note": "ir",
-     "date": "2026-12-14"
-    },
-    {
      "name": "Ryan Graves",
      "status": "Injured Reserve",
      "playerId": 8477435,
@@ -1149,25 +1138,14 @@
    "inj_home": [
     {
      "name": "Patrick Kane",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8474141,
      "position": "R",
      "value": 0.0271,
      "regular": false,
      "applied": false,
-     "note": "Kane (foot) is questionable for Tuesday's matchup against Vegas, Charlie Roumeliotis of WGN Radio reports.",
-     "date": "2026-12-28"
-    },
-    {
-     "name": "Teuvo Teravainen",
-     "status": "Day-To-Day",
-     "playerId": 8476882,
-     "position": "C",
-     "value": 0.0033,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-28"
+     "note": "Kane (foot) will not play in Tuesday's home clash against the Golden Knights, per Charlie Roumeliotis of WGN Radio.",
+     "date": "2026-12-29"
     },
     {
      "name": "Bowen Byram",
@@ -1195,25 +1173,25 @@
    "inj_away": [
     {
      "name": "Rasmus Andersson",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8478397,
      "position": "D",
      "value": -0.0692,
      "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2026-12-28"
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-29"
     },
     {
      "name": "Victor Olofsson",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8478109,
      "position": "L",
      "value": 0.0429,
      "regular": false,
      "applied": false,
-     "note": "out",
-     "date": "2026-12-28"
+     "note": "day-to-day",
+     "date": "2026-12-29"
     },
     {
      "name": "Brett Howden",
@@ -1228,52 +1206,52 @@
     }
    ],
    "inj_adj_home": 0,
-   "inj_adj_away": -0.069,
-   "xg_home": 2.703,
-   "xg_away": 3.199,
-   "proj_home": 2.95,
-   "proj_away": 3.3,
-   "p_home": 0.4409,
-   "p_away": 0.5591,
-   "p_ot": 0.2408,
-   "fair_ml_home": 127,
-   "fair_ml_away": -127,
+   "inj_adj_away": 0,
+   "xg_home": 2.738,
+   "xg_away": 3.164,
+   "proj_home": 2.99,
+   "proj_away": 3.26,
+   "p_home": 0.4524,
+   "p_away": 0.5476,
+   "p_ot": 0.2416,
+   "fair_ml_home": 121,
+   "fair_ml_away": -121,
    "exp_total": 6.25,
    "totals": {
     "4.5": {
-     "over": 0.7644,
-     "under": 0.2356
+     "over": 0.7647,
+     "under": 0.2353
     },
     "5.0": {
-     "over": 0.5838,
-     "under": 0.2356
+     "over": 0.5842,
+     "under": 0.2353
     },
     "5.5": {
-     "over": 0.5838,
-     "under": 0.4162
+     "over": 0.5842,
+     "under": 0.4158
     },
     "6.0": {
-     "over": 0.4416,
-     "under": 0.4162
+     "over": 0.4421,
+     "under": 0.4158
     },
     "6.5": {
-     "over": 0.4416,
-     "under": 0.5584
+     "over": 0.4421,
+     "under": 0.5579
     },
     "7.0": {
-     "over": 0.2759,
-     "under": 0.5584
+     "over": 0.2763,
+     "under": 0.5579
     },
     "7.5": {
-     "over": 0.2759,
-     "under": 0.7241
+     "over": 0.2763,
+     "under": 0.7237
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2564,
-    "away_+1.5": 0.7436,
-    "away_-1.5": 0.351,
-    "home_+1.5": 0.649
+    "home_-1.5": 0.2651,
+    "away_+1.5": 0.7349,
+    "away_-1.5": 0.3412,
+    "home_+1.5": 0.6588
    },
    "lock": {
     "home": "CHI",
@@ -1369,17 +1347,6 @@
    },
    "inj_home": [
     {
-     "name": "Zayne Parekh",
-     "status": "Day-To-Day",
-     "playerId": 8484768,
-     "position": "D",
-     "value": 0.1211,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-27"
-    },
-    {
      "name": "Kevin Bahl",
      "status": "Injured Reserve",
      "playerId": 8480860,
@@ -1393,6 +1360,17 @@
    ],
    "inj_away": [
     {
+     "name": "Michael Misa",
+     "status": "Day-To-Day",
+     "playerId": 8485402,
+     "position": "C",
+     "value": -0.0232,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-29"
+    },
+    {
      "name": "Zack Ostapchuk",
      "status": "Injured Reserve",
      "playerId": 8482859,
@@ -1402,39 +1380,28 @@
      "applied": true,
      "note": "ir",
      "date": "2026-12-28"
-    },
-    {
-     "name": "Michael Misa",
-     "status": "Out",
-     "playerId": 8485402,
-     "position": "C",
-     "value": -0.0232,
-     "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2026-12-28"
     }
    ],
    "inj_adj_home": 0,
-   "inj_adj_away": -0.075,
-   "xg_home": 3.093,
-   "xg_away": 3.081,
-   "proj_home": 3.48,
-   "proj_away": 3.25,
-   "p_home": 0.5375,
-   "p_away": 0.4625,
-   "p_ot": 0.2322,
-   "fair_ml_home": -116,
-   "fair_ml_away": 116,
-   "exp_total": 6.73,
+   "inj_adj_away": -0.052,
+   "xg_home": 3.104,
+   "xg_away": 3.069,
+   "proj_home": 3.49,
+   "proj_away": 3.24,
+   "p_home": 0.5413,
+   "p_away": 0.4587,
+   "p_ot": 0.232,
+   "fair_ml_home": -118,
+   "fair_ml_away": 118,
+   "exp_total": 6.74,
    "totals": {
     "4.5": {
-     "over": 0.8174,
-     "under": 0.1826
+     "over": 0.8175,
+     "under": 0.1825
     },
     "5.0": {
      "over": 0.6579,
-     "under": 0.1826
+     "under": 0.1825
     },
     "5.5": {
      "over": 0.6579,
@@ -1449,19 +1416,19 @@
      "under": 0.4797
     },
     "7.0": {
-     "over": 0.3485,
+     "over": 0.3486,
      "under": 0.4797
     },
     "7.5": {
-     "over": 0.3485,
-     "under": 0.6515
+     "over": 0.3486,
+     "under": 0.6514
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3404,
-    "away_+1.5": 0.6596,
-    "away_-1.5": 0.2794,
-    "home_+1.5": 0.7206
+    "home_-1.5": 0.3437,
+    "away_+1.5": 0.6563,
+    "away_-1.5": 0.2765,
+    "home_+1.5": 0.7235
    },
    "lock": {
     "home": "CGY",
@@ -1566,17 +1533,6 @@
      "applied": true,
      "note": "out",
      "date": "2026-12-27"
-    },
-    {
-     "name": "Josh Manson",
-     "status": "Injured Reserve",
-     "playerId": 8476312,
-     "position": "D",
-     "value": -0.0147,
-     "regular": false,
-     "applied": false,
-     "note": "Manson (ankle) is day-to-day, per Evan Rawal of the Denver Gazette on Saturday.",
-     "date": "2026-12-26"
     }
    ],
    "inj_away": [
@@ -1769,15 +1725,15 @@
    ],
    "inj_away": [
     {
-     "name": "Cody Glass",
-     "status": "Day-To-Day",
-     "playerId": 8479996,
-     "position": "C",
-     "value": -0.0253,
-     "regular": false,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-28"
+     "name": "Luke Hughes",
+     "status": "Out",
+     "playerId": 8482684,
+     "position": "D",
+     "value": 0.0116,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-29"
     },
     {
      "name": "Brett Pesce",
@@ -1789,30 +1745,19 @@
      "applied": false,
      "note": "Pesce (throat) underwent successful surgery and is expected to miss the next four weeks, New Jersey announced Sunday.",
      "date": "2026-12-27"
-    },
-    {
-     "name": "Johnathan Kovacevic",
-     "status": "Injured Reserve",
-     "playerId": 8480192,
-     "position": "D",
-     "value": -0.0022,
-     "regular": false,
-     "applied": false,
-     "note": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
-     "date": "2026-12-04"
     }
    ],
    "inj_adj_home": 0,
-   "inj_adj_away": 0,
-   "xg_home": 2.867,
-   "xg_away": 3.079,
-   "proj_home": 2.99,
-   "proj_away": 3.29,
-   "p_home": 0.45,
-   "p_away": 0.55,
-   "p_ot": 0.2407,
-   "fair_ml_home": 122,
-   "fair_ml_away": -122,
+   "inj_adj_away": 0.012,
+   "xg_home": 2.873,
+   "xg_away": 3.073,
+   "proj_home": 3.0,
+   "proj_away": 3.28,
+   "p_home": 0.4519,
+   "p_away": 0.5481,
+   "p_ot": 0.2408,
+   "fair_ml_home": 121,
+   "fair_ml_away": -121,
    "exp_total": 6.28,
    "totals": {
     "4.5": {
@@ -1845,10 +1790,10 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2637,
-    "away_+1.5": 0.7363,
-    "away_-1.5": 0.3438,
-    "home_+1.5": 0.6562
+    "home_-1.5": 0.2652,
+    "away_+1.5": 0.7348,
+    "away_-1.5": 0.3422,
+    "home_+1.5": 0.6578
    },
    "lock": {
     "home": "UTA",
@@ -1958,17 +1903,6 @@
      "applied": true,
      "note": "Evans (upper body) was placed on injured reserve Sunday.",
      "date": "2026-12-27"
-    },
-    {
-     "name": "Mackie Samoskevich",
-     "status": "Injured Reserve",
-     "playerId": 8482713,
-     "position": "R",
-     "value": 0.0666,
-     "regular": false,
-     "applied": false,
-     "note": "ir",
-     "date": "2026-12-10"
     },
     {
      "name": "Berkly Catton",

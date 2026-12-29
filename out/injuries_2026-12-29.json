@@ -1,7 +1,7 @@
 {
  "day": "2026-12-29",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-29 06:50",
+ "fetched": "2026-12-29 13:55",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -155,17 +155,6 @@
    "missing_value": 0,
    "players": [
     {
-     "name": "Zayne Parekh",
-     "status": "Day-To-Day",
-     "playerId": 8484768,
-     "position": "D",
-     "value": 0.1211,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-27"
-    },
-    {
      "name": "Kevin Bahl",
      "status": "Injured Reserve",
      "playerId": 8480860,
@@ -183,25 +172,14 @@
    "players": [
     {
      "name": "Patrick Kane",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8474141,
      "position": "R",
      "value": 0.0271,
      "regular": false,
      "applied": false,
-     "note": "Kane (foot) is questionable for Tuesday's matchup against Vegas, Charlie Roumeliotis of WGN Radio reports.",
-     "date": "2026-12-28"
-    },
-    {
-     "name": "Teuvo Teravainen",
-     "status": "Day-To-Day",
-     "playerId": 8476882,
-     "position": "C",
-     "value": 0.0033,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-28"
+     "note": "Kane (foot) will not play in Tuesday's home clash against the Golden Knights, per Charlie Roumeliotis of WGN Radio.",
+     "date": "2026-12-29"
     },
     {
      "name": "Bowen Byram",
@@ -240,34 +218,12 @@
      "applied": true,
      "note": "out",
      "date": "2026-12-27"
-    },
-    {
-     "name": "Josh Manson",
-     "status": "Injured Reserve",
-     "playerId": 8476312,
-     "position": "D",
-     "value": -0.0147,
-     "regular": false,
-     "applied": false,
-     "note": "Manson (ankle) is day-to-day, per Evan Rawal of the Denver Gazette on Saturday.",
-     "date": "2026-12-26"
     }
    ]
   },
   "CBJ": {
    "missing_value": 0,
    "players": [
-    {
-     "name": "Adam Fantilli",
-     "status": "Day-To-Day",
-     "playerId": 8484166,
-     "position": "C",
-     "value": -0.0236,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-28"
-    },
     {
      "name": "Dmitri Voronkov",
      "status": "Out",
@@ -346,14 +302,14 @@
    "players": [
     {
      "name": "Viktor Arvidsson",
-     "status": "Out",
+     "status": "Injured Reserve",
      "playerId": 8478042,
      "position": "L",
      "value": -0.0302,
      "regular": true,
      "applied": true,
-     "note": "out",
-     "date": "2026-12-28"
+     "note": "ir",
+     "date": "2026-12-29"
     },
     {
      "name": "Mason Appleton",
@@ -369,18 +325,18 @@
    ]
   },
   "EDM": {
-   "missing_value": -0.1462,
+   "missing_value": -0.041,
    "players": [
     {
      "name": "Shakir Mukhamadullin",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8482166,
      "position": "D",
      "value": -0.1052,
      "regular": true,
-     "applied": true,
-     "note": "Mukhamadullin (undisclosed) will not suit up in Monday's road matchup versus the Capitals, according to Tom Gulitti of NHL.com.",
-     "date": "2026-12-28"
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-29"
     },
     {
      "name": "Trent Frederic",
@@ -480,6 +436,17 @@
    "missing_value": -0.0024,
    "players": [
     {
+     "name": "Ivan Demidov",
+     "status": "Out",
+     "playerId": 8484984,
+     "position": "R",
+     "value": -0.0005,
+     "regular": false,
+     "applied": false,
+     "note": "Demidov (ankle) underwent successful surgery and is expected to miss at least four weeks, Eric Engels of Sportsnet reports Tuesday.",
+     "date": "2026-12-29"
+    },
+    {
      "name": "Dylan Larkin",
      "status": "Injured Reserve",
      "playerId": 8477946,
@@ -488,17 +455,6 @@
      "regular": true,
      "applied": true,
      "note": "Larkin (lower body) will be sidelined for approximately 4-6 weeks, the Canadiens announced Sunday.",
-     "date": "2026-12-27"
-    },
-    {
-     "name": "Ivan Demidov",
-     "status": "Out",
-     "playerId": 8484984,
-     "position": "R",
-     "value": -0.0005,
-     "regular": false,
-     "applied": false,
-     "note": "out",
      "date": "2026-12-27"
     },
     {
@@ -515,34 +471,45 @@
    ]
   },
   "NSH": {
-   "missing_value": 0.0385,
+   "missing_value": 0.0046,
    "players": [
     {
+     "name": "Mavrik Bourque",
+     "status": "Injured Reserve",
+     "playerId": 8482145,
+     "position": "C",
+     "value": 0.0046,
+     "regular": true,
+     "applied": true,
+     "note": "ir",
+     "date": "2026-12-29"
+    },
+    {
      "name": "Ross Colton",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8479525,
      "position": "C",
      "value": 0.0385,
      "regular": true,
-     "applied": true,
-     "note": "out",
+     "applied": false,
+     "note": "day-to-day",
      "date": "2026-12-29"
     }
    ]
   },
   "NJD": {
-   "missing_value": 0,
+   "missing_value": 0.0116,
    "players": [
     {
-     "name": "Cody Glass",
-     "status": "Day-To-Day",
-     "playerId": 8479996,
-     "position": "C",
-     "value": -0.0253,
-     "regular": false,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-28"
+     "name": "Luke Hughes",
+     "status": "Out",
+     "playerId": 8482684,
+     "position": "D",
+     "value": 0.0116,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-29"
     },
     {
      "name": "Brett Pesce",
@@ -554,17 +521,6 @@
      "applied": false,
      "note": "Pesce (throat) underwent successful surgery and is expected to miss the next four weeks, New Jersey announced Sunday.",
      "date": "2026-12-27"
-    },
-    {
-     "name": "Johnathan Kovacevic",
-     "status": "Injured Reserve",
-     "playerId": 8480192,
-     "position": "D",
-     "value": -0.0022,
-     "regular": false,
-     "applied": false,
-     "note": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
-     "date": "2026-12-04"
     }
    ]
   },
@@ -592,17 +548,6 @@
      "applied": true,
      "note": "Chaffee (lower body) will miss 1-2 weeks, the Islanders announced Sunday.",
      "date": "2026-12-21"
-    },
-    {
-     "name": "Ryan Pulock",
-     "status": "Injured Reserve",
-     "playerId": 8477506,
-     "position": "D",
-     "value": -0.0863,
-     "regular": false,
-     "applied": false,
-     "note": "Pulock (shoulder) was placed on injured reserve Saturday, retroactive to Nov. 19.",
-     "date": "2026-12-19"
     },
     {
      "name": "Anthony Duclair",
@@ -790,17 +735,6 @@
      "date": "2026-12-16"
     },
     {
-     "name": "Trevor van Riemsdyk",
-     "status": "Injured Reserve",
-     "playerId": 8477845,
-     "position": "D",
-     "value": 0.0248,
-     "regular": false,
-     "applied": false,
-     "note": "ir",
-     "date": "2026-12-14"
-    },
-    {
      "name": "Ryan Graves",
      "status": "Injured Reserve",
      "playerId": 8477435,
@@ -814,8 +748,19 @@
    ]
   },
   "SJS": {
-   "missing_value": -0.0754,
+   "missing_value": -0.0522,
    "players": [
+    {
+     "name": "Michael Misa",
+     "status": "Day-To-Day",
+     "playerId": 8485402,
+     "position": "C",
+     "value": -0.0232,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-29"
+    },
     {
      "name": "Zack Ostapchuk",
      "status": "Injured Reserve",
@@ -825,17 +770,6 @@
      "regular": true,
      "applied": true,
      "note": "ir",
-     "date": "2026-12-28"
-    },
-    {
-     "name": "Michael Misa",
-     "status": "Out",
-     "playerId": 8485402,
-     "position": "C",
-     "value": -0.0232,
-     "regular": true,
-     "applied": true,
-     "note": "out",
      "date": "2026-12-28"
     }
    ]
@@ -853,17 +787,6 @@
      "applied": true,
      "note": "Evans (upper body) was placed on injured reserve Sunday.",
      "date": "2026-12-27"
-    },
-    {
-     "name": "Mackie Samoskevich",
-     "status": "Injured Reserve",
-     "playerId": 8482713,
-     "position": "R",
-     "value": 0.0666,
-     "regular": false,
-     "applied": false,
-     "note": "ir",
-     "date": "2026-12-10"
     },
     {
      "name": "Berkly Catton",
@@ -920,6 +843,17 @@
      "date": "2026-12-29"
     },
     {
+     "name": "Brandon Hagel",
+     "status": "Day-To-Day",
+     "playerId": 8479542,
+     "position": "L",
+     "value": 0.2142,
+     "regular": false,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-29"
+    },
+    {
      "name": "Jake Guentzel",
      "status": "Out",
      "playerId": 8477404,
@@ -939,17 +873,6 @@
      "regular": true,
      "applied": true,
      "note": "O'Reilly (upper body) is considered week-to-week, Benjamin Pierce of the Lightning's official site reports Monday.",
-     "date": "2026-12-28"
-    },
-    {
-     "name": "Brandon Hagel",
-     "status": "Out",
-     "playerId": 8479542,
-     "position": "L",
-     "value": 0.2142,
-     "regular": false,
-     "applied": false,
-     "note": "Hagel (lower body) is set to miss Monday's game against Carolina.",
      "date": "2026-12-28"
     },
     {
@@ -1079,13 +1002,13 @@
    "players": [
     {
      "name": "Arshdeep Bains",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8483395,
      "position": "L",
      "value": 0.0097,
      "regular": false,
      "applied": false,
-     "note": "Bains (upper body) will not play in Monday's home matchup versus the Kings, per Ben Kuzma of Postmedia.",
+     "note": "day-to-day",
      "date": "2026-12-29"
     },
     {
@@ -1168,29 +1091,29 @@
    ]
   },
   "VGK": {
-   "missing_value": -0.0692,
+   "missing_value": 0,
    "players": [
     {
      "name": "Rasmus Andersson",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8478397,
      "position": "D",
      "value": -0.0692,
      "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2026-12-28"
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-29"
     },
     {
      "name": "Victor Olofsson",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8478109,
      "position": "L",
      "value": 0.0429,
      "regular": false,
      "applied": false,
-     "note": "out",
-     "date": "2026-12-28"
+     "note": "day-to-day",
+     "date": "2026-12-29"
     },
     {
      "name": "Brett Howden",
@@ -1210,14 +1133,14 @@
    "players": [
     {
      "name": "Jordan Kyrou",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8479385,
      "position": "R",
      "value": 0.0882,
      "regular": false,
      "applied": false,
-     "note": "Kyrou (upper body) will miss Monday's game against Edmonton, per Sammi Silber of The District Standard.",
-     "date": "2026-12-28"
+     "note": "day-to-day",
+     "date": "2026-12-29"
     },
     {
      "name": "Boone Jenner",
