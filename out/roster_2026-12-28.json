@@ -1,7 +1,7 @@
 {
  "day": "2026-12-28",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-29 02:18 UTC",
+ "fetched": "2026-12-29 02:29 UTC",
  "teams": {
   "VGK": {
    "game_id": 2026020619,
@@ -804,11 +804,68 @@
    "game_id": 2026020625,
    "opp": "VAN",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8476341,
+    "name": "Anton Forsberg"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8476341,
+     "name": "Anton Forsberg",
+     "starter": true
+    },
+    {
+     "id": 8484857,
+     "name": "Carter George",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Kirill Kirsanov",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Samuel Helenius",
+     "pos": "C",
+     "playerId": 8482726,
+     "regular": false,
+     "value": -0.0246
+    },
+    {
+     "name": "Corey Perry",
+     "pos": "R",
+     "playerId": 8470621,
+     "regular": false,
+     "value": -0.0281
+    }
+   ],
+   "dressed": [
+    "Brian Dumoulin",
+    "Cody Ceci",
+    "Joel Edmundson",
+    "Drew Doughty",
+    "Adrian Kempe",
+    "Artemi Panarin",
+    "Trevor Moore",
+    "Alex Laferriere",
+    "Alex Turcotte",
+    "Scott Laughton",
+    "Kevin Fiala",
+    "Mats Zuccarello",
+    "Joel Armia",
+    "Andre Lee",
+    "Quinton Byfield",
+    "Erik Haula",
+    "Erik Gustafsson",
+    "Brandt Clarke",
+    "Anton Forsberg",
+    "Carter George"
+   ]
   },
   "VAN": {
    "game_id": 2026020625,
@@ -831,7 +888,29 @@
      "starter": true
     }
    ],
-   "scratches": [],
+   "scratches": [
+    {
+     "name": "Arshdeep Bains",
+     "pos": "L",
+     "playerId": 8483395,
+     "regular": false,
+     "value": 0.0097
+    },
+    {
+     "name": "Akil Thomas",
+     "pos": "C",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Cameron Crotty",
+     "pos": "D",
+     "playerId": 8480075,
+     "regular": false,
+     "value": 0.0706
+    }
+   ],
    "dressed": [
     "Luke Schenn",
     "Jamie Oleksiak",
@@ -844,9 +923,7 @@
     "Marco Rossi",
     "Elias Pettersson",
     "Ty Mueller",
-    "Akil Thomas",
     "Paul Cotter",
-    "Cameron Crotty",
     "Kirill Kudryavtsev",
     "Jacob Quillan",
     "Trey Fix-Wolansky",
