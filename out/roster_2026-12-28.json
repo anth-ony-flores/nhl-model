@@ -1,7 +1,7 @@
 {
  "day": "2026-12-28",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-28 23:52 UTC",
+ "fetched": "2026-12-29 00:02 UTC",
  "teams": {
   "VGK": {
    "game_id": 2026020619,
@@ -403,7 +403,10 @@
    "opp": "WSH",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8477465,
+    "name": "Tristan Jarry"
+   },
    "dressed_goalies": [
     {
      "id": 8482221,
@@ -413,10 +416,17 @@
     {
      "id": 8477465,
      "name": "Tristan Jarry",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
+    {
+     "name": "Mattias Janmark",
+     "pos": "C",
+     "playerId": 8477406,
+     "regular": false,
+     "value": -0.0944
+    },
     {
      "name": "Max Jones",
      "pos": "L",
@@ -436,7 +446,6 @@
     "Evan Bouchard",
     "Connor Murphy",
     "Ryan Shea",
-    "Mattias Janmark",
     "Mattias Ekholm",
     "Justin Brazeau",
     "Jason Dickinson",
@@ -461,12 +470,15 @@
    "opp": "EDM",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8480313,
+    "name": "Logan Thompson"
+   },
    "dressed_goalies": [
     {
      "id": 8480313,
      "name": "Logan Thompson",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8479292,
@@ -483,6 +495,13 @@
      "value": 0.0882
     },
     {
+     "name": "Timothy Liljegren",
+     "pos": "D",
+     "playerId": 8480043,
+     "regular": true,
+     "value": 0.0824
+    },
+    {
      "name": "Jack St. Ivany",
      "pos": "D",
      "playerId": 8481030,
@@ -497,7 +516,6 @@
     "Ryan Leonard",
     "Dylan Strome",
     "Aliaksei Protas",
-    "Timothy Liljegren",
     "Justin Sourdif",
     "Rasmus Sandin",
     "Martin Fehervary",
@@ -519,7 +537,10 @@
    "opp": "CAR",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8476883,
+    "name": "Andrei Vasilevskiy"
+   },
    "dressed_goalies": [
     {
      "id": 8483710,
@@ -529,7 +550,7 @@
     {
      "id": 8476883,
      "name": "Andrei Vasilevskiy",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -583,7 +604,10 @@
    "opp": "TBL",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8481611,
+    "name": "Pyotr Kochetkov"
+   },
    "dressed_goalies": [
     {
      "id": 8483548,
@@ -593,7 +617,7 @@
     {
      "id": 8481611,
      "name": "Pyotr Kochetkov",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -647,7 +671,10 @@
    "opp": "WPG",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8477968,
+    "name": "Alex Nedeljkovic"
+   },
    "dressed_goalies": [
     {
      "id": 8477480,
@@ -657,10 +684,17 @@
     {
      "id": 8477968,
      "name": "Alex Nedeljkovic",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
+    {
+     "name": "Nolan Allan",
+     "pos": "D",
+     "playerId": 8482700,
+     "regular": false,
+     "value": -0.0755
+    },
     {
      "name": "Patrick Giles",
      "pos": "R",
@@ -678,7 +712,6 @@
    ],
    "dressed": [
     "Will Smith",
-    "Nolan Allan",
     "Sam Dickinson",
     "Michael Kesselring",
     "Dmitry Orlov",
@@ -705,7 +738,10 @@
    "opp": "SJS",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8479973,
+    "name": "Stuart Skinner"
+   },
    "dressed_goalies": [
     {
      "id": 8483711,
@@ -715,23 +751,36 @@
     {
      "id": 8479973,
      "name": "Stuart Skinner",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
+    {
+     "name": "Henry Thrun",
+     "pos": "D",
+     "playerId": 8481567,
+     "regular": true,
+     "value": -0.094
+    },
     {
      "name": "Haydn Fleury",
      "pos": "D",
      "playerId": 8477938,
      "regular": false,
      "value": -0.1238
+    },
+    {
+     "name": "Cole Koepke",
+     "pos": "L",
+     "playerId": 8481043,
+     "regular": true,
+     "value": -0.0701
     }
    ],
    "dressed": [
     "Dylan Demelo",
     "Neal Pionk",
     "Vladislav Namestnikov",
-    "Henry Thrun",
     "Alex Iafallo",
     "Adam Lowry",
     "Dawson Mercer",
@@ -739,7 +788,6 @@
     "Morgan Barron",
     "Mario Ferraro",
     "Josh Morrissey",
-    "Cole Koepke",
     "Dylan Samberg",
     "Mark Scheifele",
     "Elias Salomonsson",

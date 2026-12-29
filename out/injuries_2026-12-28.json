@@ -1,7 +1,7 @@
 {
  "day": "2026-12-28",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-28 16:52",
+ "fetched": "2026-12-28 17:02",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -358,17 +358,17 @@
    ]
   },
   "EDM": {
-   "missing_value": -0.041,
+   "missing_value": -0.1462,
    "players": [
     {
      "name": "Shakir Mukhamadullin",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8482166,
      "position": "D",
      "value": -0.1052,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
+     "applied": true,
+     "note": "Mukhamadullin (undisclosed) will not suit up in Monday's road matchup versus the Capitals, according to Tom Gulitti of NHL.com.",
      "date": "2026-12-28"
     },
     {
@@ -1078,17 +1078,6 @@
    "missing_value": 0.0361,
    "players": [
     {
-     "name": "Matt Roy",
-     "status": "Day-To-Day",
-     "playerId": 8478911,
-     "position": "D",
-     "value": -0.0615,
-     "regular": true,
-     "applied": false,
-     "note": "Roy (undisclosed) will be a game-time decision against Edmonton on Monday, according to Sammi Silber of The District Standard.",
-     "date": "2026-12-28"
-    },
-    {
      "name": "Jordan Kyrou",
      "status": "Out",
      "playerId": 8479385,
@@ -1115,17 +1104,6 @@
   "WPG": {
    "missing_value": -0.0015,
    "players": [
-    {
-     "name": "Vladislav Namestnikov",
-     "status": "Day-To-Day",
-     "playerId": 8476480,
-     "position": "C",
-     "value": -0.0236,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-28"
-    },
     {
      "name": "Gabriel Vilardi",
      "status": "Injured Reserve",
