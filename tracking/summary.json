@@ -1,151 +1,151 @@
 {
- "updated": "2026-12-27",
- "games": 431,
+ "updated": "2026-12-28",
+ "games": 438,
  "record": {
   "su": {
-   "w": 260,
-   "l": 171,
+   "w": 265,
+   "l": 173,
    "p": 0,
-   "pct": 0.6032
+   "pct": 0.605
   },
   "ml": {
-   "w": 206,
-   "l": 219,
+   "w": 207,
+   "l": 225,
    "p": 0,
-   "pct": 0.4847,
-   "units": -18.47,
-   "roi": -0.0434
+   "pct": 0.4792,
+   "units": -24.05,
+   "roi": -0.0557
   },
   "pl": {
-   "w": 211,
-   "l": 213,
+   "w": 214,
+   "l": 217,
    "p": 0,
-   "pct": 0.4976,
-   "units": -25.85,
-   "roi": -0.061
+   "pct": 0.4965,
+   "units": -27.19,
+   "roi": -0.0631
   },
   "tot": {
-   "w": 212,
-   "l": 214,
+   "w": 214,
+   "l": 219,
    "p": 0,
-   "pct": 0.4977,
-   "units": -23.74,
-   "roi": -0.0557
+   "pct": 0.4942,
+   "units": -26.82,
+   "roi": -0.0619
   }
  },
  "strong": {
   "ml": {
-   "w": 110,
-   "l": 105,
+   "w": 111,
+   "l": 109,
    "p": 0,
-   "pct": 0.5116,
-   "units": 2.27,
-   "roi": 0.0105
+   "pct": 0.5045,
+   "units": -1.31,
+   "roi": -0.006
   },
   "pl": {
-   "w": 91,
-   "l": 96,
+   "w": 92,
+   "l": 99,
    "p": 0,
-   "pct": 0.4866,
-   "units": -11.14,
-   "roi": -0.0596
+   "pct": 0.4817,
+   "units": -13.57,
+   "roi": -0.071
   },
   "tot": {
    "w": 113,
-   "l": 121,
+   "l": 123,
    "p": 0,
-   "pct": 0.4829,
-   "units": -20.04,
-   "roi": -0.0856
+   "pct": 0.4788,
+   "units": -22.04,
+   "roi": -0.0934
   }
  },
  "last7": {
   "su": {
-   "w": 13,
-   "l": 21,
+   "w": 16,
+   "l": 20,
    "p": 0,
-   "pct": 0.3824
+   "pct": 0.4444
   },
   "ml": {
-   "w": 18,
-   "l": 15,
-   "p": 0,
-   "pct": 0.5455,
-   "units": 4.72,
-   "roi": 0.1432
-  },
-  "pl": {
-   "w": 13,
+   "w": 16,
    "l": 19,
    "p": 0,
-   "pct": 0.4062,
-   "units": -7.17,
-   "roi": -0.2242
+   "pct": 0.4571,
+   "units": -2.25,
+   "roi": -0.0643
+  },
+  "pl": {
+   "w": 14,
+   "l": 20,
+   "p": 0,
+   "pct": 0.4118,
+   "units": -7.93,
+   "roi": -0.2331
   },
   "tot": {
-   "w": 19,
-   "l": 14,
+   "w": 18,
+   "l": 17,
    "p": 0,
-   "pct": 0.5758,
-   "units": 2.88,
-   "roi": 0.0873
+   "pct": 0.5143,
+   "units": -0.75,
+   "roi": -0.0214
   }
  },
  "logloss": {
-  "games": 431,
-  "model": 0.6621,
-  "market": 0.6615
+  "games": 438,
+  "model": 0.6613,
+  "market": 0.6598
  },
  "rules": "One pick per market per game. Graded against DraftKings closing lines from ESPN's public feed; 1 unit risked per pick at the closing odds. Strong edge = 3.0 points or more.",
  "clv": {
   "ml": {
-   "n": 425,
-   "avg_pts": -0.92,
-   "beat_close_pct": 0.32
+   "n": 432,
+   "avg_pts": -0.94,
+   "beat_close_pct": 0.3194
   },
   "pl": {
-   "n": 390,
-   "avg_pts": -0.54,
-   "beat_close_pct": 0.3667
+   "n": 397,
+   "avg_pts": -0.56,
+   "beat_close_pct": 0.3627
   },
   "tot": {
-   "n": 359,
+   "n": 366,
    "avg_pts": -0.77,
-   "beat_close_pct": 0.3287
+   "beat_close_pct": 0.3251
   }
  },
  "clv_strong": {
   "ml": {
-   "n": 215,
-   "avg_pts": -1.28,
-   "beat_close_pct": 0.2837
+   "n": 220,
+   "avg_pts": -1.31,
+   "beat_close_pct": 0.2864
   },
   "pl": {
-   "n": 171,
-   "avg_pts": -0.84,
-   "beat_close_pct": 0.3275
+   "n": 175,
+   "avg_pts": -0.89,
+   "beat_close_pct": 0.3257
   },
   "tot": {
-   "n": 200,
-   "avg_pts": -1.17,
-   "beat_close_pct": 0.29
+   "n": 202,
+   "avg_pts": -1.15,
+   "beat_close_pct": 0.2921
   }
  },
  "all_picks": {
-  "w": 629,
-  "l": 646,
+  "w": 635,
+  "l": 661,
   "p": 0,
-  "pct": 0.4933,
-  "units": -68.06,
-  "roi": -0.0534
+  "pct": 0.49,
+  "units": -78.06,
+  "roi": -0.0602
  },
  "strong_all": {
-  "w": 314,
-  "l": 322,
+  "w": 316,
+  "l": 331,
   "p": 0,
-  "pct": 0.4937,
-  "units": -28.91,
-  "roi": -0.0455
+  "pct": 0.4884,
+  "units": -36.92,
+  "roi": -0.0571
  },
  "names": {
   "su": "Straight up",
@@ -154,152 +154,152 @@
   "tot": "Total"
  },
  "open": {
-  "games": 380,
+  "games": 387,
   "record": {
    "su": {
-    "w": 222,
-    "l": 158,
+    "w": 227,
+    "l": 160,
     "p": 0,
-    "pct": 0.5842
+    "pct": 0.5866
    },
    "ml": {
-    "w": 196,
-    "l": 180,
-    "p": 0,
-    "pct": 0.5213,
-    "units": -4.52,
-    "roi": -0.012
-   },
-   "pl": {
-    "w": 195,
+    "w": 200,
     "l": 183,
     "p": 0,
-    "pct": 0.5159,
-    "units": -17.88,
-    "roi": -0.0473
+    "pct": 0.5222,
+    "units": -4.55,
+    "roi": -0.0119
+   },
+   "pl": {
+    "w": 198,
+    "l": 187,
+    "p": 0,
+    "pct": 0.5143,
+    "units": -19.32,
+    "roi": -0.0502
    },
    "tot": {
-    "w": 205,
-    "l": 171,
+    "w": 209,
+    "l": 174,
     "p": 0,
-    "pct": 0.5452,
-    "units": 9.52,
-    "roi": 0.0253
+    "pct": 0.5457,
+    "units": 10.07,
+    "roi": 0.0263
    }
   },
   "strong": {
    "ml": {
-    "w": 87,
-    "l": 77,
+    "w": 88,
+    "l": 79,
     "p": 0,
-    "pct": 0.5305,
-    "units": 2.86,
-    "roi": 0.0175
+    "pct": 0.5269,
+    "units": 1.45,
+    "roi": 0.0087
    },
    "pl": {
-    "w": 91,
-    "l": 81,
+    "w": 93,
+    "l": 82,
     "p": 0,
-    "pct": 0.5291,
-    "units": -7.89,
-    "roi": -0.0459
+    "pct": 0.5314,
+    "units": -6.86,
+    "roi": -0.0392
    },
    "tot": {
-    "w": 114,
-    "l": 99,
+    "w": 115,
+    "l": 102,
     "p": 0,
-    "pct": 0.5352,
-    "units": 0.58,
-    "roi": 0.0027
+    "pct": 0.53,
+    "units": -1.53,
+    "roi": -0.007
    }
   },
   "last7": {
    "su": {
-    "w": 12,
+    "w": 14,
     "l": 22,
     "p": 0,
-    "pct": 0.3529
+    "pct": 0.3889
    },
    "ml": {
-    "w": 13,
-    "l": 21,
+    "w": 14,
+    "l": 22,
     "p": 0,
-    "pct": 0.3824,
-    "units": -8.89,
-    "roi": -0.2616
+    "pct": 0.3889,
+    "units": -10.08,
+    "roi": -0.28
    },
    "pl": {
     "w": 12,
-    "l": 22,
+    "l": 24,
     "p": 0,
-    "pct": 0.3529,
-    "units": -11.06,
-    "roi": -0.3253
+    "pct": 0.3333,
+    "units": -13.32,
+    "roi": -0.3701
    },
    "tot": {
-    "w": 16,
+    "w": 18,
     "l": 18,
     "p": 0,
-    "pct": 0.4706,
-    "units": -4.28,
-    "roi": -0.1258
+    "pct": 0.5,
+    "units": -2.42,
+    "roi": -0.0673
    }
   },
   "all_picks": {
-   "w": 596,
-   "l": 534,
+   "w": 607,
+   "l": 544,
    "p": 0,
    "pct": 0.5274,
-   "units": -12.88,
-   "roi": -0.0114
+   "units": -13.8,
+   "roi": -0.012
   },
   "strong_all": {
-   "w": 292,
-   "l": 257,
+   "w": 296,
+   "l": 263,
    "p": 0,
-   "pct": 0.5319,
-   "units": -4.45,
-   "roi": -0.0081
+   "pct": 0.5295,
+   "units": -6.94,
+   "roi": -0.0124
   },
   "clv": {
    "ml": {
-    "n": 376,
-    "avg_pts": 0.79,
-    "beat_close_pct": 0.5559
+    "n": 383,
+    "avg_pts": 0.81,
+    "beat_close_pct": 0.5587
    },
    "pl": {
-    "n": 344,
-    "avg_pts": 0.99,
-    "beat_close_pct": 0.5785
+    "n": 351,
+    "avg_pts": 1.01,
+    "beat_close_pct": 0.5755
    },
    "tot": {
-    "n": 318,
-    "avg_pts": 0.36,
-    "beat_close_pct": 0.5157
+    "n": 325,
+    "avg_pts": 0.38,
+    "beat_close_pct": 0.5138
    }
   },
   "clv_strong": {
    "ml": {
-    "n": 164,
-    "avg_pts": 1.51,
-    "beat_close_pct": 0.6646
+    "n": 167,
+    "avg_pts": 1.54,
+    "beat_close_pct": 0.6647
    },
    "pl": {
-    "n": 153,
-    "avg_pts": 1.71,
-    "beat_close_pct": 0.6797
+    "n": 156,
+    "avg_pts": 1.73,
+    "beat_close_pct": 0.6795
    },
    "tot": {
-    "n": 175,
-    "avg_pts": 0.61,
-    "beat_close_pct": 0.5657
+    "n": 179,
+    "avg_pts": 0.63,
+    "beat_close_pct": 0.5642
    }
   },
   "logloss": {
-   "games": 380,
-   "model_lock": 0.6698,
-   "market_open": 0.671,
-   "market_close": 0.6665
+   "games": 387,
+   "model_lock": 0.6688,
+   "market_open": 0.6697,
+   "market_close": 0.6645
   },
   "rules": "Picks are made from the day's first (morning) projection, locked, against DraftKings' opening prices, and graded at those prices, 1 unit per pick. Line movement = closing vig-free probability of the picked side minus its opening probability (positive: the market moved toward the pick)."
  }
