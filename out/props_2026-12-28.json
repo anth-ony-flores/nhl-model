@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-29T00:02:37Z",
+ "generated": "2026-12-29T00:30:09Z",
  "data_through": "2026-12-27",
  "picks_enabled": false,
  "params": {
@@ -11,13 +11,13 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 245,
-  "checked": 236,
-  "first_is_over": 236,
+  "pairs": 43,
+  "checked": 42,
+  "first_is_over": 42,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 461,
+ "lines": 79,
  "unmatched": [
   {
    "espn_id": "4588844",
@@ -44,7 +44,7 @@
    "why": "no MoneyPuck skater match (no recent games?)"
   }
  ],
- "unmatched_rate": 0.0065,
+ "unmatched_rate": 0.038,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -2448,9 +2448,9 @@
    "away_name": "Red Wings",
    "home_name": "Sabres",
    "start_utc": "2026-12-29T00:00:00Z",
-   "state": "pre",
-   "detail": "12/28 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "7:44 - 1st",
+   "frozen": true,
    "goal_factor": {
     "DET": 0.995,
     "BUF": 1.038
@@ -5019,9 +5019,9 @@
    "away_name": "Predators",
    "home_name": "Panthers",
    "start_utc": "2026-12-29T00:00:00Z",
-   "state": "pre",
-   "detail": "12/28 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "9:23 - 1st",
+   "frozen": true,
    "goal_factor": {
     "NSH": 1.005,
     "FLA": 0.961
@@ -7257,9 +7257,9 @@
    "away_name": "Oilers",
    "home_name": "Capitals",
    "start_utc": "2026-12-29T00:00:00Z",
-   "state": "pre",
-   "detail": "12/28 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "9:14 - 1st",
+   "frozen": true,
    "goal_factor": {
     "EDM": 0.976,
     "WSH": 0.99
@@ -10189,9 +10189,9 @@
    "away_name": "Lightning",
    "home_name": "Hurricanes",
    "start_utc": "2026-12-29T00:00:00Z",
-   "state": "pre",
-   "detail": "12/28 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "8:17 - 1st",
+   "frozen": true,
    "goal_factor": {
     "TBL": 0.865,
     "CAR": 0.959
@@ -12273,9 +12273,9 @@
    "away_name": "Sharks",
    "home_name": "Jets",
    "start_utc": "2026-12-29T00:00:00Z",
-   "state": "pre",
-   "detail": "12/28 - 8:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "10:52 - 1st",
+   "frozen": true,
    "goal_factor": {
     "SJS": 1.054,
     "WPG": 1.055
