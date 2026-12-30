@@ -1,7 +1,7 @@
 {
  "day": "2026-12-30",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-30 14:22",
+ "fetched": "2026-12-30 15:00",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -172,14 +172,14 @@
    "players": [
     {
      "name": "Patrick Kane",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8474141,
      "position": "R",
      "value": 0.0271,
      "regular": false,
      "applied": false,
-     "note": "Kane (foot) will not play in Tuesday's home clash against the Golden Knights, per Charlie Roumeliotis of WGN Radio.",
-     "date": "2026-12-29"
+     "note": "day-to-day",
+     "date": "2026-12-30"
     },
     {
      "name": "Bowen Byram",
@@ -458,6 +458,17 @@
    "missing_value": 0.0046,
    "players": [
     {
+     "name": "Ross Colton",
+     "status": "Day-To-Day",
+     "playerId": 8479525,
+     "position": "C",
+     "value": 0.0385,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-30"
+    },
+    {
      "name": "Mavrik Bourque",
      "status": "Injured Reserve",
      "playerId": 8482145,
@@ -471,8 +482,19 @@
    ]
   },
   "NJD": {
-   "missing_value": 0.0116,
+   "missing_value": 0,
    "players": [
+    {
+     "name": "Luke Hughes",
+     "status": "Day-To-Day",
+     "playerId": 8482684,
+     "position": "D",
+     "value": 0.0116,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-30"
+    },
     {
      "name": "Anton Silaev",
      "status": "Day-To-Day",
@@ -483,17 +505,6 @@
      "applied": false,
      "note": "day-to-day",
      "date": "2026-12-30"
-    },
-    {
-     "name": "Luke Hughes",
-     "status": "Out",
-     "playerId": 8482684,
-     "position": "D",
-     "value": 0.0116,
-     "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2026-12-29"
     },
     {
      "name": "Brett Pesce",
@@ -732,18 +743,18 @@
    ]
   },
   "SJS": {
-   "missing_value": -0.0754,
+   "missing_value": -0.0522,
    "players": [
     {
      "name": "Michael Misa",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8485402,
      "position": "C",
      "value": -0.0232,
      "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2026-12-29"
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-30"
     },
     {
      "name": "Zack Ostapchuk",
@@ -813,8 +824,41 @@
    ]
   },
   "TBL": {
-   "missing_value": 0.0737,
+   "missing_value": 0.0047,
    "players": [
+    {
+     "name": "Jake Guentzel",
+     "status": "Day-To-Day",
+     "playerId": 8477404,
+     "position": "C",
+     "value": 0.0758,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-30"
+    },
+    {
+     "name": "Brandon Hagel",
+     "status": "Day-To-Day",
+     "playerId": 8479542,
+     "position": "L",
+     "value": 0.2142,
+     "regular": false,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-30"
+    },
+    {
+     "name": "Charle-Edouard D'Astous",
+     "status": "Day-To-Day",
+     "playerId": 8480426,
+     "position": "D",
+     "value": -0.0068,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-30"
+    },
     {
      "name": "Nikita Kucherov",
      "status": "Suspension",
@@ -825,17 +869,6 @@
      "applied": false,
      "note": "suspension",
      "date": "2026-12-30"
-    },
-    {
-     "name": "Brandon Hagel",
-     "status": "Out",
-     "playerId": 8479542,
-     "position": "L",
-     "value": 0.2142,
-     "regular": false,
-     "applied": false,
-     "note": "Hagel (lower body) won't play against Nashville on Tuesday, according to Benjamin Pierce of the Lightning's official site.",
-     "date": "2026-12-29"
     },
     {
      "name": "Sam O'Reilly",
@@ -857,28 +890,6 @@
      "regular": false,
      "applied": false,
      "note": "ir",
-     "date": "2026-12-29"
-    },
-    {
-     "name": "Charle-Edouard D'Astous",
-     "status": "Out",
-     "playerId": 8480426,
-     "position": "D",
-     "value": -0.0068,
-     "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2026-12-29"
-    },
-    {
-     "name": "Jake Guentzel",
-     "status": "Out",
-     "playerId": 8477404,
-     "position": "C",
-     "value": 0.0758,
-     "regular": true,
-     "applied": true,
-     "note": "Head coach Jon Cooper said after Monday's 6-2 loss to the Hurricanes that he does not think Guentzel (head) will be available for Tuesday's home matchup versus Nashville, Gabby Shirley of the Lightnin",
      "date": "2026-12-29"
     },
     {
@@ -1088,6 +1099,28 @@
   "VGK": {
    "missing_value": 0,
    "players": [
+    {
+     "name": "Rasmus Andersson",
+     "status": "Day-To-Day",
+     "playerId": 8478397,
+     "position": "D",
+     "value": -0.0692,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-30"
+    },
+    {
+     "name": "Victor Olofsson",
+     "status": "Day-To-Day",
+     "playerId": 8478109,
+     "position": "L",
+     "value": 0.0429,
+     "regular": false,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-30"
+    },
     {
      "name": "Brett Howden",
      "status": "Injured Reserve",
