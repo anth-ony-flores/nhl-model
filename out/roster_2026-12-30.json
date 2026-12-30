@@ -1,27 +1,141 @@
 {
  "day": "2026-12-30",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-30 19:20 UTC",
+ "fetched": "2026-12-30 21:22 UTC",
  "teams": {
   "WSH": {
    "game_id": 2026020637,
    "opp": "NYI",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8480313,
+    "name": "Logan Thompson"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480313,
+     "name": "Logan Thompson",
+     "starter": true
+    },
+    {
+     "id": 8479292,
+     "name": "Charlie Lindgren",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Timothy Liljegren",
+     "pos": "D",
+     "playerId": 8480043,
+     "regular": true,
+     "value": 0.0824
+    },
+    {
+     "name": "Jack St. Ivany",
+     "pos": "D",
+     "playerId": 8481030,
+     "regular": false,
+     "value": -0.0463
+    },
+    {
+     "name": "Ethen Frank",
+     "pos": "R",
+     "playerId": 8483573,
+     "regular": true,
+     "value": 0.0208
+    }
+   ],
+   "dressed": [
+    "Matt Roy",
+    "Jakob Chychrun",
+    "Alex Ovechkin",
+    "Ryan Leonard",
+    "Dylan Strome",
+    "Aliaksei Protas",
+    "Jordan Kyrou",
+    "Justin Sourdif",
+    "Rasmus Sandin",
+    "Martin Fehervary",
+    "Tom Wilson",
+    "Cole Hutson",
+    "Ilya Protas",
+    "Ivan Miroshnichenko",
+    "Anthony Beauvillier",
+    "Vincent Desharnais",
+    "Pierre-Luc Dubois",
+    "Alex Tuch",
+    "Logan Thompson",
+    "Charlie Lindgren"
+   ]
   },
   "NYI": {
    "game_id": 2026020637,
    "opp": "WSH",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8478009,
+    "name": "Ilya Sorokin"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8478009,
+     "name": "Ilya Sorokin",
+     "starter": true
+    },
+    {
+     "id": 8473575,
+     "name": "Semyon Varlamov",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Matthew Kessel",
+     "pos": "D",
+     "playerId": 8482516,
+     "regular": true,
+     "value": 0.0083
+    },
+    {
+     "name": "Mitchell Chaffee",
+     "pos": "R",
+     "playerId": 8482070,
+     "regular": true,
+     "value": -0.0533
+    },
+    {
+     "name": "Tony DeAngelo",
+     "pos": "D",
+     "playerId": 8477950,
+     "regular": true,
+     "value": -0.0311
+    }
+   ],
+   "dressed": [
+    "Adam Pelech",
+    "Ryan Pulock",
+    "Logan Stanley",
+    "Brayden Schenn",
+    "Quinn Finley",
+    "Mathew Barzal",
+    "Pierre Engvall",
+    "Scott Mayfield",
+    "Kyle Maclean",
+    "Victor Eklund",
+    "Jean-Gabriel Pageau",
+    "Matthew Schaefer",
+    "Emil Heineman",
+    "Casey Cizikas",
+    "Matias Maccelli",
+    "Ben Hutton",
+    "Ondrej Palat",
+    "Simon Holmstrom",
+    "Ilya Sorokin",
+    "Semyon Varlamov"
+   ]
   },
   "BUF": {
    "game_id": 2026020638,
