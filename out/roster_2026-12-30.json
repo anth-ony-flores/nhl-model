@@ -1,7 +1,7 @@
 {
  "day": "2026-12-30",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-30 23:31 UTC",
+ "fetched": "2026-12-30 23:41 UTC",
  "teams": {
   "WSH": {
    "game_id": 2026020637,
@@ -141,11 +141,65 @@
    "game_id": 2026020638,
    "opp": "FLA",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8480045,
+     "name": "Ukko-Pekka Luukkonen",
+     "starter": false
+    },
+    {
+     "id": 8481551,
+     "name": "Colten Ellis",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Jack Quinn",
+     "pos": "R",
+     "playerId": 8482097,
+     "regular": true,
+     "value": -0.0104
+    },
+    {
+     "name": "Zach Metsa",
+     "pos": "D",
+     "playerId": 8484305,
+     "regular": true,
+     "value": -0.0267
+    },
+    {
+     "name": "Alex Lyon",
+     "pos": "G",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Braden Schneider",
+    "Zach Benson",
+    "Olen Zellweger",
+    "Sam Carrick",
+    "Justin Danforth",
+    "Jason Zucker",
+    "Peyton Krebs",
+    "Jiri Kulich",
+    "Conor Timmins",
+    "Owen Power",
+    "Rasmus Dahlin",
+    "Beck Malenstyn",
+    "Jason Polin",
+    "Louis Crevier",
+    "Tyson Kozak",
+    "Tage Thompson",
+    "Josh Doan",
+    "Konsta Helenius",
+    "Ukko-Pekka Luukkonen",
+    "Colten Ellis"
+   ]
   },
   "FLA": {
    "game_id": 2026020638,
@@ -168,7 +222,22 @@
      "starter": false
     }
    ],
-   "scratches": [],
+   "scratches": [
+    {
+     "name": "Radko Gudas",
+     "pos": "D",
+     "playerId": 8475462,
+     "regular": false,
+     "value": 0.001
+    },
+    {
+     "name": "Bokondji Imama",
+     "pos": "L",
+     "playerId": 8478147,
+     "regular": true,
+     "value": -0.0611
+    }
+   ],
    "dressed": [
     "Seth Jones",
     "Aaron Ekblad",
