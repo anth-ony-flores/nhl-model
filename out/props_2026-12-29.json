@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-30T01:04:21Z",
+ "generated": "2026-12-30T01:14:33Z",
  "data_through": "2026-12-28",
  "picks_enabled": false,
  "params": {
@@ -11,22 +11,14 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 253,
-  "checked": 247,
-  "first_is_over": 247,
+  "pairs": 156,
+  "checked": 153,
+  "first_is_over": 153,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 468,
+ "lines": 299,
  "unmatched": [
-  {
-   "espn_id": "4755703",
-   "name": "Patrick Giles",
-   "team": "SJS",
-   "market": "goal",
-   "game": "SJS@CGY",
-   "why": "no MoneyPuck skater match (no recent games?)"
-  },
   {
    "espn_id": "2590829",
    "name": "Josh Manson",
@@ -36,7 +28,7 @@
    "why": "no MoneyPuck skater match (no recent games?)"
   }
  ],
- "unmatched_rate": 0.0043,
+ "unmatched_rate": 0.0033,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -73,7 +65,7 @@
    "home_name": "Canadiens",
    "start_utc": "2026-12-30T00:00:00Z",
    "state": "in",
-   "detail": "17:32 - 2nd",
+   "detail": "11:25 - 2nd",
    "frozen": true,
    "goal_factor": {
     "CBJ": 1.044,
@@ -2637,7 +2629,7 @@
    "home_name": "Senators",
    "start_utc": "2026-12-30T00:00:00Z",
    "state": "in",
-   "detail": "20:00 - 2nd",
+   "detail": "13:11 - 2nd",
    "frozen": true,
    "goal_factor": {
     "DAL": 0.858,
@@ -4912,7 +4904,7 @@
    "home_name": "Lightning",
    "start_utc": "2026-12-30T00:00:00Z",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "16:12 - 2nd",
    "frozen": true,
    "goal_factor": {
     "NSH": 1.003,
@@ -6925,7 +6917,7 @@
    "home_name": "Rangers",
    "start_utc": "2026-12-30T00:00:00Z",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "17:43 - 2nd",
    "frozen": true,
    "goal_factor": {
     "DET": 0.963,
@@ -9332,7 +9324,7 @@
    "home_name": "Penguins",
    "start_utc": "2026-12-30T00:00:00Z",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "16:14 - 2nd",
    "frozen": true,
    "goal_factor": {
     "CAR": 0.955,
@@ -11837,9 +11829,9 @@
    "away_name": "Golden Knights",
    "home_name": "Blackhawks",
    "start_utc": "2026-12-30T01:00:00Z",
-   "state": "pre",
-   "detail": "12/29 - 8:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "16:42 - 1st",
+   "frozen": true,
    "goal_factor": {
     "VGK": 1.026,
     "CHI": 1.014
@@ -14664,9 +14656,9 @@
    "away_name": "Sharks",
    "home_name": "Flames",
    "start_utc": "2026-12-30T01:00:00Z",
-   "state": "pre",
-   "detail": "12/29 - 8:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "18:39 - 1st",
+   "frozen": true,
    "goal_factor": {
     "SJS": 1.097,
     "CGY": 1.122
