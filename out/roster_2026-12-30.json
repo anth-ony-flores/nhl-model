@@ -1,7 +1,7 @@
 {
  "day": "2026-12-30",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-30 23:21 UTC",
+ "fetched": "2026-12-30 23:31 UTC",
  "teams": {
   "WSH": {
    "game_id": 2026020637,
@@ -151,11 +151,46 @@
    "game_id": 2026020638,
    "opp": "BUF",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
+   "lineup_posted": true,
+   "starter": {
+    "id": 8474593,
+    "name": "Jacob Markstrom"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8474593,
+     "name": "Jacob Markstrom",
+     "starter": true
+    },
+    {
+     "id": 8481033,
+     "name": "Akira Schmid",
+     "starter": false
+    }
+   ],
    "scratches": [],
-   "dressed": []
+   "dressed": [
+    "Seth Jones",
+    "Aaron Ekblad",
+    "Dmitry Kulikov",
+    "Brady Tkachuk",
+    "Sam Bennett",
+    "Sam Reinhart",
+    "Anton Lundell",
+    "Aleksander Barkov",
+    "Matthew Tkachuk",
+    "Lars Eller",
+    "Garnet Hathaway",
+    "Carter Verhaeghe",
+    "Uvis Balinskis",
+    "Eetu Luostarinen",
+    "Gustav Forsling",
+    "Brad Marchand",
+    "Niko Mikkola",
+    "Sandis Vilmanis",
+    "Jacob Markstrom",
+    "Akira Schmid"
+   ]
   },
   "EDM": {
    "game_id": 2026020639,
