@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
  "data_through": "2026-12-29",
- "generated": "2026-12-30 16:41 MST",
+ "generated": "2026-12-30 16:52 MST",
  "league_xg60": 2.992,
  "b2b_effect": {
   "own_xg": -0.205,
@@ -243,22 +243,11 @@
     "options": []
    },
    "away_goalie": {
-    "id": 8481551,
-    "name": "Colten Ellis",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0166,
-    "options": [
-     {
-      "id": 8481551,
-      "name": "Colten Ellis",
-      "gsax_per_xg": 0.0166
-     },
-     {
-      "id": 8480045,
-      "name": "Ukko-Pekka Luukkonen",
-      "gsax_per_xg": 0.0231
-     }
-    ]
+    "id": 8480045,
+    "name": "Ukko-Pekka Luukkonen",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0231,
+    "options": []
    },
    "inj_home": [
     {
@@ -356,49 +345,49 @@
    "inj_adj_away": -0.094,
    "xg_home": 3.193,
    "xg_away": 3.123,
-   "proj_home": 3.45,
+   "proj_home": 3.43,
    "proj_away": 3.3,
-   "p_home": 0.5242,
-   "p_away": 0.4758,
-   "p_ot": 0.2324,
-   "fair_ml_home": -110,
-   "fair_ml_away": 110,
-   "exp_total": 6.75,
+   "p_home": 0.5208,
+   "p_away": 0.4792,
+   "p_ot": 0.2329,
+   "fair_ml_home": -109,
+   "fair_ml_away": 109,
+   "exp_total": 6.73,
    "totals": {
     "4.5": {
-     "over": 0.819,
-     "under": 0.181
+     "over": 0.8169,
+     "under": 0.1831
     },
     "5.0": {
-     "over": 0.66,
-     "under": 0.181
+     "over": 0.657,
+     "under": 0.1831
     },
     "5.5": {
-     "over": 0.66,
-     "under": 0.34
+     "over": 0.657,
+     "under": 0.343
     },
     "6.0": {
-     "over": 0.5228,
-     "under": 0.34
+     "over": 0.5194,
+     "under": 0.343
     },
     "6.5": {
-     "over": 0.5228,
-     "under": 0.4772
+     "over": 0.5194,
+     "under": 0.4806
     },
     "7.0": {
-     "over": 0.3509,
-     "under": 0.4772
+     "over": 0.3476,
+     "under": 0.4806
     },
     "7.5": {
-     "over": 0.3509,
-     "under": 0.6491
+     "over": 0.3476,
+     "under": 0.6524
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3294,
-    "away_+1.5": 0.6706,
-    "away_-1.5": 0.29,
-    "home_+1.5": 0.71
+    "home_-1.5": 0.3262,
+    "away_+1.5": 0.6738,
+    "away_-1.5": 0.2925,
+    "home_+1.5": 0.7075
    },
    "lock": {
     "home": "FLA",
