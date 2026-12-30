@@ -1,7 +1,7 @@
 {
  "day": "2026-12-29",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-30 02:11 UTC",
+ "fetched": "2026-12-30 02:21 UTC",
  "teams": {
   "CBJ": {
    "game_id": 2026020626,
@@ -1185,11 +1185,46 @@
    "game_id": 2026020635,
    "opp": "SEA",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
+   "lineup_posted": true,
+   "starter": {
+    "id": 8478435,
+    "name": "Dan Vladar"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8479361,
+     "name": "Joseph Woll",
+     "starter": false
+    },
+    {
+     "id": 8478435,
+     "name": "Dan Vladar",
+     "starter": true
+    }
+   ],
    "scratches": [],
-   "dressed": []
+   "dressed": [
+    "Travis Sanheim",
+    "Cam York",
+    "Jamie Drysdale",
+    "Travis Konecny",
+    "Sean Couturier",
+    "Alex Bump",
+    "Christian Dvorak",
+    "Noah Cates",
+    "Matvei Michkov",
+    "Simon Benoit",
+    "Trevor Zegras",
+    "Cole Knuble",
+    "Rasmus Ristolainen",
+    "Michael Bunting",
+    "Oliver Bonk",
+    "Tyson Foerster",
+    "Denver Barkey",
+    "Porter Martone",
+    "Joseph Woll",
+    "Dan Vladar"
+   ]
   },
   "SEA": {
    "game_id": 2026020635,
