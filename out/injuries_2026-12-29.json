@@ -1,7 +1,7 @@
 {
  "day": "2026-12-29",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-29 17:33",
+ "fetched": "2026-12-29 17:43",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -976,29 +976,29 @@
    ]
   },
   "VGK": {
-   "missing_value": 0,
+   "missing_value": -0.0692,
    "players": [
     {
-     "name": "Rasmus Andersson",
-     "status": "Day-To-Day",
-     "playerId": 8478397,
-     "position": "D",
-     "value": -0.0692,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-29"
-    },
-    {
      "name": "Victor Olofsson",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8478109,
      "position": "L",
      "value": 0.0429,
      "regular": false,
      "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-29"
+     "note": "out",
+     "date": "2026-12-30"
+    },
+    {
+     "name": "Rasmus Andersson",
+     "status": "Out",
+     "playerId": 8478397,
+     "position": "D",
+     "value": -0.0692,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2026-12-30"
     },
     {
      "name": "Brett Howden",

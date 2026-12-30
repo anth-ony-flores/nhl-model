@@ -1,7 +1,7 @@
 {
  "day": "2026-12-29",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-30 00:33 UTC",
+ "fetched": "2026-12-30 00:43 UTC",
  "teams": {
   "CBJ": {
    "game_id": 2026020626,
@@ -679,6 +679,13 @@
      "value": -0.0692
     },
     {
+     "name": "Viliam Kmec",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
      "name": "Victor Olofsson",
      "pos": "L",
      "playerId": 8478109,
@@ -704,7 +711,6 @@
     "Dylan Coghlan",
     "Mark Stone",
     "William Karlsson",
-    "Viliam Kmec",
     "Mitch Marner",
     "Adin Hill",
     "Carter Hart"
@@ -781,21 +787,123 @@
    "game_id": 2026020632,
    "opp": "CGY",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8477480,
+     "name": "Eric Comrie",
+     "starter": false
+    },
+    {
+     "id": 8477968,
+     "name": "Alex Nedeljkovic",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nolan Allan",
+     "pos": "D",
+     "playerId": 8482700,
+     "regular": false,
+     "value": -0.0755
+    },
+    {
+     "name": "Michael Misa",
+     "pos": "C",
+     "playerId": 8485402,
+     "regular": true,
+     "value": -0.0232
+    }
+   ],
+   "dressed": [
+    "Will Smith",
+    "Sam Dickinson",
+    "Michael Kesselring",
+    "Dmitry Orlov",
+    "Ty Dellandrea",
+    "Alexander Wennberg",
+    "Barclay Goodrow",
+    "Darnell Nurse",
+    "Mason Marchment",
+    "Ivar Stenberg",
+    "Luca Cagnoni",
+    "Kiefer Sherwood",
+    "Cam Lund",
+    "Collin Graf",
+    "Patrick Giles",
+    "Jacob Trouba",
+    "Macklin Celebrini",
+    "Tyler Toffoli",
+    "Adam Gaudette",
+    "Eric Comrie",
+    "Alex Nedeljkovic"
+   ]
   },
   "CGY": {
    "game_id": 2026020632,
    "opp": "SJS",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8482445,
+     "name": "Devin Cooley",
+     "starter": false
+    },
+    {
+     "id": 8481692,
+     "name": "Dustin Wolf",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Andreas Englund",
+     "pos": "D",
+     "playerId": 8477971,
+     "regular": false,
+     "value": -0.0374
+    },
+    {
+     "name": "Maksim Tsyplakov",
+     "pos": "R",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Brayden Pachal",
+     "pos": "D",
+     "playerId": 8481167,
+     "regular": false,
+     "value": 0.0582
+    }
+   ],
+   "dressed": [
+    "Jonathan Huberdeau",
+    "Mikael Backlund",
+    "Morgan Frost",
+    "Yegor Sharangovich",
+    "Zayne Parekh",
+    "Ryan Strome",
+    "Matt Coronato",
+    "Zach Whitecloud",
+    "Yan Kuznetsov",
+    "Jonathan Castagna",
+    "Adam Klapka",
+    "Joel Hanley",
+    "Jacob Middleton",
+    "Aydar Suniev",
+    "Simon Nemec",
+    "Martin Pospisil",
+    "Joel Farabee",
+    "Matvei Gridin",
+    "Devin Cooley",
+    "Dustin Wolf"
+   ]
   },
   "STL": {
    "game_id": 2026020633,
