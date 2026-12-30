@@ -1,7 +1,7 @@
 {
  "day": "2026-12-30",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-29 20:12",
+ "fetched": "2026-12-30 06:50",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -474,6 +474,17 @@
    "missing_value": 0.0116,
    "players": [
     {
+     "name": "Anton Silaev",
+     "status": "Day-To-Day",
+     "playerId": 8484987,
+     "position": "D",
+     "value": 0.0292,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-30"
+    },
+    {
      "name": "Luke Hughes",
      "status": "Out",
      "playerId": 8482684,
@@ -802,7 +813,7 @@
    ]
   },
   "TBL": {
-   "missing_value": 0.0515,
+   "missing_value": 0.0737,
    "players": [
     {
      "name": "Brandon Hagel",
@@ -832,8 +843,8 @@
      "playerId": 8476826,
      "position": "C",
      "value": -0.0222,
-     "regular": true,
-     "applied": true,
+     "regular": false,
+     "applied": false,
      "note": "ir",
      "date": "2026-12-29"
     },
