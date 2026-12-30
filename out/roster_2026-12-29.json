@@ -1,7 +1,7 @@
 {
  "day": "2026-12-29",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-30 00:43 UTC",
+ "fetched": "2026-12-30 00:54 UTC",
  "teams": {
   "CBJ": {
    "game_id": 2026020626,
@@ -657,12 +657,15 @@
    "opp": "CHI",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8478499,
+    "name": "Adin Hill"
+   },
    "dressed_goalies": [
     {
      "id": 8478499,
      "name": "Adin Hill",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8479394,
@@ -788,12 +791,15 @@
    "opp": "CGY",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8477480,
+    "name": "Eric Comrie"
+   },
    "dressed_goalies": [
     {
      "id": 8477480,
      "name": "Eric Comrie",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8477968,
@@ -808,6 +814,13 @@
      "playerId": 8482700,
      "regular": false,
      "value": -0.0755
+    },
+    {
+     "name": "Cam Lund",
+     "pos": "C",
+     "playerId": 8483481,
+     "regular": true,
+     "value": -0.0426
     },
     {
      "name": "Michael Misa",
@@ -830,7 +843,6 @@
     "Ivar Stenberg",
     "Luca Cagnoni",
     "Kiefer Sherwood",
-    "Cam Lund",
     "Collin Graf",
     "Patrick Giles",
     "Jacob Trouba",
@@ -846,7 +858,10 @@
    "opp": "SJS",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8481692,
+    "name": "Dustin Wolf"
+   },
    "dressed_goalies": [
     {
      "id": 8482445,
@@ -856,7 +871,7 @@
     {
      "id": 8481692,
      "name": "Dustin Wolf",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
