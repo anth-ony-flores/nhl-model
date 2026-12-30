@@ -1,7 +1,7 @@
 {
  "day": "2026-12-29",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-30 02:42 UTC",
+ "fetched": "2026-12-30 02:52 UTC",
  "teams": {
   "CBJ": {
    "game_id": 2026020626,
@@ -1320,12 +1320,15 @@
    "opp": "ANA",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8476932,
+    "name": "Anthony Stolarz"
+   },
    "dressed_goalies": [
     {
      "id": 8476932,
      "name": "Anthony Stolarz",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8475683,
