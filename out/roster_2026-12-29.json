@@ -1,7 +1,7 @@
 {
  "day": "2026-12-29",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-29 23:52 UTC",
+ "fetched": "2026-12-30 00:02 UTC",
  "teams": {
   "CBJ": {
    "game_id": 2026020626,
@@ -75,7 +75,10 @@
    "opp": "CBJ",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8482487,
+    "name": "Jakub Dobes"
+   },
    "dressed_goalies": [
     {
      "id": 8484170,
@@ -85,7 +88,7 @@
     {
      "id": 8482487,
      "name": "Jakub Dobes",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -594,12 +597,15 @@
    "opp": "CAR",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8483703,
+    "name": "Sergei Murashov"
+   },
    "dressed_goalies": [
     {
      "id": 8483703,
      "name": "Sergei Murashov",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8481668,
