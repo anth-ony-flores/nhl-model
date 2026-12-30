@@ -1,7 +1,7 @@
 {
  "day": "2026-12-29",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-30 01:40 UTC",
+ "fetched": "2026-12-30 01:50 UTC",
  "teams": {
   "CBJ": {
    "game_id": 2026020626,
@@ -1046,7 +1046,10 @@
    "opp": "UTA",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8476945,
+    "name": "Connor Hellebuyck"
+   },
    "dressed_goalies": [
     {
      "id": 8474596,
@@ -1056,7 +1059,7 @@
     {
      "id": 8476945,
      "name": "Connor Hellebuyck",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -1073,6 +1076,13 @@
      "playerId": 8484834,
      "regular": false,
      "value": -0.0099
+    },
+    {
+     "name": "Amadeus Lombardi",
+     "pos": "C",
+     "playerId": 8483695,
+     "regular": true,
+     "value": -0.0245
     }
    ],
    "dressed": [
@@ -1094,7 +1104,6 @@
     "Luke Evangelista",
     "Arseny Gritsyuk",
     "Jack Hughes",
-    "Amadeus Lombardi",
     "Jake Allen",
     "Connor Hellebuyck"
    ]
