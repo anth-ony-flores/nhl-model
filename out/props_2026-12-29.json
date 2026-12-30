@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-30T00:02:53Z",
+ "generated": "2026-12-30T00:13:07Z",
  "data_through": "2026-12-28",
  "picks_enabled": false,
  "params": {
@@ -11,22 +11,14 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 440,
-  "checked": 429,
-  "first_is_over": 429,
+  "pairs": 251,
+  "checked": 245,
+  "first_is_over": 245,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 834,
+ "lines": 466,
  "unmatched": [
-  {
-   "espn_id": "5275580",
-   "name": "Dylan Hryckowian",
-   "team": "DAL",
-   "market": "goal",
-   "game": "DAL@OTT",
-   "why": "scratched per NHL official game roster"
-  },
   {
    "espn_id": "3042057",
    "name": "Eric Comrie",
@@ -44,7 +36,7 @@
    "why": "no MoneyPuck skater match (no recent games?)"
   }
  ],
- "unmatched_rate": 0.0036,
+ "unmatched_rate": 0.0043,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -80,9 +72,9 @@
    "away_name": "Blue Jackets",
    "home_name": "Canadiens",
    "start_utc": "2026-12-30T00:00:00Z",
-   "state": "pre",
-   "detail": "12/29 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "17:06 - 1st",
+   "frozen": true,
    "goal_factor": {
     "CBJ": 1.044,
     "MTL": 1.001
@@ -2644,9 +2636,9 @@
    "away_name": "Stars",
    "home_name": "Senators",
    "start_utc": "2026-12-30T00:00:00Z",
-   "state": "pre",
-   "detail": "12/29 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "17:11 - 1st",
+   "frozen": true,
    "goal_factor": {
     "DAL": 0.858,
     "OTT": 0.972
@@ -4919,9 +4911,9 @@
    "away_name": "Predators",
    "home_name": "Lightning",
    "start_utc": "2026-12-30T00:00:00Z",
-   "state": "pre",
-   "detail": "12/29 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "18:10 - 1st",
+   "frozen": true,
    "goal_factor": {
     "NSH": 1.003,
     "TBL": 0.971
@@ -6932,9 +6924,9 @@
    "away_name": "Red Wings",
    "home_name": "Rangers",
    "start_utc": "2026-12-30T00:00:00Z",
-   "state": "pre",
-   "detail": "12/29 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "18:03 - 1st",
+   "frozen": true,
    "goal_factor": {
     "DET": 0.963,
     "NYR": 1.096
@@ -9339,9 +9331,9 @@
    "away_name": "Hurricanes",
    "home_name": "Penguins",
    "start_utc": "2026-12-30T00:00:00Z",
-   "state": "pre",
-   "detail": "12/29 - 7:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "18:08 - 1st",
+   "frozen": true,
    "goal_factor": {
     "CAR": 0.955,
     "PIT": 0.947
