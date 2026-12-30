@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-30T02:01:06Z",
+ "generated": "2026-12-30T02:11:22Z",
  "data_through": "2026-12-28",
  "picks_enabled": false,
  "params": {
@@ -11,32 +11,15 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 157,
-  "checked": 154,
-  "first_is_over": 154,
+  "pairs": 77,
+  "checked": 76,
+  "first_is_over": 76,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 300,
- "unmatched": [
-  {
-   "espn_id": "2590829",
-   "name": "Josh Manson",
-   "team": "COL",
-   "market": "goal",
-   "game": "STL@COL",
-   "why": "no MoneyPuck skater match (no recent games?)"
-  },
-  {
-   "espn_id": "3150468",
-   "name": "Liam O'Brien",
-   "team": "UTA",
-   "market": "goal",
-   "game": "NJD@UTA",
-   "why": "scratched per NHL official game roster"
-  }
- ],
- "unmatched_rate": 0.0067,
+ "lines": 148,
+ "unmatched": [],
+ "unmatched_rate": 0.0,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -73,7 +56,7 @@
    "home_name": "Canadiens",
    "start_utc": "2026-12-30T00:00:00Z",
    "state": "in",
-   "detail": "17:11 - 3rd",
+   "detail": "12:14 - 3rd",
    "frozen": true,
    "goal_factor": {
     "CBJ": 1.044,
@@ -2637,7 +2620,7 @@
    "home_name": "Senators",
    "start_utc": "2026-12-30T00:00:00Z",
    "state": "in",
-   "detail": "19:51 - 3rd",
+   "detail": "13:47 - 3rd",
    "frozen": true,
    "goal_factor": {
     "DAL": 0.858,
@@ -4912,7 +4895,7 @@
    "home_name": "Lightning",
    "start_utc": "2026-12-30T00:00:00Z",
    "state": "in",
-   "detail": "End of 2nd",
+   "detail": "17:57 - 3rd",
    "frozen": true,
    "goal_factor": {
     "NSH": 1.003,
@@ -6925,7 +6908,7 @@
    "home_name": "Rangers",
    "start_utc": "2026-12-30T00:00:00Z",
    "state": "in",
-   "detail": "End of 2nd",
+   "detail": "19:37 - 3rd",
    "frozen": true,
    "goal_factor": {
     "DET": 0.963,
@@ -9332,7 +9315,7 @@
    "home_name": "Penguins",
    "start_utc": "2026-12-30T00:00:00Z",
    "state": "in",
-   "detail": "End of 2nd",
+   "detail": "16:02 - 3rd",
    "frozen": true,
    "goal_factor": {
     "CAR": 0.955,
@@ -11838,7 +11821,7 @@
    "home_name": "Blackhawks",
    "start_utc": "2026-12-30T01:00:00Z",
    "state": "in",
-   "detail": "18:51 - 2nd",
+   "detail": "11:18 - 2nd",
    "frozen": true,
    "goal_factor": {
     "VGK": 1.026,
@@ -14665,7 +14648,7 @@
    "home_name": "Flames",
    "start_utc": "2026-12-30T01:00:00Z",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "19:45 - 2nd",
    "frozen": true,
    "goal_factor": {
     "SJS": 1.097,
@@ -17215,9 +17198,9 @@
    "away_name": "Blues",
    "home_name": "Avalanche",
    "start_utc": "2026-12-30T02:00:00Z",
-   "state": "pre",
-   "detail": "12/29 - 9:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "18:44 - 1st",
+   "frozen": true,
    "goal_factor": {
     "STL": 0.899,
     "COL": 1.029
@@ -19657,9 +19640,9 @@
    "away_name": "Devils",
    "home_name": "Mammoth",
    "start_utc": "2026-12-30T02:00:00Z",
-   "state": "pre",
-   "detail": "12/29 - 9:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "18:02 - 1st",
+   "frozen": true,
    "goal_factor": {
     "NJD": 0.954,
     "UTA": 0.932
@@ -22580,9 +22563,9 @@
       "opp": "PHI",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "-105",
+      "over": "-115",
       "over_open": "-120",
-      "under": "-130",
+      "under": "-120",
       "under_open": "-110",
       "updated": "2026-12-29T18:31Z",
       "player_id": 8482713,
@@ -22601,11 +22584,11 @@
        "6.5": 0.0028,
        "7.5": 0.0007
       },
-      "mkt_over": 0.4754,
-      "edge_over": 0.0297,
-      "edge_under": -0.0297,
+      "mkt_over": 0.4951,
+      "edge_over": 0.01,
+      "edge_under": -0.01,
       "lean": "Over",
-      "edge": 0.0297,
+      "edge": 0.01,
       "strong": false
      },
      {
