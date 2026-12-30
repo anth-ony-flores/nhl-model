@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
  "data_through": "2026-12-28",
- "generated": "2026-12-29 19:31 MST",
+ "generated": "2026-12-29 19:42 MST",
  "league_xg60": 2.989,
  "b2b_effect": {
   "own_xg": -0.197,
@@ -1987,7 +1987,8 @@
     },
     "home_goalie": "Philipp Grubauer",
     "away_goalie": "Joseph Woll"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020636,
@@ -2000,10 +2001,10 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8478024,
-    "name": "Ville Husso",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.033,
+    "id": 8480843,
+    "name": "Lukas Dostal",
+    "basis": "projected goalie not dressed (NHL game roster); next in recent starts",
+    "gsax_per_xg": -0.0766,
     "options": [
      {
       "id": 8478024,
@@ -2114,55 +2115,77 @@
      "applied": false,
      "note": "ir-nr",
      "date": "2026-09-29"
+    },
+    {
+     "name": "Dakota Mermis",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8477541,
+     "position": "D",
+     "value": 0.054,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-29"
+    },
+    {
+     "name": "Ben Danford",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8484805,
+     "position": "D",
+     "value": -0.0206,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-29"
     }
    ],
    "inj_adj_home": 0.08,
-   "inj_adj_away": 0,
-   "xg_home": 3.104,
-   "xg_away": 2.931,
-   "proj_home": 3.39,
-   "proj_away": 3.2,
-   "p_home": 0.5315,
-   "p_away": 0.4685,
-   "p_ot": 0.2355,
-   "fair_ml_home": -113,
-   "fair_ml_away": 113,
-   "exp_total": 6.58,
+   "inj_adj_away": 0.033,
+   "xg_home": 3.121,
+   "xg_away": 2.914,
+   "proj_home": 3.4,
+   "proj_away": 3.3,
+   "p_home": 0.5163,
+   "p_away": 0.4837,
+   "p_ot": 0.2335,
+   "fair_ml_home": -107,
+   "fair_ml_away": 107,
+   "exp_total": 6.71,
    "totals": {
     "4.5": {
-     "over": 0.8019,
-     "under": 0.1981
+     "over": 0.8148,
+     "under": 0.1852
     },
     "5.0": {
-     "over": 0.6355,
-     "under": 0.1981
+     "over": 0.6539,
+     "under": 0.1852
     },
     "5.5": {
-     "over": 0.6355,
-     "under": 0.3645
+     "over": 0.6539,
+     "under": 0.3461
     },
     "6.0": {
-     "over": 0.496,
-     "under": 0.3645
+     "over": 0.516,
+     "under": 0.3461
     },
     "6.5": {
-     "over": 0.496,
-     "under": 0.504
+     "over": 0.516,
+     "under": 0.484
     },
     "7.0": {
-     "over": 0.3254,
-     "under": 0.504
+     "over": 0.3443,
+     "under": 0.484
     },
     "7.5": {
-     "over": 0.3254,
-     "under": 0.6746
+     "over": 0.3443,
+     "under": 0.6557
     }
    },
    "puck_line": {
-    "home_-1.5": 0.333,
-    "away_+1.5": 0.667,
-    "away_-1.5": 0.2821,
-    "home_+1.5": 0.7179
+    "home_-1.5": 0.3222,
+    "away_+1.5": 0.6778,
+    "away_-1.5": 0.2957,
+    "home_+1.5": 0.7043
    },
    "lock": {
     "home": "ANA",
