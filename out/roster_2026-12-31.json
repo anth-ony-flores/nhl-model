@@ -1,14 +1,17 @@
 {
  "day": "2026-12-31",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-31 18:42 UTC",
+ "fetched": "2026-12-31 18:52 UTC",
  "teams": {
   "PIT": {
    "game_id": 2026020642,
    "opp": "OTT",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8481668,
+    "name": "Arturs Silovs"
+   },
    "dressed_goalies": [
     {
      "id": 8483703,
@@ -18,7 +21,7 @@
     {
      "id": 8481668,
      "name": "Arturs Silovs",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -72,7 +75,10 @@
    "opp": "PIT",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8476999,
+    "name": "Linus Ullmark"
+   },
    "dressed_goalies": [
     {
      "id": 8481035,
@@ -82,7 +88,7 @@
     {
      "id": 8476999,
      "name": "Linus Ullmark",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -122,7 +128,10 @@
    "opp": "DET",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8481611,
+    "name": "Pyotr Kochetkov"
+   },
    "dressed_goalies": [
     {
      "id": 8483548,
@@ -132,7 +141,7 @@
     {
      "id": 8481611,
      "name": "Pyotr Kochetkov",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -201,6 +210,13 @@
    ],
    "scratches": [
     {
+     "name": "Ben Chiarot",
+     "pos": "D",
+     "playerId": 8475279,
+     "regular": true,
+     "value": -0.0878
+    },
+    {
      "name": "Michael Rasmussen",
      "pos": "C",
      "playerId": 8479992,
@@ -216,7 +232,6 @@
     }
    ],
    "dressed": [
-    "Ben Chiarot",
     "Kirby Dach",
     "Andrew Copp",
     "Albert Johansson",
@@ -243,21 +258,125 @@
    "game_id": 2026020644,
    "opp": "TBL",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8484170,
+    "name": "Jacob Fowler"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8484170,
+     "name": "Jacob Fowler",
+     "starter": true
+    },
+    {
+     "id": 8482487,
+     "name": "Jakub Dobes",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Juraj Slafkovsk\u00e3\u009d",
+     "pos": "L",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Adam Engstrom",
+     "pos": "D",
+     "playerId": 8483686,
+     "regular": false,
+     "value": -0.0019
+    },
+    {
+     "name": "Alexandre Texier",
+     "pos": "L",
+     "playerId": 8480074,
+     "regular": true,
+     "value": 0.046
+    }
+   ],
+   "dressed": [
+    "Mike Matheson",
+    "Cole Caufield",
+    "Nick Suzuki",
+    "Alex Newhook",
+    "Josh Anderson",
+    "Chris Kreider",
+    "Phillip Danault",
+    "Brett Berard",
+    "Alexandre Carrier",
+    "Lane Hutson",
+    "Noah Dobson",
+    "Owen Beck",
+    "Florian Xhekaj",
+    "David Reinbacher",
+    "Jake Evans",
+    "Arber Xhekaj",
+    "Zachary Bolduc",
+    "Oliver Kapanen",
+    "Jacob Fowler",
+    "Jakub Dobes"
+   ]
   },
   "TBL": {
    "game_id": 2026020644,
    "opp": "MTL",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8483710,
+     "name": "Dennis Hildeby",
+     "starter": false
+    },
+    {
+     "id": 8476883,
+     "name": "Andrei Vasilevskiy",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Brandon Hagel",
+     "pos": "L",
+     "playerId": 8479542,
+     "regular": false,
+     "value": 0.2142
+    },
+    {
+     "name": "Nicholas Abruzzese",
+     "pos": "C",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    }
+   ],
+   "dressed": [
+    "Lucas Mercuri",
+    "Dominic James",
+    "Brayden Point",
+    "Jakob Pelletier",
+    "Max Crozier",
+    "Jeff Viel",
+    "Ryan Mcdonagh",
+    "Zemgus Girgensons",
+    "Scott Sabourin",
+    "Charle-Edouard D'Astous",
+    "Jake Guentzel",
+    "Anthony Cirelli",
+    "John Carlson",
+    "Victor Hedman",
+    "Erik Cernak",
+    "J.J. Moser",
+    "Gage Goncalves",
+    "Ilya Mikheyev",
+    "Dennis Hildeby",
+    "Andrei Vasilevskiy"
+   ]
   },
   "WSH": {
    "game_id": 2026020645,
@@ -287,6 +406,20 @@
      "playerId": 8480043,
      "regular": true,
      "value": 0.0824
+    },
+    {
+     "name": "Jack St. Ivany",
+     "pos": "D",
+     "playerId": 8481030,
+     "regular": false,
+     "value": -0.0463
+    },
+    {
+     "name": "Ethen Frank",
+     "pos": "R",
+     "playerId": 8483573,
+     "regular": true,
+     "value": 0.0208
     }
    ],
    "dressed": [
@@ -297,13 +430,11 @@
     "Dylan Strome",
     "Aliaksei Protas",
     "Jordan Kyrou",
-    "Jack St. Ivany",
     "Justin Sourdif",
     "Rasmus Sandin",
     "Martin Fehervary",
     "Tom Wilson",
     "Cole Hutson",
-    "Ethen Frank",
     "Ilya Protas",
     "Ivan Miroshnichenko",
     "Anthony Beauvillier",
