@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "data_through": "2026-12-30",
- "generated": "2026-12-31 10:51 MST",
+ "generated": "2026-12-31 11:01 MST",
  "league_xg60": 2.994,
  "b2b_effect": {
   "own_xg": -0.201,
@@ -1430,6 +1430,17 @@
    },
    "inj_home": [
     {
+     "name": "Arttu Hyry",
+     "status": "Day-To-Day",
+     "playerId": 8484938,
+     "position": "R",
+     "value": -0.0222,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2026-12-31"
+    },
+    {
      "name": "Jason Robertson",
      "status": "Injured Reserve",
      "playerId": 8480027,
@@ -1439,17 +1450,6 @@
      "applied": true,
      "note": "Robertson (lower body) was placed on injured reserve Sunday.",
      "date": "2026-12-27"
-    },
-    {
-     "name": "Tyler Seguin",
-     "status": "Injured Reserve",
-     "playerId": 8475794,
-     "position": "C",
-     "value": -0.043,
-     "regular": true,
-     "applied": true,
-     "note": "Seguin (lower body) might be able to return in 10-14 days, per Stars radio analyst Bruce LeVine on Saturday.",
-     "date": "2026-12-26"
     },
     {
      "name": "Mikko Rantanen",
@@ -1520,53 +1520,53 @@
      "date": "2026-11-21"
     }
    ],
-   "inj_adj_home": 0.199,
+   "inj_adj_home": 0.242,
    "inj_adj_away": 0,
-   "xg_home": 2.996,
-   "xg_away": 2.854,
-   "proj_home": 3.31,
-   "proj_away": 2.86,
-   "p_home": 0.5767,
-   "p_away": 0.4233,
-   "p_ot": 0.2409,
-   "fair_ml_home": -136,
-   "fair_ml_away": 136,
-   "exp_total": 6.17,
+   "xg_home": 2.975,
+   "xg_away": 2.876,
+   "proj_home": 3.29,
+   "proj_away": 2.88,
+   "p_home": 0.5696,
+   "p_away": 0.4304,
+   "p_ot": 0.2417,
+   "fair_ml_home": -132,
+   "fair_ml_away": 132,
+   "exp_total": 6.16,
    "totals": {
     "4.5": {
-     "over": 0.7543,
-     "under": 0.2457
+     "over": 0.7542,
+     "under": 0.2458
     },
     "5.0": {
-     "over": 0.5707,
-     "under": 0.2457
+     "over": 0.5705,
+     "under": 0.2458
     },
     "5.5": {
-     "over": 0.5707,
-     "under": 0.4293
+     "over": 0.5705,
+     "under": 0.4295
     },
     "6.0": {
-     "over": 0.428,
-     "under": 0.4293
+     "over": 0.4278,
+     "under": 0.4295
     },
     "6.5": {
-     "over": 0.428,
-     "under": 0.572
+     "over": 0.4278,
+     "under": 0.5722
     },
     "7.0": {
-     "over": 0.2642,
-     "under": 0.572
+     "over": 0.264,
+     "under": 0.5722
     },
     "7.5": {
-     "over": 0.2642,
-     "under": 0.7358
+     "over": 0.264,
+     "under": 0.736
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3649,
-    "away_+1.5": 0.6351,
-    "away_-1.5": 0.2424,
-    "home_+1.5": 0.7576
+    "home_-1.5": 0.3586,
+    "away_+1.5": 0.6414,
+    "away_-1.5": 0.2476,
+    "home_+1.5": 0.7524
    },
    "lock": {
     "home": "DAL",
