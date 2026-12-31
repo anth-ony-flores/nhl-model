@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "data_through": "2026-12-30",
- "generated": "2026-12-31 11:31 MST",
+ "generated": "2026-12-31 11:42 MST",
  "league_xg60": 2.994,
  "b2b_effect": {
   "own_xg": -0.201,
@@ -133,55 +133,77 @@
      "applied": false,
      "note": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
      "date": "2026-09-27"
+    },
+    {
+     "name": "Declan Carlile",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8483398,
+     "position": "D",
+     "value": -0.0627,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-31"
+    },
+    {
+     "name": "Atley Calvert",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8483833,
+     "position": "C",
+     "value": 0.0154,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-31"
     }
    ],
    "inj_adj_home": 0,
-   "inj_adj_away": -0.033,
-   "xg_home": 3.119,
-   "xg_away": 2.791,
-   "proj_home": 3.58,
-   "proj_away": 2.72,
-   "p_home": 0.6436,
-   "p_away": 0.3564,
-   "p_ot": 0.2276,
-   "fair_ml_home": -181,
-   "fair_ml_away": 181,
+   "inj_adj_away": -0.08,
+   "xg_home": 3.096,
+   "xg_away": 2.815,
+   "proj_home": 3.56,
+   "proj_away": 2.74,
+   "p_home": 0.6361,
+   "p_away": 0.3639,
+   "p_ot": 0.2291,
+   "fair_ml_home": -175,
+   "fair_ml_away": 175,
    "exp_total": 6.3,
    "totals": {
     "4.5": {
-     "over": 0.7702,
-     "under": 0.2298
+     "over": 0.77,
+     "under": 0.23
     },
     "5.0": {
-     "over": 0.5931,
-     "under": 0.2298
+     "over": 0.5927,
+     "under": 0.23
     },
     "5.5": {
-     "over": 0.5931,
-     "under": 0.4069
+     "over": 0.5927,
+     "under": 0.4073
     },
     "6.0": {
-     "over": 0.4494,
-     "under": 0.4069
+     "over": 0.4492,
+     "under": 0.4073
     },
     "6.5": {
-     "over": 0.4494,
-     "under": 0.5506
+     "over": 0.4492,
+     "under": 0.5508
     },
     "7.0": {
-     "over": 0.2841,
-     "under": 0.5506
+     "over": 0.2838,
+     "under": 0.5508
     },
     "7.5": {
-     "over": 0.2841,
-     "under": 0.7159
+     "over": 0.2838,
+     "under": 0.7162
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4294,
-    "away_+1.5": 0.5706,
-    "away_-1.5": 0.1973,
-    "home_+1.5": 0.8027
+    "home_-1.5": 0.4221,
+    "away_+1.5": 0.5779,
+    "away_-1.5": 0.2023,
+    "home_+1.5": 0.7977
    },
    "lock": {
     "home": "OTT",
@@ -306,7 +328,7 @@
    ],
    "inj_away": [],
    "inj_adj_home": -0.03,
-   "inj_adj_away": 0.0,
+   "inj_adj_away": 0,
    "xg_home": 2.425,
    "xg_away": 3.685,
    "proj_home": 2.47,
@@ -669,35 +691,18 @@
    "home_b2b": false,
    "away_b2b": true,
    "home_goalie": {
-    "id": 8482982,
-    "name": "Jet Greaves",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.024,
-    "options": [
-     {
-      "id": 8482982,
-      "name": "Jet Greaves",
-      "gsax_per_xg": 0.024
-     },
-     {
-      "id": 8475660,
-      "name": "Cam Talbot",
-      "gsax_per_xg": -0.0109
-     }
-    ]
+    "id": 8475660,
+    "name": "Cam Talbot",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": -0.0109,
+    "options": []
    },
    "away_goalie": {
-    "id": 8480313,
-    "name": "Logan Thompson",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0645,
-    "options": [
-     {
-      "id": 8480313,
-      "name": "Logan Thompson",
-      "gsax_per_xg": 0.0645
-     }
-    ]
+    "id": 8479292,
+    "name": "Charlie Lindgren",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": -0.0821,
+    "options": []
    },
    "inj_home": [
     {
@@ -710,6 +715,17 @@
      "applied": false,
      "note": "out",
      "date": "2026-12-26"
+    },
+    {
+     "name": "Jake Christiansen",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8481161,
+     "position": "D",
+     "value": -0.038,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-31"
     }
    ],
    "inj_away": [
@@ -723,55 +739,66 @@
      "applied": false,
      "note": "ir",
      "date": "2026-12-19"
+    },
+    {
+     "name": "Timothy Liljegren",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8480043,
+     "position": "D",
+     "value": 0.0824,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-31"
     }
    ],
-   "inj_adj_home": 0,
-   "inj_adj_away": 0,
-   "xg_home": 3.122,
-   "xg_away": 3.129,
-   "proj_home": 3.22,
-   "proj_away": 3.26,
-   "p_home": 0.4938,
-   "p_away": 0.5062,
-   "p_ot": 0.2382,
-   "fair_ml_home": 103,
-   "fair_ml_away": -103,
-   "exp_total": 6.48,
+   "inj_adj_home": -0.038,
+   "inj_adj_away": 0.082,
+   "xg_home": 3.183,
+   "xg_away": 3.069,
+   "proj_home": 3.75,
+   "proj_away": 3.31,
+   "p_home": 0.5711,
+   "p_away": 0.4289,
+   "p_ot": 0.2237,
+   "fair_ml_home": -133,
+   "fair_ml_away": 133,
+   "exp_total": 7.06,
    "totals": {
     "4.5": {
-     "over": 0.7913,
-     "under": 0.2087
+     "over": 0.8472,
+     "under": 0.1528
     },
     "5.0": {
-     "over": 0.6204,
-     "under": 0.2087
+     "over": 0.7028,
+     "under": 0.1528
     },
     "5.5": {
-     "over": 0.6204,
-     "under": 0.3796
+     "over": 0.7028,
+     "under": 0.2972
     },
     "6.0": {
-     "over": 0.48,
-     "under": 0.3796
+     "over": 0.5705,
+     "under": 0.2972
     },
     "6.5": {
-     "over": 0.48,
-     "under": 0.52
+     "over": 0.5705,
+     "under": 0.4295
     },
     "7.0": {
-     "over": 0.3104,
-     "under": 0.52
+     "over": 0.3987,
+     "under": 0.4295
     },
     "7.5": {
-     "over": 0.3104,
-     "under": 0.6896
+     "over": 0.3987,
+     "under": 0.6013
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3006,
-    "away_+1.5": 0.6994,
-    "away_-1.5": 0.3106,
-    "home_+1.5": 0.6894
+    "home_-1.5": 0.3747,
+    "away_+1.5": 0.6253,
+    "away_-1.5": 0.2576,
+    "home_+1.5": 0.7424
    },
    "lock": {
     "home": "CBJ",
