@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated": "2026-12-31T22:07:38Z",
+ "generated": "2026-12-31T22:17:50Z",
  "data_through": "2026-12-30",
  "picks_enabled": false,
  "params": {
@@ -11,13 +11,13 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 125,
-  "checked": 119,
-  "first_is_over": 119,
+  "pairs": 126,
+  "checked": 120,
+  "first_is_over": 120,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 233,
+ "lines": 234,
  "unmatched": [
   {
    "espn_id": "4352804",
@@ -9423,7 +9423,7 @@
    "home_name": "Golden Knights",
    "start_utc": "2026-12-31T20:00:00Z",
    "state": "in",
-   "detail": "18:08 - 3rd",
+   "detail": "12:20 - 3rd",
    "frozen": true,
    "goal_factor": {
     "STL": 0.938,
@@ -17168,11 +17168,11 @@
       "opp": "NYR",
       "line": 2.5,
       "open_line": 2.5,
-      "over": "-170",
+      "over": "-175",
       "over_open": "-165",
-      "under": "+125",
+      "under": "+130",
       "under_open": "+125",
-      "updated": "2027-01-01T00:16Z",
+      "updated": "2027-01-01T01:01Z",
       "player_id": 8482740,
       "pos": "F",
       "proj_toi": 19.65,
@@ -17189,11 +17189,11 @@
        "6.5": 0.036,
        "7.5": 0.014
       },
-      "mkt_over": 0.5862,
-      "edge_over": -0.0394,
-      "edge_under": 0.0394,
+      "mkt_over": 0.5941,
+      "edge_over": -0.0473,
+      "edge_under": 0.0473,
       "lean": "Under",
-      "edge": 0.0394,
+      "edge": 0.0473,
       "strong": true
      },
      {
@@ -17657,6 +17657,37 @@
       "strong": false
      },
      {
+      "espn_id": "4588750",
+      "player": "Tye Kartye",
+      "team": "NYR",
+      "opp": "DAL",
+      "line": 0.5,
+      "open_line": 0.5,
+      "over": "+175",
+      "over_open": "+175",
+      "under": "-235",
+      "under_open": "-235",
+      "updated": "2027-01-01T01:01Z",
+      "player_id": 8481789,
+      "pos": "F",
+      "proj_toi": 15.22,
+      "games_weight": 46.7,
+      "mean": 0.427,
+      "p_over": 0.3475,
+      "curve": {
+       "0.5": 0.3475,
+       "1.5": 0.0689,
+       "2.5": 0.0094,
+       "3.5": 0.001
+      },
+      "mkt_over": 0.3414,
+      "edge_over": 0.0061,
+      "edge_under": -0.0061,
+      "lean": "Over",
+      "edge": 0.0061,
+      "strong": false
+     },
+     {
       "espn_id": "4874740",
       "player": "Wyatt Johnston",
       "team": "DAL",
@@ -17944,7 +17975,7 @@
       "opp": "DAL",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+275",
+      "over": "+270",
       "over_open": "+300",
       "under": null,
       "under_open": null,
@@ -17958,12 +17989,12 @@
       "curve": {
        "0.5": 0.3095
       },
-      "mkt_over": 0.2667,
+      "mkt_over": 0.2703,
       "vig_included": true,
-      "edge_over": 0.0428,
+      "edge_over": 0.0392,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0428,
+      "edge": 0.0392,
       "strong": true
      },
      {
@@ -18205,7 +18236,7 @@
       "opp": "DAL",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+650",
+      "over": "+700",
       "over_open": "+700",
       "under": null,
       "under_open": null,
@@ -18219,9 +18250,9 @@
       "curve": {
        "0.5": 0.1118
       },
-      "mkt_over": 0.1333,
+      "mkt_over": 0.125,
       "vig_included": true,
-      "edge_over": -0.0216,
+      "edge_over": -0.0132,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -18292,7 +18323,7 @@
       "opp": "DAL",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+850",
+      "over": "+900",
       "over_open": "+1100",
       "under": null,
       "under_open": null,
@@ -18306,9 +18337,9 @@
       "curve": {
        "0.5": 0.0888
       },
-      "mkt_over": 0.1053,
+      "mkt_over": 0.1,
       "vig_included": true,
-      "edge_over": -0.0164,
+      "edge_over": -0.0112,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -18466,7 +18497,7 @@
       "opp": "NYR",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+205",
+      "over": "+200",
       "over_open": "+195",
       "under": null,
       "under_open": null,
@@ -18480,9 +18511,9 @@
       "curve": {
        "0.5": 0.2427
       },
-      "mkt_over": 0.3279,
+      "mkt_over": 0.3333,
       "vig_included": true,
-      "edge_over": -0.0852,
+      "edge_over": -0.0907,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -18524,7 +18555,7 @@
       "opp": "NYR",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+255",
+      "over": "+250",
       "over_open": "+265",
       "under": null,
       "under_open": null,
@@ -18538,9 +18569,9 @@
       "curve": {
        "0.5": 0.1949
       },
-      "mkt_over": 0.2817,
+      "mkt_over": 0.2857,
       "vig_included": true,
-      "edge_over": -0.0868,
+      "edge_over": -0.0909,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -18553,7 +18584,7 @@
       "opp": "NYR",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+370",
+      "over": "+360",
       "over_open": "+320",
       "under": null,
       "under_open": null,
@@ -18567,9 +18598,9 @@
       "curve": {
        "0.5": 0.1649
       },
-      "mkt_over": 0.2128,
+      "mkt_over": 0.2174,
       "vig_included": true,
-      "edge_over": -0.0478,
+      "edge_over": -0.0524,
       "edge_under": null,
       "lean": null,
       "edge": null,
