@@ -1,7 +1,7 @@
 {
  "day": "2026-12-30",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-31 02:00 UTC",
+ "fetched": "2026-12-31 02:10 UTC",
  "teams": {
   "WSH": {
    "game_id": 2026020637,
@@ -388,21 +388,129 @@
    "game_id": 2026020640,
    "opp": "VAN",
    "home": false,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8475831,
+     "name": "Philipp Grubauer",
+     "starter": false
+    },
+    {
+     "id": 8478916,
+     "name": "Joey Daccord",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Curtis Douglas",
+     "pos": "C",
+     "playerId": 8480876,
+     "regular": false,
+     "value": 0.0254
+    },
+    {
+     "name": "Ville Ottavainen",
+     "pos": "D",
+     "playerId": 8482866,
+     "regular": false,
+     "value": -0.0412
+    },
+    {
+     "name": "Ben Meyers",
+     "pos": "C",
+     "playerId": 8483570,
+     "regular": true,
+     "value": 0.0146
+    }
+   ],
+   "dressed": [
+    "Adam Larsson",
+    "Jordan Eberle",
+    "Cale Fleury",
+    "Chandler Stephenson",
+    "Matty Beniers",
+    "Mackie Samoskevich",
+    "Jared Mccann",
+    "Ryan Winterton",
+    "Josh Mahura",
+    "Vince Dunn",
+    "Ryan Lindgren",
+    "Jagger Firkus",
+    "Brandon Montour",
+    "Jacob Melanson",
+    "Matthew Wood",
+    "Bobby Mcmann",
+    "Kaapo Kakko",
+    "Freddy Gaudreau",
+    "Philipp Grubauer",
+    "Joey Daccord"
+   ]
   },
   "VAN": {
    "game_id": 2026020640,
    "opp": "SEA",
    "home": true,
-   "lineup_posted": false,
+   "lineup_posted": true,
    "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "dressed_goalies": [
+    {
+     "id": 8482447,
+     "name": "Leevi Meril\u00e4inen",
+     "starter": false
+    },
+    {
+     "id": 8480947,
+     "name": "Kevin Lankinen",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Arshdeep Bains",
+     "pos": "L",
+     "playerId": 8483395,
+     "regular": false,
+     "value": 0.0097
+    },
+    {
+     "name": "Akil Thomas",
+     "pos": "C",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Cameron Crotty",
+     "pos": "D",
+     "playerId": 8480075,
+     "regular": false,
+     "value": 0.0706
+    }
+   ],
+   "dressed": [
+    "Luke Schenn",
+    "Jamie Oleksiak",
+    "Tom Willander",
+    "Brock Boeser",
+    "Brendan Gallagher",
+    "Filip Hronek",
+    "Drew O'Connor",
+    "Chase Wouters",
+    "Marco Rossi",
+    "Elias Pettersson",
+    "Ty Mueller",
+    "Paul Cotter",
+    "Kirill Kudryavtsev",
+    "Jacob Quillan",
+    "Trey Fix-Wolansky",
+    "Jonathan Lekkerimaki",
+    "Liam Ohgren",
+    "Linus Karlsson",
+    "Leevi Merilainen",
+    "Kevin Lankinen"
+   ]
   },
   "TOR": {
    "game_id": 2026020641,
