@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
  "data_through": "2026-12-29",
- "generated": "2026-12-30 19:31 MST",
+ "generated": "2026-12-30 19:41 MST",
  "league_xg60": 2.992,
  "b2b_effect": {
   "own_xg": -0.205,
@@ -937,25 +937,9 @@
    "home_goalie": {
     "id": 8476341,
     "name": "Anton Forsberg",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0429,
-    "options": [
-     {
-      "id": 8476341,
-      "name": "Anton Forsberg",
-      "gsax_per_xg": 0.0429
-     },
-     {
-      "id": 8475311,
-      "name": "Darcy Kuemper",
-      "gsax_per_xg": -0.044
-     },
-     {
-      "id": 8484857,
-      "name": "Carter George",
-      "gsax_per_xg": 0.0171
-     }
-    ]
+    "options": []
    },
    "away_goalie": {
     "id": 8475683,
@@ -975,6 +959,17 @@
      "applied": true,
      "note": "Anderson (lower body) is considered week-to-week; Zach Dooley of the Kings' official site reports Monday.",
      "date": "2026-12-28"
+    },
+    {
+     "name": "Quinton Byfield",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8482124,
+     "position": "R",
+     "value": 0.0754,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-30"
     }
    ],
    "inj_away": [
@@ -1021,44 +1016,55 @@
      "applied": false,
      "note": "ir-nr",
      "date": "2026-09-29"
+    },
+    {
+     "name": "Ben Danford",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8484805,
+     "position": "D",
+     "value": -0.0206,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2026-12-30"
     }
    ],
-   "inj_adj_home": -0.035,
-   "inj_adj_away": 0,
-   "xg_home": 3.344,
-   "xg_away": 2.507,
-   "proj_home": 3.68,
-   "proj_away": 2.57,
-   "p_home": 0.684,
-   "p_away": 0.316,
-   "p_ot": 0.2191,
-   "fair_ml_home": -216,
-   "fair_ml_away": 216,
+   "inj_adj_home": 0.04,
+   "inj_adj_away": -0.021,
+   "xg_home": 3.296,
+   "xg_away": 2.555,
+   "proj_home": 3.64,
+   "proj_away": 2.62,
+   "p_home": 0.6692,
+   "p_away": 0.3308,
+   "p_ot": 0.2229,
+   "fair_ml_home": -202,
+   "fair_ml_away": 202,
    "exp_total": 6.25,
    "totals": {
     "4.5": {
-     "over": 0.7641,
-     "under": 0.2359
+     "over": 0.7643,
+     "under": 0.2357
     },
     "5.0": {
-     "over": 0.5861,
-     "under": 0.2359
+     "over": 0.5859,
+     "under": 0.2357
     },
     "5.5": {
-     "over": 0.5861,
-     "under": 0.4139
+     "over": 0.5859,
+     "under": 0.4141
     },
     "6.0": {
-     "over": 0.4408,
-     "under": 0.4139
+     "over": 0.4412,
+     "under": 0.4141
     },
     "6.5": {
-     "over": 0.4408,
-     "under": 0.5592
+     "over": 0.4412,
+     "under": 0.5588
     },
     "7.0": {
      "over": 0.2775,
-     "under": 0.5592
+     "under": 0.5588
     },
     "7.5": {
      "over": 0.2775,
@@ -1066,10 +1072,10 @@
     }
    },
    "puck_line": {
-    "home_-1.5": 0.4689,
-    "away_+1.5": 0.5311,
-    "away_-1.5": 0.1702,
-    "home_+1.5": 0.8298
+    "home_-1.5": 0.4538,
+    "away_+1.5": 0.5462,
+    "away_-1.5": 0.1798,
+    "home_+1.5": 0.8202
    },
    "lock": {
     "home": "LAK",
