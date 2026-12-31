@@ -1,7 +1,7 @@
 {
  "day": "2026-12-31",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-31 06:50",
+ "fetched": "2026-12-31 10:00",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -531,18 +531,29 @@
    ]
   },
   "NYI": {
-   "missing_value": -0.0376,
+   "missing_value": -0.021,
    "players": [
     {
      "name": "Ryan Pulock",
-     "status": "Out",
+     "status": "Injured Reserve",
      "playerId": 8477506,
      "position": "D",
      "value": -0.0849,
      "regular": false,
      "applied": false,
-     "note": "Pulock sustained a shoulder injury Wednesday versus the Capitals and could require season-ending surgery, Andrew Gross of Newsday reports.",
-     "date": "2026-12-30"
+     "note": "ir",
+     "date": "2026-12-31"
+    },
+    {
+     "name": "Ben Hutton",
+     "status": "Injured Reserve",
+     "playerId": 8477018,
+     "position": "D",
+     "value": 0.0166,
+     "regular": true,
+     "applied": true,
+     "note": "ir",
+     "date": "2026-12-31"
     },
     {
      "name": "Victor Eklund",
@@ -553,17 +564,6 @@
      "regular": true,
      "applied": false,
      "note": "Eklund sustained an upper-body injury and exited Wednesday's game as a result.",
-     "date": "2026-12-30"
-    },
-    {
-     "name": "Ben Hutton",
-     "status": "Day-To-Day",
-     "playerId": 8477018,
-     "position": "D",
-     "value": 0.0166,
-     "regular": true,
-     "applied": false,
-     "note": "Hutton sustained an upper-body injury and won't return to Wednesday's game against Washington.",
      "date": "2026-12-30"
     },
     {
@@ -716,19 +716,8 @@
    ]
   },
   "PIT": {
-   "missing_value": 0.0087,
+   "missing_value": -0.0326,
    "players": [
-    {
-     "name": "Samuel Girard",
-     "status": "Injured Reserve",
-     "playerId": 8479398,
-     "position": "D",
-     "value": 0.0413,
-     "regular": true,
-     "applied": true,
-     "note": "ir",
-     "date": "2026-12-26"
-    },
     {
      "name": "Rickard Rakell",
      "status": "Injured Reserve",
