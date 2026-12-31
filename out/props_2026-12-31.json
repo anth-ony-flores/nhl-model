@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated": "2026-12-31T19:23:09Z",
+ "generated": "2026-12-31T20:39:47Z",
  "data_through": "2026-12-30",
  "picks_enabled": false,
  "params": {
@@ -11,22 +11,14 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 150,
-  "checked": 143,
-  "first_is_over": 143,
+  "pairs": 115,
+  "checked": 108,
+  "first_is_over": 108,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 294,
+ "lines": 223,
  "unmatched": [
-  {
-   "espn_id": "4697388",
-   "name": null,
-   "team": null,
-   "market": "goal",
-   "game": "STL@VGK",
-   "why": "athlete not on either team's ESPN roster"
-  },
   {
    "espn_id": "4352804",
    "name": "Joe Veleno",
@@ -36,7 +28,7 @@
    "why": "no MoneyPuck skater match (no recent games?)"
   }
  ],
- "unmatched_rate": 0.0068,
+ "unmatched_rate": 0.0045,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -73,7 +65,7 @@
    "home_name": "Senators",
    "start_utc": "2026-12-31T19:00:00Z",
    "state": "in",
-   "detail": "11:09 - 1st",
+   "detail": "0:56 - 2nd",
    "frozen": true,
    "goal_factor": {
     "PIT": 0.94,
@@ -2447,7 +2439,7 @@
    "home_name": "Red Wings",
    "start_utc": "2026-12-31T19:00:00Z",
    "state": "in",
-   "detail": "12:30 - 1st",
+   "detail": "4:49 - 2nd",
    "frozen": true,
    "goal_factor": {
     "CAR": 0.987,
@@ -4780,7 +4772,7 @@
    "home_name": "Lightning",
    "start_utc": "2026-12-31T19:00:00Z",
    "state": "in",
-   "detail": "12:12 - 1st",
+   "detail": "4:55 - 2nd",
    "frozen": true,
    "goal_factor": {
     "MTL": 0.981,
@@ -6999,7 +6991,7 @@
    "home_name": "Blue Jackets",
    "start_utc": "2026-12-31T19:00:00Z",
    "state": "in",
-   "detail": "12:10 - 1st",
+   "detail": "2:17 - 2nd",
    "frozen": true,
    "goal_factor": {
     "WSH": 0.924,
@@ -9430,9 +9422,9 @@
    "away_name": "Blues",
    "home_name": "Golden Knights",
    "start_utc": "2026-12-31T20:00:00Z",
-   "state": "pre",
-   "detail": "12/31 - 3:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "4:10 - 1st",
+   "frozen": true,
    "goal_factor": {
     "STL": 0.938,
     "VGK": 1.029
@@ -12176,9 +12168,9 @@
       "opp": "COL",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "-140",
+      "over": "-165",
       "over_open": "-155",
-      "under": "+105",
+      "under": "+120",
       "under_open": "+115",
       "updated": "2026-12-31T02:16Z",
       "player_id": 8483431,
@@ -12197,11 +12189,11 @@
        "6.5": 0.0047,
        "7.5": 0.0013
       },
-      "mkt_over": 0.5446,
-      "edge_over": 0.0123,
-      "edge_under": -0.0123,
-      "lean": "Over",
-      "edge": 0.0123,
+      "mkt_over": 0.578,
+      "edge_over": -0.0212,
+      "edge_under": 0.0212,
+      "lean": "Under",
+      "edge": 0.0212,
       "strong": false
      },
      {
@@ -12384,9 +12376,9 @@
       "opp": "UTA",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "-180",
+      "over": "-190",
       "over_open": "-175",
-      "under": "+135",
+      "under": "+140",
       "under_open": "+130",
       "updated": "2026-12-31T02:16Z",
       "player_id": 8480069,
@@ -12401,11 +12393,11 @@
        "2.5": 0.0875,
        "3.5": 0.0214
       },
-      "mkt_over": 0.6017,
-      "edge_over": 0.0443,
-      "edge_under": -0.0443,
+      "mkt_over": 0.6113,
+      "edge_over": 0.0348,
+      "edge_under": -0.0348,
       "lean": "Over",
-      "edge": 0.0443,
+      "edge": 0.0348,
       "strong": true
      },
      {

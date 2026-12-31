@@ -1,7 +1,7 @@
 {
  "day": "2026-12-31",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-31 19:23 UTC",
+ "fetched": "2026-12-31 20:39 UTC",
  "teams": {
   "PIT": {
    "game_id": 2026020642,
@@ -522,21 +522,128 @@
    "game_id": 2026020646,
    "opp": "VGK",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8476412,
+    "name": "Jordan Binnington"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8480981,
+     "name": "Joel Hofer",
+     "starter": false
+    },
+    {
+     "id": 8476412,
+     "name": "Jordan Binnington",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Jonatan Berggren",
+     "pos": "R",
+     "playerId": 8481013,
+     "regular": true,
+     "value": 0.015
+    },
+    {
+     "name": "Tyler Tucker",
+     "pos": "D",
+     "playerId": 8481006,
+     "regular": false,
+     "value": 0.0615
+    }
+   ],
+   "dressed": [
+    "Philip Broberg",
+    "Alexey Toropchenko",
+    "Cam Fowler",
+    "Robert Thomas",
+    "Jimmy Snuggerud",
+    "Pius Suter",
+    "Logan Mailloux",
+    "Brandon Carlo",
+    "Otto Stenberg",
+    "Aleksanteri Kaskimaki",
+    "Ross Johnston",
+    "Colton Parayko",
+    "Jake Neighbours",
+    "Justin Barron",
+    "Connor Mcmichael",
+    "Dylan Holloway",
+    "Mason Mctavish",
+    "Pavel Buchnevich",
+    "Joel Hofer",
+    "Jordan Binnington"
+   ]
   },
   "VGK": {
    "game_id": 2026020646,
    "opp": "STL",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8479394,
+    "name": "Carter Hart"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8478499,
+     "name": "Adin Hill",
+     "starter": false
+    },
+    {
+     "id": 8479394,
+     "name": "Carter Hart",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Rasmus Andersson",
+     "pos": "D",
+     "playerId": 8478397,
+     "regular": true,
+     "value": -0.0692
+    },
+    {
+     "name": "Alexander Holtz",
+     "pos": "R",
+     "playerId": 8482125,
+     "regular": false,
+     "value": -0.0501
+    },
+    {
+     "name": "Victor Olofsson",
+     "pos": "L",
+     "playerId": 8478109,
+     "regular": false,
+     "value": 0.0429
+    }
+   ],
+   "dressed": [
+    "Brayden Mcnabb",
+    "Jeremy Lauzon",
+    "Jack Eichel",
+    "Noah Hanifin",
+    "Marc Gatcomb",
+    "Trevor Connelly",
+    "Nic Dowd",
+    "Shea Theodore",
+    "Tanner Laczynski",
+    "Parker Wotherspoon",
+    "Raphael Lavoie",
+    "Braeden Bowman",
+    "Tomas Hertl",
+    "Ivan Barbashev",
+    "Dylan Coghlan",
+    "Mark Stone",
+    "William Karlsson",
+    "Mitch Marner",
+    "Adin Hill",
+    "Carter Hart"
+   ]
   },
   "COL": {
    "game_id": 2026020647,
