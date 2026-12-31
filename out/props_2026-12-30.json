@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-31T00:32:53Z",
+ "generated": "2026-12-31T00:43:05Z",
  "data_through": "2026-12-29",
  "picks_enabled": false,
  "params": {
@@ -11,24 +11,15 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 116,
-  "checked": 111,
-  "first_is_over": 111,
+  "pairs": 78,
+  "checked": 74,
+  "first_is_over": 74,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 224,
- "unmatched": [
-  {
-   "espn_id": "3042228",
-   "name": "Joshua Brown",
-   "team": "EDM",
-   "market": "goal",
-   "game": "EDM@BOS",
-   "why": "no MoneyPuck skater match (no recent games?)"
-  }
- ],
- "unmatched_rate": 0.0045,
+ "lines": 150,
+ "unmatched": [],
+ "unmatched_rate": 0.0,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -2365,7 +2356,7 @@
    "home_name": "Panthers",
    "start_utc": "2026-12-31T00:00:00Z",
    "state": "in",
-   "detail": "7:20 - 1st",
+   "detail": "3:01 - 1st",
    "frozen": true,
    "goal_factor": {
     "BUF": 0.998,
@@ -5234,9 +5225,9 @@
    "away_name": "Oilers",
    "home_name": "Bruins",
    "start_utc": "2026-12-31T00:30:00Z",
-   "state": "pre",
-   "detail": "12/30 - 7:30 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "20:00 - 1st",
+   "frozen": true,
    "goal_factor": {
     "EDM": 1.095,
     "BOS": 0.921
