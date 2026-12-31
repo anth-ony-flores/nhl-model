@@ -1,7 +1,7 @@
 {
  "day": "2026-12-31",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2026-12-31 21:47 UTC",
+ "fetched": "2026-12-31 21:57 UTC",
  "teams": {
   "PIT": {
    "game_id": 2026020642,
@@ -388,135 +388,21 @@
    "game_id": 2026020645,
    "opp": "CBJ",
    "home": false,
-   "lineup_posted": true,
-   "starter": {
-    "id": 8479292,
-    "name": "Charlie Lindgren"
-   },
-   "dressed_goalies": [
-    {
-     "id": 8480313,
-     "name": "Logan Thompson",
-     "starter": false
-    },
-    {
-     "id": 8479292,
-     "name": "Charlie Lindgren",
-     "starter": true
-    }
-   ],
-   "scratches": [
-    {
-     "name": "Timothy Liljegren",
-     "pos": "D",
-     "playerId": 8480043,
-     "regular": true,
-     "value": 0.0824
-    },
-    {
-     "name": "Jack St. Ivany",
-     "pos": "D",
-     "playerId": 8481030,
-     "regular": false,
-     "value": -0.0463
-    },
-    {
-     "name": "Ethen Frank",
-     "pos": "R",
-     "playerId": 8483573,
-     "regular": true,
-     "value": 0.0208
-    }
-   ],
-   "dressed": [
-    "Matt Roy",
-    "Jakob Chychrun",
-    "Alex Ovechkin",
-    "Ryan Leonard",
-    "Dylan Strome",
-    "Aliaksei Protas",
-    "Jordan Kyrou",
-    "Justin Sourdif",
-    "Rasmus Sandin",
-    "Martin Fehervary",
-    "Tom Wilson",
-    "Cole Hutson",
-    "Ilya Protas",
-    "Ivan Miroshnichenko",
-    "Anthony Beauvillier",
-    "Vincent Desharnais",
-    "Pierre-Luc Dubois",
-    "Alex Tuch",
-    "Logan Thompson",
-    "Charlie Lindgren"
-   ]
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
   },
   "CBJ": {
    "game_id": 2026020645,
    "opp": "WSH",
    "home": true,
-   "lineup_posted": true,
-   "starter": {
-    "id": 8475660,
-    "name": "Cam Talbot"
-   },
-   "dressed_goalies": [
-    {
-     "id": 8475660,
-     "name": "Cam Talbot",
-     "starter": true
-    },
-    {
-     "id": 8482982,
-     "name": "Jet Greaves",
-     "starter": false
-    }
-   ],
-   "scratches": [
-    {
-     "name": "Jake Christiansen",
-     "pos": "D",
-     "playerId": 8481161,
-     "regular": true,
-     "value": -0.038
-    },
-    {
-     "name": "Dmitri Voronkov",
-     "pos": "L",
-     "playerId": 8481716,
-     "regular": false,
-     "value": 0.0338
-    },
-    {
-     "name": "Ryan Lomberg",
-     "pos": "L",
-     "playerId": 8479066,
-     "regular": false,
-     "value": -0.038
-    }
-   ],
-   "dressed": [
-    "Charlie Coyle",
-    "Cole Sillinger",
-    "Denton Mateychuk",
-    "Zach Werenski",
-    "Ivan Provorov",
-    "Dante Fabbro",
-    "Adam Fantilli",
-    "Isac Lundestr\u00e3\u0096M",
-    "Sean Monahan",
-    "Valeri Nichushkin",
-    "Erik Gudbranson",
-    "Damon Severson",
-    "Mikael Pyyhtia",
-    "Conor Garland",
-    "Matthew Knies",
-    "Kent Johnson",
-    "Jack Williams",
-    "Luca Del Bel Belluz",
-    "Cam Talbot",
-    "Jet Greaves"
-   ]
+   "lineup_posted": false,
+   "starter": null,
+   "dressed_goalies": [],
+   "scratches": [],
+   "dressed": []
   },
   "STL": {
    "game_id": 2026020646,
