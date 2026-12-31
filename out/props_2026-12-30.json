@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-31T00:22:42Z",
+ "generated": "2026-12-31T00:32:53Z",
  "data_through": "2026-12-29",
  "picks_enabled": false,
  "params": {
@@ -20,12 +20,12 @@
  "lines": 224,
  "unmatched": [
   {
-   "espn_id": "4587566",
-   "name": "Ty Emberson",
+   "espn_id": "3042228",
+   "name": "Joshua Brown",
    "team": "EDM",
    "market": "goal",
    "game": "EDM@BOS",
-   "why": "scratched per NHL official game roster"
+   "why": "no MoneyPuck skater match (no recent games?)"
   }
  ],
  "unmatched_rate": 0.0045,
@@ -2365,7 +2365,7 @@
    "home_name": "Panthers",
    "start_utc": "2026-12-31T00:00:00Z",
    "state": "in",
-   "detail": "12:33 - 1st",
+   "detail": "7:20 - 1st",
    "frozen": true,
    "goal_factor": {
     "BUF": 0.998,
@@ -5322,9 +5322,9 @@
       "opp": "BOS",
       "line": 2.5,
       "open_line": 2.5,
-      "over": "-110",
+      "over": "-115",
       "over_open": "-110",
-      "under": "-125",
+      "under": "-120",
       "under_open": "-125",
       "updated": "2026-12-30T11:14Z",
       "player_id": 8480803,
@@ -5343,12 +5343,12 @@
        "6.5": 0.0295,
        "7.5": 0.0111
       },
-      "mkt_over": 0.4853,
-      "edge_over": 0.0322,
-      "edge_under": -0.0322,
+      "mkt_over": 0.4951,
+      "edge_over": 0.0224,
+      "edge_under": -0.0224,
       "lean": "Over",
-      "edge": 0.0322,
-      "strong": true
+      "edge": 0.0224,
+      "strong": false
      },
      {
       "espn_id": "4565231",
@@ -5392,9 +5392,9 @@
       "opp": "BOS",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "-115",
+      "over": "-120",
       "over_open": "-150",
-      "under": "-120",
+      "under": "-110",
       "under_open": "+110",
       "updated": "2026-12-30T18:19Z",
       "player_id": 8476454,
@@ -5413,11 +5413,11 @@
        "6.5": 0.0042,
        "7.5": 0.0011
       },
-      "mkt_over": 0.4951,
-      "edge_over": 0.0497,
-      "edge_under": -0.0497,
+      "mkt_over": 0.5101,
+      "edge_over": 0.0347,
+      "edge_under": -0.0347,
       "lean": "Over",
-      "edge": 0.0497,
+      "edge": 0.0347,
       "strong": true
      },
      {
@@ -5427,9 +5427,9 @@
       "opp": "BOS",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "-105",
+      "over": "+110",
       "over_open": "-120",
-      "under": "-130",
+      "under": "-150",
       "under_open": "-115",
       "updated": "2026-12-30T11:15Z",
       "player_id": 8475218,
@@ -5448,12 +5448,12 @@
        "6.5": 0.0024,
        "7.5": 0.0006
       },
-      "mkt_over": 0.4754,
-      "edge_over": 0.0144,
-      "edge_under": -0.0144,
+      "mkt_over": 0.4425,
+      "edge_over": 0.0474,
+      "edge_under": -0.0474,
       "lean": "Over",
-      "edge": 0.0144,
-      "strong": false
+      "edge": 0.0474,
+      "strong": true
      },
      {
       "espn_id": "3114775",
@@ -5462,9 +5462,9 @@
       "opp": "BOS",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "-105",
+      "over": "+100",
       "over_open": "-105",
-      "under": "-125",
+      "under": "-135",
       "under_open": "-130",
       "updated": "2026-12-30T16:55Z",
       "player_id": 8477953,
@@ -5483,12 +5483,12 @@
        "6.5": 0.0015,
        "7.5": 0.0003
       },
-      "mkt_over": 0.4797,
-      "edge_over": -0.0358,
-      "edge_under": 0.0358,
+      "mkt_over": 0.4653,
+      "edge_over": -0.0214,
+      "edge_under": 0.0214,
       "lean": "Under",
-      "edge": 0.0358,
-      "strong": true
+      "edge": 0.0214,
+      "strong": false
      },
      {
       "espn_id": "4874940",
@@ -5497,9 +5497,9 @@
       "opp": "BOS",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "+115",
+      "over": "+120",
       "over_open": "+115",
-      "under": "-155",
+      "under": "-160",
       "under_open": "-155",
       "updated": "2026-12-30T16:49Z",
       "player_id": 8482703,
@@ -5518,11 +5518,11 @@
        "6.5": 0.0008,
        "7.5": 0.0002
       },
-      "mkt_over": 0.4335,
-      "edge_over": -0.0438,
-      "edge_under": 0.0438,
+      "mkt_over": 0.4248,
+      "edge_over": -0.0352,
+      "edge_under": 0.0352,
       "lean": "Under",
-      "edge": 0.0438,
+      "edge": 0.0352,
       "strong": true
      },
      {
@@ -5530,11 +5530,11 @@
       "player": "David Pastrnak",
       "team": "BOS",
       "opp": "EDM",
-      "line": 2.5,
+      "line": 3.5,
       "open_line": 3.5,
-      "over": "-175",
+      "over": "+130",
       "over_open": "+130",
-      "under": "+130",
+      "under": "-175",
       "under_open": "-175",
       "updated": "2026-12-30T21:49Z",
       "player_id": 8477956,
@@ -5542,7 +5542,7 @@
       "proj_toi": 20.02,
       "games_weight": 46.2,
       "mean": 3.043,
-      "p_over": 0.5752,
+      "p_over": 0.3617,
       "curve": {
        "0.5": 0.9449,
        "1.5": 0.7926,
@@ -5553,12 +5553,12 @@
        "6.5": 0.0434,
        "7.5": 0.0176
       },
-      "mkt_over": 0.5941,
-      "edge_over": -0.0189,
-      "edge_under": 0.0189,
+      "mkt_over": 0.4059,
+      "edge_over": -0.0442,
+      "edge_under": 0.0442,
       "lean": "Under",
-      "edge": 0.0189,
-      "strong": false
+      "edge": 0.0442,
+      "strong": true
      },
      {
       "espn_id": "4697438",
@@ -5742,9 +5742,9 @@
       "opp": "EDM",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "+125",
+      "over": "+120",
       "over_open": "+120",
-      "under": "-170",
+      "under": "-165",
       "under_open": "-165",
       "updated": "2026-12-30T22:50Z",
       "player_id": 8479999,
@@ -5763,11 +5763,11 @@
        "6.5": 0.0004,
        "7.5": 0.0001
       },
-      "mkt_over": 0.4138,
-      "edge_over": -0.0808,
-      "edge_under": 0.0808,
+      "mkt_over": 0.422,
+      "edge_over": -0.0889,
+      "edge_under": 0.0889,
       "lean": "Under",
-      "edge": 0.0808,
+      "edge": 0.0889,
       "strong": true
      }
     ],
@@ -5812,7 +5812,7 @@
       "open_line": 1.5,
       "over": "-105",
       "over_open": "-110",
-      "under": "-130",
+      "under": "-125",
       "under_open": "-125",
       "updated": "2026-12-30T11:15Z",
       "player_id": 8477934,
@@ -5827,11 +5827,11 @@
        "2.5": 0.2481,
        "3.5": 0.0962
       },
-      "mkt_over": 0.4754,
-      "edge_over": 0.0376,
-      "edge_under": -0.0376,
+      "mkt_over": 0.4797,
+      "edge_over": 0.0333,
+      "edge_under": -0.0333,
       "lean": "Over",
-      "edge": 0.0376,
+      "edge": 0.0333,
       "strong": true
      },
      {
@@ -5841,11 +5841,11 @@
       "opp": "BOS",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "-240",
+      "over": "-230",
       "over_open": "-220",
-      "under": "+175",
+      "under": "+170",
       "under_open": "+160",
-      "updated": "2026-12-30T11:13Z",
+      "updated": "2026-12-31T03:18Z",
       "player_id": 8480803,
       "pos": "D",
       "proj_toi": 25.07,
@@ -5858,11 +5858,11 @@
        "2.5": 0.1518,
        "3.5": 0.047
       },
-      "mkt_over": 0.66,
-      "edge_over": 0.0777,
-      "edge_under": -0.0777,
+      "mkt_over": 0.653,
+      "edge_over": 0.0847,
+      "edge_under": -0.0847,
       "lean": "Over",
-      "edge": 0.0777,
+      "edge": 0.0847,
       "strong": true
      },
      {
@@ -5903,9 +5903,9 @@
       "opp": "BOS",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+105",
+      "over": "+100",
       "over_open": "-110",
-      "under": "-140",
+      "under": "-135",
       "under_open": "-125",
       "updated": "2026-12-30T11:15Z",
       "player_id": 8481617,
@@ -5920,11 +5920,11 @@
        "2.5": 0.0285,
        "3.5": 0.0045
       },
-      "mkt_over": 0.4554,
-      "edge_over": 0.0232,
-      "edge_under": -0.0232,
+      "mkt_over": 0.4653,
+      "edge_over": 0.0132,
+      "edge_under": -0.0132,
       "lean": "Over",
-      "edge": 0.0232,
+      "edge": 0.0132,
       "strong": false
      },
      {
@@ -5934,9 +5934,9 @@
       "opp": "BOS",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+190",
+      "over": "+185",
       "over_open": "+190",
-      "under": "-260",
+      "under": "-255",
       "under_open": "-265",
       "updated": "2026-12-30T11:13Z",
       "player_id": 8475218,
@@ -5951,11 +5951,11 @@
        "2.5": 0.0155,
        "3.5": 0.0019
       },
-      "mkt_over": 0.3232,
-      "edge_over": 0.0788,
-      "edge_under": -0.0788,
+      "mkt_over": 0.3282,
+      "edge_over": 0.0738,
+      "edge_under": -0.0738,
       "lean": "Over",
-      "edge": 0.0788,
+      "edge": 0.0738,
       "strong": true
      },
      {
@@ -6027,9 +6027,9 @@
       "opp": "EDM",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "-155",
+      "over": "-160",
       "over_open": "-150",
-      "under": "+115",
+      "under": "+120",
       "under_open": "+110",
       "updated": "2026-12-30T11:09Z",
       "player_id": 8478401,
@@ -6044,11 +6044,11 @@
        "2.5": 0.0361,
        "3.5": 0.0062
       },
-      "mkt_over": 0.5665,
-      "edge_over": -0.0553,
-      "edge_under": 0.0553,
+      "mkt_over": 0.5752,
+      "edge_over": -0.064,
+      "edge_under": 0.064,
       "lean": "Under",
-      "edge": 0.0553,
+      "edge": 0.064,
       "strong": true
      },
      {
@@ -6213,9 +6213,9 @@
       "opp": "EDM",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+165",
+      "over": "+155",
       "over_open": "+145",
-      "under": "-225",
+      "under": "-210",
       "under_open": "-200",
       "updated": "2026-12-30T11:08Z",
       "player_id": 8483489,
@@ -6230,11 +6230,11 @@
        "2.5": 0.0095,
        "3.5": 0.001
       },
-      "mkt_over": 0.3528,
-      "edge_over": -0.0053,
-      "edge_under": 0.0053,
+      "mkt_over": 0.3666,
+      "edge_over": -0.0191,
+      "edge_under": 0.0191,
       "lean": "Under",
-      "edge": 0.0053,
+      "edge": 0.0191,
       "strong": false
      },
      {
@@ -6461,7 +6461,7 @@
       "opp": "BOS",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+100",
+      "over": "-105",
       "over_open": "+110",
       "under": null,
       "under_open": null,
@@ -6475,9 +6475,9 @@
       "curve": {
        "0.5": 0.4603
       },
-      "mkt_over": 0.5,
+      "mkt_over": 0.5122,
       "vig_included": true,
-      "edge_over": -0.0397,
+      "edge_over": -0.0519,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -6490,7 +6490,7 @@
       "opp": "BOS",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+270",
+      "over": "+275",
       "over_open": "+285",
       "under": null,
       "under_open": null,
@@ -6504,12 +6504,12 @@
       "curve": {
        "0.5": 0.306
       },
-      "mkt_over": 0.2703,
+      "mkt_over": 0.2667,
       "vig_included": true,
-      "edge_over": 0.0357,
+      "edge_over": 0.0393,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0357,
+      "edge": 0.0393,
       "strong": true
      },
      {
@@ -6548,7 +6548,7 @@
       "opp": "BOS",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+350",
+      "over": "+360",
       "over_open": "+350",
       "under": null,
       "under_open": null,
@@ -6562,12 +6562,12 @@
       "curve": {
        "0.5": 0.2267
       },
-      "mkt_over": 0.2222,
+      "mkt_over": 0.2174,
       "vig_included": true,
-      "edge_over": 0.0044,
+      "edge_over": 0.0093,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0044,
+      "edge": 0.0093,
       "strong": false
      },
      {
@@ -6577,7 +6577,7 @@
       "opp": "BOS",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+750",
+      "over": "+800",
       "over_open": "+700",
       "under": null,
       "under_open": null,
@@ -6591,12 +6591,12 @@
       "curve": {
        "0.5": 0.2183
       },
-      "mkt_over": 0.1176,
+      "mkt_over": 0.1111,
       "vig_included": true,
-      "edge_over": 0.1007,
+      "edge_over": 0.1072,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.1007,
+      "edge": 0.1072,
       "strong": true
      },
      {
@@ -6635,7 +6635,7 @@
       "opp": "BOS",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+475",
+      "over": "+500",
       "over_open": "+500",
       "under": null,
       "under_open": null,
@@ -6649,12 +6649,12 @@
       "curve": {
        "0.5": 0.1676
       },
-      "mkt_over": 0.1739,
+      "mkt_over": 0.1667,
       "vig_included": true,
-      "edge_over": -0.0063,
+      "edge_over": 0.001,
       "edge_under": null,
-      "lean": null,
-      "edge": null,
+      "lean": "Yes",
+      "edge": 0.001,
       "strong": false
      },
      {
@@ -6693,7 +6693,7 @@
       "opp": "BOS",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+700",
+      "over": "+750",
       "over_open": "+850",
       "under": null,
       "under_open": null,
@@ -6707,12 +6707,12 @@
       "curve": {
        "0.5": 0.1255
       },
-      "mkt_over": 0.125,
+      "mkt_over": 0.1176,
       "vig_included": true,
-      "edge_over": 0.0005,
+      "edge_over": 0.0078,
       "edge_under": null,
-      "lean": null,
-      "edge": null,
+      "lean": "Yes",
+      "edge": 0.0078,
       "strong": false
      },
      {
@@ -6925,7 +6925,7 @@
       "opp": "EDM",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+170",
+      "over": "+165",
       "over_open": "+145",
       "under": null,
       "under_open": null,
@@ -6939,9 +6939,9 @@
       "curve": {
        "0.5": 0.2827
       },
-      "mkt_over": 0.3704,
+      "mkt_over": 0.3774,
       "vig_included": true,
-      "edge_over": -0.0877,
+      "edge_over": -0.0947,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -6983,7 +6983,7 @@
       "opp": "EDM",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+220",
+      "over": "+215",
       "over_open": "+240",
       "under": null,
       "under_open": null,
@@ -6997,9 +6997,9 @@
       "curve": {
        "0.5": 0.2415
       },
-      "mkt_over": 0.3125,
+      "mkt_over": 0.3175,
       "vig_included": true,
-      "edge_over": -0.071,
+      "edge_over": -0.0759,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -7041,7 +7041,7 @@
       "opp": "EDM",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+330",
+      "over": "+320",
       "over_open": "+330",
       "under": null,
       "under_open": null,
@@ -7055,9 +7055,9 @@
       "curve": {
        "0.5": 0.199
       },
-      "mkt_over": 0.2326,
+      "mkt_over": 0.2381,
       "vig_included": true,
-      "edge_over": -0.0336,
+      "edge_over": -0.0391,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -7070,7 +7070,7 @@
       "opp": "EDM",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+425",
+      "over": "+400",
       "over_open": "+400",
       "under": null,
       "under_open": null,
@@ -7084,9 +7084,9 @@
       "curve": {
        "0.5": 0.1836
       },
-      "mkt_over": 0.1905,
+      "mkt_over": 0.2,
       "vig_included": true,
-      "edge_over": -0.0069,
+      "edge_over": -0.0164,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -7099,7 +7099,7 @@
       "opp": "EDM",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+320",
+      "over": "+310",
       "over_open": "+340",
       "under": null,
       "under_open": null,
@@ -7113,9 +7113,9 @@
       "curve": {
        "0.5": 0.181
       },
-      "mkt_over": 0.2381,
+      "mkt_over": 0.2439,
       "vig_included": true,
-      "edge_over": -0.0571,
+      "edge_over": -0.0629,
       "edge_under": null,
       "lean": null,
       "edge": null,
@@ -7449,9 +7449,9 @@
       "opp": "BOS",
       "line": 22.5,
       "open_line": 23.5,
-      "over": "-125",
+      "over": "-130",
       "over_open": "-120",
-      "under": "-110",
+      "under": "-105",
       "under_open": "-115",
       "updated": "2026-12-31T02:50Z",
       "player_id": 8482221,
@@ -7492,11 +7492,11 @@
        "40.5": 0.0018,
        "41.5": 0.0011
       },
-      "mkt_over": 0.5147,
-      "edge_over": -0.0326,
-      "edge_under": 0.0326,
+      "mkt_over": 0.5246,
+      "edge_over": -0.0425,
+      "edge_under": 0.0425,
       "lean": "Under",
-      "edge": 0.0326,
+      "edge": 0.0425,
       "strong": true
      },
      {
@@ -7506,9 +7506,9 @@
       "opp": "EDM",
       "line": 23.5,
       "open_line": 23.5,
-      "over": "-110",
+      "over": "-115",
       "over_open": "-105",
-      "under": "-125",
+      "under": "-120",
       "under_open": "-125",
       "updated": "2026-12-30T14:10Z",
       "player_id": 8480022,
@@ -7549,11 +7549,11 @@
        "40.5": 0.0051,
        "41.5": 0.0033
       },
-      "mkt_over": 0.4853,
-      "edge_over": 0.0433,
-      "edge_under": -0.0433,
+      "mkt_over": 0.4951,
+      "edge_over": 0.0335,
+      "edge_under": -0.0335,
       "lean": "Over",
-      "edge": 0.0433,
+      "edge": 0.0335,
       "strong": true
      }
     ]
