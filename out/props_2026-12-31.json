@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated": "2026-12-31T21:37:02Z",
+ "generated": "2026-12-31T21:47:14Z",
  "data_through": "2026-12-30",
  "picks_enabled": false,
  "params": {
@@ -11,13 +11,13 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 124,
-  "checked": 118,
-  "first_is_over": 118,
+  "pairs": 125,
+  "checked": 119,
+  "first_is_over": 119,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 232,
+ "lines": 233,
  "unmatched": [
   {
    "espn_id": "4352804",
@@ -2438,8 +2438,8 @@
    "away_name": "Hurricanes",
    "home_name": "Red Wings",
    "start_utc": "2026-12-31T19:00:00Z",
-   "state": "in",
-   "detail": "4:14 - 3rd",
+   "state": "post",
+   "detail": "Final",
    "frozen": true,
    "goal_factor": {
     "CAR": 0.987,
@@ -4771,8 +4771,8 @@
    "away_name": "Canadiens",
    "home_name": "Lightning",
    "start_utc": "2026-12-31T19:00:00Z",
-   "state": "in",
-   "detail": "4:55 - 3rd",
+   "state": "post",
+   "detail": "Final",
    "frozen": true,
    "goal_factor": {
     "MTL": 0.981,
@@ -9423,7 +9423,7 @@
    "home_name": "Golden Knights",
    "start_utc": "2026-12-31T20:00:00Z",
    "state": "in",
-   "detail": "5:08 - 2nd",
+   "detail": "End of 2nd",
    "frozen": true,
    "goal_factor": {
     "STL": 0.938,
@@ -11923,9 +11923,9 @@
       "opp": "UTA",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "-115",
+      "over": "-130",
       "over_open": "-140",
-      "under": "-120",
+      "under": "-105",
       "under_open": "+105",
       "updated": "2026-12-31T02:16Z",
       "player_id": 8478038,
@@ -11944,12 +11944,12 @@
        "6.5": 0.0036,
        "7.5": 0.0009
       },
-      "mkt_over": 0.4951,
-      "edge_over": 0.0354,
-      "edge_under": -0.0354,
+      "mkt_over": 0.5246,
+      "edge_over": 0.0059,
+      "edge_under": -0.0059,
       "lean": "Over",
-      "edge": 0.0354,
-      "strong": true
+      "edge": 0.0059,
+      "strong": false
      },
      {
       "espn_id": "2562609",
@@ -12137,7 +12137,7 @@
       "over_open": "+140",
       "under": "-195",
       "under_open": "-190",
-      "updated": "2027-01-01T00:26Z",
+      "updated": "2027-01-01T00:33Z",
       "player_id": 8477951,
       "pos": "F",
       "proj_toi": 18.36,
@@ -12919,9 +12919,9 @@
       "opp": "COL",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "-145",
+      "over": "-135",
       "over_open": "-130",
-      "under": "+105",
+      "under": "+100",
       "under_open": "-105",
       "updated": "2026-12-31T02:22Z",
       "player_id": 8479410,
@@ -12936,11 +12936,11 @@
        "2.5": 0.0309,
        "3.5": 0.005
       },
-      "mkt_over": 0.5482,
-      "edge_over": -0.0586,
-      "edge_under": 0.0586,
+      "mkt_over": 0.5347,
+      "edge_over": -0.045,
+      "edge_under": 0.045,
       "lean": "Under",
-      "edge": 0.0586,
+      "edge": 0.045,
       "strong": true
      },
      {
@@ -13074,9 +13074,9 @@
       "opp": "COL",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+225",
+      "over": "+205",
       "over_open": "+225",
-      "under": "-310",
+      "under": "-285",
       "under_open": "-310",
       "updated": "2027-01-01T00:00Z",
       "player_id": 8478507,
@@ -13091,11 +13091,11 @@
        "2.5": 0.0067,
        "3.5": 0.0006
       },
-      "mkt_over": 0.2892,
-      "edge_over": 0.0235,
-      "edge_under": -0.0235,
+      "mkt_over": 0.307,
+      "edge_over": 0.0058,
+      "edge_under": -0.0058,
       "lean": "Over",
-      "edge": 0.0235,
+      "edge": 0.0058,
       "strong": false
      },
      {
@@ -17166,11 +17166,11 @@
       "player": "Wyatt Johnston",
       "team": "DAL",
       "opp": "NYR",
-      "line": 3.5,
+      "line": 2.5,
       "open_line": 2.5,
-      "over": "+130",
+      "over": "-170",
       "over_open": "-165",
-      "under": "-175",
+      "under": "+125",
       "under_open": "+125",
       "updated": "2027-01-01T00:16Z",
       "player_id": 8482740,
@@ -17178,7 +17178,7 @@
       "proj_toi": 19.65,
       "games_weight": 46.9,
       "mean": 2.911,
-      "p_over": 0.3335,
+      "p_over": 0.5468,
       "curve": {
        "0.5": 0.9378,
        "1.5": 0.7729,
@@ -17189,11 +17189,11 @@
        "6.5": 0.036,
        "7.5": 0.014
       },
-      "mkt_over": 0.4059,
-      "edge_over": -0.0724,
-      "edge_under": 0.0724,
+      "mkt_over": 0.5862,
+      "edge_over": -0.0394,
+      "edge_under": 0.0394,
       "lean": "Under",
-      "edge": 0.0724,
+      "edge": 0.0394,
       "strong": true
      },
      {
@@ -17273,9 +17273,9 @@
       "opp": "NYR",
       "line": 1.5,
       "open_line": 1.5,
-      "over": "-120",
+      "over": "-135",
       "over_open": "-175",
-      "under": "-110",
+      "under": "+100",
       "under_open": "+130",
       "updated": "2026-12-31T15:23Z",
       "player_id": 8481581,
@@ -17294,12 +17294,12 @@
        "6.5": 0.004,
        "7.5": 0.001
       },
-      "mkt_over": 0.5101,
-      "edge_over": 0.0305,
-      "edge_under": -0.0305,
+      "mkt_over": 0.5347,
+      "edge_over": 0.0059,
+      "edge_under": -0.0059,
       "lean": "Over",
-      "edge": 0.0305,
-      "strong": true
+      "edge": 0.0059,
+      "strong": false
      },
      {
       "espn_id": "5209793",
@@ -17369,6 +17369,41 @@
       "edge_under": 0.1324,
       "lean": "Under",
       "edge": 0.1324,
+      "strong": true
+     },
+     {
+      "espn_id": "5229176",
+      "player": "Justin Hryckowian",
+      "team": "DAL",
+      "opp": "NYR",
+      "line": 1.5,
+      "open_line": 1.5,
+      "over": "-105",
+      "over_open": "-105",
+      "under": "-130",
+      "under_open": "-130",
+      "updated": "2026-12-31T20:13Z",
+      "player_id": 8484829,
+      "pos": "F",
+      "proj_toi": 15.12,
+      "games_weight": 44.3,
+      "mean": 1.208,
+      "p_over": 0.3389,
+      "curve": {
+       "0.5": 0.6942,
+       "1.5": 0.3389,
+       "2.5": 0.1257,
+       "3.5": 0.0376,
+       "4.5": 0.0095,
+       "5.5": 0.0021,
+       "6.5": 0.0004,
+       "7.5": 0.0001
+      },
+      "mkt_over": 0.4754,
+      "edge_over": -0.1365,
+      "edge_under": 0.1365,
+      "lean": "Under",
+      "edge": 0.1365,
       "strong": true
      }
     ],
@@ -17909,7 +17944,7 @@
       "opp": "DAL",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+265",
+      "over": "+275",
       "over_open": "+300",
       "under": null,
       "under_open": null,
@@ -17923,12 +17958,12 @@
       "curve": {
        "0.5": 0.3095
       },
-      "mkt_over": 0.274,
+      "mkt_over": 0.2667,
       "vig_included": true,
-      "edge_over": 0.0355,
+      "edge_over": 0.0428,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0355,
+      "edge": 0.0428,
       "strong": true
      },
      {
@@ -17996,7 +18031,7 @@
       "opp": "DAL",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+330",
+      "over": "+320",
       "over_open": "+350",
       "under": null,
       "under_open": null,
@@ -18010,12 +18045,12 @@
       "curve": {
        "0.5": 0.2625
       },
-      "mkt_over": 0.2326,
+      "mkt_over": 0.2381,
       "vig_included": true,
-      "edge_over": 0.0299,
+      "edge_over": 0.0244,
       "edge_under": null,
       "lean": "Yes",
-      "edge": 0.0299,
+      "edge": 0.0244,
       "strong": false
      },
      {
@@ -18083,7 +18118,7 @@
       "opp": "DAL",
       "line": 0.5,
       "open_line": 0.5,
-      "over": "+285",
+      "over": "+280",
       "over_open": "+300",
       "under": null,
       "under_open": null,
@@ -18097,9 +18132,9 @@
       "curve": {
        "0.5": 0.2316
       },
-      "mkt_over": 0.2597,
+      "mkt_over": 0.2632,
       "vig_included": true,
-      "edge_over": -0.0282,
+      "edge_over": -0.0316,
       "edge_under": null,
       "lean": null,
       "edge": null,
