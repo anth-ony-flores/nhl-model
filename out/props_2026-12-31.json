@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated": "2027-01-01T01:00:57Z",
+ "generated": "2027-01-01T01:11:08Z",
  "data_through": "2026-12-30",
  "picks_enabled": false,
  "params": {
@@ -11,13 +11,13 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 76,
-  "checked": 72,
-  "first_is_over": 72,
+  "pairs": 34,
+  "checked": 32,
+  "first_is_over": 32,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 148,
+ "lines": 70,
  "unmatched": [
   {
    "espn_id": "4352804",
@@ -28,7 +28,7 @@
    "why": "no MoneyPuck skater match (no recent games?)"
   }
  ],
- "unmatched_rate": 0.0068,
+ "unmatched_rate": 0.0143,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -11626,7 +11626,7 @@
    "home_name": "Mammoth",
    "start_utc": "2026-12-31T23:00:00Z",
    "state": "in",
-   "detail": "1:10 - 2nd",
+   "detail": "End of 2nd",
    "frozen": true,
    "goal_factor": {
     "COL": 0.969,
@@ -14395,9 +14395,9 @@
    "away_name": "Jets",
    "home_name": "Flames",
    "start_utc": "2027-01-01T01:00:00Z",
-   "state": "pre",
-   "detail": "12/31 - 8:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "19:49 - 1st",
+   "frozen": true,
    "goal_factor": {
     "WPG": 1.151,
     "CGY": 1.035
