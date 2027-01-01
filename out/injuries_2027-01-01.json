@@ -1,7 +1,7 @@
 {
  "day": "2027-01-01",
  "source": "ESPN injuries feed",
- "fetched": "2027-01-01 12:02",
+ "fetched": "2027-01-01 12:12",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -465,22 +465,6 @@
     }
    ]
   },
-  "NSH": {
-   "missing_value": 0.0273,
-   "players": [
-    {
-     "name": "Ryan O'Reilly",
-     "status": "Out",
-     "playerId": 8475158,
-     "position": "C",
-     "value": 0.0273,
-     "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2027-01-01"
-    }
-   ]
-  },
   "NJD": {
    "missing_value": 0.0292,
    "players": [
@@ -775,8 +759,8 @@
      "value": -0.0232,
      "regular": true,
      "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-30"
+     "note": "Misa (upper body) is expected to be a game-time decision Friday versus Philadelphia, per Curtis Pashelka of The San Jose Mercury News.",
+     "date": "2027-01-01"
     },
     {
      "name": "Zack Ostapchuk",
@@ -850,13 +834,13 @@
    "players": [
     {
      "name": "Brandon Hagel",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8479542,
      "position": "L",
      "value": 0.2142,
      "regular": false,
      "applied": false,
-     "note": "day-to-day",
+     "note": "Hagel (lower body) will miss Saturday's tilt against Buffalo, per Erik Erlendsson of LightningInsider.com.",
      "date": "2027-01-01"
     },
     {
@@ -928,18 +912,18 @@
    ]
   },
   "TOR": {
-   "missing_value": 0,
+   "missing_value": -0.016,
    "players": [
     {
      "name": "Nick Paul",
-     "status": "Day-To-Day",
+     "status": "Injured Reserve",
      "playerId": 8477426,
      "position": "L",
      "value": -0.016,
      "regular": true,
-     "applied": false,
-     "note": "Paul (lower body) won't return to Wednesday's game versus the Kings.",
-     "date": "2026-12-31"
+     "applied": true,
+     "note": "Paul (lower body) was put on injured reserve Friday.",
+     "date": "2027-01-01"
     },
     {
      "name": "Miles Wood",
