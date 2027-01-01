@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated": "2027-01-01T21:00:59Z",
+ "generated": "2027-01-01T21:11:11Z",
  "data_through": "2026-12-31",
  "picks_enabled": false,
  "params": {
@@ -11,24 +11,15 @@
   "c_pts": 1.0
  },
  "side_check": {
-  "pairs": 123,
-  "checked": 119,
-  "first_is_over": 119,
+  "pairs": 33,
+  "checked": 32,
+  "first_is_over": 32,
   "mismatch": 0,
   "mismatches": []
  },
- "lines": 229,
- "unmatched": [
-  {
-   "espn_id": "3026526",
-   "name": null,
-   "team": null,
-   "market": "saves",
-   "game": "NJD@ANA",
-   "why": "athlete not on either team's ESPN roster"
-  }
- ],
- "unmatched_rate": 0.0044,
+ "lines": 68,
+ "unmatched": [],
+ "unmatched_rate": 0.0,
  "strong": 0.03,
  "backtest": {
   "seasons": "2023-24 to 2025-26",
@@ -65,7 +56,7 @@
    "home_name": "Predators",
    "start_utc": "2027-01-01T19:00:00Z",
    "state": "in",
-   "detail": "End of 2nd",
+   "detail": "17:43 - 3rd",
    "frozen": true,
    "goal_factor": {
     "FLA": 0.97,
@@ -2427,7 +2418,7 @@
    "home_name": "Blackhawks",
    "start_utc": "2027-01-01T20:00:00Z",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "17:36 - 2nd",
    "frozen": true,
    "goal_factor": {
     "BOS": 1.09,
@@ -4669,9 +4660,9 @@
    "away_name": "Devils",
    "home_name": "Ducks",
    "start_utc": "2027-01-01T21:00:00Z",
-   "state": "pre",
-   "detail": "1/1 - 4:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "18:05 - 1st",
+   "frozen": true,
    "goal_factor": {
     "NJD": 1.047,
     "ANA": 0.903
@@ -7137,9 +7128,9 @@
    "away_name": "Flyers",
    "home_name": "Sharks",
    "start_utc": "2027-01-01T21:00:00Z",
-   "state": "pre",
-   "detail": "1/1 - 4:00 PM EST",
-   "frozen": false,
+   "state": "in",
+   "detail": "18:31 - 1st",
+   "frozen": true,
    "goal_factor": {
     "PHI": 1.027,
     "SJS": 0.956
