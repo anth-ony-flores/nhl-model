@@ -1,7 +1,7 @@
 {
  "day": "2026-12-31",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-31 18:31",
+ "fetched": "2026-12-31 18:41",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -222,18 +222,29 @@
    ]
   },
   "DAL": {
-   "missing_value": 0.2417,
+   "missing_value": 0.2195,
    "players": [
     {
+     "name": "Radek Faksa",
+     "status": "Injured Reserve",
+     "playerId": 8476889,
+     "position": "C",
+     "value": -0.0296,
+     "regular": false,
+     "applied": false,
+     "note": "Faksa is dealing with muscle and ligament damage in the knee area resulting from the skate cut that has kept him out of the lineup since Dec. 3, Stars radio analyst Bruce LeVine reports Thursday.",
+     "date": "2027-01-01"
+    },
+    {
      "name": "Arttu Hyry",
-     "status": "Day-To-Day",
+     "status": "Out",
      "playerId": 8484938,
      "position": "R",
      "value": -0.0222,
      "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-31"
+     "applied": true,
+     "note": "out",
+     "date": "2027-01-01"
     },
     {
      "name": "Jason Robertson",
@@ -256,17 +267,6 @@
      "applied": true,
      "note": "Rantanen (hand) had surgery and will miss the next 4-6 weeks, per Stars radio analyst Bruce LeVine on Saturday.",
      "date": "2026-12-26"
-    },
-    {
-     "name": "Radek Faksa",
-     "status": "Injured Reserve",
-     "playerId": 8476889,
-     "position": "C",
-     "value": -0.0296,
-     "regular": false,
-     "applied": false,
-     "note": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday.",
-     "date": "2026-12-07"
     },
     {
      "name": "Matt Duchene",
