@@ -1,7 +1,7 @@
 {
  "day": "2027-01-01",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2027-01-01 22:30 UTC",
+ "fetched": "2027-01-01 22:40 UTC",
  "teams": {
   "FLA": {
    "game_id": 2026020650,
@@ -529,21 +529,128 @@
    "game_id": 2026020654,
    "opp": "PIT",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8482661,
+    "name": "Jesper Wallstedt"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8482661,
+     "name": "Jesper Wallstedt",
+     "starter": true
+    },
+    {
+     "id": 8479406,
+     "name": "Filip Gustavsson",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Nico Sturm",
+     "pos": "C",
+     "playerId": 8481477,
+     "regular": true,
+     "value": -0.0245
+    },
+    {
+     "name": "David Spacek",
+     "pos": "D",
+     "playerId": 8483766,
+     "regular": false,
+     "value": 0.0029
+    }
+   ],
+   "dressed": [
+    "Olli Maatta",
+    "Brock Faber",
+    "Bobby Brink",
+    "Matt Boldy",
+    "Joel Eriksson Ek",
+    "Marcus Foligno",
+    "Blake Coleman",
+    "Danila Yurov",
+    "Jonas Brodin",
+    "Matt Kiersted",
+    "Ryan Hartman",
+    "Quinn Hughes",
+    "Jared Spurgeon",
+    "Michael Mccarron",
+    "Maxim Shabanov",
+    "Rieger Lorenz",
+    "Nick Foligno",
+    "Kirill Kaprizov",
+    "Jesper Wallstedt",
+    "Filip Gustavsson"
+   ]
   },
   "PIT": {
    "game_id": 2026020654,
    "opp": "MIN",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8483703,
+    "name": "Sergei Murashov"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8483703,
+     "name": "Sergei Murashov",
+     "starter": true
+    },
+    {
+     "id": 8481668,
+     "name": "Arturs Silovs",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Trevor van Riemsdyk",
+     "pos": "D",
+     "playerId": 8477845,
+     "regular": false,
+     "value": 0.0228
+    },
+    {
+     "name": "Evgeni Malkin",
+     "pos": "C",
+     "playerId": 8471215,
+     "regular": true,
+     "value": 0.0324
+    },
+    {
+     "name": "Nick Blankenburg",
+     "pos": "D",
+     "playerId": 8483565,
+     "regular": false,
+     "value": 0.0131
+    }
+   ],
+   "dressed": [
+    "Rutger Mcgroarty",
+    "Kaedan Korczak",
+    "Nick Robertson",
+    "Bryan Rust",
+    "Tommy Novak",
+    "Connor Dewar",
+    "Hendrix Lapierre",
+    "Bill Zonnon",
+    "Spencer Stastney",
+    "Elmer Soderblom",
+    "Ville Koivunen",
+    "Samuel Girard",
+    "Kris Letang",
+    "Erik Karlsson",
+    "Declan Carlile",
+    "Ben Kindel",
+    "Atley Calvert",
+    "Sidney Crosby",
+    "Sergei Murashov",
+    "Arturs Silovs"
+   ]
   }
  }
 }
