@@ -1,7 +1,7 @@
 {
  "day": "2027-01-01",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2027-01-01 20:50 UTC",
+ "fetched": "2027-01-01 20:59 UTC",
  "teams": {
   "FLA": {
    "game_id": 2026020650,
@@ -262,7 +262,10 @@
    "opp": "ANA",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8476945,
+    "name": "Connor Hellebuyck"
+   },
    "dressed_goalies": [
     {
      "id": 8474596,
@@ -272,23 +275,36 @@
     {
      "id": 8476945,
      "name": "Connor Hellebuyck",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
+    {
+     "name": "Stefan Noesen",
+     "pos": "R",
+     "playerId": 8476474,
+     "regular": true,
+     "value": -0.0501
+    },
     {
      "name": "Ben Steeves",
      "pos": "L",
      "playerId": 8484834,
      "regular": false,
      "value": -0.0099
+    },
+    {
+     "name": "Ethan Edwards",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
     }
    ],
    "dressed": [
     "Brenden Dillon",
     "Dougie Hamilton",
     "Johnathan Kovacevic",
-    "Stefan Noesen",
     "Cody Glass",
     "Nico Hischier",
     "Connor Brown",
@@ -300,7 +316,6 @@
     "Jesper Bratt",
     "Jesper Boqvist",
     "Jonas Siegenthaler",
-    "Ethan Edwards",
     "Luke Evangelista",
     "Arseny Gritsyuk",
     "Jack Hughes",
@@ -314,7 +329,10 @@
    "opp": "NJD",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8476316,
+    "name": "Laurent Brossoit"
+   },
    "dressed_goalies": [
     {
      "id": 8480843,
@@ -324,7 +342,7 @@
     {
      "id": 8476316,
      "name": "Laurent Brossoit",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
@@ -334,6 +352,13 @@
      "playerId": 8478366,
      "regular": false,
      "value": -0.0238
+    },
+    {
+     "name": "Pavel Mintyukov",
+     "pos": "D",
+     "playerId": 8483490,
+     "regular": true,
+     "value": -0.027
     },
     {
      "name": "Ville Husso",
@@ -362,7 +387,6 @@
     "Mikael Granlund",
     "Tristan Luneau",
     "Leo Carlsson",
-    "Pavel Mintyukov",
     "Lukas Dostal",
     "Laurent Brossoit"
    ]
@@ -372,12 +396,15 @@
    "opp": "SJS",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8479361,
+    "name": "Joseph Woll"
+   },
    "dressed_goalies": [
     {
      "id": 8479361,
      "name": "Joseph Woll",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8478435,
@@ -436,7 +463,10 @@
    "opp": "PHI",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8477968,
+    "name": "Alex Nedeljkovic"
+   },
    "dressed_goalies": [
     {
      "id": 8482137,
@@ -446,7 +476,7 @@
     {
      "id": 8477968,
      "name": "Alex Nedeljkovic",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [

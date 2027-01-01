@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "data_through": "2026-12-31",
- "generated": "2027-01-01 13:50 MST",
+ "generated": "2027-01-01 13:59 MST",
  "league_xg60": 2.998,
  "b2b_effect": {
   "own_xg": -0.194,
@@ -397,40 +397,18 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8480843,
-    "name": "Lukas Dostal",
-    "basis": "projected goalie not dressed (NHL game roster); next in recent starts",
-    "gsax_per_xg": -0.0759,
-    "options": [
-     {
-      "id": 8478024,
-      "name": "Ville Husso",
-      "gsax_per_xg": -0.0328
-     },
-     {
-      "id": 8480843,
-      "name": "Lukas Dostal",
-      "gsax_per_xg": -0.0759
-     }
-    ]
+    "id": 8476316,
+    "name": "Laurent Brossoit",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": -0.022,
+    "options": []
    },
    "away_goalie": {
     "id": 8476945,
     "name": "Connor Hellebuyck",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": 0.0447,
-    "options": [
-     {
-      "id": 8476945,
-      "name": "Connor Hellebuyck",
-      "gsax_per_xg": 0.0447
-     },
-     {
-      "id": 8474596,
-      "name": "Jake Allen",
-      "gsax_per_xg": -0.0391
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -465,6 +443,17 @@
      "applied": false,
      "note": "ir",
      "date": "2026-12-09"
+    },
+    {
+     "name": "Pavel Mintyukov",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8483490,
+     "position": "D",
+     "value": -0.027,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2027-01-01"
     }
    ],
    "inj_away": [
@@ -489,55 +478,66 @@
      "applied": false,
      "note": "Pesce (throat) underwent successful surgery and is expected to miss the next four weeks, New Jersey announced Sunday.",
      "date": "2026-12-27"
+    },
+    {
+     "name": "Stefan Noesen",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8476474,
+     "position": "R",
+     "value": -0.0501,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2027-01-01"
     }
    ],
-   "inj_adj_home": 0.08,
-   "inj_adj_away": 0.029,
-   "xg_home": 2.722,
-   "xg_away": 3.341,
+   "inj_adj_home": 0.053,
+   "inj_adj_away": -0.021,
+   "xg_home": 2.71,
+   "xg_away": 3.352,
    "proj_home": 2.96,
-   "proj_away": 3.77,
-   "p_home": 0.37,
-   "p_away": 0.63,
-   "p_ot": 0.2216,
-   "fair_ml_home": 170,
-   "fair_ml_away": -170,
-   "exp_total": 6.74,
+   "proj_away": 3.61,
+   "p_home": 0.3927,
+   "p_away": 0.6073,
+   "p_ot": 0.2286,
+   "fair_ml_home": 155,
+   "fair_ml_away": -155,
+   "exp_total": 6.56,
    "totals": {
     "4.5": {
-     "over": 0.8173,
-     "under": 0.1827
+     "over": 0.7998,
+     "under": 0.2002
     },
     "5.0": {
-     "over": 0.6588,
-     "under": 0.1827
+     "over": 0.6333,
+     "under": 0.2002
     },
     "5.5": {
-     "over": 0.6588,
-     "under": 0.3412
+     "over": 0.6333,
+     "under": 0.3667
     },
     "6.0": {
-     "over": 0.5199,
-     "under": 0.3412
+     "over": 0.4926,
+     "under": 0.3667
     },
     "6.5": {
-     "over": 0.5199,
-     "under": 0.4801
+     "over": 0.4926,
+     "under": 0.5074
     },
     "7.0": {
-     "over": 0.3493,
-     "under": 0.4801
+     "over": 0.323,
+     "under": 0.5074
     },
     "7.5": {
-     "over": 0.3493,
-     "under": 0.6507
+     "over": 0.323,
+     "under": 0.677
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2112,
-    "away_+1.5": 0.7888,
-    "away_-1.5": 0.4242,
-    "home_+1.5": 0.5758
+    "home_-1.5": 0.2254,
+    "away_+1.5": 0.7746,
+    "away_-1.5": 0.3998,
+    "home_+1.5": 0.6002
    },
    "lock": {
     "home": "ANA",
@@ -596,50 +596,18 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8482137,
-    "name": "Yaroslav Askarov",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.054,
-    "options": [
-     {
-      "id": 8482137,
-      "name": "Yaroslav Askarov",
-      "gsax_per_xg": -0.054
-     },
-     {
-      "id": 8477968,
-      "name": "Alex Nedeljkovic",
-      "gsax_per_xg": 0.0072
-     },
-     {
-      "id": 8477480,
-      "name": "Eric Comrie",
-      "gsax_per_xg": -0.0231
-     }
-    ]
+    "id": 8477968,
+    "name": "Alex Nedeljkovic",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
+    "gsax_per_xg": 0.0072,
+    "options": []
    },
    "away_goalie": {
     "id": 8479361,
     "name": "Joseph Woll",
-    "basis": "most starts in last 10",
+    "basis": "confirmed: NHL official game roster (starting lineup)",
     "gsax_per_xg": -0.0153,
-    "options": [
-     {
-      "id": 8479361,
-      "name": "Joseph Woll",
-      "gsax_per_xg": -0.0153
-     },
-     {
-      "id": 8482783,
-      "name": "Aleksei Kolosov",
-      "gsax_per_xg": -0.0152
-     },
-     {
-      "id": 8478435,
-      "name": "Dan Vladar",
-      "gsax_per_xg": 0.015
-     }
-    ]
+    "options": []
    },
    "inj_home": [
     {
@@ -716,48 +684,48 @@
    "xg_home": 2.702,
    "xg_away": 2.964,
    "proj_home": 3.05,
-   "proj_away": 3.24,
-   "p_home": 0.4688,
-   "p_away": 0.5312,
-   "p_ot": 0.2416,
-   "fair_ml_home": 113,
-   "fair_ml_away": -113,
-   "exp_total": 6.29,
+   "proj_away": 3.06,
+   "p_home": 0.4983,
+   "p_away": 0.5017,
+   "p_ot": 0.2462,
+   "fair_ml_home": 101,
+   "fair_ml_away": -101,
+   "exp_total": 6.12,
    "totals": {
     "4.5": {
-     "over": 0.7695,
-     "under": 0.2305
+     "over": 0.7483,
+     "under": 0.2517
     },
     "5.0": {
-     "over": 0.5905,
-     "under": 0.2305
+     "over": 0.5623,
+     "under": 0.2517
     },
     "5.5": {
-     "over": 0.5905,
-     "under": 0.4095
+     "over": 0.5623,
+     "under": 0.4377
     },
     "6.0": {
-     "over": 0.4487,
-     "under": 0.4095
+     "over": 0.4201,
+     "under": 0.4377
     },
     "6.5": {
-     "over": 0.4487,
-     "under": 0.5513
+     "over": 0.4201,
+     "under": 0.5799
     },
     "7.0": {
-     "over": 0.282,
-     "under": 0.5513
+     "over": 0.2569,
+     "under": 0.5799
     },
     "7.5": {
-     "over": 0.282,
-     "under": 0.718
+     "over": 0.2569,
+     "under": 0.7431
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2781,
-    "away_+1.5": 0.7219,
-    "away_-1.5": 0.3281,
-    "home_+1.5": 0.6719
+    "home_-1.5": 0.2985,
+    "away_+1.5": 0.7015,
+    "away_-1.5": 0.3012,
+    "home_+1.5": 0.6988
    },
    "lock": {
     "home": "SJS",
