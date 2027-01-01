@@ -1,27 +1,134 @@
 {
  "day": "2027-01-01",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2027-01-01 18:51 UTC",
+ "fetched": "2027-01-01 19:02 UTC",
  "teams": {
   "FLA": {
    "game_id": 2026020650,
    "opp": "NSH",
    "home": false,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8481033,
+    "name": "Akira Schmid"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8474593,
+     "name": "Jacob Markstrom",
+     "starter": false
+    },
+    {
+     "id": 8481033,
+     "name": "Akira Schmid",
+     "starter": true
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Dmitry Kulikov",
+     "pos": "D",
+     "playerId": 8475179,
+     "regular": true,
+     "value": -0.1098
+    },
+    {
+     "name": "Bokondji Imama",
+     "pos": "L",
+     "playerId": 8478147,
+     "regular": true,
+     "value": -0.0611
+    }
+   ],
+   "dressed": [
+    "Seth Jones",
+    "Aaron Ekblad",
+    "Radko Gudas",
+    "Brady Tkachuk",
+    "Sam Bennett",
+    "Sam Reinhart",
+    "Anton Lundell",
+    "Aleksander Barkov",
+    "Matthew Tkachuk",
+    "Lars Eller",
+    "Garnet Hathaway",
+    "Carter Verhaeghe",
+    "Uvis Balinskis",
+    "Eetu Luostarinen",
+    "Gustav Forsling",
+    "Brad Marchand",
+    "Niko Mikkola",
+    "Sandis Vilmanis",
+    "Jacob Markstrom",
+    "Akira Schmid"
+   ]
   },
   "NSH": {
    "game_id": 2026020650,
    "opp": "FLA",
    "home": true,
-   "lineup_posted": false,
-   "starter": null,
-   "dressed_goalies": [],
-   "scratches": [],
-   "dressed": []
+   "lineup_posted": true,
+   "starter": {
+    "id": 8481020,
+    "name": "Justus Annunen"
+   },
+   "dressed_goalies": [
+    {
+     "id": 8481020,
+     "name": "Justus Annunen",
+     "starter": true
+    },
+    {
+     "id": 8477424,
+     "name": "Juuse Saros",
+     "starter": false
+    }
+   ],
+   "scratches": [
+    {
+     "name": "Cole O'Hara",
+     "pos": "R",
+     "playerId": 8483696,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Daemon Hunt",
+     "pos": "D",
+     "playerId": 8482094,
+     "regular": true,
+     "value": -0.1063
+    },
+    {
+     "name": "Ryan O'Reilly",
+     "pos": "C",
+     "playerId": 8475158,
+     "regular": true,
+     "value": 0.0273
+    }
+   ],
+   "dressed": [
+    "Adam Wilsby",
+    "Jayden Struble",
+    "Filip Forsberg",
+    "Alexander Kerfoot",
+    "Shane Wright",
+    "Jack Drury",
+    "Nils Hoglander",
+    "Nino Niederreiter",
+    "Nicolas Hague",
+    "Nick Perbix",
+    "Reid Schaefer",
+    "Vitali Pinchuk",
+    "Roman Josi",
+    "Brady Skjei",
+    "Ross Colton",
+    "Jonathan Marchessault",
+    "Adam Edstrom",
+    "Steven Stamkos",
+    "Justus Annunen",
+    "Juuse Saros"
+   ]
   },
   "BOS": {
    "game_id": 2026020651,
