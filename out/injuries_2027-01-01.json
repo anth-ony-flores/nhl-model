@@ -1,7 +1,7 @@
 {
  "day": "2027-01-01",
  "source": "ESPN injuries feed",
- "fetched": "2027-01-01 11:11",
+ "fetched": "2027-01-01 11:21",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -233,8 +233,19 @@
    ]
   },
   "DAL": {
-   "missing_value": 0.2195,
+   "missing_value": 0.2417,
    "players": [
+    {
+     "name": "Arttu Hyry",
+     "status": "Day-To-Day",
+     "playerId": 8484938,
+     "position": "R",
+     "value": -0.0222,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2027-01-01"
+    },
     {
      "name": "Mikko Rantanen",
      "status": "Injured Reserve",
@@ -277,17 +288,6 @@
      "regular": false,
      "applied": false,
      "note": "Faksa is dealing with muscle and ligament damage in the knee area resulting from the skate cut that has kept him out of the lineup since Dec. 3, Stars radio analyst Bruce LeVine reports Thursday.",
-     "date": "2027-01-01"
-    },
-    {
-     "name": "Arttu Hyry",
-     "status": "Out",
-     "playerId": 8484938,
-     "position": "R",
-     "value": -0.0222,
-     "regular": true,
-     "applied": true,
-     "note": "out",
      "date": "2027-01-01"
     }
    ]
@@ -1119,18 +1119,29 @@
    ]
   },
   "VGK": {
-   "missing_value": -0.0692,
+   "missing_value": 0,
    "players": [
     {
      "name": "Rasmus Andersson",
-     "status": "Out",
+     "status": "Day-To-Day",
      "playerId": 8478397,
      "position": "D",
      "value": -0.0692,
      "regular": true,
-     "applied": true,
-     "note": "out",
-     "date": "2026-12-31"
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2027-01-01"
+    },
+    {
+     "name": "Victor Olofsson",
+     "status": "Day-To-Day",
+     "playerId": 8478109,
+     "position": "L",
+     "value": 0.0429,
+     "regular": false,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2027-01-01"
     },
     {
      "name": "Brett Howden",
