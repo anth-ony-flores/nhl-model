@@ -1,7 +1,7 @@
 {
  "day": "2027-01-01",
  "source": "ESPN injuries feed",
- "fetched": "2027-01-01 13:59",
+ "fetched": "2027-01-01 14:00",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -629,8 +629,19 @@
    ]
   },
   "PIT": {
-   "missing_value": -0.0408,
+   "missing_value": -0.0084,
    "players": [
+    {
+     "name": "Evgeni Malkin",
+     "status": "Out",
+     "playerId": 8471215,
+     "position": "C",
+     "value": 0.0324,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2027-01-01"
+    },
     {
      "name": "Rickard Rakell",
      "status": "Injured Reserve",
@@ -680,17 +691,6 @@
   "SJS": {
    "missing_value": -0.0522,
    "players": [
-    {
-     "name": "Michael Misa",
-     "status": "Day-To-Day",
-     "playerId": 8485402,
-     "position": "C",
-     "value": -0.0232,
-     "regular": true,
-     "applied": false,
-     "note": "Misa (upper body) is expected to be a game-time decision Friday versus Philadelphia, per Curtis Pashelka of The San Jose Mercury News.",
-     "date": "2027-01-01"
-    },
     {
      "name": "Zack Ostapchuk",
      "status": "Injured Reserve",

@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "data_through": "2026-12-31",
- "generated": "2027-01-01 13:59 MST",
+ "generated": "2027-01-01 14:00 MST",
  "league_xg60": 2.998,
  "b2b_effect": {
   "own_xg": -0.194,
@@ -583,7 +583,8 @@
     },
     "home_goalie": "Ville Husso",
     "away_goalie": "Connor Hellebuyck"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020653,
@@ -771,7 +772,8 @@
     },
     "home_goalie": "Yaroslav Askarov",
     "away_goalie": "Joseph Woll"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020654,
@@ -820,6 +822,17 @@
     ]
    },
    "inj_home": [
+    {
+     "name": "Evgeni Malkin",
+     "status": "Out",
+     "playerId": 8471215,
+     "position": "C",
+     "value": 0.0324,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2027-01-01"
+    },
     {
      "name": "Rickard Rakell",
      "status": "Injured Reserve",
@@ -889,53 +902,53 @@
      "date": "2026-12-12"
     }
    ],
-   "inj_adj_home": -0.041,
+   "inj_adj_home": -0.008,
    "inj_adj_away": -0.059,
-   "xg_home": 2.454,
-   "xg_away": 3.515,
-   "proj_home": 2.63,
-   "proj_away": 3.85,
-   "p_home": 0.3035,
-   "p_away": 0.6965,
-   "p_ot": 0.2113,
-   "fair_ml_home": 230,
-   "fair_ml_away": -230,
+   "xg_home": 2.438,
+   "xg_away": 3.531,
+   "proj_home": 2.61,
+   "proj_away": 3.86,
+   "p_home": 0.2986,
+   "p_away": 0.7014,
+   "p_ot": 0.21,
+   "fair_ml_home": 235,
+   "fair_ml_away": -235,
    "exp_total": 6.47,
    "totals": {
     "4.5": {
-     "over": 0.7895,
-     "under": 0.2105
+     "over": 0.7893,
+     "under": 0.2107
     },
     "5.0": {
-     "over": 0.6209,
-     "under": 0.2105
+     "over": 0.6208,
+     "under": 0.2107
     },
     "5.5": {
-     "over": 0.6209,
-     "under": 0.3791
+     "over": 0.6208,
+     "under": 0.3792
     },
     "6.0": {
-     "over": 0.4769,
-     "under": 0.3791
+     "over": 0.4766,
+     "under": 0.3792
     },
     "6.5": {
-     "over": 0.4769,
-     "under": 0.5231
+     "over": 0.4766,
+     "under": 0.5234
     },
     "7.0": {
-     "over": 0.3104,
-     "under": 0.5231
+     "over": 0.3103,
+     "under": 0.5234
     },
     "7.5": {
-     "over": 0.3104,
-     "under": 0.6896
+     "over": 0.3103,
+     "under": 0.6897
     }
    },
    "puck_line": {
-    "home_-1.5": 0.1641,
-    "away_+1.5": 0.8359,
-    "away_-1.5": 0.4865,
-    "home_+1.5": 0.5135
+    "home_-1.5": 0.161,
+    "away_+1.5": 0.839,
+    "away_-1.5": 0.4917,
+    "home_+1.5": 0.5083
    },
    "lock": {
     "home": "PIT",
