@@ -1,7 +1,7 @@
 {
  "day": "2026-12-31",
  "source": "NHL official game roster reports (nhl.com/scores/htmlreports)",
- "fetched": "2027-01-01 01:50 UTC",
+ "fetched": "2027-01-01 02:00 UTC",
  "teams": {
   "PIT": {
    "game_id": 2026020642,
@@ -925,7 +925,10 @@
    "opp": "DAL",
    "home": false,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8476914,
+    "name": "Joonas Korpisalo"
+   },
    "dressed_goalies": [
     {
      "id": 8482193,
@@ -935,10 +938,24 @@
     {
      "id": 8476914,
      "name": "Joonas Korpisalo",
-     "starter": false
+     "starter": true
     }
    ],
    "scratches": [
+    {
+     "name": "Marc Del Gaizo",
+     "pos": "D",
+     "playerId": null,
+     "regular": false,
+     "value": 0.0
+    },
+    {
+     "name": "Max Sasson",
+     "pos": "C",
+     "playerId": 8484136,
+     "regular": true,
+     "value": 0.064
+    },
     {
      "name": "Matt Rempe",
      "pos": "C",
@@ -955,14 +972,12 @@
     "Adam Fox",
     "Tye Kartye",
     "Marcus Pettersson",
-    "Marc Del Gaizo",
     "Matthew Robertson",
     "Noah Laba",
     "Vladislav Gavrikov",
     "Jaroslav Chmelar",
     "Will Cuylle",
     "Scott Morrow",
-    "Max Sasson",
     "Ryan Mcleod",
     "Joseph Veleno",
     "Vladimir Tarasenko",
@@ -977,12 +992,15 @@
    "opp": "NYR",
    "home": true,
    "lineup_posted": true,
-   "starter": null,
+   "starter": {
+    "id": 8479193,
+    "name": "Casey DeSmith"
+   },
    "dressed_goalies": [
     {
      "id": 8479193,
      "name": "Casey DeSmith",
-     "starter": false
+     "starter": true
     },
     {
      "id": 8479979,
@@ -991,6 +1009,13 @@
     }
    ],
    "scratches": [
+    {
+     "name": "Kyle Capobianco",
+     "pos": "D",
+     "playerId": 8478476,
+     "regular": true,
+     "value": -0.0114
+    },
     {
      "name": "Arttu Hyry",
      "pos": "R",
@@ -1008,7 +1033,6 @@
     "Colin Blackwell",
     "David Perron",
     "Sam Steel",
-    "Kyle Capobianco",
     "Joel Kiviranta",
     "Esa Lindell",
     "Roope Hintz",

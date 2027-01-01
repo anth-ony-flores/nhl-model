@@ -1,7 +1,7 @@
 {
  "day": "2026-12-31",
  "source": "ESPN injuries feed",
- "fetched": "2026-12-31 18:50",
+ "fetched": "2026-12-31 19:00",
  "k": 1.0,
  "teams": {
   "ANA": {
@@ -236,6 +236,39 @@
    "missing_value": 0.2195,
    "players": [
     {
+     "name": "Mikko Rantanen",
+     "status": "Injured Reserve",
+     "playerId": 8478420,
+     "position": "R",
+     "value": 0.1205,
+     "regular": true,
+     "applied": true,
+     "note": "Rantanen (finger) is slated to return at some point in January, Stars radio analyst Bruce LeVine reports Thursday.",
+     "date": "2027-01-01"
+    },
+    {
+     "name": "Jason Robertson",
+     "status": "Injured Reserve",
+     "playerId": 8480027,
+     "position": "L",
+     "value": 0.1212,
+     "regular": true,
+     "applied": true,
+     "note": "Robertson (lower body) is slated to return within the next four weeks, Stars radio analyst Bruce LeVine reports Thursday.",
+     "date": "2027-01-01"
+    },
+    {
+     "name": "Matt Duchene",
+     "status": "Injured Reserve",
+     "playerId": 8475168,
+     "position": "C",
+     "value": -0.0583,
+     "regular": false,
+     "applied": false,
+     "note": "Duchene (abdomen) could return in as little as two more weeks and likely no longer than four weeks, Stars radio analyst Bruce LeVine reports Thursday.",
+     "date": "2027-01-01"
+    },
+    {
      "name": "Radek Faksa",
      "status": "Injured Reserve",
      "playerId": 8476889,
@@ -256,39 +289,6 @@
      "applied": true,
      "note": "out",
      "date": "2027-01-01"
-    },
-    {
-     "name": "Jason Robertson",
-     "status": "Injured Reserve",
-     "playerId": 8480027,
-     "position": "L",
-     "value": 0.1212,
-     "regular": true,
-     "applied": true,
-     "note": "Robertson (lower body) was placed on injured reserve Sunday.",
-     "date": "2026-12-27"
-    },
-    {
-     "name": "Mikko Rantanen",
-     "status": "Injured Reserve",
-     "playerId": 8478420,
-     "position": "R",
-     "value": 0.1205,
-     "regular": true,
-     "applied": true,
-     "note": "Rantanen (hand) had surgery and will miss the next 4-6 weeks, per Stars radio analyst Bruce LeVine on Saturday.",
-     "date": "2026-12-26"
-    },
-    {
-     "name": "Matt Duchene",
-     "status": "Injured Reserve",
-     "playerId": 8475168,
-     "position": "C",
-     "value": -0.0583,
-     "regular": false,
-     "applied": false,
-     "note": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports.",
-     "date": "2026-12-07"
     }
    ]
   },
