@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "data_through": "2026-12-31",
- "generated": "2027-01-01 12:22 MST",
+ "generated": "2027-01-01 13:50 MST",
  "league_xg60": 2.998,
  "b2b_effect": {
   "own_xg": -0.194,
@@ -383,7 +383,8 @@
     },
     "home_goalie": "Spencer Knight",
     "away_goalie": "Jeremy Swayman"
-   }
+   },
+   "frozen": true
   },
   {
    "id": 2026020652,
@@ -396,10 +397,10 @@
    "home_b2b": false,
    "away_b2b": false,
    "home_goalie": {
-    "id": 8478024,
-    "name": "Ville Husso",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": -0.0328,
+    "id": 8480843,
+    "name": "Lukas Dostal",
+    "basis": "projected goalie not dressed (NHL game roster); next in recent starts",
+    "gsax_per_xg": -0.0759,
     "options": [
      {
       "id": 8478024,
@@ -479,17 +480,6 @@
      "date": "2026-12-30"
     },
     {
-     "name": "Luke Hughes",
-     "status": "Day-To-Day",
-     "playerId": 8482684,
-     "position": "D",
-     "value": 0.0116,
-     "regular": true,
-     "applied": false,
-     "note": "day-to-day",
-     "date": "2026-12-30"
-    },
-    {
      "name": "Brett Pesce",
      "status": "Injured Reserve",
      "playerId": 8477488,
@@ -505,49 +495,49 @@
    "inj_adj_away": 0.029,
    "xg_home": 2.722,
    "xg_away": 3.341,
-   "proj_home": 2.97,
-   "proj_away": 3.63,
-   "p_home": 0.391,
-   "p_away": 0.609,
-   "p_ot": 0.2277,
-   "fair_ml_home": 156,
-   "fair_ml_away": -156,
-   "exp_total": 6.6,
+   "proj_home": 2.96,
+   "proj_away": 3.77,
+   "p_home": 0.37,
+   "p_away": 0.63,
+   "p_ot": 0.2216,
+   "fair_ml_home": 170,
+   "fair_ml_away": -170,
+   "exp_total": 6.74,
    "totals": {
     "4.5": {
-     "over": 0.8035,
-     "under": 0.1965
+     "over": 0.8173,
+     "under": 0.1827
     },
     "5.0": {
-     "over": 0.6385,
-     "under": 0.1965
+     "over": 0.6588,
+     "under": 0.1827
     },
     "5.5": {
-     "over": 0.6385,
-     "under": 0.3615
+     "over": 0.6588,
+     "under": 0.3412
     },
     "6.0": {
-     "over": 0.4983,
-     "under": 0.3615
+     "over": 0.5199,
+     "under": 0.3412
     },
     "6.5": {
-     "over": 0.4983,
-     "under": 0.5017
+     "over": 0.5199,
+     "under": 0.4801
     },
     "7.0": {
-     "over": 0.3283,
-     "under": 0.5017
+     "over": 0.3493,
+     "under": 0.4801
     },
     "7.5": {
-     "over": 0.3283,
-     "under": 0.6717
+     "over": 0.3493,
+     "under": 0.6507
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2246,
-    "away_+1.5": 0.7754,
-    "away_-1.5": 0.4019,
-    "home_+1.5": 0.5981
+    "home_-1.5": 0.2112,
+    "away_+1.5": 0.7888,
+    "away_-1.5": 0.4242,
+    "home_+1.5": 0.5758
    },
    "lock": {
     "home": "ANA",
@@ -673,6 +663,17 @@
      "applied": true,
      "note": "ir",
      "date": "2026-12-28"
+    },
+    {
+     "name": "Michael Kesselring",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8480891,
+     "position": "D",
+     "value": 0.0048,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2027-01-01"
     }
    ],
    "inj_away": [
@@ -688,64 +689,75 @@
      "date": "2026-12-22"
     },
     {
-     "name": "Nikita Grebenkin",
-     "status": "Injured Reserve",
-     "playerId": 8483733,
-     "position": "R",
-     "value": -0.043,
-     "regular": false,
-     "applied": false,
-     "note": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
-     "date": "2026-10-10"
+     "name": "Nick Seeler",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8476372,
+     "position": "D",
+     "value": 0.0098,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2027-01-01"
+    },
+    {
+     "name": "Michael Bunting",
+     "status": "Scratched (NHL game roster)",
+     "playerId": 8478047,
+     "position": "L",
+     "value": 0.0354,
+     "regular": true,
+     "applied": true,
+     "note": "Not in tonight's lineup per the NHL official game roster",
+     "date": "2027-01-01"
     }
    ],
-   "inj_adj_home": -0.052,
-   "inj_adj_away": -0.003,
-   "xg_home": 2.682,
-   "xg_away": 2.985,
-   "proj_home": 3.03,
-   "proj_away": 3.26,
-   "p_home": 0.4618,
-   "p_away": 0.5382,
-   "p_ot": 0.2413,
-   "fair_ml_home": 117,
-   "fair_ml_away": -117,
+   "inj_adj_home": -0.047,
+   "inj_adj_away": 0.043,
+   "xg_home": 2.702,
+   "xg_away": 2.964,
+   "proj_home": 3.05,
+   "proj_away": 3.24,
+   "p_home": 0.4688,
+   "p_away": 0.5312,
+   "p_ot": 0.2416,
+   "fair_ml_home": 113,
+   "fair_ml_away": -113,
    "exp_total": 6.29,
    "totals": {
     "4.5": {
-     "over": 0.7693,
-     "under": 0.2307
+     "over": 0.7695,
+     "under": 0.2305
     },
     "5.0": {
-     "over": 0.5903,
-     "under": 0.2307
+     "over": 0.5905,
+     "under": 0.2305
     },
     "5.5": {
-     "over": 0.5903,
-     "under": 0.4097
+     "over": 0.5905,
+     "under": 0.4095
     },
     "6.0": {
-     "over": 0.4484,
-     "under": 0.4097
+     "over": 0.4487,
+     "under": 0.4095
     },
     "6.5": {
-     "over": 0.4484,
-     "under": 0.5516
+     "over": 0.4487,
+     "under": 0.5513
     },
     "7.0": {
-     "over": 0.2819,
-     "under": 0.5516
+     "over": 0.282,
+     "under": 0.5513
     },
     "7.5": {
-     "over": 0.2819,
-     "under": 0.7181
+     "over": 0.282,
+     "under": 0.718
     }
    },
    "puck_line": {
-    "home_-1.5": 0.2727,
-    "away_+1.5": 0.7273,
-    "away_-1.5": 0.334,
-    "home_+1.5": 0.666
+    "home_-1.5": 0.2781,
+    "away_+1.5": 0.7219,
+    "away_-1.5": 0.3281,
+    "home_+1.5": 0.6719
    },
    "lock": {
     "home": "SJS",
@@ -883,17 +895,6 @@
      "applied": false,
      "note": "The Penguins announced Wednesday that Chinakhov (lower body) is considered week-to-week and will be re-evaluated after Christmas.",
      "date": "2026-12-16"
-    },
-    {
-     "name": "Ryan Graves",
-     "status": "Injured Reserve",
-     "playerId": 8477435,
-     "position": "D",
-     "value": 0.0175,
-     "regular": false,
-     "applied": false,
-     "note": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
-     "date": "2026-09-27"
     }
    ],
    "inj_away": [
