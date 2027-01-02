@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
  "data_through": "2026-12-31",
- "generated": "2027-01-01 16:10 MST",
+ "generated": "2027-01-01 18:43 MST",
  "league_xg60": 2.998,
  "b2b_effect": {
   "own_xg": -0.194,
@@ -54,19 +54,7 @@
      }
     ]
    },
-   "inj_home": [
-    {
-     "name": "Jonah Gadjovich",
-     "status": "Injured Reserve",
-     "playerId": 8479981,
-     "position": "L",
-     "value": -0.0089,
-     "regular": false,
-     "applied": false,
-     "note": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
-     "date": "2026-11-19"
-    }
-   ],
+   "inj_home": [],
    "inj_away": [
     {
      "name": "Ivan Demidov",
@@ -102,7 +90,7 @@
      "date": "2026-12-17"
     }
    ],
-   "inj_adj_home": 0,
+   "inj_adj_home": 0.0,
    "inj_adj_away": -0.002,
    "xg_home": 2.992,
    "xg_away": 3.225,
@@ -585,17 +573,6 @@
      "applied": false,
      "note": "Ostlund (lower body) remains 7-10 days from returning to the lineup, Joe Yerdon of Bleacher Report reports Friday.",
      "date": "2026-12-18"
-    },
-    {
-     "name": "Matt Grzelcyk",
-     "status": "Injured Reserve",
-     "playerId": 8476891,
-     "position": "D",
-     "value": -0.0025,
-     "regular": false,
-     "applied": false,
-     "note": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
-     "date": "2026-10-13"
     }
    ],
    "inj_adj_home": 0.005,
@@ -1040,10 +1017,10 @@
     ]
    },
    "away_goalie": {
-    "id": 8480280,
-    "name": "Jeremy Swayman",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0072,
+    "id": 8480022,
+    "name": "Michael Dipietro",
+    "basis": "back-to-back: rotated from yesterday's starter",
+    "gsax_per_xg": 0.0943,
     "options": [
      {
       "id": 8480280,
@@ -1120,49 +1097,49 @@
    "inj_adj_away": 0,
    "xg_home": 3.217,
    "xg_away": 2.764,
-   "proj_home": 3.5,
+   "proj_home": 3.22,
    "proj_away": 2.95,
-   "p_home": 0.5918,
-   "p_away": 0.4082,
-   "p_ot": 0.2329,
-   "fair_ml_home": -145,
-   "fair_ml_away": 145,
-   "exp_total": 6.45,
+   "p_home": 0.5456,
+   "p_away": 0.4544,
+   "p_ot": 0.2434,
+   "fair_ml_home": -120,
+   "fair_ml_away": 120,
+   "exp_total": 6.17,
    "totals": {
     "4.5": {
-     "over": 0.7881,
-     "under": 0.2119
+     "over": 0.7554,
+     "under": 0.2446
     },
     "5.0": {
-     "over": 0.6166,
-     "under": 0.2119
+     "over": 0.5718,
+     "under": 0.2446
     },
     "5.5": {
-     "over": 0.6166,
-     "under": 0.3834
+     "over": 0.5718,
+     "under": 0.4282
     },
     "6.0": {
-     "over": 0.4752,
-     "under": 0.3834
+     "over": 0.4294,
+     "under": 0.4282
     },
     "6.5": {
-     "over": 0.4752,
-     "under": 0.5248
+     "over": 0.4294,
+     "under": 0.5706
     },
     "7.0": {
-     "over": 0.3066,
-     "under": 0.5248
+     "over": 0.2652,
+     "under": 0.5706
     },
     "7.5": {
-     "over": 0.3066,
-     "under": 0.6934
+     "over": 0.2652,
+     "under": 0.7348
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3837,
-    "away_+1.5": 0.6163,
-    "away_-1.5": 0.2352,
-    "home_+1.5": 0.7648
+    "home_-1.5": 0.3382,
+    "away_+1.5": 0.6618,
+    "away_-1.5": 0.2655,
+    "home_+1.5": 0.7345
    },
    "lock": {
     "home": "CBJ",
@@ -1291,17 +1268,6 @@
      "applied": false,
      "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
      "date": "2026-12-07"
-    },
-    {
-     "name": "Torey Krug",
-     "status": "Injured Reserve",
-     "playerId": 8476792,
-     "position": "D",
-     "value": 0.0022,
-     "regular": false,
-     "applied": false,
-     "note": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
-     "date": "2026-10-13"
     }
    ],
    "inj_adj_home": -0.059,
@@ -1455,29 +1421,18 @@
      "applied": true,
      "note": "ir",
      "date": "2026-12-25"
-    },
-    {
-     "name": "Nick Bjugstad",
-     "status": "Injured Reserve",
-     "playerId": 8475760,
-     "position": "C",
-     "value": -0.0609,
-     "regular": false,
-     "applied": false,
-     "note": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
-     "date": "2026-10-23"
     }
    ],
    "inj_away": [
     {
      "name": "Adam Klapka",
-     "status": "Day-To-Day",
+     "status": "Injured Reserve",
      "playerId": 8483609,
      "position": "R",
      "value": -0.0002,
      "regular": true,
-     "applied": false,
-     "note": "Klapka (upper body) won't return to Thursday's game versus the Jets, Eric Francis of Sportsnet reports.",
+     "applied": true,
+     "note": "ir",
      "date": "2027-01-01"
     },
     {
@@ -1493,7 +1448,7 @@
     }
    ],
    "inj_adj_home": -0.002,
-   "inj_adj_away": 0,
+   "inj_adj_away": -0.0,
    "xg_home": 3.539,
    "xg_away": 2.919,
    "proj_home": 3.67,
@@ -1537,8 +1492,8 @@
    "puck_line": {
     "home_-1.5": 0.4034,
     "away_+1.5": 0.5966,
-    "away_-1.5": 0.2249,
-    "home_+1.5": 0.7751
+    "away_-1.5": 0.225,
+    "home_+1.5": 0.775
    },
    "lock": {
     "home": "WPG",
@@ -1652,6 +1607,28 @@
    ],
    "inj_away": [
     {
+     "name": "Jake McCabe",
+     "status": "Day-To-Day",
+     "playerId": 8476931,
+     "position": "D",
+     "value": -0.0107,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2027-01-01"
+    },
+    {
+     "name": "Zack MacEwen",
+     "status": "Out",
+     "playerId": 8479772,
+     "position": "R",
+     "value": -0.009,
+     "regular": false,
+     "applied": false,
+     "note": "out",
+     "date": "2027-01-01"
+    },
+    {
      "name": "Nick Paul",
      "status": "Injured Reserve",
      "playerId": 8477426,
@@ -1663,17 +1640,6 @@
      "date": "2027-01-01"
     },
     {
-     "name": "Miles Wood",
-     "status": "Injured Reserve",
-     "playerId": 8477425,
-     "position": "L",
-     "value": -0.0671,
-     "regular": false,
-     "applied": false,
-     "note": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
-     "date": "2026-10-29"
-    },
-    {
      "name": "Marshall Rifai",
      "status": "Injured Reserve",
      "playerId": 8483546,
@@ -1683,17 +1649,6 @@
      "applied": false,
      "note": "ir",
      "date": "2026-10-23"
-    },
-    {
-     "name": "Max Domi",
-     "status": "Injured Reserve",
-     "playerId": 8477503,
-     "position": "C",
-     "value": -0.0632,
-     "regular": false,
-     "applied": false,
-     "note": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
-     "date": "2026-09-30"
     },
     {
      "name": "William Villeneuve",
@@ -1906,6 +1861,17 @@
    ],
    "inj_away": [
     {
+     "name": "Anton Frondell",
+     "status": "Day-To-Day",
+     "playerId": 8485391,
+     "position": "C",
+     "value": -0.0263,
+     "regular": true,
+     "applied": false,
+     "note": "day-to-day",
+     "date": "2027-01-01"
+    },
+    {
      "name": "Bowen Byram",
      "status": "Injured Reserve",
      "playerId": 8481524,
@@ -2056,10 +2022,10 @@
     ]
    },
    "away_goalie": {
-    "id": 8476945,
-    "name": "Connor Hellebuyck",
-    "basis": "most starts in last 10",
-    "gsax_per_xg": 0.0447,
+    "id": 8474596,
+    "name": "Jake Allen",
+    "basis": "back-to-back: rotated from yesterday's starter",
+    "gsax_per_xg": -0.0391,
     "options": [
      {
       "id": 8476945,
@@ -2099,6 +2065,17 @@
    ],
    "inj_away": [
     {
+     "name": "Anthony Mantha",
+     "status": "Out",
+     "playerId": 8477511,
+     "position": "R",
+     "value": -0.0299,
+     "regular": true,
+     "applied": true,
+     "note": "out",
+     "date": "2027-01-02"
+    },
+    {
      "name": "Anton Silaev",
      "status": "Injured Reserve",
      "playerId": 8484987,
@@ -2122,52 +2099,52 @@
     }
    ],
    "inj_adj_home": -0.035,
-   "inj_adj_away": 0.029,
-   "xg_home": 2.947,
-   "xg_away": 2.872,
-   "proj_home": 3.1,
-   "proj_away": 2.93,
-   "p_home": 0.53,
-   "p_away": 0.47,
-   "p_ot": 0.2475,
-   "fair_ml_home": -113,
-   "fair_ml_away": 113,
-   "exp_total": 6.03,
+   "inj_adj_away": -0.001,
+   "xg_home": 2.932,
+   "xg_away": 2.887,
+   "proj_home": 3.34,
+   "proj_away": 2.94,
+   "p_home": 0.5667,
+   "p_away": 0.4333,
+   "p_ot": 0.2394,
+   "fair_ml_home": -131,
+   "fair_ml_away": 131,
+   "exp_total": 6.28,
    "totals": {
     "4.5": {
-     "over": 0.7376,
-     "under": 0.2624
+     "over": 0.7682,
+     "under": 0.2318
     },
     "5.0": {
-     "over": 0.5485,
-     "under": 0.2624
+     "over": 0.589,
+     "under": 0.2318
     },
     "5.5": {
-     "over": 0.5485,
-     "under": 0.4515
+     "over": 0.589,
+     "under": 0.411
     },
     "6.0": {
-     "over": 0.4063,
-     "under": 0.4515
+     "over": 0.4468,
+     "under": 0.411
     },
     "6.5": {
-     "over": 0.4063,
-     "under": 0.5937
+     "over": 0.4468,
+     "under": 0.5532
     },
     "7.0": {
-     "over": 0.2452,
-     "under": 0.5937
+     "over": 0.2806,
+     "under": 0.5532
     },
     "7.5": {
-     "over": 0.2452,
-     "under": 0.7548
+     "over": 0.2806,
+     "under": 0.7194
     }
    },
    "puck_line": {
-    "home_-1.5": 0.3227,
-    "away_+1.5": 0.6773,
-    "away_-1.5": 0.2752,
-    "home_+1.5": 0.7248
+    "home_-1.5": 0.3582,
+    "away_+1.5": 0.6418,
+    "away_-1.5": 0.2512,
+    "home_+1.5": 0.7488
    },
    "lock": {
     "home": "LAK",
@@ -2808,17 +2785,6 @@
      "applied": false,
      "note": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday.",
      "date": "2026-11-27"
-    },
-    {
-     "name": "Alexander Romanov",
-     "status": "Injured Reserve",
-     "playerId": 8481014,
-     "position": "D",
-     "value": -0.1821,
-     "regular": false,
-     "applied": false,
-     "note": "ir",
-     "date": "2026-10-19"
     }
    ],
    "inj_adj_home": 0.06,
